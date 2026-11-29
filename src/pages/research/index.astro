@@ -232,6 +232,15 @@ const researchLabs = [
               <option value="all">All Contributing Labs ({researchArticles.length})</option>
               {labList.map((lab) => <option value={lab.toLowerCase()}>{lab}</option>)}
             </select>
+            <label for="research-focus-filter" class="sr-only">Filter by AI focus</label>
+            <select
+              id="research-focus-filter"
+              class="flex-1 sm:flex-initial bg-theme-input border border-theme-border rounded px-3 py-2 text-xs text-theme-primary font-mono focus:outline-none focus:border-purple-500 cursor-pointer"
+              title="Choose broad machine-learning research or frontier AI coverage"
+            >
+              <option value="all">All AI / ML</option>
+              <option value="frontier">Frontier AI focus</option>
+            </select>
           </div>
         </div>
 
@@ -333,6 +342,7 @@ const researchLabs = [
     const searchInput = byId<HTMLInputElement>("research-search-input");
     const clearSearchBtn = byId<HTMLButtonElement>("clear-research-search");
     const labSelect = byId<HTMLSelectElement>("research-lab-filter");
+    const focusSelect = byId<HTMLSelectElement>("research-focus-filter");
     const countLabel = byId("research-count-label");
     const resetBtn = byId<HTMLButtonElement>("reset-research-filters-btn");
     const emptyResetBtn = byId<HTMLButtonElement>("empty-research-reset-btn");
@@ -374,11 +384,13 @@ const researchLabs = [
     let loadFailed = false;
     let currentSearch = "";
     let currentLab = "all";
+    let currentFocus = "all";
     let isSavedView = false;
     let page = 1;
     let renderToken = 0;
 
-    const hasFilter = () => currentSearch !== "" || currentLab !== "all" || isSavedView;
+    const hasFilter = () => currentSearch !== "" || currentLab !== "all" || currentFocus !== "all" || isSavedView;
+    const frontierFocus = /\b(?:llm|large language model|foundation model|generative ai|genai|ai agent|multimodal|reasoning model|diffusion model|transformer|alignment|ai safety)\b/i;
 
     function ensureData(): Promise<IndexedArticle[] | null> {
       if (entries) return Promise.resolve(entries);
@@ -426,6 +438,7 @@ const researchLabs = [
         (e) =>
           (!currentSearch || e.text.includes(currentSearch)) &&
           (currentLab === "all" || e.company === currentLab) &&
+          (currentFocus === "all" || frontierFocus.test(`${e.item.title} ${e.item.summary} ${e.item.tags.join(" ")}`)) &&
           (!saved || saved.has(e.item.id))
       );
       const shown = Math.min(page * PAGE_SIZE, matches.length);
@@ -468,8 +481,10 @@ const researchLabs = [
     function resetFilters() {
       if (searchInput) searchInput.value = "";
       if (labSelect) labSelect.value = "all";
+      if (focusSelect) focusSelect.value = "all";
       currentSearch = "";
       currentLab = "all";
+      currentFocus = "all";
       setSavedView(false);
       update();
     }
@@ -503,6 +518,10 @@ const researchLabs = [
     });
     labSelect?.addEventListener("change", () => {
       currentLab = labSelect.value.toLowerCase();
+      update();
+    });
+    focusSelect?.addEventListener("change", () => {
+      currentFocus = focusSelect.value;
       update();
     });
     resetBtn?.addEventListener("click", resetFilters);

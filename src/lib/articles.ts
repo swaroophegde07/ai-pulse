@@ -339,6 +339,7 @@ export function renderNewsCard(item: ArticleItem, opts: RenderCardOptions): stri
   const isFresh = articleMs > 0 && articleMs <= nowMs && nowMs - articleMs <= 36 * 60 * 60 * 1000;
   const impact = item.impact_score;
   const catStyle = CATEGORY_STYLES[item.category] ?? CATEGORY_STYLES.News;
+  const isNewsletterRoundup = /^(?:the download|the batch|the rundown|newsletter roundup)\s*:/i.test(item.title);
 
   let badge = "";
   if (impact !== null && impact >= 8) {
@@ -422,6 +423,9 @@ export function renderNewsCard(item: ArticleItem, opts: RenderCardOptions): stri
     `<span class="font-mono text-[10px] font-medium tracking-widest uppercase px-2 py-0.5 rounded border ${catStyle}">${escapeHtml(item.category)}</span>` +
     (isFresh
       ? `<span class="inline-flex items-center gap-1 font-mono text-[9px] uppercase tracking-wider px-1.5 py-0.5 rounded border border-emerald-500/40 bg-emerald-500/10 text-emerald-700 dark:text-emerald-400 font-semibold" title="Published within the last 36 hours"><span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" aria-hidden="true"></span>New</span>`
+      : "") +
+    (isNewsletterRoundup
+      ? `<span class="font-mono text-[9px] uppercase tracking-wider px-1.5 py-0.5 rounded border border-sky-500/30 bg-sky-500/10 text-sky-800 dark:text-sky-300" title="This publisher entry may cover multiple stories">Newsletter roundup</span>`
       : "") +
     badge +
     `</div>` +

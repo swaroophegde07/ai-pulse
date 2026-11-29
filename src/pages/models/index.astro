@@ -380,6 +380,8 @@ const formatUsd = (v: number) => (v < 1 ? `$${v}` : `$${v.toFixed(0)}`);
             const exactCount = (exactUpdatesByModelId.get(m.id) || []).length;
             const familyKey = (m.family || "").toLowerCase();
             const familyCount = (familyUpdatesByFamily.get(familyKey) || []).length;
+            const verifiedMs = Date.parse(m.last_verified || "");
+            const needsRefresh = !Number.isFinite(verifiedMs) || Date.now() - verifiedMs > 30 * 24 * 60 * 60 * 1000;
             const totalCount = exactCount + familyCount;
             let badgeText = "0";
             if (exactCount > 0 && familyCount > 0) {
@@ -412,6 +414,10 @@ const formatUsd = (v: number) => (v < 1 ? `$${v}` : `$${v.toFixed(0)}`);
                   </h3>
                   <p class="text-[11px] text-theme-secondary mb-4 line-clamp-2">
                     {m.notes || `${m.provider} foundation model in the ${m.family} family.`}
+                  </p>
+                  <p class={`font-mono text-[9px] mb-3 ${needsRefresh ? "text-amber-700 dark:text-amber-300" : "text-theme-muted"}`}>
+                    {m.last_verified ? `Catalog checked ${m.last_verified}` : "Catalog check date unavailable"}
+                    {needsRefresh && " · recheck recommended"}
                   </p>
 
                   <div class="grid grid-cols-2 gap-2 text-[11px] font-mono border-t border-theme-border-subtle pt-3 mb-3">
