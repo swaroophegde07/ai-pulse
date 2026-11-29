@@ -1,5 +1,52 @@
 [
   {
+    "id": "e9d4642a1f7c3555",
+    "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+    "company": "Simon Willison's Weblog",
+    "source": "Simon Willison – AI",
+    "summary": "Frontier large language models released in late 2026 demonstrate advanced visual reasoning and design capabilities by generating code-driven illustrations like SVGs rather than direct bitmap outputs. This code-first approach allows users and AI agents to precisely edit, tweak, and remix visual assets using vector editors or coding environments. Consequently, code-driven generation overcomes many of the limitations associated with traditional text-to-image models.",
+    "summary_status": "generated",
+    "content_fingerprint": "71780e55049a2a25",
+    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+    "date": "2026-11-28T17:45:40+00:00",
+    "category": "Opinion",
+    "fetched_at": "2026-11-29T00:11:09.384956+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Frontier LLMs are increasingly utilized to generate code-driven visuals such as SVGs, HTML/CSS, and Blender scripts instead of traditional pixel-based images.",
+      "Code-defined graphics enable direct, precise editing of text and elements without the artifacts common in iterative text-to-image workflows.",
+      "Developers, designers, and creators working with AI-generated game assets and vector designs benefit from editable programmatic outputs."
+    ],
+    "tags": [
+      "SVG",
+      "Gemini 4 Neon",
+      "AI Agents",
+      "Visual Reasoning"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+        "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+        "publisher": "Simon Willison's Weblog"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp"
+  },
+  {
     "id": "c2bd7953104652e4",
     "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
     "company": "Hugging Face",
