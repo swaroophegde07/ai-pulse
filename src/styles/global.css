@@ -572,6 +572,33 @@
 
   html.dark .donut-seg { stroke: hsl(var(--h) 70% 58%); }
   .donut-seg:hover { stroke-width: 6.5; }
+  .donut-link .donut-seg { cursor: pointer; }
+
+  /* Drill-down links on charts */
+  a.chart-col { display: block; cursor: pointer; }
+  a.chart-col:focus-visible::before { opacity: 0.4; }
+  a.chart-col:focus-visible .chart-col__dot { transform: translate(-50%, 50%) scale(1); }
+  a.has-tip:focus-visible > .chart-tip { opacity: 1; transform: translate(-50%, 0); }
+  a.has-tip.tip-start:focus-visible > .chart-tip,
+  a.has-tip.tip-end:focus-visible > .chart-tip { transform: translate(0, 0); }
+  a.has-tip:focus-visible > .chart-column { filter: brightness(1.2) saturate(1.1); }
+  a.chart-col:focus-visible,
+  a.has-tip:focus-visible,
+  .chart-link:focus-visible {
+    outline: 2px solid var(--focus-ring);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  .chart-link {
+    margin: -3px -6px;
+    padding: 3px 6px;
+    border-radius: 6px;
+    transition: background-color var(--duration-micro) var(--ease-standard);
+  }
+
+  .chart-link:hover { background: var(--bg-hover); }
+  .chart-link:hover .text-theme-secondary { color: var(--text-primary); }
 
   .scatter-grid-y {
     position: absolute;
@@ -856,6 +883,10 @@
 }
 
 @layer utilities {
+  .shadow-card {
+    box-shadow: var(--card-shadow);
+  }
+
   /* Subtle entrance animation — minimal, non-blocking */
   @keyframes revealUp {
     from {

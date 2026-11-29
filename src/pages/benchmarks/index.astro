@@ -181,6 +181,14 @@ const modelToBenchId: Record<string, string> = {
   "qwen/qwen3.8-flash": "qwen3.8-flash",
 };
 
+// Workload presets for the cost estimator (tokens are per request)
+const COST_PRESETS = [
+  { label: "Chatbot", requests: 10000, input: 1500, output: 400, hint: "Customer chat: short prompts with conversation history" },
+  { label: "RAG Q&A", requests: 5000, input: 8000, output: 500, hint: "Questions answered over retrieved documents" },
+  { label: "Coding agent", requests: 2000, input: 30000, output: 2000, hint: "Multi-file context with long generated diffs" },
+  { label: "Batch summaries", requests: 50000, input: 3000, output: 300, hint: "Bulk summarisation of articles or tickets" },
+];
+
 // Build dynamic head-to-head model comparison database
 const dynamicModelDatabase: Record<string, any> = {};
 for (const m of models) {
@@ -233,6 +241,10 @@ for (const m of models) {
     priceIn: pInStr,
     priceOut: pOutStr,
     license: m.license_type,
+    inPrice: m.pricing?.input_per_1m ?? null,
+    outPrice: m.pricing?.output_per_1m ?? null,
+    contextTokens: m.context_window || null,
+    lastVerified: m.last_verified || null,
     evalSource: evalSource,
     evalDate: evalDate || (benchRelease ? `Suite: ${benchRelease}` : "Not reported"),
   };
@@ -946,6 +958,87 @@ const formatPrice = (v: number) => (v < 1 ? `$${v}` : `$${v.toFixed(0)}`);
           </tbody>
         </table>
       </div>
+
+      <!-- Monthly cost estimator for the two selected models -->
+      <div id="cost-estimator" class="mt-8 border-t border-theme-border pt-6">
+        <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-3 mb-5">
+          <div>
+            <h3 class="text-xs font-mono text-theme-primary tracking-widest uppercase mb-1">Monthly cost estimator</h3>
+            <p class="text-xs text-theme-muted">Describe your workload to see what the two models above would cost at list price.</p>
+          </div>
+          <div class="flex flex-wrap gap-2" role="group" aria-label="Workload presets">
+            {
+              COST_PRESETS.map((preset, i) => (
+                <button
+                  type="button"
+                  class="cost-preset font-mono text-[10px] uppercase tracking-wider px-3 py-1.5 rounded border border-theme-border text-theme-secondary hover:text-theme-primary hover:border-theme-border-accent transition-colors aria-pressed:bg-theme-elevated aria-pressed:text-theme-primary aria-pressed:border-theme-border-accent"
+                  data-requests={preset.requests}
+                  data-input={preset.input}
+                  data-output={preset.output}
+                  aria-pressed={i === 0 ? "true" : "false"}
+                  title={preset.hint}
+                >
+                  {preset.label}
+                </button>
+              ))
+            }
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6">
+          {
+            [
+              { id: "cost-requests", label: "Requests per month", value: COST_PRESETS[0].requests, step: 100 },
+              { id: "cost-input", label: "Avg input tokens / request", value: COST_PRESETS[0].input, step: 100 },
+              { id: "cost-output", label: "Avg output tokens / request", value: COST_PRESETS[0].output, step: 50 },
+            ].map((field) => (
+              <div>
+                <label for={field.id} class="block font-mono text-[10px] uppercase text-theme-muted mb-2">{field.label}</label>
+                <input
+                  type="number"
+                  id={field.id}
+                  min="0"
+                  max="1000000000"
+                  step={field.step}
+                  value={field.value}
+                  inputmode="numeric"
+                  class="cost-field w-full bg-theme-input border border-theme-border rounded px-3 py-2 text-xs font-mono text-theme-primary focus:outline-none focus:border-theme-accent"
+                />
+              </div>
+            ))
+          }
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4" aria-live="polite">
+          {
+            ["a", "b"].map((side) => (
+              <div class="rounded-lg border border-theme-border bg-theme-elevated p-4">
+                <div class="flex items-baseline justify-between gap-3">
+                  <p class="font-mono text-[10px] uppercase tracking-wider text-theme-muted">Model {side.toUpperCase()}</p>
+                  <p class="font-mono text-[10px] text-theme-muted" id={`cost-per-request-${side}`}></p>
+                </div>
+                <p class="mt-1 text-sm font-semibold text-theme-primary truncate" id={`cost-name-${side}`}></p>
+                <p class="mt-2 text-2xl font-semibold tabular-nums text-theme-primary" id={`cost-total-${side}`}>—</p>
+                <div class="mt-3 h-2 rounded-full bg-theme-hover overflow-hidden" aria-hidden="true">
+                  <div
+                    id={`cost-bar-${side}`}
+                    class={`h-full rounded-full transition-[width] duration-500 ease-out ${side === "a" ? "bg-emerald-600" : "bg-sky-600"}`}
+                    style="width: 0%"
+                  ></div>
+                </div>
+                <p class="mt-2 font-mono text-[10px] text-theme-muted" id={`cost-breakdown-${side}`}></p>
+                <p class="mt-2 hidden text-[11px] font-medium text-amber-700 dark:text-amber-400" id={`cost-warning-${side}`}></p>
+              </div>
+            ))
+          }
+        </div>
+
+        <p class="mt-4 text-sm text-theme-primary" id="cost-verdict" aria-live="polite"></p>
+        <p class="mt-2 text-[11px] text-theme-muted">
+          Uses list prices from the AI Pulse model catalog (<span id="cost-verified"></span>). Excludes prompt caching,
+          batch discounts, reasoning tokens billed separately, tool calls and taxes, so your bill may differ.
+        </p>
+      </div>
     </section>
 
     <!-- 4D. Standard Evaluation Suites Reference -->
@@ -1357,9 +1450,129 @@ const formatPrice = (v: number) => (v < 1 ? `$${v}` : `$${v.toFixed(0)}`);
       setEl("cmp-price-out-b", dataB.priceOut);
       setEl("cmp-license-a", dataA.license);
       setEl("cmp-license-b", dataB.license);
+      updateCostEstimate();
+    }
+
+    // 3. Monthly cost estimator for the selected pair
+    const costFields = {
+      requests: document.getElementById("cost-requests") as HTMLInputElement | null,
+      input: document.getElementById("cost-input") as HTMLInputElement | null,
+      output: document.getElementById("cost-output") as HTMLInputElement | null,
+    };
+    const costPresets = [...document.querySelectorAll<HTMLButtonElement>(".cost-preset")];
+
+    const readCount = (el: HTMLInputElement | null) => {
+      const n = Number(el?.value);
+      return Number.isFinite(n) && n > 0 ? Math.min(Math.floor(n), 1_000_000_000) : 0;
+    };
+    const formatUsd = (value: number) =>
+      new Intl.NumberFormat("en-US", {
+        style: "currency",
+        currency: "USD",
+        minimumFractionDigits: value < 100 ? 2 : 0,
+        maximumFractionDigits: value > 0 && value < 0.01 ? 5 : value < 1 ? 4 : value < 100 ? 2 : 0,
+      }).format(value);
+    const formatTokens = (n: number) =>
+      n >= 1e9 ? `${(n / 1e9).toFixed(1)}B` : n >= 1e6 ? `${(n / 1e6).toFixed(1)}M` : n >= 1e3 ? `${(n / 1e3).toFixed(0)}k` : String(n);
+
+    function estimate(data: any, requests: number, input: number, output: number) {
+      if (!data || typeof data.inPrice !== "number" || typeof data.outPrice !== "number") return null;
+      const inputCost = (requests * input * data.inPrice) / 1_000_000;
+      const outputCost = (requests * output * data.outPrice) / 1_000_000;
+      return {
+        inputCost,
+        outputCost,
+        total: inputCost + outputCost,
+        perRequest: requests > 0 ? (inputCost + outputCost) / requests : 0,
+        overflow: typeof data.contextTokens === "number" && input + output > data.contextTokens,
+      };
+    }
+
+    function updateCostEstimate() {
+      if (!costFields.requests) return;
+      const requests = readCount(costFields.requests);
+      const input = readCount(costFields.input);
+      const output = readCount(costFields.output);
+      const keyA = selectA?.value || "";
+      const keyB = selectB?.value || "";
+      const pair = [
+        { side: "a", data: modelDatabase[keyA] },
+        { side: "b", data: modelDatabase[keyB] },
+      ].map((entry) => ({ ...entry, result: estimate(entry.data, requests, input, output) }));
+      const maxTotal = Math.max(...pair.map((p) => p.result?.total ?? 0));
+
+      for (const { side, data, result } of pair) {
+        const setText = (id: string, text: string) => {
+          const el = document.getElementById(`${id}-${side}`);
+          if (el) el.textContent = text;
+        };
+        setText("cost-name", data?.name || "Unknown model");
+        setText("cost-total", result ? `${formatUsd(result.total)} / mo` : "Pricing not listed");
+        setText("cost-per-request", result ? `${formatUsd(result.perRequest)} per request` : "");
+        setText(
+          "cost-breakdown",
+          result
+            ? `Input ${formatTokens(requests * input)} tok × $${data.inPrice}/1M = ${formatUsd(result.inputCost)} · Output ${formatTokens(requests * output)} tok × $${data.outPrice}/1M = ${formatUsd(result.outputCost)}`
+            : ""
+        );
+        const bar = document.getElementById(`cost-bar-${side}`);
+        if (bar) bar.style.width = `${result && maxTotal > 0 ? Math.max(2, (result.total / maxTotal) * 100) : 0}%`;
+        const warning = document.getElementById(`cost-warning-${side}`);
+        if (warning) {
+          warning.classList.toggle("hidden", !result?.overflow);
+          warning.textContent = result?.overflow
+            ? `⚠ ${formatTokens(input + output)} tokens per request exceeds this model's ${data.context} window.`
+            : "";
+        }
+      }
+
+      const verdict = document.getElementById("cost-verdict");
+      const [a, b] = pair;
+      if (verdict) {
+        if (!a.result || !b.result) {
+          verdict.textContent = "Pricing is missing for one of the selected models.";
+        } else if (keyA === keyB) {
+          verdict.textContent = "Pick two different models to compare their cost.";
+        } else if (a.result.total === 0 && b.result.total === 0) {
+          verdict.textContent = "Enter a workload to estimate monthly cost.";
+        } else if (Math.abs(a.result.total - b.result.total) < 0.005) {
+          verdict.textContent = `${a.data.name} and ${b.data.name} cost the same for this workload.`;
+        } else {
+          const [cheap, dear] = a.result.total < b.result.total ? [a, b] : [b, a];
+          const ratio = cheap.result!.total > 0 ? dear.result!.total / cheap.result!.total : Infinity;
+          const ratioText = Number.isFinite(ratio) ? `${ratio >= 10 ? Math.round(ratio) : ratio.toFixed(1)}× cheaper` : "cheaper";
+          verdict.textContent = `${cheap.data.name} is ${ratioText}, saving about ${formatUsd(dear.result!.total - cheap.result!.total)} a month (${formatUsd((dear.result!.total - cheap.result!.total) * 12)} a year).`;
+        }
+      }
+      const verified = document.getElementById("cost-verified");
+      if (verified) {
+        const dates = [a.data?.lastVerified, b.data?.lastVerified].filter(Boolean);
+        verified.textContent = dates.length ? `last verified ${[...new Set(dates)].join(" and ")}` : "verification date not recorded";
+      }
+    }
+
+    for (const button of costPresets) {
+      button.addEventListener("click", () => {
+        if (costFields.requests) costFields.requests.value = button.dataset.requests || "0";
+        if (costFields.input) costFields.input.value = button.dataset.input || "0";
+        if (costFields.output) costFields.output.value = button.dataset.output || "0";
+        for (const other of costPresets) other.setAttribute("aria-pressed", String(other === button));
+        updateCostEstimate();
+      });
+    }
+    for (const field of Object.values(costFields)) {
+      field?.addEventListener("input", () => {
+        const values = [readCount(costFields.requests), readCount(costFields.input), readCount(costFields.output)].join(",");
+        for (const preset of costPresets) {
+          const presetValues = [preset.dataset.requests, preset.dataset.input, preset.dataset.output].join(",");
+          preset.setAttribute("aria-pressed", String(presetValues === values));
+        }
+        updateCostEstimate();
+      });
     }
 
     if (selectA) selectA.addEventListener("change", updateComparison);
     if (selectB) selectB.addEventListener("change", updateComparison);
+    updateCostEstimate();
   })();
 </script>
