@@ -11,32 +11,34 @@
     /* Base Color Scheme */
     color-scheme: light;
 
-    /* Light Palette: soft cool light-grey background, crisp white cards, slate text */
-    --bg-page: #f8fafc;
-    --bg-surface: #ffffff;
-    --bg-surface-elevated: #f1f5f9;
-    --bg-hover: #f1f5f9;
-    --bg-selected: #e2e8f0;
-    --bg-overlay: rgba(15, 23, 42, 0.45);
-    --bg-input: #ffffff;
+    /* Light Palette: warm paper — cream page, ivory cards, sand borders, ink-brown text */
+    --bg-page: #f5efe4;
+    --bg-surface: #fffcf6;
+    --bg-surface-elevated: #f1e9db;
+    --bg-hover: #efe6d6;
+    --bg-selected: #e6dac6;
+    --bg-overlay: rgba(41, 32, 20, 0.45);
+    --bg-input: #fffcf6;
+    --card-shadow: 0 1px 2px rgba(74, 56, 28, 0.07), 0 1px 1px rgba(74, 56, 28, 0.04);
+    --card-shadow-hover: 0 6px 16px -4px rgba(74, 56, 28, 0.14), 0 2px 6px -2px rgba(74, 56, 28, 0.08);
 
-    --text-primary: #0f172a;
-    --text-secondary: #334155;
-    --text-muted: #475569;
-    --text-dim: #596b82;
-    --text-placeholder: #596b82;
+    --text-primary: #1f1a14;
+    --text-secondary: #3e352b;
+    --text-muted: #574c40;
+    --text-dim: #685b4c;
+    --text-placeholder: #685b4c;
 
-    --border-primary: #e2e8f0;
-    --border-subtle: #f1f5f9;
-    --border-accent: rgba(5, 150, 105, 0.25);
+    --border-primary: #e3d7c2;
+    --border-subtle: #ede4d4;
+    --border-accent: rgba(4, 120, 87, 0.3);
 
-    --accent: #059669;
-    --accent-hover: #047857;
-    --accent-subtle: rgba(5, 150, 105, 0.08);
-    --accent-text: #047857;
-    --text-link: #047857;
+    --accent: #047857;
+    --accent-hover: #065f46;
+    --accent-subtle: rgba(4, 120, 87, 0.09);
+    --accent-text: #046c4e;
+    --text-link: #046c4e;
 
-    --focus-ring: #059669;
+    --focus-ring: #047857;
 
     /* Motion tokens */
     --duration-micro: 150ms;
@@ -56,6 +58,8 @@
     --bg-surface-elevated: #262626;
     --bg-hover: #262626;
     --bg-selected: #333333;
+    --card-shadow: none;
+    --card-shadow-hover: 0 4px 14px -2px rgba(0, 0, 0, 0.35), 0 2px 6px -2px rgba(0, 0, 0, 0.25);
     --bg-overlay: rgba(0, 0, 0, 0.75);
     --bg-input: #121212;
 
@@ -96,6 +100,14 @@
     color: var(--text-primary);
     font-feature-settings: "kern" 1, "liga" 1, "calt" 1;
     overflow-x: hidden;
+  }
+
+  /* Warm paper glow: faint emerald and amber light at the top of light-mode pages */
+  html:not(.dark) body {
+    background-image:
+      radial-gradient(70rem 32rem at 0% -8rem, rgba(16, 185, 129, 0.07), transparent 70%),
+      radial-gradient(60rem 30rem at 100% -6rem, rgba(217, 119, 6, 0.07), transparent 70%);
+    background-repeat: no-repeat;
   }
 
   /* Smooth theme transitions triggered during explicit preference toggle or OS theme shift */
@@ -242,6 +254,7 @@
 
   /* News card micro-interactions */
   .news-card {
+    box-shadow: var(--card-shadow);
     transition: transform var(--duration-base) var(--ease-standard),
                 box-shadow var(--duration-base) var(--ease-standard),
                 border-color var(--duration-base) var(--ease-standard),
@@ -251,7 +264,7 @@
   @media (hover: hover) and (pointer: fine) {
     .news-card:hover {
       transform: translateY(-2px);
-      box-shadow: 0 4px 12px -2px rgba(0, 0, 0, 0.06), 0 2px 6px -2px rgba(0, 0, 0, 0.04);
+      box-shadow: var(--card-shadow-hover);
     }
 
     html.dark .news-card:hover {

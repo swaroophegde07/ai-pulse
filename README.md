@@ -1,6 +1,6 @@
 # AI Pulse
 
-> A minimalist AI intelligence dashboard aggregating news, research, model releases, and benchmarks from verified public sources. Summaries generated with Google Gemini.
+> The Daily AI Signal: a minimalist site aggregating AI news, research, model releases, and benchmarks from verified public sources. Summaries generated with Google Gemini.
 
 [![Live Website](https://img.shields.io/badge/Live_Dashboard-GitHub_Pages-black?style=flat-square)](https://swaroophegde07.github.io/ai-pulse/)
 [![Repository](https://img.shields.io/badge/GitHub-swaroophegde07%2Fai--pulse-181717?style=flat-square&logo=github)](https://github.com/swaroophegde07/ai-pulse)

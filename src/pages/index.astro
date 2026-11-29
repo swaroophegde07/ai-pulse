@@ -1,5 +1,5 @@
 ---
-// src/pages/index.astro — Homepage / Intelligence Dashboard with Today's AI Brief
+// src/pages/index.astro — Homepage / The Daily AI Signal with Today's AI Brief
 
 import Layout from "../layouts/Layout.astro";
 import Header from "../components/Header.astro";
@@ -223,7 +223,7 @@ function formatLastUpdated(iso: string | undefined): string {
 }
 ---
 
-<Layout title="Intelligence Dashboard">
+<Layout title="The Daily AI Signal">
   <Header currentPath="/" />
 
   <main id="main-content">
@@ -241,7 +241,7 @@ function formatLastUpdated(iso: string | undefined): string {
               <span>Frontier Intelligence Stream</span>
             </div>
             <h1 class="text-2xl sm:text-4xl font-bold text-theme-primary tracking-tight mb-2">
-              <span class="text-shimmer">AI Intelligence</span> Dashboard
+              The Daily <span class="text-shimmer">AI Signal</span>
             </h1>
             <p class="text-sm text-theme-secondary leading-relaxed">
               Objective news aggregation, verified model capabilities, empirical benchmarks, and research tracking. Filtered for high-signal developments with traceable provenance.
