@@ -1,5 +1,5 @@
 ---
-// AreaChart.astro — responsive SVG area/line chart with hover tooltips.
+// AreaChart.astro — responsive SVG area/line chart with hover tooltips and optional drill-down links.
 import { hashString, type Datum } from "../../lib/visuals";
 
 interface Props {
@@ -37,6 +37,8 @@ const area = n > 0 ? `${line} L${W},${H} L0,${H} Z` : "";
 const gradientId = `area-${hashString(ariaLabel + n)}`;
 const tickIdx = n > 2 ? [0, Math.floor((n - 1) / 2), n - 1] : data.map((_, i) => i);
 const total = data.reduce((sum, d) => sum + d.value, 0);
+const linked = data.some((d) => d.href);
+const colClass = (i: number) => `chart-col has-tip ${i < n * 0.2 ? "tip-start" : i > n * 0.8 ? "tip-end" : ""}`;
 ---
 
 <div class="chart-area chart-ink" style={`--h:${hue}`}>
@@ -62,18 +64,29 @@ const total = data.reduce((sum, d) => sum + d.value, 0);
       <path d={area} fill={`url(#${gradientId})`} />
       <path d={line} fill="none" stroke="currentColor" stroke-width="2.5" vector-effect="non-scaling-stroke" stroke-linejoin="round" stroke-linecap="round" />
     </svg>
-    <div class="absolute inset-0 flex" aria-hidden="true">
-      {data.map((d, i) => (
-        <div
-          class={`chart-col has-tip ${i < n * 0.2 ? "tip-start" : i > n * 0.8 ? "tip-end" : ""}`}
-          style={`--y:${((H - yAt(d.value)) / H) * 100}%`}
-        >
-          <span class="chart-col__dot"></span>
-          <span class="chart-tip">
-            <strong>{d.value}{valueSuffix}</strong> · {formatLabel(d.label)}
-          </span>
-        </div>
-      ))}
+    <div class="absolute inset-0 flex" aria-hidden={linked ? undefined : "true"}>
+      {data.map((d, i) =>
+        d.href ? (
+          <a
+            href={d.href}
+            class={colClass(i)}
+            style={`--y:${((H - yAt(d.value)) / H) * 100}%`}
+            aria-label={d.title || `${formatLabel(d.label)}: ${d.value}${valueSuffix}`}
+          >
+            <span class="chart-col__dot" aria-hidden="true"></span>
+            <span class="chart-tip" aria-hidden="true">
+              <strong>{d.value}{valueSuffix}</strong> · {formatLabel(d.label)}
+            </span>
+          </a>
+        ) : (
+          <div class={colClass(i)} style={`--y:${((H - yAt(d.value)) / H) * 100}%`} aria-hidden="true">
+            <span class="chart-col__dot"></span>
+            <span class="chart-tip">
+              <strong>{d.value}{valueSuffix}</strong> · {formatLabel(d.label)}
+            </span>
+          </div>
+        )
+      )}
     </div>
   </div>
   <div class="flex justify-between mt-2 font-mono text-[10px] text-theme-muted" aria-hidden="true">

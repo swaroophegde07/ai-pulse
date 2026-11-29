@@ -2,41 +2,15 @@
 // src/pages/research/index.astro — Research Feed
 import Layout from "../../layouts/Layout.astro";
 import Header from "../../components/Header.astro";
-import NewsCard from "../../components/NewsCard.astro";
 import Footer from "../../components/Footer.astro";
-import feedData from "../../data/feed.json";
+import { getArticleItems } from "../../lib/feedData";
+import { renderNewsCard } from "../../lib/articles";
 
-interface FeedRecord {
-  id: string;
-  title: string;
-  company: string;
-  source: string;
-  summary: string;
-  url: string;
-  date: string | null;
-  category: string;
-  fetched_at: string;
-  _demo?: boolean;
-  topics?: string[];
-  tags?: string[];
-  key_points?: string[];
-  impact_score?: number | null;
-  sources?: { title?: string; url: string; publisher?: string }[];
-  priority_label?: string;
-  priority_explanation?: string;
-  why_it_matters?: string;
-  source_type?: string;
-  summary_status?: string;
-  image_url?: string | null;
-  summary_provider?: string | null;
-  summary_model?: string | null;
-}
-
-const feed = feedData as FeedRecord[];
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const INITIAL_CARDS = 24;
 
-// Only genuine, non-demonstration articles
-const realArticles = feed.filter((a) => !a._demo);
+// Only genuine, non-demonstration articles, newest publication first
+const realArticles = getArticleItems();
 
 // Deterministic research classification keywords
 const RESEARCH_KEYWORDS = /\b(paper|preprint|arxiv|technical report|study|proof|algorithm|scaling law|interpretability|architecture|ablation|reinforcement learning|benchmark evaluation|empirical|foundational|deepmind|gradient)\b/i;
@@ -58,13 +32,9 @@ const researchArticles = realArticles
       RESEARCH_KEYWORDS.test(a.title) || RESEARCH_KEYWORDS.test(a.summary);
 
     return isResearchPublisher || matchesResearchContent;
-  })
-  .sort((a, b) => {
-    const da = a.date ? new Date(a.date).getTime() : 0;
-    const db = b.date ? new Date(b.date).getTime() : 0;
-    if (da !== db) return db - da;
-    return new Date(b.fetched_at).getTime() - new Date(a.fetched_at).getTime();
   });
+const initialResearch = researchArticles.slice(0, INITIAL_CARDS);
+const researchIdsJson = JSON.stringify(researchArticles.map((a) => a.id));
 
 // Extract distinct research institutions represented in this feed
 const researchPublishers = new Set(researchArticles.map((a) => a.company).filter(Boolean));
@@ -266,7 +236,7 @@ const researchLabs = [
         </div>
 
         <div class="flex items-center justify-between pt-3 mt-3 border-t border-theme-border-subtle text-[11px] font-mono text-theme-muted">
-          <span id="research-count-label">Showing all {researchArticles.length} publications</span>
+          <span id="research-count-label" aria-live="polite">Showing {initialResearch.length} of {researchArticles.length} publications</span>
           <button
             type="button"
             id="reset-research-filters-btn"
@@ -287,34 +257,31 @@ const researchLabs = [
           </div>
         ) : (
           <>
-            <div id="research-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-              {researchArticles.map((article) => (
-                <NewsCard
-                  id={article.id}
-                  title={article.title}
-                  company={article.company}
-                  source={article.source}
-                  summary={article.summary}
-                  url={article.url}
-                  date={article.date}
-                  category={article.category}
-                  fetched_at={article.fetched_at}
-                  isDemo={false}
-                  topics={article.topics || []}
-                  tags={article.tags || []}
-                  key_points={article.key_points || []}
-                  impact_score={article.impact_score}
-                  sources={article.sources || []}
-                  priority_label={article.priority_label}
-                  priority_explanation={article.priority_explanation}
-                  why_it_matters={article.why_it_matters}
-                  source_type={article.source_type}
-                  summary_status={article.summary_status}
-                  image_url={article.image_url}
-                  summary_provider={article.summary_provider}
-                  summary_model={article.summary_model}
-                />
-              ))}
+            <div
+              id="research-grid"
+              class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"
+              data-index-url={`${base}/data/articles.json`}
+              data-total={researchArticles.length}
+              data-page-size={INITIAL_CARDS}
+              data-base={base}
+            >
+              <Fragment set:html={initialResearch.map((article) => renderNewsCard(article, { base })).join("")} />
+            </div>
+            <script type="application/json" id="research-ids" set:html={researchIdsJson} />
+            <noscript>
+              <p class="mt-4 font-mono text-[11px] text-theme-muted">
+                Showing the latest {initialResearch.length} of {researchArticles.length} publications. Enable JavaScript to search the full research archive.
+              </p>
+            </noscript>
+
+            <div id="research-pagination" class="mt-10 flex justify-center" style="display: none;">
+              <button
+                type="button"
+                id="research-load-more-btn"
+                class="btn-interactive font-mono text-xs text-theme-secondary hover:text-theme-primary bg-theme-surface hover:bg-theme-hover border border-theme-border hover:border-theme-border-accent px-6 py-2.5 rounded-md cursor-pointer"
+              >
+                Load more publications ↓
+              </button>
             </div>
 
             <div
@@ -356,236 +323,225 @@ const researchLabs = [
 </Layout>
 
 <script>
+  import { renderNewsCard } from "../../lib/articles";
+  import { loadArticleIndex, type IndexedArticle } from "../../scripts/articleIndex";
+  import { getBookmarks, paintBookmarkButtons, toggleBookmark } from "../../scripts/bookmarks";
+  import { enhanceRelativePublicationTimes } from "../../scripts/relativeTime";
+
   (function () {
-    const searchInput = document.getElementById("research-search-input") as HTMLInputElement | null;
-    const clearSearchBtn = document.getElementById("clear-research-search") as HTMLButtonElement | null;
-    const labSelect = document.getElementById("research-lab-filter") as HTMLSelectElement | null;
-    const countLabel = document.getElementById("research-count-label");
-    const resetBtn = document.getElementById("reset-research-filters-btn") as HTMLButtonElement | null;
-    const emptyResetBtn = document.getElementById("empty-research-reset-btn") as HTMLButtonElement | null;
-    const savedBtn = document.getElementById("saved-research-btn") as HTMLButtonElement | null;
-    const savedCountEl = document.getElementById("saved-research-count");
-    const grid = document.getElementById("research-grid");
-    const emptyState = document.getElementById("no-research-matched");
+    const byId = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T | null;
+    const searchInput = byId<HTMLInputElement>("research-search-input");
+    const clearSearchBtn = byId<HTMLButtonElement>("clear-research-search");
+    const labSelect = byId<HTMLSelectElement>("research-lab-filter");
+    const countLabel = byId("research-count-label");
+    const resetBtn = byId<HTMLButtonElement>("reset-research-filters-btn");
+    const emptyResetBtn = byId<HTMLButtonElement>("empty-research-reset-btn");
+    const savedBtn = byId<HTMLButtonElement>("saved-research-btn");
+    const savedCountEl = byId("saved-research-count");
+    const grid = byId("research-grid");
+    const emptyState = byId("no-research-matched");
+    const pagination = byId("research-pagination");
+    const loadMoreBtn = byId<HTMLButtonElement>("research-load-more-btn");
 
     if (!grid) return;
-    const articles = Array.from(grid.querySelectorAll<HTMLElement>("article"));
+    const gridEl = grid;
+    const base = gridEl.dataset.base || "";
+    const indexUrl = gridEl.dataset.indexUrl || "";
+    const PAGE_SIZE = Number(gridEl.dataset.pageSize) || 24;
+    let researchIds: string[] = [];
+    try {
+      researchIds = JSON.parse(byId("research-ids")?.textContent || "[]");
+    } catch {
+      researchIds = [];
+    }
+    const researchSet = new Set(researchIds);
+    const initialCards = Array.from(gridEl.querySelectorAll<HTMLElement>("article.news-card"));
 
-    const BOOKMARK_STORAGE_KEY = "ai_pulse_bookmarks";
-    function getBookmarks(): Set<string> {
-      try {
-        const stored = localStorage.getItem(BOOKMARK_STORAGE_KEY);
-        if (stored) {
-          return new Set(JSON.parse(stored));
-        }
-      } catch (e) {
-        // graceful fallback if localStorage is blocked
+    const cardCache = new Map<string, HTMLElement>();
+    initialCards.forEach((el) => el.dataset.id && cardCache.set(el.dataset.id, el));
+    const template = document.createElement("template");
+    function cardFor(entry: IndexedArticle): HTMLElement {
+      let el = cardCache.get(entry.item.id);
+      if (!el) {
+        template.innerHTML = renderNewsCard(entry.item, { base });
+        el = template.content.firstElementChild as HTMLElement;
+        cardCache.set(entry.item.id, el);
       }
-      return new Set();
+      return el;
     }
 
-    let bookmarks = getBookmarks();
-    let isSavedView = false;
+    let entries: IndexedArticle[] | null = null;
+    let loadFailed = false;
     let currentSearch = "";
     let currentLab = "all";
+    let isSavedView = false;
+    let page = 1;
+    let renderToken = 0;
 
-    function updateBookmarkUI() {
-      if (savedCountEl) {
-        const researchIds = new Set(articles.map((a) => a.dataset.id).filter(Boolean));
-        const matched = Array.from(bookmarks).filter((id) => researchIds.has(id)).length;
-        savedCountEl.textContent = String(matched);
-      }
-      articles.forEach((art) => {
-        const id = art.dataset.id || "";
-        const isSaved = bookmarks.has(id);
-        const btn = art.querySelector<HTMLButtonElement>(".bookmark-btn");
-        const icon = btn?.querySelector<SVGElement>("svg polygon");
-        if (btn && icon) {
-          if (isSaved) {
-            btn.classList.add("text-amber-800", "dark:text-amber-300");
-            btn.classList.remove("text-theme-muted");
-            icon.setAttribute("fill", "currentColor");
-          } else {
-            btn.classList.remove("text-amber-800", "dark:text-amber-300");
-            btn.classList.add("text-theme-muted");
-            icon.setAttribute("fill", "none");
-          }
+    const hasFilter = () => currentSearch !== "" || currentLab !== "all" || isSavedView;
+
+    function ensureData(): Promise<IndexedArticle[] | null> {
+      if (entries) return Promise.resolve(entries);
+      if (!indexUrl || loadFailed) return Promise.resolve(null);
+      gridEl.setAttribute("aria-busy", "true");
+      if (countLabel) countLabel.textContent = "Loading research archive…";
+      return loadArticleIndex(indexUrl)
+        .then((list) => (entries = list.filter((e) => researchSet.has(e.item.id))))
+        .catch(() => {
+          loadFailed = true;
+          return null;
+        })
+        .finally(() => gridEl.removeAttribute("aria-busy"));
+    }
+
+    function updateSavedCount() {
+      if (savedCountEl) savedCountEl.textContent = String(getBookmarks().filter((id) => researchSet.has(id)).length);
+    }
+
+    function show(cards: HTMLElement[]) {
+      gridEl.replaceChildren(...cards);
+      paintBookmarkButtons(gridEl);
+      enhanceRelativePublicationTimes();
+    }
+
+    function render() {
+      if (resetBtn) resetBtn.style.display = hasFilter() ? "" : "none";
+      if (clearSearchBtn) clearSearchBtn.style.display = currentSearch ? "" : "none";
+      updateSavedCount();
+
+      if (!entries) {
+        show(initialCards);
+        if (countLabel) {
+          countLabel.textContent = loadFailed
+            ? `Showing the latest ${initialCards.length} publications · full archive unavailable, try again later`
+            : `Showing ${initialCards.length} of ${researchIds.length} publications`;
         }
-      });
-    }
-
-    function toggleBookmark(id: string) {
-      if (bookmarks.has(id)) {
-        bookmarks.delete(id);
-      } else {
-        bookmarks.add(id);
+        if (emptyState) emptyState.style.display = "none";
+        if (pagination) pagination.style.display = !loadFailed && researchIds.length > initialCards.length ? "" : "none";
+        return;
       }
-      try {
-        localStorage.setItem(BOOKMARK_STORAGE_KEY, JSON.stringify(Array.from(bookmarks)));
-      } catch (e) {}
-      updateBookmarkUI();
-      if (isSavedView) {
-        filterResearch();
-      }
-    }
 
-    function filterResearch() {
-      let visible = 0;
-      articles.forEach((art) => {
-        const title = (art.dataset.title || "").toLowerCase();
-        const company = (art.dataset.company || "").toLowerCase();
-        const summary = (art.dataset.summary || "").toLowerCase();
-        const tags = (art.dataset.tags || "").toLowerCase();
-        const keypoints = (art.dataset.keypoints || "").toLowerCase();
-        const artId = art.dataset.id || "";
-
-        const matchesSearch =
-          !currentSearch ||
-          title.includes(currentSearch) ||
-          company.includes(currentSearch) ||
-          summary.includes(currentSearch) ||
-          tags.includes(currentSearch) ||
-          keypoints.includes(currentSearch);
-
-        const matchesLab = currentLab === "all" || company === currentLab;
-        const matchesSaved = !isSavedView || (artId ? bookmarks.has(artId) : false);
-
-        const show = matchesSearch && matchesLab && matchesSaved;
-        art.style.display = show ? "" : "none";
-        if (show) visible++;
-      });
+      const saved = isSavedView ? new Set(getBookmarks()) : null;
+      const matches = entries.filter(
+        (e) =>
+          (!currentSearch || e.text.includes(currentSearch)) &&
+          (currentLab === "all" || e.company === currentLab) &&
+          (!saved || saved.has(e.item.id))
+      );
+      const shown = Math.min(page * PAGE_SIZE, matches.length);
+      show(matches.slice(0, shown).map(cardFor));
 
       if (countLabel) {
-        if (isSavedView) {
-          countLabel.textContent = `Showing ${visible} saved publication${visible !== 1 ? "s" : ""}`;
-        } else if (visible === articles.length && !currentSearch && currentLab === "all") {
-          countLabel.textContent = `Showing all ${articles.length} publications`;
-        } else if (visible === 0) {
-          countLabel.textContent = "No matching publications";
-        } else {
-          countLabel.textContent = `Showing ${visible} of ${articles.length} publications`;
-        }
+        if (isSavedView) countLabel.textContent = `Showing ${shown} of ${matches.length} saved publication${matches.length !== 1 ? "s" : ""}`;
+        else if (matches.length === 0) countLabel.textContent = "No matching publications";
+        else countLabel.textContent = `Showing ${shown} of ${matches.length} publications`;
       }
-
       if (emptyState) {
-        emptyState.style.display = visible === 0 ? "block" : "none";
+        emptyState.style.display = matches.length === 0 ? "block" : "none";
         const emptyMsg = emptyState.querySelector("p");
         if (emptyMsg) {
-          if (isSavedView && visible === 0) {
-            emptyMsg.textContent = "You have not saved any research publications yet. Click the bookmark star icon on any paper to save it for quick reference.";
-          } else {
-            emptyMsg.textContent = "No research publications match your search or filter criteria.";
-          }
+          emptyMsg.textContent =
+            isSavedView && matches.length === 0
+              ? "You have not saved any research publications yet. Click the bookmark star icon on any paper to save it for quick reference."
+              : "No research publications match your search or filter criteria.";
         }
       }
+      if (pagination) pagination.style.display = matches.length > shown ? "" : "none";
+    }
 
-      const hasFilter = currentSearch !== "" || currentLab !== "all" || isSavedView;
-      if (resetBtn) resetBtn.style.display = hasFilter ? "" : "none";
-      if (clearSearchBtn) clearSearchBtn.style.display = currentSearch ? "" : "none";
+    function update(resetPage = true) {
+      if (resetPage) page = 1;
+      if (entries || (!hasFilter() && page === 1)) return render();
+      const token = ++renderToken;
+      ensureData().then(() => token === renderToken && render());
+    }
+
+    function setSavedView(on: boolean) {
+      isSavedView = on;
+      if (!savedBtn) return;
+      savedBtn.dataset.saved = on ? "true" : "false";
+      savedBtn.setAttribute("aria-pressed", on ? "true" : "false");
+      savedBtn.classList.toggle("bg-amber-500/10", on);
+      savedBtn.classList.toggle("border-amber-500/40", on);
     }
 
     function resetFilters() {
       if (searchInput) searchInput.value = "";
       if (labSelect) labSelect.value = "all";
-      if (savedBtn) {
-        isSavedView = false;
-        savedBtn.dataset.saved = "false";
-        savedBtn.setAttribute("aria-pressed", "false");
-        savedBtn.classList.remove("bg-amber-500/10", "border-amber-500/40");
-      }
       currentSearch = "";
       currentLab = "all";
-      filterResearch();
+      setSavedView(false);
+      update();
     }
 
-    if (savedBtn) {
-      savedBtn.addEventListener("click", () => {
-        isSavedView = !isSavedView;
-        savedBtn.dataset.saved = isSavedView ? "true" : "false";
-        savedBtn.setAttribute("aria-pressed", isSavedView ? "true" : "false");
-        savedBtn.classList.toggle("bg-amber-500/10", isSavedView);
-        savedBtn.classList.toggle("border-amber-500/40", isSavedView);
-        filterResearch();
-      });
-    }
-
-    // Attach bookmark handlers
-    articles.forEach((article) => {
-      const btn = article.querySelector<HTMLButtonElement>(".bookmark-btn");
-      if (btn) {
-        btn.addEventListener("click", (e) => {
-          e.preventDefault();
-          e.stopPropagation();
-          const id = article.dataset.id || "";
-          toggleBookmark(id);
-        });
-      }
+    savedBtn?.addEventListener("click", () => {
+      setSavedView(!isSavedView);
+      update();
     });
 
-    // Keyboard shortcut '/' to focus search
-    window.addEventListener("keydown", (e) => {
-      if (
-        e.key === "/" &&
-        !["INPUT", "TEXTAREA", "SELECT"].includes((document.activeElement as HTMLElement)?.tagName)
-      ) {
-        e.preventDefault();
-        searchInput?.focus();
-      }
+    let searchTimer = 0;
+    searchInput?.addEventListener("focus", () => void ensureData(), { once: true });
+    searchInput?.addEventListener("input", () => {
+      window.clearTimeout(searchTimer);
+      searchTimer = window.setTimeout(() => {
+        currentSearch = (searchInput?.value || "").toLowerCase().trim();
+        update();
+      }, 120);
     });
-
-    // Initialize bookmark states on load
-    updateBookmarkUI();
-
-    if (searchInput) {
-      searchInput.addEventListener("input", (e) => {
-        currentSearch = (e.target as HTMLInputElement).value.toLowerCase().trim();
-        filterResearch();
-      });
-
-      searchInput.addEventListener("keydown", (e) => {
-        if (e.key === "Escape" && searchInput.value) {
-          searchInput.value = "";
-          currentSearch = "";
-          filterResearch();
-        }
-      });
-    }
-
-    if (clearSearchBtn) {
-      clearSearchBtn.addEventListener("click", () => {
-        if (searchInput) searchInput.value = "";
+    searchInput?.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && searchInput.value) {
+        searchInput.value = "";
         currentSearch = "";
-        filterResearch();
-        searchInput?.focus();
-      });
-    }
-
-    if (labSelect) {
-      labSelect.addEventListener("change", (e) => {
-        currentLab = (e.target as HTMLSelectElement).value.toLowerCase();
-        filterResearch();
-      });
-    }
-
-    if (resetBtn) resetBtn.addEventListener("click", resetFilters);
-    if (emptyResetBtn) emptyResetBtn.addEventListener("click", resetFilters);
-
-    // Delegated click handler for article entity tag pills
-    grid.addEventListener("click", (e) => {
-      const target = (e.target as HTMLElement).closest(".tag-pill") as HTMLElement | null;
-      if (target && target.dataset.tag) {
-        e.preventDefault();
-        e.stopPropagation();
-        const clickedTag = target.dataset.tag.toLowerCase();
-        if (searchInput) {
-          searchInput.value = clickedTag;
-          currentSearch = clickedTag;
-          filterResearch();
-          const headerOffset = 120;
-          const gridPos = grid.getBoundingClientRect().top + window.pageYOffset - headerOffset;
-          window.scrollTo({ top: gridPos, behavior: "smooth" });
-        }
+        update();
       }
     });
+    clearSearchBtn?.addEventListener("click", () => {
+      if (searchInput) searchInput.value = "";
+      currentSearch = "";
+      update();
+      searchInput?.focus();
+    });
+    labSelect?.addEventListener("change", () => {
+      currentLab = labSelect.value.toLowerCase();
+      update();
+    });
+    resetBtn?.addEventListener("click", resetFilters);
+    emptyResetBtn?.addEventListener("click", resetFilters);
+    loadMoreBtn?.addEventListener("click", () => {
+      page++;
+      update(false);
+    });
+
+    window.addEventListener("keydown", (e) => {
+      if (e.key === "/" && !["INPUT", "TEXTAREA", "SELECT"].includes((document.activeElement as HTMLElement)?.tagName)) {
+        e.preventDefault();
+        searchInput?.focus();
+      }
+    });
+
+    gridEl.addEventListener("click", (e) => {
+      const target = e.target as HTMLElement;
+      const bookmark = target.closest<HTMLButtonElement>(".bookmark-btn");
+      if (bookmark) {
+        e.preventDefault();
+        const id = bookmark.closest<HTMLElement>("article.news-card")?.dataset.id;
+        if (!id) return;
+        toggleBookmark(id);
+        paintBookmarkButtons(gridEl);
+        updateSavedCount();
+        if (isSavedView) update(false);
+        return;
+      }
+      const tag = target.closest<HTMLElement>(".tag-pill");
+      if (tag?.dataset.tag) {
+        e.preventDefault();
+        currentSearch = tag.dataset.tag.toLowerCase();
+        if (searchInput) searchInput.value = currentSearch;
+        update();
+        window.scrollTo({ top: gridEl.getBoundingClientRect().top + window.scrollY - 120, behavior: "smooth" });
+      }
+    });
+
+    render();
   })();
 </script>

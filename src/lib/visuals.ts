@@ -5,6 +5,8 @@ export interface Datum {
   value: number;
   hue?: number;
   title?: string;
+  /** Optional drill-down link for the data point. */
+  href?: string;
 }
 
 const BRAND_HUES: Record<string, number> = {

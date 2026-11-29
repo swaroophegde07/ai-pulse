@@ -29,17 +29,23 @@ const widthFor = (v: number) => {
 ---
 
 <ol class="chart-barlist space-y-2.5" aria-label={ariaLabel}>
-  {data.map((d, i) => (
-    <li
-      class="grid items-center gap-3"
-      style={`grid-template-columns:minmax(0,${labelWidth}) 1fr auto;--i:${i}`}
-      title={d.title || `${d.label}: ${formatValue(d.value)}`}
-    >
-      <span class="text-xs text-theme-secondary truncate">{d.label}</span>
-      <span class="chart-track" aria-hidden="true">
-        <span class="chart-bar chart-ink" style={`width:${widthFor(d.value).toFixed(1)}%;--h:${d.hue ?? hue}`}></span>
-      </span>
-      <span class="font-mono text-[11px] text-theme-primary tabular-nums text-right">{formatValue(d.value)}</span>
-    </li>
-  ))}
+  {data.map((d, i) => {
+    const Row = d.href ? "a" : "div";
+    return (
+      <li style={`--i:${i}`}>
+        <Row
+          href={d.href}
+          class={`grid items-center gap-3 ${d.href ? "chart-link" : ""}`}
+          style={`grid-template-columns:minmax(0,${labelWidth}) 1fr auto`}
+          title={d.title || `${d.label}: ${formatValue(d.value)}`}
+        >
+          <span class="text-xs text-theme-secondary truncate">{d.label}</span>
+          <span class="chart-track" aria-hidden="true">
+            <span class="chart-bar chart-ink" style={`width:${widthFor(d.value).toFixed(1)}%;--h:${d.hue ?? hue}`}></span>
+          </span>
+          <span class="font-mono text-[11px] text-theme-primary tabular-nums text-right">{formatValue(d.value)}</span>
+        </Row>
+      </li>
+    );
+  })}
 </ol>

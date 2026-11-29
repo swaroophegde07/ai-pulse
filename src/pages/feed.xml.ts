@@ -72,7 +72,7 @@ export const GET: APIRoute = async () => {
   <channel>
     <title>AI Pulse — Curated AI Intelligence Feed</title>
     <link>${siteUrl}/</link>
-    <description>Minimalist AI intelligence dashboard aggregating news about AI companies, foundation models, preprints, and benchmarks.</description>
+    <description>The Daily AI Signal: news about AI companies, foundation models, preprints, and benchmarks from verified public sources.</description>
     <language>en-us</language>
     <lastBuildDate>${lastBuildDate}</lastBuildDate>
     <atom:link href="${siteUrl}/feed.xml" rel="self" type="application/rss+xml"/>

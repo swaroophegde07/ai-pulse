@@ -3,41 +3,15 @@
 
 import Layout from "../../layouts/Layout.astro";
 import Header from "../../components/Header.astro";
-import NewsCard from "../../components/NewsCard.astro";
 import CategoryFilter from "../../components/CategoryFilter.astro";
 import Footer from "../../components/Footer.astro";
 import sourcesData from "../../data/sources.json";
-import feedData from "../../data/feed.json";
 import pipelineStatusData from "../../data/pipeline-status.json";
+import { getArticleItems } from "../../lib/feedData";
+import { renderNewsCard } from "../../lib/articles";
 
-interface FeedRecord {
-  id: string;
-  title: string;
-  company: string;
-  source: string;
-  summary: string;
-  url: string;
-  date: string | null;
-  category: string;
-  fetched_at: string;
-  _demo?: boolean;
-  topics?: string[];
-  tags?: string[];
-  key_points?: string[];
-  impact_score?: number | null;
-  sources?: { title?: string; url: string; publisher?: string }[];
-  priority_label?: string;
-  priority_explanation?: string;
-  why_it_matters?: string;
-  source_type?: string;
-  summary_status?: string;
-  image_url?: string | null;
-  summary_provider?: string | null;
-  summary_model?: string | null;
-}
-
-const feed = feedData as FeedRecord[];
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const INITIAL_CARDS = 24;
 
 const categories = [
   "News",
@@ -47,8 +21,11 @@ const categories = [
   "Opinion",
 ];
 
-// Only genuine, non-demonstration articles in production
-const realArticles = feed.filter((a) => !a._demo);
+// Only genuine, non-demonstration articles, newest publication first
+const realArticles = getArticleItems();
+const sortedArticles = realArticles;
+const initialArticles = sortedArticles.slice(0, INITIAL_CARDS);
+const highImpactCount = realArticles.filter((a) => (a.impact_score ?? 0) >= 8).length;
 
 // Distinct publishers represented in real dataset
 const distinctPublishers = Array.from(
@@ -57,18 +34,8 @@ const distinctPublishers = Array.from(
 
 // Distinct topics represented in dataset
 const distinctTopics = Array.from(
-  new Set(realArticles.flatMap((a) => a.topics || []).filter(Boolean))
+  new Set(realArticles.flatMap((a) => a.topics).filter(Boolean))
 ).sort();
-
-// Sort by actual publication date descending (dated first, newest first)
-const sortedArticles = [...realArticles].sort((a, b) => {
-  const da = a.date ? new Date(a.date).getTime() : 0;
-  const db = b.date ? new Date(b.date).getTime() : 0;
-  if (da !== db) return db - da;
-  const fa = a.fetched_at ? new Date(a.fetched_at).getTime() : 0;
-  const fb = b.fetched_at ? new Date(b.fetched_at).getTime() : 0;
-  return fb - fa;
-});
 
 // Provenance and pipeline run metadata from health snapshot
 const pipelineGeneratedAt = (pipelineStatusData as any)?.generated_at;
@@ -171,6 +138,7 @@ function formatLastUpdated(iso: string | undefined): string {
         categories={categories}
         publishers={distinctPublishers}
         topics={distinctTopics}
+        highImpactCount={highImpactCount}
       >
         <div class="mt-4">
           <!-- Article grid -->
@@ -196,35 +164,20 @@ function formatLastUpdated(iso: string | undefined): string {
                 <div
                   id="news-grid"
                   class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"
+                  data-index-url={`${base}/data/articles.json`}
+                  data-total={sortedArticles.length}
+                  data-page-size={INITIAL_CARDS}
+                  data-base={base}
                 >
-                  {sortedArticles.map((article) => (
-                    <NewsCard
-                      id={article.id}
-                      title={article.title}
-                      company={article.company}
-                      source={article.source}
-                      summary={article.summary}
-                      url={article.url}
-                      date={article.date}
-                      category={article.category}
-                      fetched_at={article.fetched_at}
-                      isDemo={false}
-                      topics={article.topics || []}
-                      tags={article.tags || []}
-                      key_points={article.key_points || []}
-                      impact_score={article.impact_score}
-                      sources={article.sources || []}
-                      priority_label={article.priority_label}
-                      priority_explanation={article.priority_explanation}
-                      why_it_matters={article.why_it_matters}
-                      source_type={article.source_type}
-                      summary_status={article.summary_status}
-                      image_url={article.image_url}
-                      summary_provider={article.summary_provider}
-                      summary_model={article.summary_model}
-                    />
-                  ))}
+                  <Fragment set:html={initialArticles.map((article) => renderNewsCard(article, { base })).join("")} />
                 </div>
+
+                <noscript>
+                  <p class="mt-4 font-mono text-[11px] text-theme-muted">
+                    Showing the latest {initialArticles.length} of {sortedArticles.length} articles. Enable JavaScript to search the full archive, or
+                    <a class="underline" href={`${base}/feed.xml`}>subscribe via RSS</a>.
+                  </p>
+                </noscript>
 
                 <!-- Empty state for filtered results -->
                 <div

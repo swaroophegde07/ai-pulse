@@ -1,5 +1,5 @@
 ---
-// src/pages/index.astro — Homepage / Intelligence Dashboard with Today's AI Brief
+// src/pages/index.astro — Homepage / The Daily AI Signal with Today's AI Brief
 
 import Layout from "../layouts/Layout.astro";
 import Header from "../components/Header.astro";
@@ -12,6 +12,9 @@ import BarList from "../components/charts/BarList.astro";
 import ColumnChart from "../components/charts/ColumnChart.astro";
 import DonutChart from "../components/charts/DonutChart.astro";
 import { CATEGORY_HUES, brandHue, countBy, dailyCounts, formatMonth, formatShortDate, monthlyCounts } from "../lib/visuals";
+import { getArticleItems } from "../lib/feedData";
+import { recentHeadlines, renderHeadlineRow, topRecent } from "../lib/briefing";
+import { buildStoryThreads, type ThreadRole } from "../lib/stories";
 import sourcesData from "../data/sources.json";
 import feedData from "../data/feed.json";
 import modelsData from "../data/models.json";
@@ -175,19 +178,61 @@ const displayedIds = new Set([...briefIds, ...priorityStories.map((a) => a.id)])
 const latestArticles = sortedArticles.filter((a) => !displayedIds.has(a.id)).slice(0, 6);
 
 // "Pulse at a glance" chart data (computed at build time)
-const dailyVolume = dailyCounts(realArticles.map((a) => a.date), 30, nowMs);
+const dailyVolume = dailyCounts(realArticles.map((a) => a.date), 30, nowMs).map((d) => ({
+  ...d,
+  href: d.value > 0 ? `${base}/news/?day=${d.label}` : undefined,
+  title: `${formatShortDate(d.label)}: ${d.value} article${d.value === 1 ? "" : "s"}${d.value > 0 ? " — open in the feed" : ""}`,
+}));
 const dailyTotal = dailyVolume.reduce((sum, d) => sum + d.value, 0);
 const dailyAverage = dailyVolume.length ? dailyTotal / dailyVolume.length : 0;
 const categoryMix = countBy(realArticles, (a) => a.category).map((d) => ({
   ...d,
   hue: CATEGORY_HUES[d.label] ?? 200,
+  href: `${base}/news/?category=${encodeURIComponent(d.label.toLowerCase())}`,
+  title: `Browse ${d.value} ${d.label} stories`,
 }));
 const topPublishers = countBy(realArticles, (a) => a.company)
   .slice(0, 7)
-  .map((d) => ({ ...d, hue: brandHue(d.label), label: d.label.replace(/\s*\(.*?\)\s*/g, "") }));
+  .map((d) => ({
+    ...d,
+    hue: brandHue(d.label),
+    label: d.label.replace(/\s*\(.*?\)\s*/g, ""),
+    href: `${base}/news/?publisher=${encodeURIComponent(d.label.toLowerCase())}`,
+    title: `Browse ${d.value} stories from ${d.label}`,
+  }));
 const modelReleaseDates = Array.isArray(modelsData) ? (modelsData as any[]).map((m) => m.release_date) : [];
-const modelReleases = monthlyCounts(modelReleaseDates, 12, nowMs);
+const modelReleases = monthlyCounts(modelReleaseDates, 12, nowMs).map((d) => ({
+  ...d,
+  href: d.value > 0 ? `${base}/models/?released=${d.label}#model-catalogue` : undefined,
+  title: `${formatMonth(d.label)}: ${d.value} model release${d.value === 1 ? "" : "s"}`,
+}));
 const modelReleasesTotal = modelReleases.reduce((sum, d) => sum + d.value, 0);
+
+// "For you": since-last-visit headlines, follow suggestions and developing threads
+const articleItems = getArticleItems();
+const homeHeadlines = recentHeadlines(articleItems);
+const firstVisitPicks = topRecent(homeHeadlines, 2, 3);
+const homeHeadlinesJson = JSON.stringify(homeHeadlines).replace(/</g, "\\u003c");
+const storyThreads = buildStoryThreads(articleItems, nowMs, 3);
+const THIRTY_DAYS_MS = 30 * 24 * 60 * 60 * 1000;
+const followSuggestions = [
+  ...storyThreads.map((t) => ({ type: "query", value: t.key, label: t.label })),
+  ...countBy(
+    articleItems.filter((a) => !a.company.toLowerCase().includes("arxiv") && a.date && nowMs - new Date(a.date).getTime() <= THIRTY_DAYS_MS),
+    (a) => a.company
+  )
+    .slice(0, 4)
+    .map((d) => ({ type: "publisher", value: d.label.toLowerCase(), label: d.label.replace(/\s*\(.*?\)\s*/g, "") })),
+  ...["AI Agents", "Safety and Security", "Policy and Regulation", "Open Source"].map((t) => ({ type: "topic", value: t.toLowerCase(), label: t })),
+];
+const ROLE_TONES: Record<ThreadRole, string> = {
+  "Primary source": "text-emerald-800 dark:text-emerald-300 bg-emerald-500/10 border-emerald-500/30",
+  "Independent reporting": "text-sky-800 dark:text-sky-300 bg-sky-500/10 border-sky-500/30",
+  "Research / preprint": "text-violet-800 dark:text-violet-300 bg-violet-500/10 border-violet-500/30",
+  "Technical / analysis": "text-theme-secondary bg-theme-elevated border-theme-border",
+};
+const shortDay = (iso: string) =>
+  iso ? new Date(iso).toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" }) : "";
 
 // Headline ticker: newest published stories
 const tickerArticles = sortedArticles
@@ -223,7 +268,7 @@ function formatLastUpdated(iso: string | undefined): string {
 }
 ---
 
-<Layout title="Intelligence Dashboard">
+<Layout title="The Daily AI Signal">
   <Header currentPath="/" />
 
   <main id="main-content">
@@ -241,7 +286,7 @@ function formatLastUpdated(iso: string | undefined): string {
               <span>Frontier Intelligence Stream</span>
             </div>
             <h1 class="text-2xl sm:text-4xl font-bold text-theme-primary tracking-tight mb-2">
-              <span class="text-shimmer">AI Intelligence</span> Dashboard
+              The Daily <span class="text-shimmer">AI Signal</span>
             </h1>
             <p class="text-sm text-theme-secondary leading-relaxed">
               Objective news aggregation, verified model capabilities, empirical benchmarks, and research tracking. Filtered for high-signal developments with traceable provenance.
@@ -251,9 +296,13 @@ function formatLastUpdated(iso: string | undefined): string {
           <!-- Fast section jump navigation -->
           <nav aria-label="Page sections" class="flex items-center gap-2 flex-wrap font-mono text-[10px]">
             <span class="text-theme-muted uppercase tracking-wider">Jump to:</span>
+            <a href="#for-you" class="px-2.5 py-1 rounded border border-theme-border bg-theme-surface text-theme-secondary hover:text-emerald-700 dark:hover:text-emerald-400 hover:border-theme-border-accent transition-colors">For you</a>
             <a href="#pulse-at-a-glance" class="px-2.5 py-1 rounded border border-theme-border bg-theme-surface text-theme-secondary hover:text-emerald-700 dark:hover:text-emerald-400 hover:border-theme-border-accent transition-colors">Charts</a>
             <a href="#why-ai-pulse" class="px-2.5 py-1 rounded border border-theme-border bg-theme-surface text-theme-secondary hover:text-emerald-700 dark:hover:text-emerald-400 hover:border-theme-border-accent transition-colors">Why AI Pulse?</a>
             <a href="#todays-brief" class="px-2.5 py-1 rounded border border-theme-border bg-theme-surface text-theme-secondary hover:text-emerald-700 dark:hover:text-emerald-400 hover:border-theme-border-accent transition-colors">Today's Brief</a>
+            {storyThreads.length > 0 && (
+              <a href="#developing-threads" class="px-2.5 py-1 rounded border border-theme-border bg-theme-surface text-theme-secondary hover:text-emerald-700 dark:hover:text-emerald-400 hover:border-theme-border-accent transition-colors">Threads</a>
+            )}
             <a href="#priority-intelligence" class="px-2.5 py-1 rounded border border-theme-border bg-theme-surface text-theme-secondary hover:text-emerald-700 dark:hover:text-emerald-400 hover:border-theme-border-accent transition-colors">Priority Intel</a>
             <a href="#latest-coverage" class="px-2.5 py-1 rounded border border-theme-border bg-theme-surface text-theme-secondary hover:text-emerald-700 dark:hover:text-emerald-400 hover:border-theme-border-accent transition-colors">Latest News</a>
             <a href="#intelligence-hubs" class="px-2.5 py-1 rounded border border-theme-border bg-theme-surface text-theme-secondary hover:text-emerald-700 dark:hover:text-emerald-400 hover:border-theme-border-accent transition-colors">Hubs</a>
@@ -347,6 +396,71 @@ function formatLastUpdated(iso: string | undefined): string {
       </div>
     </section>
 
+    <!-- For you: since-last-visit briefing and on-device follows -->
+    <section id="for-you" class="border-b border-theme-border py-10 sm:py-12 scroll-mt-20" data-base={base}>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-5 gap-4">
+        <div id="since-visit" class="lg:col-span-3 bg-theme-surface border border-theme-border rounded-xl p-5 sm:p-6 shadow-card" aria-live="polite">
+          <div class="flex items-start justify-between gap-3 mb-5">
+            <div>
+              <div id="since-visit-eyebrow" class="inline-flex items-center gap-2 font-mono text-[10px] tracking-widest uppercase px-2.5 py-1 rounded border border-emerald-500/30 bg-emerald-500/10 text-emerald-700 dark:text-emerald-400 mb-3">
+                Your briefing
+              </div>
+              <h2 id="since-visit-title" class="text-lg sm:text-xl font-bold text-theme-primary tracking-tight">
+                Start here: the stories that matter most right now
+              </h2>
+              <p id="since-visit-note" class="text-xs text-theme-muted mt-1">
+                Come back later and this panel will show only what's new since this visit.
+              </p>
+            </div>
+            <button
+              type="button"
+              id="since-visit-caught-up"
+              class="hidden shrink-0 font-mono text-[10px] uppercase tracking-wider px-2.5 py-1.5 rounded border border-theme-border text-theme-secondary hover:text-theme-primary hover:border-theme-border-accent bg-theme-surface transition-colors"
+            >
+              Mark all read
+            </button>
+          </div>
+          <ol id="since-visit-list" class="space-y-4" set:html={firstVisitPicks.map((h) => renderHeadlineRow(h, nowMs)).join("")} />
+          <div class="mt-5 pt-3 border-t border-theme-border-subtle flex items-center justify-between gap-3 font-mono text-[10px] text-theme-muted">
+            <span>Tracked only in this browser. Nothing is sent anywhere.</span>
+            <a href={`${base}/news/`} class="shrink-0 hover:text-emerald-700 dark:hover:text-emerald-400 transition-colors">Open the full feed →</a>
+          </div>
+        </div>
+
+        <aside id="follows-panel" class="lg:col-span-2 bg-theme-surface border border-theme-border rounded-xl p-5 sm:p-6 shadow-card" aria-labelledby="follows-title" hidden>
+          <div class="inline-flex items-center gap-2 font-mono text-[10px] tracking-widest uppercase px-2.5 py-1 rounded border border-sky-500/30 bg-sky-500/10 text-sky-800 dark:text-sky-300 mb-3">
+            Your follows
+          </div>
+          <h2 id="follows-title" class="text-lg font-bold text-theme-primary tracking-tight">Track what you care about</h2>
+          <p id="follows-note" class="text-xs text-theme-muted mt-1">
+            Follow storylines, labs and topics. Your list stays in this browser.
+          </p>
+          <div id="follows-list" class="mt-4 space-y-2" hidden></div>
+          <div class="mt-5">
+            <p id="follows-suggest-label" class="font-mono text-[10px] uppercase tracking-wider text-theme-muted mb-2">Suggestions</p>
+            <div class="flex flex-wrap gap-2">
+              {
+                followSuggestions.map((s) => (
+                  <button
+                    type="button"
+                    class="follow-chip chip-interactive inline-flex items-center gap-1 font-mono text-[10px] px-2.5 py-1 rounded-full border border-theme-border bg-theme-surface text-theme-secondary hover:text-theme-primary hover:border-theme-border-accent transition-colors aria-pressed:bg-emerald-500/10 aria-pressed:border-emerald-500/40 aria-pressed:text-emerald-800 dark:aria-pressed:text-emerald-300"
+                    data-follow-type={s.type}
+                    data-follow-value={s.value}
+                    data-follow-label={s.label}
+                    aria-pressed="false"
+                  >
+                    <span data-follow-icon aria-hidden="true">+</span>
+                    <span>{s.label}</span>
+                  </button>
+                ))
+              }
+            </div>
+          </div>
+        </aside>
+      </div>
+      <script type="application/json" id="home-headlines" set:html={homeHeadlinesJson} />
+    </section>
+
     <!-- Pulse at a glance: build-time charts -->
     {
       dailyVolume.length > 0 && (
@@ -361,7 +475,7 @@ function formatLastUpdated(iso: string | undefined): string {
                   What the AI world is publishing
                 </h2>
                 <p class="text-sm text-theme-secondary mt-1">
-                  Live aggregates from {realArticles.length} ingested articles and {modelsCount} tracked models. Hover any chart for details.
+                  Live aggregates from {realArticles.length} ingested articles and {modelsCount} tracked models. Click any bar, day or slice to open those stories.
                 </p>
               </div>
               <a href={`${base}/news/`} class="font-mono text-[10px] text-theme-muted hover:text-emerald-700 dark:hover:text-emerald-400 tracking-wide transition-colors">
@@ -956,6 +1070,84 @@ function formatLastUpdated(iso: string | undefined): string {
       }
     </section>
 
+    <!-- Developing threads: build-time keyword clustering across publishers -->
+    {
+      storyThreads.length > 0 && (
+        <section id="developing-threads" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 border-b border-theme-border scroll-mt-20">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-6" data-reveal>
+            <div>
+              <div class="inline-flex items-center gap-2 font-mono text-[10px] tracking-widest uppercase px-2.5 py-1 rounded border border-violet-500/30 bg-violet-500/10 text-violet-800 dark:text-violet-300 mb-3">
+                Developing threads
+              </div>
+              <h2 class="text-xl sm:text-2xl font-bold text-theme-primary tracking-tight">Storylines building across sources</h2>
+              <p class="text-sm text-theme-secondary mt-1">Names that keep coming up across publishers in the last three weeks.</p>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
+            {storyThreads.map((t, i) => (
+              <article class="bg-theme-surface border border-theme-border rounded-xl p-5 flex flex-col shadow-card" data-reveal style={`--reveal-delay:${i * 90}ms`}>
+                <div class="flex items-start justify-between gap-3">
+                  <div class="min-w-0">
+                    <h3 class="text-base font-bold text-theme-primary truncate">{t.label}</h3>
+                    <p class="font-mono text-[10px] text-theme-muted mt-0.5">
+                      {t.memberCount} reports · {t.publishers.length} publishers · {t.dayCount} days
+                    </p>
+                  </div>
+                  <button
+                    type="button"
+                    class="follow-toggle shrink-0 inline-flex items-center gap-1 font-mono text-[10px] uppercase tracking-wider px-2.5 py-1 rounded border border-theme-border text-theme-secondary hover:text-theme-primary hover:border-theme-border-accent transition-colors aria-pressed:bg-emerald-500/10 aria-pressed:border-emerald-500/40 aria-pressed:text-emerald-800 dark:aria-pressed:text-emerald-300"
+                    data-follow-type="query"
+                    data-follow-value={t.key}
+                    data-follow-label={t.label}
+                    data-follow-text-on="Following"
+                    data-follow-text-off="Follow"
+                    aria-pressed="false"
+                    hidden
+                  >
+                    <span data-follow-icon aria-hidden="true">+</span>
+                    <span data-follow-text>Follow</span>
+                  </button>
+                </div>
+                <ol class="mt-4 ml-1.5 border-l border-theme-border space-y-3.5">
+                  {t.timeline.map((e) => (
+                    <li class="relative pl-4">
+                      <span
+                        class={`absolute -left-[5px] top-1 w-2.5 h-2.5 rounded-full border-2 border-theme-surface ${e.titled ? "bg-violet-500" : "bg-theme-border"}`}
+                        aria-hidden="true"
+                      ></span>
+                      <div class="flex items-center gap-1.5 flex-wrap font-mono text-[10px] text-theme-muted">
+                        <time datetime={e.date}>{shortDay(e.date)}</time>
+                        <span aria-hidden="true">·</span>
+                        <span class="truncate max-w-[10rem]">{e.company.replace(/\s*\(.*?\)\s*/g, "")}</span>
+                        <span class={`px-1.5 py-px rounded border text-[9px] ${ROLE_TONES[e.role]}`}>{e.role}</span>
+                      </div>
+                      <a
+                        href={e.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="block text-xs font-medium text-theme-primary leading-snug mt-0.5 line-clamp-2 hover:text-emerald-700 dark:hover:text-emerald-400 transition-colors"
+                      >
+                        {e.title}
+                      </a>
+                    </li>
+                  ))}
+                </ol>
+                <a
+                  href={`${base}/news/?q=${encodeURIComponent(t.key)}`}
+                  class="mt-auto pt-4 font-mono text-[10px] text-theme-muted hover:text-emerald-700 dark:hover:text-emerald-400 transition-colors"
+                >
+                  Search all coverage of {t.label} →
+                </a>
+              </article>
+            ))}
+          </div>
+          <p class="mt-4 text-[11px] text-theme-muted">
+            Grouped by shared keywords. AI Pulse has not verified these reports or established that they describe the same event.
+          </p>
+        </section>
+      )
+    }
+
     <!-- Priority Intelligence Section -->
     {
       priorityStories.length > 0 && (
@@ -1168,5 +1360,9 @@ function formatLastUpdated(iso: string | undefined): string {
         requestAnimationFrame(tick);
       });
     })();
+  </script>
+  <script>
+    import { initHomeBriefing } from "../scripts/homeBriefing";
+    initHomeBriefing();
   </script>
 </Layout>

@@ -1,18 +1,20 @@
 ---
-// src/components/CategoryFilter.astro — client-side category, date, sort, publisher, topic, bookmark controls + pagination
+// src/components/CategoryFilter.astro — client-side search, category, date, sort, publisher,
+// topic, day, bookmark and follow controls with pagination over /data/articles.json.
 
 interface Props {
   categories: string[];
   publishers: string[];
   topics: string[];
+  highImpactCount?: number;
 }
 
-const { categories, publishers, topics } = Astro.props;
+const { categories, publishers, topics, highImpactCount = 0 } = Astro.props;
 ---
 
 <div class="flex flex-col gap-4" id="filter-bar">
   <!-- Sticky Search Input & Primary Category Controls -->
-  <div class="sticky top-14 z-30 bg-theme-page/95 backdrop-blur-sm border-b border-theme-border/60 pb-3 pt-3 transition-colors -mx-4 px-4 sm:-mx-6 sm:px-6 lg:-mx-8 lg:px-8 space-y-3">
+  <div id="filter-controls" class="sticky top-14 z-30 bg-theme-page/95 backdrop-blur-sm border-b border-theme-border/60 pb-3 pt-3 transition-colors -mx-4 px-4 sm:-mx-6 sm:px-6 lg:-mx-8 lg:px-8 space-y-3">
     <!-- Search input + Clear button -->
     <div class="relative">
       <label for="article-search" class="sr-only">Search articles</label>
@@ -85,7 +87,7 @@ const { categories, publishers, topics } = Astro.props;
           class="chip-interactive font-mono text-[10px] tracking-widest uppercase px-3 py-1.5 rounded border border-theme-border text-amber-800 dark:text-amber-300 hover:text-amber-900 dark:hover:text-amber-200 hover:border-amber-500/40 bg-theme-surface"
           aria-pressed="false"
         >
-          High Impact (<span id="high-impact-count">0</span>)
+          High Impact (<span id="high-impact-count">{highImpactCount}</span>)
         </button>
         <!-- Saved articles view pill -->
         <button
@@ -96,6 +98,16 @@ const { categories, publishers, topics } = Astro.props;
           aria-pressed="false"
         >
           Saved (<span id="saved-count">0</span>)
+        </button>
+        <!-- Followed searches, publishers and topics view pill -->
+        <button
+          type="button"
+          id="following-view-btn"
+          class="chip-interactive font-mono text-[10px] tracking-widest uppercase px-3 py-1.5 rounded border border-theme-border text-emerald-700 dark:text-emerald-400 hover:border-emerald-500/40 bg-theme-surface"
+          aria-pressed="false"
+          title="Articles matching the searches, publishers and topics you follow"
+        >
+          Following (<span id="following-count">0</span>)
         </button>
       </div>
 
@@ -183,670 +195,473 @@ const { categories, publishers, topics } = Astro.props;
     </div>
   </div>
 
-  <!-- Live Result count and Clear active filters -->
+  <!-- Live Result count, active chips, follow actions and Clear active filters -->
   <div class="flex items-center justify-between flex-wrap gap-2 pt-1">
-    <p class="font-mono text-[11px] text-theme-muted tracking-wide" id="result-count" aria-live="polite">
-      <!-- updated dynamically by JS -->
-    </p>
-    <button
-      type="button"
-      id="reset-all-filters-btn"
-      style="display: none;"
-      class="btn-interactive font-mono text-[10px] text-emerald-700 dark:text-emerald-400 hover:text-emerald-800 dark:hover:text-emerald-300 underline underline-offset-4 cursor-pointer"
-    >
-      Clear all filters
-    </button>
+    <div class="flex items-center flex-wrap gap-2">
+      <p class="font-mono text-[11px] text-theme-muted tracking-wide" id="result-count" aria-live="polite">
+        <!-- updated dynamically by JS -->
+      </p>
+      <div id="active-chips" class="flex items-center flex-wrap gap-1.5"></div>
+    </div>
+    <div class="flex items-center flex-wrap gap-2">
+      <div id="follow-actions" class="flex items-center flex-wrap gap-1.5"></div>
+      <button
+        type="button"
+        id="reset-all-filters-btn"
+        style="display: none;"
+        class="btn-interactive font-mono text-[10px] text-emerald-700 dark:text-emerald-400 hover:text-emerald-800 dark:hover:text-emerald-300 underline underline-offset-4 cursor-pointer"
+      >
+        Clear all filters
+      </button>
+    </div>
   </div>
 
   <slot />
 </div>
 
 <script>
+  import { renderNewsCard } from "../lib/articles";
+  import { formatShortDate } from "../lib/visuals";
+  import { loadArticleIndex, type IndexedArticle } from "../scripts/articleIndex";
+  import { getBookmarks, paintBookmarkButtons, toggleBookmark } from "../scripts/bookmarks";
+  import { FOLLOWS_EVENT, getFollows, isFollowing, matchesFollow, toggleFollow, type FollowType } from "../scripts/follows";
+  import { enhanceRelativePublicationTimes } from "../scripts/relativeTime";
+
   (function () {
-    const searchInput = document.getElementById("article-search") as HTMLInputElement | null;
-    const clearSearchBtn = document.getElementById("clear-search-btn") as HTMLButtonElement | null;
+    const byId = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T | null;
+    const searchInput = byId<HTMLInputElement>("article-search");
+    const clearSearchBtn = byId<HTMLButtonElement>("clear-search-btn");
     const categoryBtns = document.querySelectorAll<HTMLButtonElement>(".category-btn");
-    const highImpactViewBtn = document.getElementById("high-impact-view-btn") as HTMLButtonElement | null;
-    const highImpactCountSpan = document.getElementById("high-impact-count");
-    const savedViewBtn = document.getElementById("saved-view-btn") as HTMLButtonElement | null;
-    const savedCountSpan = document.getElementById("saved-count");
-    const dateFilter = document.getElementById("date-filter") as HTMLSelectElement | null;
-    const sortFilter = document.getElementById("sort-filter") as HTMLSelectElement | null;
-    const publisherFilter = document.getElementById("publisher-filter") as HTMLSelectElement | null;
-    const topicFilter = document.getElementById("topic-filter") as HTMLSelectElement | null;
-    const toggleFiltersBtn = document.getElementById("toggle-filters-btn") as HTMLButtonElement | null;
-    const advancedFilters = document.getElementById("advanced-filters");
-    const resultCount = document.getElementById("result-count");
-    const resetAllFiltersBtn = document.getElementById("reset-all-filters-btn") as HTMLButtonElement | null;
-    const grid = document.getElementById("news-grid");
-    const emptyState = document.getElementById("empty-state");
-    const resetFilterBtn = document.getElementById("reset-filter-btn") as HTMLButtonElement | null;
-    const loadMoreBtn = document.getElementById("load-more-btn") as HTMLButtonElement | null;
-    const paginationControls = document.getElementById("pagination-controls");
+    const highImpactViewBtn = byId<HTMLButtonElement>("high-impact-view-btn");
+    const highImpactCountSpan = byId("high-impact-count");
+    const savedViewBtn = byId<HTMLButtonElement>("saved-view-btn");
+    const savedCountSpan = byId("saved-count");
+    const followingViewBtn = byId<HTMLButtonElement>("following-view-btn");
+    const followingCountSpan = byId("following-count");
+    const dateFilter = byId<HTMLSelectElement>("date-filter");
+    const sortFilter = byId<HTMLSelectElement>("sort-filter");
+    const publisherFilter = byId<HTMLSelectElement>("publisher-filter");
+    const topicFilter = byId<HTMLSelectElement>("topic-filter");
+    const toggleFiltersBtn = byId<HTMLButtonElement>("toggle-filters-btn");
+    const advancedFilters = byId("advanced-filters");
+    const resultCount = byId("result-count");
+    const activeChips = byId("active-chips");
+    const followActions = byId("follow-actions");
+    const resetAllFiltersBtn = byId<HTMLButtonElement>("reset-all-filters-btn");
+    const filterControls = byId("filter-controls");
+    const grid = byId("news-grid");
+    const emptyState = byId("empty-state");
+    const resetFilterBtn = byId<HTMLButtonElement>("reset-filter-btn");
+    const loadMoreBtn = byId<HTMLButtonElement>("load-more-btn");
+    const paginationControls = byId("pagination-controls");
 
     if (!grid || !searchInput) return;
+    const gridEl = grid;
 
-    // Load initial article elements
-    const originalArticles = Array.from(grid.querySelectorAll<HTMLElement>("article[data-title]"));
+    const base = gridEl.dataset.base || "";
+    const indexUrl = gridEl.dataset.indexUrl || "";
+    const PAGE_SIZE = Number(gridEl.dataset.pageSize) || 24;
+    const initialCards = Array.from(gridEl.querySelectorAll<HTMLElement>("article.news-card"));
+    const archiveTotal = Number(gridEl.dataset.total) || initialCards.length;
 
-    // State
-    let activeCategory = "all";
-    let activePeriod = "any";
-    let activeSort = "newest";
-    let activePublisher = "all";
-    let activeTopic = "all";
-    let activeSavedOnly = false;
-    let activeHighImpactOnly = false;
-    let searchQuery = "";
-    const PAGE_SIZE = 20;
-    let currentPage = 1;
-    let matchingArticles: HTMLElement[] = [];
-
-    // LocalStorage bookmark helper
-    function getSavedArticles(): string[] {
-      try {
-        const stored = localStorage.getItem("ai_pulse_bookmarks");
-        return stored ? JSON.parse(stored) : [];
-      } catch {
-        return [];
+    // Server-rendered cards are reused; the rest are rendered from the archive on demand.
+    const cardCache = new Map<string, HTMLElement>();
+    initialCards.forEach((el) => el.dataset.id && cardCache.set(el.dataset.id, el));
+    const template = document.createElement("template");
+    function cardFor(entry: IndexedArticle): HTMLElement {
+      let el = cardCache.get(entry.item.id);
+      if (!el) {
+        template.innerHTML = renderNewsCard(entry.item, { base });
+        el = template.content.firstElementChild as HTMLElement;
+        cardCache.set(entry.item.id, el);
       }
+      return el;
     }
 
-    function saveArticle(id: string) {
-      try {
-        const set = new Set(getSavedArticles());
-        set.add(id);
-        localStorage.setItem("ai_pulse_bookmarks", JSON.stringify(Array.from(set)));
-      } catch {}
-      updateBookmarkUI();
+    type View = "all" | "saved" | "impact" | "following";
+    const state = {
+      q: "",
+      category: "all",
+      period: "any",
+      sort: "newest",
+      publisher: "all",
+      topic: "all",
+      day: "",
+      view: "all" as View,
+    };
+    let page = 1;
+    let entries: IndexedArticle[] | null = null;
+    let matches: IndexedArticle[] = [];
+    let loadFailed = false;
+
+    const isDefaultView = () =>
+      !state.q &&
+      state.category === "all" &&
+      state.period === "any" &&
+      state.sort === "newest" &&
+      state.publisher === "all" &&
+      state.topic === "all" &&
+      !state.day &&
+      state.view === "all";
+
+    function ensureData(): Promise<IndexedArticle[] | null> {
+      if (entries) return Promise.resolve(entries);
+      if (!indexUrl || loadFailed) return Promise.resolve(null);
+      gridEl.setAttribute("aria-busy", "true");
+      if (resultCount) resultCount.textContent = "Loading full archive…";
+      return loadArticleIndex(indexUrl)
+        .then((list) => {
+          entries = list;
+          if (highImpactCountSpan) {
+            highImpactCountSpan.textContent = String(list.filter((e) => (e.item.impact_score ?? 0) >= 8).length);
+          }
+          return list;
+        })
+        .catch(() => {
+          loadFailed = true;
+          return null;
+        })
+        .finally(() => gridEl.removeAttribute("aria-busy"));
     }
 
-    function removeArticle(id: string) {
-      try {
-        const set = new Set(getSavedArticles());
-        set.delete(id);
-        localStorage.setItem("ai_pulse_bookmarks", JSON.stringify(Array.from(set)));
-      } catch {}
-      updateBookmarkUI();
-    }
-
-    function toggleBookmark(id: string) {
-      const saved = getSavedArticles();
-      if (saved.includes(id)) {
-        removeArticle(id);
-        window.dispatchEvent(new CustomEvent("ai-pulse:toast", {
-          detail: { message: "Article removed from bookmarks", color: "bg-theme-muted" }
-        }));
-      } else {
-        saveArticle(id);
-        window.dispatchEvent(new CustomEvent("ai-pulse:toast", {
-          detail: { message: "Article saved to bookmarks", color: "bg-amber-400" }
-        }));
-      }
-      if (activeSavedOnly) {
-        filterAndSort();
-      }
-    }
-
-    function updateBookmarkUI() {
-      const saved = getSavedArticles();
-      if (savedCountSpan) {
-        savedCountSpan.textContent = String(saved.length);
-      }
-      originalArticles.forEach((article) => {
-        const id = article.dataset.id || "";
-        const btn = article.querySelector<HTMLButtonElement>(".bookmark-btn");
-        const icon = btn?.querySelector<SVGElement>(".bookmark-icon");
-        if (btn && icon) {
-          const isSaved = saved.includes(id);
-          btn.setAttribute("aria-pressed", isSaved ? "true" : "false");
-          if (isSaved) {
-            btn.classList.add("text-amber-800", "dark:text-amber-300");
-            btn.classList.remove("text-theme-muted");
-            icon.setAttribute("fill", "currentColor");
+    // ---- Filtering -------------------------------------------------------
+    function filterEntries(list: IndexedArticle[]): IndexedArticle[] {
+      const now = new Date();
+      const nowMs = now.getTime();
+      const saved = state.view === "saved" ? new Set(getBookmarks()) : null;
+      const follows = state.view === "following" ? getFollows() : [];
+      return list.filter((e) => {
+        if (saved && !saved.has(e.item.id)) return false;
+        if (state.view === "following" && !follows.some((f) => matchesFollow(f, e))) return false;
+        if (state.view === "impact" && (e.item.impact_score ?? 0) < 8) return false;
+        if (state.q && !e.text.includes(state.q)) return false;
+        if (state.category !== "all" && e.category !== state.category) return false;
+        if (state.publisher !== "all" && e.company !== state.publisher) return false;
+        if (state.topic !== "all" && !e.topics.includes(state.topic)) return false;
+        if (state.day && e.dayKey !== state.day) return false;
+        if (state.period !== "any") {
+          if (!e.dateMs) return false;
+          if (state.period === "today") {
+            const d = new Date(e.dateMs);
+            if (d.getFullYear() !== now.getFullYear() || d.getMonth() !== now.getMonth() || d.getDate() !== now.getDate()) return false;
           } else {
-            btn.classList.remove("text-amber-800", "dark:text-amber-300");
-            btn.classList.add("text-theme-muted");
-            icon.setAttribute("fill", "none");
+            const windowMs = state.period === "24h" ? 86400000 : 7 * 86400000;
+            const diff = nowMs - e.dateMs;
+            if (diff < 0 || diff > windowMs) return false;
           }
         }
+        return true;
       });
     }
+
+    function sortEntries(list: IndexedArticle[]): IndexedArticle[] {
+      if (state.sort === "oldest") return list.sort((a, b) => a.dateMs - b.dateMs);
+      if (state.sort === "important") return list.sort((a, b) => b.importance - a.importance || b.dateMs - a.dateMs);
+      return list.sort((a, b) => b.dateMs - a.dateMs);
+    }
+
+    // ---- Rendering -------------------------------------------------------
+    function showCards(cards: HTMLElement[]) {
+      gridEl.replaceChildren(...cards);
+      paintBookmarkButtons(gridEl);
+      enhanceRelativePublicationTimes();
+    }
+
+    function setCount(shown: number, total: number) {
+      if (!resultCount) return;
+      if (total === 0) resultCount.textContent = "No matching articles found";
+      else if (shown < total) resultCount.textContent = `Showing ${shown} of ${total} articles`;
+      else resultCount.textContent = `Showing all ${total} matching article${total !== 1 ? "s" : ""}`;
+    }
+
+    function renderInitial() {
+      showCards(initialCards);
+      setCount(initialCards.length, archiveTotal);
+      if (loadFailed && resultCount) {
+        resultCount.textContent = `Showing the latest ${initialCards.length} articles · full archive unavailable, try again later`;
+      }
+      if (emptyState) emptyState.style.display = "none";
+      if (paginationControls) paginationControls.style.display = !loadFailed && archiveTotal > initialCards.length ? "" : "none";
+    }
+
+    function renderPage() {
+      const total = matches.length;
+      const shown = Math.min(page * PAGE_SIZE, total);
+      showCards(matches.slice(0, shown).map(cardFor));
+      setCount(shown, total);
+      if (emptyState) emptyState.style.display = total === 0 ? "" : "none";
+      if (paginationControls) paginationControls.style.display = total > shown ? "" : "none";
+    }
+
+    function runFilter() {
+      if (!entries) return renderInitial();
+      matches = sortEntries(filterEntries(entries));
+      renderPage();
+    }
+
+    let renderToken = 0;
+    function update(resetPage = true) {
+      if (resetPage) page = 1;
+      syncControls();
+      syncURL();
+      if (entries) return runFilter();
+      if (isDefaultView() && page === 1) return renderInitial();
+      const token = ++renderToken;
+      ensureData().then(() => token === renderToken && runFilter());
+    }
+
+    // ---- Controls --------------------------------------------------------
+    const VIEW_PILLS: [HTMLButtonElement | null, View, string[]][] = [
+      [highImpactViewBtn, "impact", ["bg-amber-500/20", "border-amber-500/40"]],
+      [savedViewBtn, "saved", ["bg-amber-500/20", "border-amber-500/40"]],
+      [followingViewBtn, "following", ["bg-emerald-500/15", "border-emerald-500/40"]],
+    ];
 
     function setCategoryBtnActive(btn: HTMLButtonElement, isActive: boolean) {
       btn.classList.toggle("active", isActive);
       btn.setAttribute("aria-pressed", isActive ? "true" : "false");
-      if (isActive) {
-        btn.classList.add("text-theme-primary", "bg-theme-elevated", "font-semibold");
-        btn.classList.remove("text-theme-muted", "bg-theme-surface");
-      } else {
-        btn.classList.remove("text-theme-primary", "bg-theme-elevated", "font-semibold");
-        btn.classList.add("text-theme-muted", "bg-theme-surface");
-      }
+      btn.classList.toggle("text-theme-primary", isActive);
+      btn.classList.toggle("bg-theme-elevated", isActive);
+      btn.classList.toggle("font-semibold", isActive);
+      btn.classList.toggle("text-theme-muted", !isActive);
+      btn.classList.toggle("bg-theme-surface", !isActive);
     }
 
-    // Attach bookmark handlers
-    originalArticles.forEach((article) => {
-      const btn = article.querySelector<HTMLButtonElement>(".bookmark-btn");
-      if (btn) {
-        btn.addEventListener("click", (e) => {
-          e.preventDefault();
-          e.stopPropagation();
-          const id = article.dataset.id || "";
-          toggleBookmark(id);
-        });
-      }
-    });
-
-    // Parse URL params on load
-    function initFromURLParams() {
-      const urlParams = new URLSearchParams(window.location.search);
-      const q = urlParams.get("q");
-      const cat = urlParams.get("category");
-      const period = urlParams.get("period");
-      const sort = urlParams.get("sort");
-      const pub = urlParams.get("publisher");
-      const topic = urlParams.get("topic");
-
-      if (q && searchInput) {
-        searchInput.value = q;
-        searchQuery = q.toLowerCase().trim();
-      }
-      if (cat) activeCategory = cat.toLowerCase();
-      if (period && dateFilter) {
-        dateFilter.value = period;
-        activePeriod = period;
-      }
-      if (sort && sortFilter) {
-        sortFilter.value = sort;
-        activeSort = sort;
-      }
-      if (pub && publisherFilter) {
-        publisherFilter.value = pub.toLowerCase();
-        activePublisher = pub.toLowerCase();
-      }
-      if (topic && topicFilter) {
-        topicFilter.value = topic.toLowerCase();
-        activeTopic = topic.toLowerCase();
-      }
-
-      // Auto-expand advanced filters if URL specified secondary filters
-      if (
-        (period && period !== "any") ||
-        (sort && sort !== "newest") ||
-        (pub && pub !== "all") ||
-        (topic && topic !== "all")
-      ) {
-        if (advancedFilters && toggleFiltersBtn) {
-          advancedFilters.classList.remove("hidden");
-          toggleFiltersBtn.setAttribute("aria-expanded", "true");
-        }
-      }
-
-      categoryBtns.forEach((b) => {
-        const c = (b.dataset.category || "all").toLowerCase();
-        const isActive = c === activeCategory;
-        setCategoryBtnActive(b, isActive);
-      });
+    function selectLabel(select: HTMLSelectElement | null, value: string): string {
+      const opt = Array.from(select?.options || []).find((o) => o.value === value);
+      return opt?.textContent?.trim() || value;
     }
 
-    function syncURLParams() {
-      const params = new URLSearchParams();
-      if (searchQuery) params.set("q", searchQuery);
-      if (activeCategory !== "all") params.set("category", activeCategory);
-      if (activePeriod !== "any") params.set("period", activePeriod);
-      if (activeSort !== "newest") params.set("sort", activeSort);
-      if (activePublisher !== "all") params.set("publisher", activePublisher);
-      if (activeTopic !== "all") params.set("topic", activeTopic);
-
-      const qs = params.toString();
-      const newUrl = qs ? `${window.location.pathname}?${qs}` : window.location.pathname;
-      window.history.replaceState({}, "", newUrl);
+    function chip(label: string, title: string, onClick: () => void, pressed?: boolean): HTMLButtonElement {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className =
+        "chip-interactive inline-flex items-center gap-1 font-mono text-[10px] px-2 py-0.5 rounded border cursor-pointer " +
+        (pressed
+          ? "border-emerald-500/40 bg-emerald-500/10 text-emerald-700 dark:text-emerald-400"
+          : "border-theme-border bg-theme-surface text-theme-secondary hover:border-theme-border-accent");
+      btn.textContent = label;
+      btn.title = title;
+      if (pressed !== undefined) btn.setAttribute("aria-pressed", pressed ? "true" : "false");
+      btn.addEventListener("click", onClick);
+      return btn;
     }
 
-    function checkActiveFilters(): boolean {
-      return (
-        searchQuery !== "" ||
-        activeCategory !== "all" ||
-        activePeriod !== "any" ||
-        activeSort !== "newest" ||
-        activePublisher !== "all" ||
-        activeTopic !== "all" ||
-        activeSavedOnly ||
-        activeHighImpactOnly
+    function renderFollowActions() {
+      if (followingCountSpan) followingCountSpan.textContent = String(getFollows().length);
+      if (!followActions) return;
+      const targets: [FollowType, string, string][] = [];
+      if (state.q) targets.push(["query", state.q, `“${state.q}”`]);
+      if (state.publisher !== "all") targets.push(["publisher", state.publisher, selectLabel(publisherFilter, state.publisher)]);
+      if (state.topic !== "all") targets.push(["topic", state.topic, selectLabel(topicFilter, state.topic)]);
+      followActions.replaceChildren(
+        ...targets.map(([type, value, label]) => {
+          const on = isFollowing(type, value);
+          return chip(
+            `${on ? "★ Following" : "☆ Follow"} ${label}`,
+            on ? `Stop following ${label}` : `Follow ${label} on this device`,
+            () => {
+              toggleFollow(type, value, label);
+              renderFollowActions();
+            },
+            on
+          );
+        })
       );
     }
 
-    // Filter and Sort Engine
-    function filterAndSort() {
-      const now = new Date();
-      const savedIds = new Set(getSavedArticles());
-
-      matchingArticles = originalArticles.filter((article) => {
-        const title = (article.dataset.title || "").toLowerCase();
-        const company = (article.dataset.company || "").toLowerCase();
-        const summary = (article.dataset.summary || "").toLowerCase();
-        const category = (article.dataset.category || "").toLowerCase();
-        const topics = (article.dataset.topics || "").toLowerCase();
-        const tags = (article.dataset.tags || "").toLowerCase();
-        const keypoints = (article.dataset.keypoints || "").toLowerCase();
-        const impact = parseFloat(article.dataset.impact || "0");
-        const dateStr = article.dataset.date;
-        const id = article.dataset.id || "";
-
-        // Saved filter
-        if (activeSavedOnly && !savedIds.has(id)) return false;
-
-        // High Impact filter
-        if (activeHighImpactOnly && impact < 8) return false;
-
-        // Search query
-        if (searchQuery) {
-          const match =
-            title.includes(searchQuery) ||
-            company.includes(searchQuery) ||
-            summary.includes(searchQuery) ||
-            category.includes(searchQuery) ||
-            topics.includes(searchQuery) ||
-            tags.includes(searchQuery) ||
-            keypoints.includes(searchQuery);
-          if (!match) return false;
-        }
-
-        // Category
-        if (activeCategory !== "all" && category !== activeCategory) {
-          return false;
-        }
-
-        // Publisher
-        if (activePublisher !== "all" && company !== activePublisher) {
-          return false;
-        }
-
-        // Topic
-        if (activeTopic !== "all") {
-          const artTopics = (article.dataset.topics || "")
-            .toLowerCase()
-            .split(",")
-            .map((s) => s.trim())
-            .filter(Boolean);
-          if (!artTopics.includes(activeTopic)) {
-            return false;
-          }
-        }
-
-        // Date Period filter
-        if (activePeriod !== "any") {
-          if (!dateStr) return false; // undated articles excluded from strict date periods
-          const artDate = new Date(dateStr);
-          if (isNaN(artDate.getTime())) return false;
-
-          if (activePeriod === "today") {
-            // Compare local calendar date
-            const isToday =
-              artDate.getFullYear() === now.getFullYear() &&
-              artDate.getMonth() === now.getMonth() &&
-              artDate.getDate() === now.getDate();
-            if (!isToday) return false;
-          } else if (activePeriod === "24h") {
-            // Rolling 24 hours
-            const diffMs = now.getTime() - artDate.getTime();
-            if (diffMs < 0 || diffMs > 24 * 60 * 60 * 1000) return false;
-          } else if (activePeriod === "7d") {
-            // Rolling 7 days
-            const diffMs = now.getTime() - artDate.getTime();
-            if (diffMs < 0 || diffMs > 7 * 24 * 60 * 60 * 1000) return false;
-          }
-        }
-
-        return true;
+    function syncControls() {
+      if (searchInput) searchInput.value !== state.q && document.activeElement !== searchInput && (searchInput.value = state.q);
+      if (clearSearchBtn) clearSearchBtn.style.display = state.q ? "" : "none";
+      if (dateFilter) dateFilter.value = state.period;
+      if (sortFilter) sortFilter.value = state.sort;
+      if (publisherFilter) publisherFilter.value = state.publisher;
+      if (topicFilter) topicFilter.value = state.topic;
+      categoryBtns.forEach((b) =>
+        setCategoryBtnActive(b, state.view === "all" || state.view === "impact" ? (b.dataset.category || "all") === state.category : false)
+      );
+      VIEW_PILLS.forEach(([btn, view, activeClasses]) => {
+        if (!btn) return;
+        const on = state.view === view;
+        btn.setAttribute("aria-pressed", on ? "true" : "false");
+        activeClasses.forEach((c) => btn.classList.toggle(c, on));
+        btn.classList.toggle("border-theme-border", !on);
+        btn.classList.toggle("bg-theme-surface", !on);
       });
+      if (savedCountSpan) savedCountSpan.textContent = String(getBookmarks().length);
 
-      // Sorting
-      matchingArticles.sort((a, b) => {
-        const da = a.dataset.date ? new Date(a.dataset.date).getTime() : 0;
-        const db = b.dataset.date ? new Date(b.dataset.date).getTime() : 0;
-
-        if (activeSort === "newest") {
-          return db - da;
-        } else if (activeSort === "oldest") {
-          return da - db;
-        } else if (activeSort === "important") {
-          const getImportance = (art: HTMLElement): number => {
-            const rawImpact = art.dataset.impact;
-            const impact = rawImpact ? parseFloat(rawImpact) : 0;
-            if (impact >= 1 && impact <= 10) return impact;
-            const prio = (art.dataset.priority || "").toLowerCase();
-            if (prio === "deep dive") return 8;
-            if (prio === "must know") return 6;
-            return 3;
-          };
-          const ia = getImportance(a);
-          const ib = getImportance(b);
-          if (ib !== ia) return ib - ia;
-          return db - da;
-        }
-        return 0;
-      });
-
-      // Render pagination
-      updateActiveFilterBadge();
-      renderCurrentPage();
-      syncURLParams();
-    }
-
-    function updateActiveFilterBadge() {
-      let count = 0;
-      if (activePeriod !== "any") count++;
-      if (activeSort !== "newest") count++;
-      if (activePublisher !== "all") count++;
-      if (activeTopic !== "all") count++;
-
-      const badge = document.getElementById("active-filters-count");
+      const advancedCount =
+        Number(state.period !== "any") + Number(state.sort !== "newest") + Number(state.publisher !== "all") + Number(state.topic !== "all");
+      const badge = byId("active-filters-count");
       if (badge) {
-        if (count > 0) {
-          badge.textContent = String(count);
-          badge.classList.remove("hidden");
-        } else {
-          badge.classList.add("hidden");
-        }
+        badge.textContent = String(advancedCount);
+        badge.classList.toggle("hidden", advancedCount === 0);
+      }
+
+      if (activeChips) {
+        activeChips.replaceChildren(
+          ...(state.day
+            ? [chip(`Published ${formatShortDate(state.day)} UTC ✕`, "Remove day filter", () => {
+                state.day = "";
+                update();
+              })]
+            : [])
+        );
+      }
+      renderFollowActions();
+      if (resetAllFiltersBtn) resetAllFiltersBtn.style.display = isDefaultView() ? "none" : "";
+    }
+
+    function syncURL() {
+      const params = new URLSearchParams();
+      if (state.q) params.set("q", state.q);
+      if (state.category !== "all") params.set("category", state.category);
+      if (state.period !== "any") params.set("period", state.period);
+      if (state.sort !== "newest") params.set("sort", state.sort);
+      if (state.publisher !== "all") params.set("publisher", state.publisher);
+      if (state.topic !== "all") params.set("topic", state.topic);
+      if (state.day) params.set("day", state.day);
+      if (state.view !== "all") params.set("view", state.view);
+      const qs = params.toString();
+      window.history.replaceState(window.history.state, "", qs ? `${window.location.pathname}?${qs}` : window.location.pathname);
+    }
+
+    function initFromURL() {
+      const p = new URLSearchParams(window.location.search);
+      const lower = (k: string) => (p.get(k) || "").toLowerCase().trim();
+      state.q = lower("q");
+      state.category = lower("category") || "all";
+      state.period = ["today", "24h", "7d"].includes(lower("period")) ? lower("period") : "any";
+      state.sort = ["important", "oldest"].includes(lower("sort")) ? lower("sort") : "newest";
+      state.publisher = lower("publisher") || "all";
+      state.topic = lower("topic") || "all";
+      state.day = /^\d{4}-\d{2}-\d{2}$/.test(lower("day")) ? lower("day") : "";
+      const view = lower("view");
+      state.view = view === "saved" || view === "impact" || view === "following" ? view : "all";
+      if (searchInput) searchInput.value = state.q;
+      if ((state.period !== "any" || state.sort !== "newest" || state.publisher !== "all" || state.topic !== "all") && advancedFilters && toggleFiltersBtn) {
+        advancedFilters.classList.remove("hidden");
+        toggleFiltersBtn.setAttribute("aria-expanded", "true");
       }
     }
 
-    function renderCurrentPage() {
-      // Hide all first
-      originalArticles.forEach((a) => (a.style.display = "none"));
-
-      const totalMatches = matchingArticles.length;
-      const countToShow = Math.min(currentPage * PAGE_SIZE, totalMatches);
-
-      for (let i = 0; i < countToShow; i++) {
-        const art = matchingArticles[i];
-        art.style.display = "";
-        grid?.appendChild(art); // re-append in sorted order
-      }
-
-      // Update Result Count text
-      if (resultCount) {
-        if (totalMatches === 0) {
-          resultCount.textContent = "No matching articles found";
-        } else if (countToShow < totalMatches) {
-          resultCount.textContent = `Showing ${countToShow} of ${totalMatches} articles`;
-        } else {
-          resultCount.textContent = `Showing all ${totalMatches} matching article${totalMatches !== 1 ? "s" : ""}`;
-        }
-      }
-
-      // Empty state
-      if (emptyState) {
-        emptyState.style.display = totalMatches === 0 ? "" : "none";
-      }
-
-      // Clear search button visibility
-      if (clearSearchBtn) {
-        clearSearchBtn.style.display = searchQuery ? "" : "none";
-      }
-
-      // Clear all filters button visibility
-      if (resetAllFiltersBtn) {
-        resetAllFiltersBtn.style.display = checkActiveFilters() ? "" : "none";
-      }
-
-      // Load More button visibility
-      if (paginationControls && loadMoreBtn) {
-        paginationControls.style.display = totalMatches > countToShow ? "" : "none";
-      }
-    }
-
-    function updateHighImpactUI() {
-      const count = originalArticles.filter(
-        (a) => parseFloat(a.dataset.impact || "0") >= 8
-      ).length;
-      if (highImpactCountSpan) {
-        highImpactCountSpan.textContent = String(count);
-      }
-    }
-
-    function resetAllFilters() {
+    function resetAll() {
+      Object.assign(state, { q: "", category: "all", period: "any", sort: "newest", publisher: "all", topic: "all", day: "", view: "all" });
       if (searchInput) searchInput.value = "";
-      searchQuery = "";
-      activeCategory = "all";
-      activePeriod = "any";
-      activeSort = "newest";
-      activePublisher = "all";
-      activeTopic = "all";
-      activeSavedOnly = false;
-      activeHighImpactOnly = false;
-      currentPage = 1;
-
-      if (dateFilter) dateFilter.value = "any";
-      if (sortFilter) sortFilter.value = "newest";
-      if (publisherFilter) publisherFilter.value = "all";
-      if (topicFilter) topicFilter.value = "all";
-
-      if (highImpactViewBtn) {
-        highImpactViewBtn.setAttribute("data-high-impact", "false");
-        highImpactViewBtn.setAttribute("aria-pressed", "false");
-        highImpactViewBtn.classList.remove("bg-amber-500/20", "text-amber-800", "dark:text-amber-300", "border-amber-500/40");
-        highImpactViewBtn.classList.add("text-amber-800", "dark:text-amber-300", "border-theme-border", "bg-theme-surface");
-      }
-
-      if (savedViewBtn) {
-        savedViewBtn.setAttribute("data-saved-view", "false");
-        savedViewBtn.setAttribute("aria-pressed", "false");
-        savedViewBtn.classList.remove("bg-amber-500/20", "text-amber-800", "dark:text-amber-300", "border-amber-500/40");
-        savedViewBtn.classList.add("text-amber-800", "dark:text-amber-300", "border-theme-border", "bg-theme-surface");
-      }
-
-      categoryBtns.forEach((b) => {
-        const c = (b.dataset.category || "all").toLowerCase();
-        const isActive = c === "all";
-        setCategoryBtnActive(b, isActive);
-      });
-
-      filterAndSort();
+      update();
     }
 
-    // Event Listeners
-    searchInput.addEventListener("input", (e) => {
-      searchQuery = (e.target as HTMLInputElement).value.toLowerCase().trim();
-      currentPage = 1;
-      filterAndSort();
+    // ---- Events ----------------------------------------------------------
+    let searchTimer = 0;
+    searchInput.addEventListener("input", () => {
+      window.clearTimeout(searchTimer);
+      searchTimer = window.setTimeout(() => {
+        state.q = (searchInput?.value || "").toLowerCase().trim();
+        update();
+      }, 120);
     });
-
     searchInput.addEventListener("keydown", (e) => {
-      if (e.key === "Escape" && searchInput.value) {
+      if (e.key === "Escape" && searchInput?.value) {
         searchInput.value = "";
-        searchQuery = "";
-        currentPage = 1;
-        filterAndSort();
+        state.q = "";
+        update();
       }
     });
-
     window.addEventListener("keydown", (e) => {
-      if (
-        e.key === "/" &&
-        !["INPUT", "TEXTAREA", "SELECT"].includes((document.activeElement as HTMLElement)?.tagName)
-      ) {
+      if (e.key === "/" && !["INPUT", "TEXTAREA", "SELECT"].includes((document.activeElement as HTMLElement)?.tagName)) {
         e.preventDefault();
-        searchInput.focus();
-      }
-    });
-
-    if (clearSearchBtn) {
-      clearSearchBtn.addEventListener("click", () => {
-        if (searchInput) searchInput.value = "";
-        searchQuery = "";
-        currentPage = 1;
-        filterAndSort();
         searchInput?.focus();
-      });
-    }
-
-    categoryBtns.forEach((btn) => {
-      btn.addEventListener("click", () => {
-        activeCategory = (btn.dataset.category || "all").toLowerCase();
-        activeSavedOnly = false;
-        activeHighImpactOnly = false;
-        if (highImpactViewBtn) {
-          highImpactViewBtn.setAttribute("data-high-impact", "false");
-          highImpactViewBtn.setAttribute("aria-pressed", "false");
-          highImpactViewBtn.classList.remove("bg-amber-500/20", "border-amber-500/40");
-          highImpactViewBtn.classList.add("text-amber-800", "dark:text-amber-300", "border-theme-border", "bg-theme-surface");
-        }
-        if (savedViewBtn) {
-          savedViewBtn.setAttribute("data-saved-view", "false");
-          savedViewBtn.setAttribute("aria-pressed", "false");
-          savedViewBtn.classList.remove("bg-amber-500/20", "border-amber-500/40");
-          savedViewBtn.classList.add("text-amber-800", "dark:text-amber-300", "border-theme-border", "bg-theme-surface");
-        }
-
-        categoryBtns.forEach((b) => {
-          const isActive = (b.dataset.category || "all").toLowerCase() === activeCategory;
-          setCategoryBtnActive(b, isActive);
-        });
-
-        currentPage = 1;
-        filterAndSort();
-      });
+      }
+    });
+    clearSearchBtn?.addEventListener("click", () => {
+      if (searchInput) searchInput.value = "";
+      state.q = "";
+      update();
+      searchInput?.focus();
     });
 
-    if (highImpactViewBtn) {
-      highImpactViewBtn.addEventListener("click", () => {
-        activeHighImpactOnly = !activeHighImpactOnly;
-        highImpactViewBtn.setAttribute("data-high-impact", activeHighImpactOnly ? "true" : "false");
-        highImpactViewBtn.setAttribute("aria-pressed", activeHighImpactOnly ? "true" : "false");
-        if (activeHighImpactOnly) {
-          activeSavedOnly = false;
-          if (savedViewBtn) {
-            savedViewBtn.setAttribute("data-saved-view", "false");
-            savedViewBtn.setAttribute("aria-pressed", "false");
-            savedViewBtn.classList.remove("bg-amber-500/20", "border-amber-500/40");
-            savedViewBtn.classList.add("text-amber-800", "dark:text-amber-300", "border-theme-border", "bg-theme-surface");
-          }
-          highImpactViewBtn.classList.add("bg-amber-500/20", "border-amber-500/40");
-          highImpactViewBtn.classList.remove("border-theme-border", "bg-theme-surface");
-        } else {
-          highImpactViewBtn.classList.remove("bg-amber-500/20", "border-amber-500/40");
-          highImpactViewBtn.classList.add("text-amber-800", "dark:text-amber-300", "border-theme-border", "bg-theme-surface");
-        }
-        currentPage = 1;
-        filterAndSort();
-      });
-    }
+    // Start downloading the archive as soon as the reader shows intent to filter.
+    const warm = () => void ensureData();
+    searchInput.addEventListener("focus", warm, { once: true });
+    filterControls?.addEventListener("pointerdown", warm, { once: true });
+    advancedFilters?.addEventListener("pointerdown", warm, { once: true });
 
-    if (savedViewBtn) {
-      savedViewBtn.addEventListener("click", () => {
-        activeSavedOnly = !activeSavedOnly;
-        activeHighImpactOnly = false;
-        if (highImpactViewBtn) {
-          highImpactViewBtn.setAttribute("data-high-impact", "false");
-          highImpactViewBtn.setAttribute("aria-pressed", "false");
-          highImpactViewBtn.classList.remove("bg-amber-500/20", "border-amber-500/40");
-          highImpactViewBtn.classList.add("text-amber-800", "dark:text-amber-300", "border-theme-border", "bg-theme-surface");
-        }
-        savedViewBtn.setAttribute("data-saved-view", activeSavedOnly ? "true" : "false");
-        savedViewBtn.setAttribute("aria-pressed", activeSavedOnly ? "true" : "false");
-        if (activeSavedOnly) {
-          savedViewBtn.classList.add("bg-amber-500/20", "border-amber-500/40");
-          savedViewBtn.classList.remove("border-theme-border", "bg-theme-surface");
-          // Deselect category pills visually
-          categoryBtns.forEach((b) => {
-            setCategoryBtnActive(b, false);
-          });
-        } else {
-          savedViewBtn.classList.remove("bg-amber-500/20", "border-amber-500/40");
-          savedViewBtn.classList.add("text-amber-800", "dark:text-amber-300", "border-theme-border", "bg-theme-surface");
-        }
-        currentPage = 1;
-        filterAndSort();
-      });
-    }
+    categoryBtns.forEach((btn) =>
+      btn.addEventListener("click", () => {
+        state.category = (btn.dataset.category || "all").toLowerCase();
+        state.view = "all";
+        update();
+      })
+    );
+    VIEW_PILLS.forEach(([btn, view]) =>
+      btn?.addEventListener("click", () => {
+        state.view = state.view === view ? "all" : view;
+        update();
+      })
+    );
 
-    // Delegated click handler for article entity tag pills
-    grid.addEventListener("click", (e) => {
-      const target = (e.target as HTMLElement).closest(".tag-pill") as HTMLElement | null;
-      if (target && target.dataset.tag) {
+    dateFilter?.addEventListener("change", () => {
+      state.period = dateFilter.value;
+      update();
+    });
+    sortFilter?.addEventListener("change", () => {
+      state.sort = sortFilter.value;
+      update();
+    });
+    publisherFilter?.addEventListener("change", () => {
+      state.publisher = publisherFilter.value;
+      update();
+    });
+    topicFilter?.addEventListener("change", () => {
+      state.topic = topicFilter.value;
+      update();
+    });
+
+    gridEl.addEventListener("click", (e) => {
+      const target = e.target as HTMLElement;
+      const bookmark = target.closest<HTMLButtonElement>(".bookmark-btn");
+      if (bookmark) {
         e.preventDefault();
-        e.stopPropagation();
-        const clickedTag = target.dataset.tag.toLowerCase();
-        if (searchInput) {
-          searchInput.value = clickedTag;
-          searchQuery = clickedTag;
-          currentPage = 1;
-          filterAndSort();
-          const headerOffset = 120;
-          const gridPos = grid.getBoundingClientRect().top + window.pageYOffset - headerOffset;
-          window.scrollTo({ top: gridPos, behavior: "smooth" });
-        }
+        const id = bookmark.closest<HTMLElement>("article.news-card")?.dataset.id;
+        if (!id) return;
+        toggleBookmark(id);
+        paintBookmarkButtons(gridEl);
+        if (savedCountSpan) savedCountSpan.textContent = String(getBookmarks().length);
+        if (state.view === "saved") update(false);
+        return;
+      }
+      const tag = target.closest<HTMLElement>(".tag-pill");
+      if (tag?.dataset.tag) {
+        e.preventDefault();
+        state.q = tag.dataset.tag.toLowerCase();
+        if (searchInput) searchInput.value = state.q;
+        update();
+        window.scrollTo({ top: gridEl.getBoundingClientRect().top + window.scrollY - 120, behavior: "smooth" });
       }
     });
 
-    if (dateFilter) {
-      dateFilter.addEventListener("change", () => {
-        activePeriod = dateFilter.value;
-        currentPage = 1;
-        filterAndSort();
-      });
-    }
+    loadMoreBtn?.addEventListener("click", () => {
+      page++;
+      if (entries) renderPage();
+      else update(false);
+    });
+    resetFilterBtn?.addEventListener("click", resetAll);
+    resetAllFiltersBtn?.addEventListener("click", resetAll);
 
-    if (sortFilter) {
-      sortFilter.addEventListener("change", () => {
-        activeSort = sortFilter.value;
-        currentPage = 1;
-        filterAndSort();
-      });
-    }
-
-    if (publisherFilter) {
-      publisherFilter.addEventListener("change", () => {
-        activePublisher = publisherFilter.value;
-        currentPage = 1;
-        filterAndSort();
-      });
-    }
-
-    if (topicFilter) {
-      topicFilter.addEventListener("change", () => {
-        activeTopic = topicFilter.value;
-        currentPage = 1;
-        filterAndSort();
-      });
-    }
-
-    if (loadMoreBtn) {
-      loadMoreBtn.addEventListener("click", () => {
-        currentPage++;
-        renderCurrentPage();
-      });
-    }
-
-    if (resetFilterBtn) {
-      resetFilterBtn.addEventListener("click", resetAllFilters);
-    }
-
-    if (resetAllFiltersBtn) {
-      resetAllFiltersBtn.addEventListener("click", resetAllFilters);
-    }
-
-    // Toggle advanced filters
     if (toggleFiltersBtn && advancedFilters) {
       toggleFiltersBtn.addEventListener("click", () => {
-        const isHidden = advancedFilters.classList.contains("hidden");
-        if (isHidden) {
-          advancedFilters.classList.remove("hidden");
-          toggleFiltersBtn.setAttribute("aria-expanded", "true");
-        } else {
-          advancedFilters.classList.add("hidden");
-          toggleFiltersBtn.setAttribute("aria-expanded", "false");
-        }
+        const opening = advancedFilters.classList.contains("hidden");
+        advancedFilters.classList.toggle("hidden", !opening);
+        toggleFiltersBtn.setAttribute("aria-expanded", opening ? "true" : "false");
       });
     }
 
-    // Initialize
-    updateBookmarkUI();
-    updateHighImpactUI();
-    initFromURLParams();
-    filterAndSort();
+    window.addEventListener(FOLLOWS_EVENT, () => {
+      renderFollowActions();
+      if (state.view === "following") update(false);
+    });
+
+    initFromURL();
+    update();
   })();
 </script>
