@@ -224,7 +224,7 @@ const { categories, publishers, topics, highImpactCount = 0 } = Astro.props;
   import { formatShortDate } from "../lib/visuals";
   import { loadArticleIndex, type IndexedArticle } from "../scripts/articleIndex";
   import { getBookmarks, paintBookmarkButtons, toggleBookmark } from "../scripts/bookmarks";
-  import { FOLLOWS_EVENT, getFollows, isFollowing, matchesFollow, toggleFollow, type FollowType } from "../scripts/follows";
+  import { FOLLOWS_EVENT, getFollows, isFollowing, matchesFollow, parseFollows, toggleFollow, type Follow, type FollowType } from "../scripts/follows";
   import { enhanceRelativePublicationTimes } from "../scripts/relativeTime";
 
   (function () {
@@ -288,6 +288,7 @@ const { categories, publishers, topics, highImpactCount = 0 } = Astro.props;
       topic: "all",
       day: "",
       view: "all" as View,
+      sharedFollows: null as Follow[] | null,
     };
     let page = 1;
     let entries: IndexedArticle[] | null = null;
@@ -329,7 +330,7 @@ const { categories, publishers, topics, highImpactCount = 0 } = Astro.props;
       const now = new Date();
       const nowMs = now.getTime();
       const saved = state.view === "saved" ? new Set(getBookmarks()) : null;
-      const follows = state.view === "following" ? getFollows() : [];
+      const follows = state.view === "following" ? state.sharedFollows ?? getFollows() : [];
       return list.filter((e) => {
         if (saved && !saved.has(e.item.id)) return false;
         if (state.view === "following" && !follows.some((f) => matchesFollow(f, e))) return false;
@@ -448,7 +449,7 @@ const { categories, publishers, topics, highImpactCount = 0 } = Astro.props;
     }
 
     function renderFollowActions() {
-      if (followingCountSpan) followingCountSpan.textContent = String(getFollows().length);
+      if (followingCountSpan) followingCountSpan.textContent = String(state.sharedFollows?.length ?? getFollows().length);
       if (!followActions) return;
       const targets: [FollowType, string, string][] = [];
       if (state.q) targets.push(["query", state.q, `“${state.q}”`]);
@@ -522,6 +523,7 @@ const { categories, publishers, topics, highImpactCount = 0 } = Astro.props;
       if (state.topic !== "all") params.set("topic", state.topic);
       if (state.day) params.set("day", state.day);
       if (state.view !== "all") params.set("view", state.view);
+      if (state.sharedFollows) params.set("follows", JSON.stringify(state.sharedFollows));
       const qs = params.toString();
       window.history.replaceState(window.history.state, "", qs ? `${window.location.pathname}?${qs}` : window.location.pathname);
     }
@@ -538,6 +540,7 @@ const { categories, publishers, topics, highImpactCount = 0 } = Astro.props;
       state.day = /^\d{4}-\d{2}-\d{2}$/.test(lower("day")) ? lower("day") : "";
       const view = lower("view");
       state.view = view === "saved" || view === "impact" || view === "following" ? view : "all";
+      state.sharedFollows = p.has("follows") ? parseFollows(p.get("follows") || "[]") : null;
       if (searchInput) searchInput.value = state.q;
       if ((state.period !== "any" || state.sort !== "newest" || state.publisher !== "all" || state.topic !== "all") && advancedFilters && toggleFiltersBtn) {
         advancedFilters.classList.remove("hidden");
@@ -546,7 +549,7 @@ const { categories, publishers, topics, highImpactCount = 0 } = Astro.props;
     }
 
     function resetAll() {
-      Object.assign(state, { q: "", category: "all", period: "any", sort: "newest", publisher: "all", topic: "all", day: "", view: "all" });
+      Object.assign(state, { q: "", category: "all", period: "any", sort: "newest", publisher: "all", topic: "all", day: "", view: "all", sharedFollows: null });
       if (searchInput) searchInput.value = "";
       update();
     }

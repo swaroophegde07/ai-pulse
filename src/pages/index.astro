@@ -336,7 +336,7 @@ function formatLastUpdated(iso: string | undefined): string {
               {
                 label: "Last Pipeline Run",
                 value: formatLastUpdated(pipelineGeneratedAt),
-                subtext: lastUpdated ? `Latest content: ${formatLastUpdated(lastUpdated)}` : undefined,
+                subtext: lastUpdated ? `Newest article: ${formatLastUpdated(lastUpdated)}` : "No article timestamp available",
                 title: `Automated pipeline run: ${pipelineGeneratedAt || "N/A"}${lastUpdated ? ` | Latest story fetch: ${lastUpdated}` : ""}`,
               },
             ].map(({ label, value, subtext, title }) => (
@@ -435,6 +435,12 @@ function formatLastUpdated(iso: string | undefined): string {
           <p id="follows-note" class="text-xs text-theme-muted mt-1">
             Follow storylines, labs and topics. Your list stays in this browser.
           </p>
+          <div class="mt-3 flex flex-wrap gap-2">
+            <button type="button" id="share-follows-btn" class="font-mono text-[10px] px-2.5 py-1 rounded border border-theme-border text-theme-secondary hover:text-theme-primary hover:border-theme-border-accent transition-colors">Copy share link</button>
+            <button type="button" id="export-follows-btn" class="font-mono text-[10px] px-2.5 py-1 rounded border border-theme-border text-theme-secondary hover:text-theme-primary hover:border-theme-border-accent transition-colors">Export</button>
+            <button type="button" id="import-follows-btn" class="font-mono text-[10px] px-2.5 py-1 rounded border border-theme-border text-theme-secondary hover:text-theme-primary hover:border-theme-border-accent transition-colors">Import</button>
+            <input id="import-follows-file" type="file" accept="application/json,.json" class="hidden" aria-label="Import follows JSON file" />
+          </div>
           <div id="follows-list" class="mt-4 space-y-2" hidden></div>
           <div class="mt-5">
             <p id="follows-suggest-label" class="font-mono text-[10px] uppercase tracking-wider text-theme-muted mb-2">Suggestions</p>
@@ -1070,17 +1076,17 @@ function formatLastUpdated(iso: string | undefined): string {
       }
     </section>
 
-    <!-- Developing threads: build-time keyword clustering across publishers -->
+    <!-- Recurring name mentions; keyword groups are not verified events -->
     {
       storyThreads.length > 0 && (
         <section id="developing-threads" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 border-b border-theme-border scroll-mt-20">
           <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-6" data-reveal>
             <div>
               <div class="inline-flex items-center gap-2 font-mono text-[10px] tracking-widest uppercase px-2.5 py-1 rounded border border-violet-500/30 bg-violet-500/10 text-violet-800 dark:text-violet-300 mb-3">
-                Developing threads
+                Recurring mentions
               </div>
-              <h2 class="text-xl sm:text-2xl font-bold text-theme-primary tracking-tight">Storylines building across sources</h2>
-              <p class="text-sm text-theme-secondary mt-1">Names that keep coming up across publishers in the last three weeks.</p>
+              <h2 class="text-xl sm:text-2xl font-bold text-theme-primary tracking-tight">Names recurring across sources</h2>
+              <p class="text-sm text-theme-secondary mt-1">Models, products and organisations mentioned in recent coverage.</p>
             </div>
           </div>
           <div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
@@ -1142,7 +1148,7 @@ function formatLastUpdated(iso: string | undefined): string {
             ))}
           </div>
           <p class="mt-4 text-[11px] text-theme-muted">
-            Grouped by shared keywords. AI Pulse has not verified these reports or established that they describe the same event.
+            Grouped by shared names, not verified events. A mention does not mean reports describe the same development.
           </p>
         </section>
       )

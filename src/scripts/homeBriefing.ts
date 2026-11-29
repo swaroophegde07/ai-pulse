@@ -10,7 +10,7 @@ import {
   type Headline,
 } from "../lib/briefing";
 import { loadArticleIndex, type IndexedArticle } from "./articleIndex";
-import { FOLLOWS_EVENT, followUrl, getFollows, isFollowing, matchesFollow, toggleFollow, type Follow, type FollowType } from "./follows";
+import { FOLLOWS_EVENT, followUrl, getFollows, importFollows, isFollowing, matchesFollow, shareFollowsUrl, toggleFollow, type Follow, type FollowType } from "./follows";
 
 const VISIT_KEY = "ai_pulse_last_visit";
 const BASELINE_KEY = "ai_pulse_visit_baseline";
@@ -145,10 +145,15 @@ async function renderFollows(base: string, baseline: Visit | null) {
   const title = byId("follows-title");
   const note = byId("follows-note");
   const suggestLabel = byId("follows-suggest-label");
+  const shareButton = byId<HTMLButtonElement>("share-follows-btn");
+  const exportButton = byId<HTMLButtonElement>("export-follows-btn");
   if (!panel || !list || !title || !note) return;
   panel.hidden = false;
 
   const follows = getFollows();
+  for (const button of [shareButton, exportButton]) {
+    if (button) button.disabled = follows.length === 0;
+  }
   const run = ++followRender;
   if (follows.length === 0) {
     list.hidden = true;
@@ -194,6 +199,43 @@ export function initHomeBriefing() {
   const root = byId("for-you");
   if (!root) return;
   const base = root.dataset.base || "";
+  const fileInput = byId<HTMLInputElement>("import-follows-file");
+
+  byId("share-follows-btn")?.addEventListener("click", async () => {
+    const url = new URL(shareFollowsUrl(base), window.location.origin).toString();
+    try {
+      await navigator.clipboard.writeText(url);
+      window.dispatchEvent(new CustomEvent("ai-pulse:toast", { detail: { message: "Share link copied", color: "bg-emerald-500" } }));
+    } catch {
+      window.prompt("Copy your share link:", url);
+    }
+  });
+
+  byId("export-follows-btn")?.addEventListener("click", () => {
+    const blob = new Blob([JSON.stringify(getFollows(), null, 2)], { type: "application/json" });
+    const url = URL.createObjectURL(blob);
+    const anchor = document.createElement("a");
+    anchor.href = url;
+    anchor.download = "ai-pulse-follows.json";
+    anchor.click();
+    URL.revokeObjectURL(url);
+  });
+
+  byId("import-follows-btn")?.addEventListener("click", () => fileInput?.click());
+  fileInput?.addEventListener("change", async () => {
+    const file = fileInput.files?.[0];
+    if (!file) return;
+    let added = 0;
+    try {
+      added = importFollows(await file.text());
+    } catch {
+      window.dispatchEvent(new CustomEvent("ai-pulse:toast", { detail: { message: "Couldn't read that follows file", color: "bg-rose-500" } }));
+      fileInput.value = "";
+      return;
+    }
+    window.dispatchEvent(new CustomEvent("ai-pulse:toast", { detail: { message: added ? `Imported ${added} follows` : "No new follows found", color: added ? "bg-emerald-500" : "bg-theme-muted" } }));
+    fileInput.value = "";
+  });
 
   let headlines: Headline[] = [];
   try {

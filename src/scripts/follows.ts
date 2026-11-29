@@ -19,17 +19,42 @@ export interface Followable {
 const KEY = "ai_pulse_follows";
 export const FOLLOWS_EVENT = "ai-pulse:follows-changed";
 
-export function getFollows(): Follow[] {
-  try {
-    const parsed = JSON.parse(localStorage.getItem(KEY) || "[]");
-    if (!Array.isArray(parsed)) return [];
-    return parsed.filter(
+function normalizeFollows(parsed: unknown): Follow[] {
+  if (!Array.isArray(parsed)) return [];
+  const seen = new Set<string>();
+  return parsed
+    .filter(
       (f): f is Follow =>
-        !!f && ["query", "publisher", "topic"].includes(f.type) && typeof f.value === "string" && f.value !== ""
-    );
+        !!f &&
+        ["query", "publisher", "topic"].includes(f.type) &&
+        typeof f.value === "string" &&
+        f.value.trim() !== ""
+    )
+    .slice(0, 50)
+    .map((f) => ({
+      type: f.type,
+      value: f.value.trim().toLowerCase().slice(0, 160),
+      label: (typeof f.label === "string" ? f.label : f.value).trim().slice(0, 160),
+      added: typeof f.added === "number" ? f.added : 0,
+    }))
+    .filter((f) => {
+      const key = `${f.type}:${f.value}`;
+      if (seen.has(key)) return false;
+      seen.add(key);
+      return true;
+    });
+}
+
+export function parseFollows(raw: string): Follow[] {
+  try {
+    return normalizeFollows(JSON.parse(raw));
   } catch {
     return [];
   }
+}
+
+export function getFollows(): Follow[] {
+  return parseFollows(localStorage.getItem(KEY) || "[]");
 }
 
 function save(list: Follow[]) {
@@ -37,6 +62,29 @@ function save(list: Follow[]) {
     localStorage.setItem(KEY, JSON.stringify(list));
   } catch {}
   window.dispatchEvent(new CustomEvent(FOLLOWS_EVENT));
+}
+
+export function importFollows(raw: string): number {
+  const merged = getFollows();
+  const initialCount = merged.length;
+  const existing = new Set(merged.map((f) => `${f.type}:${f.value}`));
+  const parsed: unknown = JSON.parse(raw);
+  if (!Array.isArray(parsed)) throw new Error("Follows file must contain a JSON array");
+  const incoming = normalizeFollows(parsed);
+  for (const follow of incoming) {
+    const key = `${follow.type}:${follow.value}`;
+    if (!existing.has(key) && merged.length < 50) {
+      merged.push({ ...follow, added: Date.now() });
+      existing.add(key);
+    }
+  }
+  save(merged);
+  return merged.length - initialCount;
+}
+
+export function shareFollowsUrl(base: string, follows = getFollows()): string {
+  const params = new URLSearchParams({ view: "following", follows: JSON.stringify(follows) });
+  return `${base}/news/?${params.toString()}`;
 }
 
 export function isFollowing(type: FollowType, value: string): boolean {
