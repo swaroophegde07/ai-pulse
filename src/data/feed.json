@@ -1,5 +1,1496 @@
 [
   {
+    "id": "7c1321a2c59ac1a5",
+    "title": "AI has helped crack the No. 1 problem in math. What now?",
+    "company": "MIT Technology Review",
+    "source": "MIT Technology Review",
+    "summary": "Mathematician Levent Alpöge at Anthropic used the Claude chatbot to help address the Riemann hypothesis, marking a major milestone in AI-assisted mathematics. Following this breakthrough, industry leaders and researchers are questioning future trajectories for mathematical reasoning models and anticipating a pivot toward biological and medical applications.",
+    "summary_status": "generated",
+    "content_fingerprint": "3485cdfeafec7215",
+    "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now",
+    "date": "2026-11-30T18:19:07+00:00",
+    "category": "News",
+    "fetched_at": "2026-11-30T19:59:04.764234+00:00",
+    "topics": [
+      "Models and Releases",
+      "Research and Breakthroughs",
+      "Applications and Products"
+    ],
+    "source_type": "Independent Reporting",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "An Anthropic researcher used the Claude chatbot to help crack the Riemann hypothesis.",
+      "The achievement raises questions about the future trajectory of AI reasoning capabilities and potential impacts on internet encryption security.",
+      "AI labs and major tech firms are shifting focus toward biological research and drug development to address diseases like cancer and Alzheimer's."
+    ],
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "Riemann hypothesis",
+      "AI Agents"
+    ],
+    "impact_score": 8,
+    "sources": [
+      {
+        "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now",
+        "title": "AI has helped crack the No. 1 problem in math. What now?",
+        "publisher": "MIT Technology Review"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "d62724b66bea12e5",
+    "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+    "company": "GitHub",
+    "source": "GitHub AI & Copilot",
+    "summary": "GitHub has rebuilt its Copilot code review tiers and introduced a new Max tier by utilizing multiple smaller, independent AI reviewers rather than relying on a single large model. This multi-agent approach increases the probability of catching critical bugs while keeping false positives, latency, and cost balanced. By combining different models like GPT and Claude, the system mitigates individual model biases and blind spots in pull request evaluations.",
+    "summary_status": "generated",
+    "content_fingerprint": "8ba5de88f78905c1",
+    "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
+    "date": "2026-11-30T17:30:00+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-11-30T19:59:04.764061+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Open Source",
+      "Applications and Products"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 6,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "GitHub rebuilt Copilot code review's Lite and Balanced tiers and launched a new Max tier using multiple independent AI reviewers operating in parallel.",
+      "Combining complementary models and running multiple independent reviews significantly raises the probability of catching critical bugs compared to using a single powerful model.",
+      "Software development teams and engineers using GitHub Copilot for automated pull request reviews are directly affected by these tier changes."
+    ],
+    "tags": [
+      "GitHub Copilot",
+      "AI Agents",
+      "Code Review",
+      "GPT",
+      "Claude"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
+        "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+        "publisher": "GitHub"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://github.blog/wp-content/uploads/2026/11/mixing-benefit-critical-budget.png?resize=1024%2C559"
+  },
+  {
+    "id": "d32bb701a09401ca",
+    "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+    "company": "Microsoft Research",
+    "source": "Microsoft Research AI",
+    "summary": "Researchers from Microsoft and the University of Massachusetts Amherst evaluated six machine unlearning methods on the Llama-3.2-3B-Instruct model using a unified framework. They found that top-performing unlearning methods still leaked targeted facts in 72.8% to 84.3% of adversarial prompting attempts. The study demonstrates that standard clean evaluations can create a false sense of security regarding model unlearning.",
+    "summary_status": "generated",
+    "content_fingerprint": "5484cfe9291ebcc2",
+    "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn",
+    "date": "2026-11-30T17:00:54+00:00",
+    "category": "Research",
+    "fetched_at": "2026-11-30T19:59:04.764142+00:00",
+    "topics": [
+      "Models and Releases",
+      "Benchmarks and Evaluations",
+      "Safety and Security",
+      "Applications and Products"
+    ],
+    "source_type": "Research Laboratory",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Six popular unlearning methods were stress-tested using adversarial prompts, revealing that targeted facts could still be recovered 72.8% to 84.3% of the time on Llama-3.2-3B-Instruct.",
+      "The findings highlight a major gap in current evaluation techniques, proving that standard benchmark tests do not ensure sensitive or harmful data has been effectively erased.",
+      "AI developers, buyers, and regulators relying on machine unlearning to remove specific training data are affected by these evaluation vulnerabilities."
+    ],
+    "tags": [
+      "Machine Unlearning",
+      "Microsoft",
+      "University of Massachusetts Amherst",
+      "Llama-3.2",
+      "Adversarial Evaluation"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn",
+        "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+        "publisher": "Microsoft Research"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/ForgottenHidden-BlogHeroFeature-1400x788-1-1024x576.png"
+  },
+  {
+    "id": "ed60d4891512b205",
+    "title": "Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents",
+    "company": "NVIDIA",
+    "source": "NVIDIA Developer Blog",
+    "summary": "[Automated summary unavailable] Train Nemotron 3.5 Super VL on a browser workflow with NeMo Gym and NeMo RL, then measure where its behavior changes Computer-use agents must understand what is... Train Nemotron 3.5 Super VL on a…",
+    "summary_status": "pending_quota",
+    "content_fingerprint": "",
+    "url": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents",
+    "date": "2026-11-30T17:00:00+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-11-30T19:59:04.766712+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Infrastructure and Hardware"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents",
+        "title": "Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents",
+        "publisher": "NVIDIA"
+      }
+    ],
+    "image_url": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/11/agentic-ai-tech-blog-post-training-vlm-csi-nemotron-600x338-5983241.gif",
+    "key_points": [
+      "NVIDIA Nemotron 3.5 Super VL was post-trained on browser workflows using NeMo Gym and NeMo RL to specialize in computer-use agent tasks.",
+      "The training pipeline enables measurement of behavioral changes in vision-language models when applied to interactive desktop environments.",
+      "AI developers and researchers building browser automation and computer-use agents are directly affected by these post-training methodologies."
+    ]
+  },
+  {
+    "id": "290e789f9c7ca5f7",
+    "title": "Here’s what you need to know about AI’s potential threat to encryption",
+    "company": "MIT Technology Review",
+    "source": "MIT Technology Review",
+    "summary": "Rumors circulated that a frontier AI lab achieved a mathematical breakthrough in factoring large numbers, potentially threatening standard RSA encryption. Computer scientist Scott Aaronson noted reliable sources suggesting labs like Anthropic and OpenAI hold significant cryptanalysis findings, though experts urge caution without concrete evidence.",
+    "summary_status": "generated",
+    "content_fingerprint": "1543cc826db7b0d5",
+    "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption",
+    "date": "2026-11-30T16:40:30+00:00",
+    "category": "News",
+    "fetched_at": "2026-11-30T19:59:04.764311+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs"
+    ],
+    "source_type": "Independent Reporting",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "key_points": [
+      "A rumor emerged that frontier AI labs made a breakthrough in factoring large numbers to break RSA encryption.",
+      "If verified, polynomial-time factoring without quantum hardware would destabilize online data security and financial systems.",
+      "Cybersecurity professionals, financial institutions, and global digital infrastructure systems are affected by these claims."
+    ],
+    "tags": [
+      "Anthropic",
+      "OpenAI",
+      "RSA Encryption",
+      "Cryptanalysis",
+      "Scott Aaronson"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption",
+        "title": "Here’s what you need to know about AI’s potential threat to encryption",
+        "publisher": "MIT Technology Review"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "b0781d4fb6cfd139",
+    "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+    "company": "Hugging Face",
+    "source": "Hugging Face Blog",
+    "summary": "Olmicro introduces a series of small, efficient hybrid AI models developed openly for the community. These models combine architectural components to deliver high performance at a reduced resource footprint.",
+    "summary_status": "generated",
+    "content_fingerprint": "8c6f596df7903b2c",
+    "url": "https://huggingface.co/blog/allenai/olmicro",
+    "date": "2026-11-30T16:17:39+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-11-30T19:59:04.763791+00:00",
+    "topics": [
+      "Models and Releases"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Olmicro released small, efficient hybrid models developed in the open.",
+      "This release enables deployment of capable AI models on resource-constrained devices.",
+      "Developers and edge computing implementers benefit from lightweight open architectures."
+    ],
+    "tags": [
+      "Olmicro",
+      "Open-Source",
+      "Hybrid Models"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://huggingface.co/blog/allenai/olmicro",
+        "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+        "publisher": "Hugging Face"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "d8ce1ccdf4ac4fcb",
+    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+    "company": "Hugging Face",
+    "source": "Hugging Face Blog",
+    "summary": "IBM has introduced Granite Docling V2, a family of compact vision-language models designed for end-to-end document conversion tasks. These models efficiently parse complex layouts, extracting structured text, tables, and figures from various document formats.",
+    "summary_status": "generated",
+    "content_fingerprint": "4e8f93425596097f",
+    "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+    "date": "2026-11-30T15:10:01+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-11-30T19:59:04.763854+00:00",
+    "topics": [
+      "Models and Releases"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "IBM released Granite Docling V2, a new family of compact vision-language models built for document conversion.",
+      "The models enable efficient extraction of complex document layouts, including structured tables and text, into usable digital formats.",
+      "Developers and enterprises processing large-scale document archives and unstructured paperwork are directly affected."
+    ],
+    "tags": [
+      "IBM",
+      "Docling V2",
+      "Vision-Language Models",
+      "Document Conversion"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+        "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+        "publisher": "Hugging Face"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "08fba4038b5b168c",
+    "title": "AutoFA: Towards Targeted AI Improvement",
+    "company": "Hugging Face",
+    "source": "Hugging Face Blog",
+    "summary": "AutoFA introduces a methodology focused on targeted AI improvement, aiming to address specific performance bottlenecks. The approach provides structured interventions to enhance model reliability and output quality in deployed systems.",
+    "summary_status": "generated",
+    "content_fingerprint": "8d8ae6ffbb65dea8",
+    "url": "https://huggingface.co/blog/nvidia/autofa",
+    "date": "2026-11-30T13:56:10+00:00",
+    "category": "Research",
+    "fetched_at": "2026-11-30T19:59:04.763932+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "AutoFA was introduced as a targeted improvement framework for artificial intelligence models.",
+      "It addresses specific failure modes and performance gaps to increase reliability.",
+      "AI researchers and practitioners utilizing optimization pipelines are directly impacted."
+    ],
+    "tags": [
+      "AutoFA",
+      "Model Optimization",
+      "AI Reliability"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://huggingface.co/blog/nvidia/autofa",
+        "title": "AutoFA: Towards Targeted AI Improvement",
+        "publisher": "Hugging Face"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "05c51d4cad1ebe69",
+    "title": "The Download: AI’s prediction revolution",
+    "company": "MIT Technology Review",
+    "source": "MIT Technology Review",
+    "summary": "This newsletter excerpt from the upcoming book The Prediction Revolution explores whether humans can gain new scientific insights from neural networks, or if their solutions will remain incomprehensible. The edition also covers various technology headlines, including reported legal disputes, geopolitical incidents involving satellite networks, and hardware developments.",
+    "summary_status": "generated",
+    "content_fingerprint": "19009d747c245b8a",
+    "url": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran",
+    "date": "2026-11-30T13:10:00+00:00",
+    "category": "Opinion",
+    "fetched_at": "2026-11-30T19:59:04.764421+00:00",
+    "topics": [
+      "Coding and Developer Tools"
+    ],
+    "source_type": "Independent Reporting",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "key_points": [
+      "Grace Huckins published a book excerpt questioning whether neural network solutions will remain forever obscure to human scientists.",
+      "The analysis highlights that even if AI solves complex physical problems, the methods used might defy human comprehension and scientific understanding.",
+      "Physicists and researchers studying artificial intelligence applications in science are directly affected by the growing opacity of complex machine learning models."
+    ],
+    "tags": [
+      "AI and the Future of Science",
+      "Neural Networks",
+      "Scientific Discovery"
+    ],
+    "impact_score": 4,
+    "sources": [
+      {
+        "url": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran",
+        "title": "The Download: AI’s prediction revolution",
+        "publisher": "MIT Technology Review"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/06/TR_Geoengineering_r2_layers.jpg?w=840"
+  },
+  {
+    "id": "6e62ade8a830917d",
+    "title": "Greater Zurich: A frontier lab for physical AI",
+    "company": "MIT Technology Review",
+    "source": "MIT Technology Review",
+    "summary": "Zurich-based startup Enact Intelligence secured a $30 million pre-seed funding round backed by prominent AI figures to advance tactile sensing for robotics. The Greater Zurich region serves as a dense hub for robotics research and commercialization, anchored by institutions like ETH Zurich and numerous startups.",
+    "summary_status": "generated",
+    "content_fingerprint": "ae8a2110093c5b75",
+    "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai",
+    "date": "2026-11-30T13:00:00+00:00",
+    "category": "News",
+    "fetched_at": "2026-11-30T19:59:04.764617+00:00",
+    "topics": [
+      "Models and Releases",
+      "Business and Industry",
+      "Applications and Products"
+    ],
+    "source_type": "Independent Reporting",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "key_points": [
+      "Enact Intelligence raised a $30 million pre-seed round backed by Yann LeCun, Arthur Mensch, and Thomas Wolf to develop tactile sensing for robots.",
+      "The Greater Zurich Area hosts 68 core robotics companies and leads Europe in robotics spinout value, driven by institutions like ETH Zurich.",
+      "Robotics startups, researchers, and venture capitalists operating within the Swiss region of Greater Zurich."
+    ],
+    "tags": [
+      "Enact Intelligence",
+      "ETH Zurich",
+      "Robotics",
+      "Physical AI",
+      "Venture Capital"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai",
+        "title": "Greater Zurich: A frontier lab for physical AI",
+        "publisher": "MIT Technology Review"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Greater-Zurich-The-frontier-lab-for-physical-AI-Faces.png"
+  },
+  {
+    "id": "6852b0c2f6764cdd",
+    "title": "Edge AI in wonderland",
+    "company": "Hugging Face",
+    "source": "Hugging Face Blog",
+    "summary": "This article explores the implementation and challenges of running edge artificial intelligence models on resource-constrained devices. It examines the architectural trade-offs between cloud processing and on-device machine learning inference.",
+    "summary_status": "generated",
+    "content_fingerprint": "154fbd1f9bda93e9",
+    "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+    "date": "2026-11-30T11:16:32+00:00",
+    "category": "Research",
+    "fetched_at": "2026-11-30T19:59:04.763997+00:00",
+    "topics": [
+      "Models and Releases",
+      "Infrastructure and Hardware"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Edge AI architectures were analyzed for performance and resource constraints.",
+      "Understanding these trade-offs helps optimize model deployment for local hardware.",
+      "Embedded systems developers and hardware engineers working with machine learning models are affected."
+    ],
+    "tags": [
+      "Edge AI",
+      "On-Device Inference",
+      "Embedded Systems"
+    ],
+    "impact_score": 4,
+    "sources": [
+      {
+        "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+        "title": "Edge AI in wonderland",
+        "publisher": "Hugging Face"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "212234cfad4c34d4",
+    "title": "AI learns from us. How can we learn from AI?",
+    "company": "MIT Technology Review",
+    "source": "MIT Technology Review",
+    "summary": "Grace Huckins' upcoming book, The Prediction Revolution: AI and the Future of Science, explores whether humans can extract understandable scientific insights from neural networks. Physicists like Mario Krenn warn of a potential future where AI solves complex physics problems using methods entirely incomprehensible to human researchers. Overcoming this alien reasoning may require developing new AI-based tools or shifting human perspectives to interpret machine discoveries.",
+    "summary_status": "generated",
+    "content_fingerprint": "30af7c8790055a09",
+    "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai",
+    "date": "2026-11-30T10:00:00+00:00",
+    "category": "Opinion",
+    "fetched_at": "2026-11-30T19:59:04.764698+00:00",
+    "topics": [
+      "Applications and Products"
+    ],
+    "source_type": "Independent Reporting",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Grace Huckins published an excerpt from their upcoming book exploring whether scientists can learn new physical insights from neural networks.",
+      "Researchers worry that AI models may solve complex physics problems using logic that remains completely incomprehensible to humans.",
+      "Physicists, AI researchers, and science educators face challenges in bridging the cognitive gap between human first-principles reasoning and alien machine solutions."
+    ],
+    "tags": [
+      "AI in Science",
+      "Neural Networks",
+      "Physics",
+      "The Prediction Revolution"
+    ],
+    "impact_score": 4,
+    "sources": [
+      {
+        "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai",
+        "title": "AI learns from us. How can we learn from AI?",
+        "publisher": "MIT Technology Review"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "c342853d324ffd16",
+    "title": "Netomi unlocks the agentic web for the enterprise",
+    "company": "OpenAI",
+    "source": "OpenAI News",
+    "summary": "Netomi has launched the Agentic Digital Experience Studio, which utilizes OpenAI's frontier intelligence to dynamically shape brand digital environments for customers. The platform aims to unlock the agentic web for enterprise applications by personalizing user exploration in real time.",
+    "summary_status": "generated",
+    "content_fingerprint": "a6fa012474df87e5",
+    "url": "https://openai.com/business/customer-stories/netomi-2026",
+    "date": "2026-11-30T08:00:00+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-11-30T19:59:04.763272+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Business and Industry",
+      "Applications and Products"
+    ],
+    "source_type": "Primary Source",
+    "priority_score": 4,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Netomi introduced the Agentic Digital Experience Studio powered by OpenAI technology.",
+      "It enables enterprises to dynamically adapt their digital brand experiences based on individual customer interactions.",
+      "Enterprise customer service teams and digital brand managers are the primary users affected by this capability."
+    ],
+    "tags": [
+      "Netomi",
+      "OpenAI",
+      "AI Agents",
+      "Enterprise AI"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://openai.com/business/customer-stories/netomi-2026",
+        "title": "Netomi unlocks the agentic web for the enterprise",
+        "publisher": "OpenAI"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "7aa7b9d643d15ca5",
+    "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "The paper introduces Zoooo-WM, a social world model designed to sustain persistent virtual societies featuring autonomous characters, long-horizon social evolution, and multi-agent interaction. This system integrates emergent storytelling, cinematic visual quality, and playability to enable controllable experiences for filmmaking, games, and interactive cinema. By preserving social causes and consequences over time, the model allows users to enter and influence unfolding virtual narratives.",
+    "summary_status": "generated",
+    "content_fingerprint": "e0367ac4c21226cf",
+    "url": "https://arxiv.org/abs/2611.35062",
+    "date": "2026-11-30T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-11-30T19:59:04.765068+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Research and Breakthroughs"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Zoooor-WM was introduced as a social world model featuring long-horizon social evolution, explicit state control, and multi-agent interaction.",
+      "It bridges the gap between persistent virtual societies and interactive media by enabling character-driven emergent storytelling and user participation.",
+      "Filmmakers, game developers, and interactive cinema creators are affected by gaining tools for controllable, persistent virtual narratives."
+    ],
+    "tags": [
+      "World Models",
+      "Multi-Agent Systems",
+      "Interactive Cinema",
+      "Emergent Storytelling"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.35062",
+        "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "e9798cb35e471d3a",
+    "title": "After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers revived and extended the CuDPlan GPU planner, incorporating a new family of finite-domain potential heuristics evaluated during the A* search loop. The revived planner with unary potentials solves 668 tasks in five minutes, outperforming previous GPU-accelerated h2 planner results, while a hybrid portfolio solves 1,003 tasks within thirty minutes.",
+    "summary_status": "generated",
+    "content_fingerprint": "d586aae2c8c06d99",
+    "url": "https://arxiv.org/abs/2611.35069",
+    "date": "2026-11-30T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-11-30T19:59:04.765160+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "CuDPlan, an early GPU planner for cost-optimal classical planning, was updated to compile on current hardware and extended with finite-domain potential heuristics.",
+      "The updated planner solves 668 tasks in five minutes using unary potentials, and a portfolio approach combined with Fast Downward solves 1,003 tasks in thirty minutes.",
+      "Researchers and practitioners working on automated planning, heuristic search, and GPU-accelerated algorithms are directly affected."
+    ],
+    "tags": [
+      "GPU Planner",
+      "Automated Planning",
+      "Heuristics",
+      "CuDPlan",
+      "Fast Downward"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.35069",
+        "title": "After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "add8b916ddb00172",
+    "title": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers introduce TRIDENT, a secure three-LLM agentic architecture designed to mitigate indirect prompt injection attacks while permitting data-dependent replanning. The framework isolates planning, data ingestion, and policy generation across separate models, utilizing a reference monitor with bounded influence and feedback budgets. Evaluations on AgentDojo and the new ReplanInject benchmark demonstrate that TRIDENT completes 54% to 74% of tasks under attack.",
+    "summary_status": "generated",
+    "content_fingerprint": "84254365c5c6b337",
+    "url": "https://arxiv.org/abs/2611.35150",
+    "date": "2026-11-30T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-11-30T19:59:04.765249+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Policy and Regulation",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers developed TRIDENT, a Tri-LLM architecture that separates planning, data handling, and policy generation to defend against indirect prompt injection in agentic AI systems.",
+      "The framework mathematically bounds untrusted data influence via influence and feedback budgets, supported by machine-checked Lean formal proofs and outperforming existing defenses on the ReplanInject benchmark.",
+      "Developers and deployers of autonomous AI agents and dynamic software systems utilizing external untrusted data are directly affected."
+    ],
+    "tags": [
+      "AI Agents",
+      "Prompt Injection",
+      "Security",
+      "Large Language Models"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.35150",
+        "title": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "84d1ef091ee37f77",
+    "title": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "A preregistered replication of TreeOPSD on the Qwen3-4B-Thinking-2507 model evaluated search agent performance on HotpotQA and transfer to BrowseComp-Plus. The results show that while TreeOPSD passed pre-registered exact-match bars against unclipped TreePO, it showed minimal gains against TreePO with ordinary ratio clipping. Furthermore, the finite posterior target failed to outperform ordinary clipping of the same tree backup in this specific setting.",
+    "summary_status": "generated",
+    "content_fingerprint": "3bcf2f31465b1447",
+    "url": "https://arxiv.org/abs/2611.35156",
+    "date": "2026-11-30T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-11-30T19:59:04.765344+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 8,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "A preregistered replication study evaluated TreeOPSD against Qwen3-4B-Thinking-2507 on HotpotQA and BrowseComp-Plus.",
+      "The findings demonstrate that TreeOPSD's finite posterior target did not significantly outperform ordinary ratio clipping of the same tree backup.",
+      "AI researchers and practitioners working on search agents and reinforcement learning alignment baselines will be affected by these replication insights."
+    ],
+    "tags": [
+      "TreeOPSD",
+      "Qwen3-4B",
+      "AI Agents",
+      "Reinforcement Learning"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.35156",
+        "title": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "76f2184c65c8e684",
+    "title": "Alphabet-Sequence Analogical Reasoning Across Large Language Models",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "This study evaluates five frontier large language models on counterfactual letter-string analogies using a scrambled alphabet covering six transformation tasks. GPT-5.4 at high reasoning effort achieved the highest overall accuracy, whereas GLM-5.3 experienced significant performance degradation as interval size increased. The findings demonstrate that inference configuration impacts analogical reasoning capabilities, while longer inference latency does not consistently correlate with higher accuracy.",
+    "summary_status": "generated",
+    "content_fingerprint": "b627e0cbd5ce2a07",
+    "url": "https://arxiv.org/abs/2611.35158",
+    "date": "2026-11-30T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-11-30T19:59:04.765429+00:00",
+    "topics": [
+      "Models and Releases",
+      "Benchmarks and Evaluations",
+      "Infrastructure and Hardware"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Five frontier large language models were evaluated on 1,200 counterfactual letter-string analogy problems each across two interval sizes in a scrambled alphabet.",
+      "GPT-5.4 achieved the highest overall accuracy at 99.17% and 97.33% depending on interval size, while sequence correction proved to be a persistent difficulty for several models.",
+      "AI researchers and model developers designing analogical reasoning evaluations and inference budget configurations are directly affected."
+    ],
+    "tags": [
+      "Analogical Reasoning",
+      "Large Language Models",
+      "GPT-5.4",
+      "Model Evaluation"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.35158",
+        "title": "Alphabet-Sequence Analogical Reasoning Across Large Language Models",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "b59a2425fbb34d32",
+    "title": "ForecastBench-Sim: Forecasting Simulated Worlds",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "The paper introduces ForecastBench-Sim, a benchmarking framework designed to test AI models on forecasting the outcomes of simulated worlds rather than slow-moving real-world events. Testing 24 models across three simulations and nine tasks reveals that model performance closely correlates with general capabilities. The framework supports automatable extensibility to generate new, unseen questions and prevent benchmark saturation.",
+    "summary_status": "generated",
+    "content_fingerprint": "450bf7bd58b21ff1",
+    "url": "https://arxiv.org/abs/2611.35160",
+    "date": "2026-11-30T05:00:00+00:00",
+    "category": "Benchmark",
+    "fetched_at": "2026-11-30T19:59:04.765522+00:00",
+    "topics": [
+      "Models and Releases",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "ForecastBench-Sim was introduced to evaluate model forecasting capabilities on simulated worlds, covering rare events, conditional outcomes, and causal interventions.",
+      "Model scores across 24 evaluated models closely tracked general capability measures with a Spearman rho of 0.86.",
+      "AI researchers and model developers targeting forecasting and reasoning under uncertainty are directly affected by this benchmark."
+    ],
+    "tags": [
+      "ForecastBench-Sim",
+      "Benchmarking",
+      "Forecasting",
+      "Reasoning under Uncertainty"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.35160",
+        "title": "ForecastBench-Sim: Forecasting Simulated Worlds",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "391e6e9820c9455a",
+    "title": "Silicon Formalism: Rules, Standards, and Judge AI",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers replicated a judicial choice-of-law experiment involving 61 U.S. federal judges by using GPT-5 as the decision-maker in a hypothetical automobile accident case. The study manipulated three variables including legal rules versus standards, sympathetic portrayal of litigants, and accident location. Results show that GPT-5 adhered to the legally correct outcome significantly more often than human judges, committing zero errors.",
+    "summary_status": "generated",
+    "content_fingerprint": "832f4f8edf89280e",
+    "url": "https://arxiv.org/abs/2611.35183",
+    "date": "2026-11-30T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-11-30T19:59:04.765598+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "GPT-5 acted as a legal decision-maker in a replicated judicial choice-of-law experiment and achieved a zero-error rate, outperforming human federal judges.",
+      "The finding demonstrates that advanced language models can strictly follow complex legal rules and standards without being swayed by sympathetic litigant portrayals or jurisdictional variables.",
+      "Legal scholars, AI safety researchers, and judicial systems evaluating automated legal reasoning are directly affected by these findings."
+    ],
+    "tags": [
+      "GPT-5",
+      "Legal AI",
+      "Judicial Decision-Making",
+      "Choice-of-Law",
+      "AI Alignment"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.35183",
+        "title": "Silicon Formalism: Rules, Standards, and Judge AI",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "0dc3584db4f1b3a2",
+    "title": "Judge AI: A Case-Study of Large Language Models as Judges",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "This research evaluates the judicial decision-making ability of OpenAI's GPT-4o by replicating a factorial experiment originally conducted on 31 U.S. federal judges using a simulated war crimes appeal. The model successfully applies legal precedent and notably ignores irrelevant sympathetic framing, differing from the human judges who were influenced by sympathy. These findings provide empirical insight into how large language models handle nuanced legal reasoning compared to human professionals.",
+    "summary_status": "generated",
+    "content_fingerprint": "2a20aa4a38bca3f2",
+    "url": "https://arxiv.org/abs/2611.35187",
+    "date": "2026-11-30T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-11-30T19:59:04.765689+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "OpenAI's GPT-4o was evaluated in a replicated legal experiment by judging a simulated war crimes appeal with altered variables for sympathy and legal precedent.",
+      "The model correctly applied precedent and resisted irrelevant sympathetic framing, performing differently than professional U.S. federal judges who were swayed by sympathy.",
+      "Legal scholars, AI safety researchers, and developers of legal AI applications are affected by these findings on automated judicial reasoning."
+    ],
+    "tags": [
+      "GPT-4o",
+      "Legal AI",
+      "LLM Evaluation",
+      "OpenAI"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.35187",
+        "title": "Judge AI: A Case-Study of Large Language Models as Judges",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "0d90d8328199172e",
+    "title": "From Bounded to Unbounded RTL Proofs via Agentic Construction of Helper Assertions",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "A new agentic approach scales formal verification of complex RTL designs by constructing helper assertions via behavioral modeling and spurious-loop search. Trained using a progress measure on proof graphs as a dense reward, the customized model proves 80.5% of target properties across 587 targets. The method successfully resolves production-scale targets in minutes that previously remained unresolved after hours of standard engine execution.",
+    "summary_status": "generated",
+    "content_fingerprint": "b524003d87d0c819",
+    "url": "https://arxiv.org/abs/2611.35233",
+    "date": "2026-11-30T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-11-30T19:59:04.765774+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "An agentic approach was developed to construct helper assertions for formal verification of RTL designs by combining behavioral modeling, spurious-loop search, and proof-graph progress rewards.",
+      "The method successfully resolves 80.5% of target properties across 587 targets and proves all 104 targets on a 68.4K-line production design within a median checking time of 7.3 minutes.",
+      "Hardware verification engineers and developers working with complex RTL designs and formal verification tools are directly impacted by this improvement in proof depth and scaling."
+    ],
+    "tags": [
+      "Formal Verification",
+      "RTL",
+      "LLM Agents",
+      "Hardware Design"
+    ],
+    "impact_score": 8,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.35233",
+        "title": "From Bounded to Unbounded RTL Proofs via Agentic Construction of Helper Assertions",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "8d3bc739ec523530",
+    "title": "Explaining Process, Instrument and Data-Path Causes in Plain Language: Local Language Models That Use Detector Decisions",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "This research separates telemetry detection from language model generation, using deterministic detectors to classify system causes and restricting local language models strictly to explaining those decisions under mechanical grounding rules. Evaluated across 260 triage incidents, four local models ranging from 3B to 32B parameters successfully passed the grounding rules in 1,296 of 1,300 test cases with robust fallback behavior. The findings demonstrate that separating decision-making from linguistic phrasing prevents hallucination and improves factual consistency in industrial telemetry operations.",
+    "summary_status": "generated",
+    "content_fingerprint": "5a26ac7cd96a5071",
+    "url": "https://arxiv.org/abs/2611.35247",
+    "date": "2026-11-30T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-11-30T19:59:04.765866+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Deterministic detectors classify telemetry faults while local language models are restricted to explaining decisions using six mechanical grounding rules and a deterministic fallback template.",
+      "Decoupling detection from generation drastically improves output reliability, allowing four local models to pass grounding checks in 1,296 out of 1,300 benchmark cases.",
+      "Software engineers, industrial operators, and reliability teams deploying local language models for automated incident triage are directly affected."
+    ],
+    "tags": [
+      "Local Language Models",
+      "Telemetry",
+      "Anomaly Detection",
+      "LangChain4j",
+      "Spring AI"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.35247",
+        "title": "Explaining Process, Instrument and Data-Path Causes in Plain Language: Local Language Models That Use Detector Decisions",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "2a5312629fec389d",
+    "title": "Tool-Relevance-Aware Cache Eviction with Conformal Guarantees for Agentic Inference",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers introduce TRACE, a tool-relevance-aware cache eviction method with conformal guarantees designed to reduce schema-dominated KV cache consumption in agentic large language models. By predicting per-turn tool relevance and calibrating keep sizes against a risk budget, TRACE achieves a 3.9 to 6.2 times eviction-only reduction while maintaining task success. Evaluations on the Berkeley Function Calling benchmark demonstrate that uninvoked tool schemas occupy a large majority of the prefix, and removing them safely enables aggressive compression.",
+    "summary_status": "generated",
+    "content_fingerprint": "b77d8a3fa6fb0681",
+    "url": "https://arxiv.org/abs/2611.34954",
+    "date": "2026-11-30T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-11-30T19:59:04.765975+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Benchmarks and Evaluations",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "TRACE was introduced to predict tool relevance and calibrate KV cache keep sizes for agentic large language models using conformal prediction.",
+      "It addresses the inefficiency where uninvoked tool schemas consume 77% to 86% of the prefix, achieving up to 6.2 times reduction while providing distribution-free task success guarantees.",
+      "Developers and deployers of agentic large language models utilizing multiple tools are directly affected by this KV cache compression technique."
+    ],
+    "tags": [
+      "KV Cache",
+      "Agentic Inference",
+      "Large Language Models",
+      "Berkeley Function Calling"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.34954",
+        "title": "Tool-Relevance-Aware Cache Eviction with Conformal Guarantees for Agentic Inference",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "25578cf7e2a8d781",
+    "title": "CardioJEPA: A Framework for Holistic Cardiac Representations Through Predictive Multimodal Alignment with ECG-Preservation",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "CardioJEPA is a predictive multimodal alignment framework that maps electrocardiogram representations onto frozen cardiac foundation models using a CMR target separating anatomy from motion, a predictive objective without instance discrimination, and an electrophysiological preservation term. Evaluated on 63,193 paired ECG-CMR recordings from the UK Biobank, the framework outperforms existing alignment methods across structural, electrical, and diagnostic tasks while retaining 98.6% of pre-alignment ECG-unique information. It also demonstrates zero-shot transferability to external cohorts for structural heart disease and Chagas cardiomyopathy.",
+    "summary_status": "generated",
+    "content_fingerprint": "e6137c0e3150f917",
+    "url": "https://arxiv.org/abs/2611.34961",
+    "date": "2026-11-30T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-11-30T19:59:04.766065+00:00",
+    "topics": [
+      "Models and Releases",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Safety and Security"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "CardioJEPA was introduced as a predictive alignment framework for combining ECG and cardiac magnetic resonance representations while preserving electrophysiological information.",
+      "It outperforms previous alignment approaches and retains 98.6% of pre-alignment ECG-unique information across 63,193 UK Biobank recordings, achieving state-of-the-art zero-shot performance on external cardiac disease cohorts.",
+      "Cardiologists, medical AI researchers, and healthcare institutions working with cardiac imaging and ECG diagnostics are affected."
+    ],
+    "tags": [
+      "CardioJEPA",
+      "ECG",
+      "Cardiac Magnetic Resonance",
+      "Multimodal Alignment",
+      "Healthcare AI"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.34961",
+        "title": "CardioJEPA: A Framework for Holistic Cardiac Representations Through Predictive Multimodal Alignment with ECG-Preservation",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "be62531ad5c681ec",
+    "title": "Temporary Adaptation with Partial Feedback for Long-Term Value Prediction in Live Streaming",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "The authors introduce DELTA, a framework for live-streaming recommendation that uses partial feedback to generate pseudo labels for temporary model adaptation. By decoupling temporary adaptation on recent pseudo-labeled samples from persistent learning on mature true labels, DELTA avoids the accumulation of estimation errors. Experiments on real-world datasets show that the approach improves long-term value prediction performance.",
+    "summary_status": "generated",
+    "content_fingerprint": "6e90e8dbf11af485",
+    "url": "https://arxiv.org/abs/2611.34981",
+    "date": "2026-11-30T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-11-30T19:59:04.766170+00:00",
+    "topics": [
+      "Models and Releases",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Proposed the DELTA framework, which uses partial feedback to generate pseudo long-term value labels for temporary adaptation while retaining a base model trained solely on mature true labels.",
+      "Solves the supervision lag and gradient conflict issues in live-streaming recommendation without allowing pseudo-label errors to accumulate in the persistent base model.",
+      "Engineers and researchers working on recommender systems, live-streaming platforms, and online learning algorithms facing supervision lag."
+    ],
+    "tags": [
+      "Recommender Systems",
+      "Live Streaming",
+      "Long-Term Value Prediction",
+      "Model Adaptation"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.34981",
+        "title": "Temporary Adaptation with Partial Feedback for Long-Term Value Prediction in Live Streaming",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "9474d98456fc62dc",
+    "title": "CED-MoE: Reversible Service Tiers from Frozen Expert Routers",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers introduce CED-MoE, a method that uses Calibrated Expert Deferral to create reversible service tiers for frozen Mixture-of-Experts models without renormilizing gate weights. By preserving native mixture coefficients and applying prefix-relative router scores, CED-MoE reduces C4 perplexity by 17.5% compared to prior skipping rules like NAEE and ACE. The technique integrates into vLLM to adjust service tiers dynamically between batches, increasing prefill throughput up to 1.44x.",
+    "summary_status": "generated",
+    "content_fingerprint": "727fb5b264014e47",
+    "url": "https://arxiv.org/abs/2611.34983",
+    "date": "2026-11-30T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-11-30T19:59:04.766264+00:00",
+    "topics": [
+      "Models and Releases",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "CED-MoE was introduced to enable reversible service tiers for frozen Mixture-of-Experts models without inflating expert branch gain through gate weight renormalization.",
+      "The approach lowers C4 perplexity by 17.5% at matched compute compared to NAEE and ACE while maintaining 96.7% of full-budget accuracy on GSM8K with 60.8% fewer expert calls.",
+      "Web services and inference engines like vLLM handling Mixture-of-Experts deployments benefit from dynamic batch-level service tier adjustments without model reloading."
+    ],
+    "tags": [
+      "Mixture-of-Experts",
+      "Model Optimization",
+      "Inference Acceleration",
+      "vLLM"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.34983",
+        "title": "CED-MoE: Reversible Service Tiers from Frozen Expert Routers",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "5d443183a064b60f",
+    "title": "TRAIL-UKB: A sparse-autoencoder atlas of disease-trajectory transformer representations",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers introduce TRAIL-UKB, a sparse-autoencoder feature atlas derived from a masked-event transformer trained on 5.1 million ICD-10 events from UK Biobank participants. The atlas decomposes model internal representations into 7,712 interpretable features capturing diagnoses, comorbidity contexts, temporal patterns, and genotype associations. The study releases the analysis pipeline and privacy-screened feature cards for treatment-resistant depression associated features.",
+    "summary_status": "generated",
+    "content_fingerprint": "bd1ba62e3617a0b8",
+    "url": "https://arxiv.org/abs/2611.34984",
+    "date": "2026-11-30T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-11-30T19:59:04.766389+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "TRAIL-UKB applies sparse-autoencoders to a disease-trajectory transformer trained on over 500,000 UK Biobank participants to generate 7,712 interpretable clinical features.",
+      "The methodology enables mechanistic interpretability of disease-trajectory models by linking hidden-state representations to clinical contexts, genotype enrichments, and patient strata.",
+      "Clinical researchers and machine learning practitioners studying healthcare transformers and disease-trajectory modeling are affected by this interpretable atlas and analysis pipeline."
+    ],
+    "tags": [
+      "Sparse Autoencoders",
+      "Healthcare AI",
+      "Model Interpretability",
+      "UK Biobank"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.34984",
+        "title": "TRAIL-UKB: A sparse-autoencoder atlas of disease-trajectory transformer representations",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "67bcbb6355f1852e",
+    "title": "Interference-Aware DeltaNet for Streaming Data",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "[Automated summary unavailable] arXiv:2611.34985v1 Announce Type: new Abstract: Transformers excel at sequence modeling through attention, but their quadratic compute and growing key-value cache make them costly for long-range…",
+    "summary_status": "pending_quota",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2611.34985",
+    "date": "2026-11-30T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-11-30T19:59:04.766484+00:00",
+    "topics": [
+      "Models and Releases",
+      "Research and Breakthroughs"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.34985",
+        "title": "Interference-Aware DeltaNet for Streaming Data",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "key_points": [
+      "Interference-Aware DeltaNet was introduced on arXiv as a new sequence modeling architecture for streaming data.",
+      "It targets the quadratic compute overhead and key-value cache growth inherent in standard Transformers.",
+      "Researchers and engineers working on long-range sequence modeling and efficient streaming architectures are affected."
+    ]
+  },
+  {
+    "id": "a5b85b434630ac6d",
+    "title": "How to track your tangent space: the geometry of the linear representation hypothesis",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "[Automated summary unavailable] arXiv:2611.34986v1 Announce Type: new Abstract: We examine how local geometry shapes interpretability by studying the tangent structure of the activation manifold of language models: we show that…",
+    "summary_status": "pending_quota",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2611.34986",
+    "date": "2026-11-30T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-11-30T19:59:04.766527+00:00",
+    "topics": [
+      "Models and Releases",
+      "Research and Breakthroughs"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.34986",
+        "title": "How to track your tangent space: the geometry of the linear representation hypothesis",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "key_points": [
+      "Researchers studied the tangent structure of the activation manifold in language models to understand local geometry and interpretability.",
+      "The findings provide mathematical insights into the linear representation hypothesis governing language model internals.",
+      "AI researchers and interpretability practitioners studying model representations and internal geometries are affected."
+    ]
+  },
+  {
+    "id": "57d81c5f9d33cd86",
+    "title": "Retention You Can Predict, Scope and Delete: a $(\\mu,\\gamma,T)$ Law and a Structural Deletion Guarantee for a Physics-Structured Memory Store",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "[Automated summary unavailable] arXiv:2611.34987v1 Announce Type: new Abstract: Deployed memory systems enforce retention with explicit bookkeeping: decay factors, expiry timestamps, or learned forget gates decide when an entry…",
+    "summary_status": "pending_quota",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2611.34987",
+    "date": "2026-11-30T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-11-30T19:59:04.766573+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Research and Breakthroughs"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.34987",
+        "title": "Retention You Can Predict, Scope and Delete: a $(\\mu,\\gamma,T)$ Law and a Structural Deletion Guarantee for a Physics-Structured Memory Store",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "key_points": [
+      "A new (mu,gamma,T) law and structural deletion guarantee were developed for physics-structured memory stores.",
+      "It establishes rigorous mathematical predictability for data retention and verifiable deletion in deployed memory systems.",
+      "Researchers and engineers building physics-structured or stateful AI memory architectures are directly affected."
+    ]
+  },
+  {
+    "id": "efbf53b0da286dd1",
+    "title": "The Dynamics of Spectral Bias in Operator Learning",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "[Automated summary unavailable] arXiv:2611.34988v1 Announce Type: new Abstract: Spectral bias is the phenomenon where neural networks learn the low-wavenumber content of a target before its high-wavenumber content. We analyze the…",
+    "summary_status": "pending_quota",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2611.34988",
+    "date": "2026-11-30T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-11-30T19:59:04.766625+00:00",
+    "topics": [
+      "Research and Breakthroughs"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.34988",
+        "title": "The Dynamics of Spectral Bias in Operator Learning",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "key_points": [
+      "Researchers analyzed the spectral bias phenomenon within operator learning contexts, focusing on wavenumber learning dynamics.",
+      "Understanding spectral bias helps improve training strategies and convergence properties for operator learning models.",
+      "Machine learning researchers and scientists working on neural operators and scientific machine learning are directly affected."
+    ]
+  },
+  {
+    "id": "6e753d29c17c91fc",
+    "title": "ERA5-Derived Data and Resources for Generative Modeling of 2-m Air Temperature over South Asia",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "[Automated summary unavailable] arXiv:2611.34989v1 Announce Type: new Abstract: Reliable, high-resolution temperature datasets are essential for characterizing regional climate variability, developing data-driven weather and…",
+    "summary_status": "pending_quota",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2611.34989",
+    "date": "2026-11-30T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-11-30T19:59:04.766669+00:00",
+    "topics": [
+      "Models and Releases",
+      "Research and Breakthroughs"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.34989",
+        "title": "ERA5-Derived Data and Resources for Generative Modeling of 2-m Air Temperature over South Asia",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "key_points": [
+      "Researchers released ERA5-derived datasets and resources specifically for generative modeling of 2-meter air temperature in South Asia.",
+      "The resource addresses the need for reliable, high-resolution regional climate data to improve data-driven weather forecasting.",
+      "Climate researchers, meteorologists, and machine learning practitioners working on regional weather modeling in South Asia are affected."
+    ]
+  },
+  {
+    "id": "ed36a6f663ddfbb0",
+    "title": "People must remain in control of the future",
+    "company": "OpenAI",
+    "source": "OpenAI News",
+    "summary": "OpenAI proposes a starting point for shared AI safety standards. The initiative aims to help ensure humans maintain control as artificial intelligence systems become increasingly capable.",
+    "summary_status": "generated",
+    "content_fingerprint": "9334df12fa95ca9b",
+    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+    "date": "2026-11-30T00:00:00+00:00",
+    "category": "News",
+    "fetched_at": "2026-11-30T19:59:04.763467+00:00",
+    "topics": [
+      "Safety and Security"
+    ],
+    "source_type": "Primary Source",
+    "priority_score": 1,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Primary lab announcement from OpenAI",
+    "why_it_matters": "",
+    "key_points": [
+      "OpenAI proposed a starting point for shared AI safety standards to keep humans in control of advanced AI.",
+      "It establishes common baselines for managing safety risks as model capabilities continue to increase.",
+      "AI developers, policymakers, and organizations deploying advanced artificial intelligence systems are affected."
+    ],
+    "tags": [
+      "OpenAI",
+      "AI Safety",
+      "AI Governance"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+        "title": "People must remain in control of the future",
+        "publisher": "OpenAI"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "a435f3dde9cf1dba",
+    "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+    "company": "OpenAI",
+    "source": "OpenAI News",
+    "summary": "Smart Biz iT founder Shawn Thornton has developed a virtual assistant named dot to manage tasks, track follow-ups, and flag operational issues. The tool assists his small team in maintaining client services while concurrently developing the SecuriNav platform.",
+    "summary_status": "generated",
+    "content_fingerprint": "6926c081579346ef",
+    "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+    "date": "2026-11-30T00:00:00+00:00",
+    "category": "News",
+    "fetched_at": "2026-11-30T19:59:04.763555+00:00",
+    "topics": [
+      "Applications and Products"
+    ],
+    "source_type": "Primary Source",
+    "priority_score": 1,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Primary lab announcement from OpenAI",
+    "why_it_matters": "",
+    "key_points": [
+      "Shawn Thornton built an internal virtual assistant named dot to coordinate tasks, follow-ups, and catch operational issues.",
+      "The system enables a small team to efficiently manage client services while allocating resources to develop SecuriNav.",
+      "Small business owners and lean IT teams looking to automate internal operations and project tracking are affected."
+    ],
+    "tags": [
+      "Smart Biz iT",
+      "SecuriNav",
+      "AI Assistants",
+      "Productivity"
+    ],
+    "impact_score": 3,
+    "sources": [
+      {
+        "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+        "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+        "publisher": "OpenAI"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
     "id": "d937d914194ad45a",
     "title": "OpenCode v2.4.3",
     "company": "OpenCode",
