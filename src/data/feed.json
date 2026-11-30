@@ -1,5 +1,48 @@
 [
   {
+    "id": "d937d914194ad45a",
+    "title": "OpenCode v2.4.3",
+    "company": "OpenCode",
+    "source": "OpenCode Updates",
+    "summary": "OpenCode v2.4.3 introduces new desktop automations, theme contrast calibrations, and OpenMono as the default font for code blocks and terminals. Core updates include model configuration refinements, gzip compression for API requests, and automatic idle termination for Claude Agent subagent processes.",
+    "summary_status": "generated",
+    "content_fingerprint": "4b275d5183e994ff",
+    "url": "https://github.com/anomalyco/opencode/releases/tag/v2.4.3",
+    "date": "2026-11-29T19:38:33+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-11-30T00:59:33.868599+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Coding and Developer Tools"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "OpenCode v2.4.3 released with desktop automations, theme expansions, WCAG 2.2 contrast calibrations, and OpenMono as default font.",
+      "Improves core functionality with gzip-compressed request bodies, idle subagent termination, and robust MCP and OAuth bug fixes.",
+      "Developers and users utilizing the OpenCode platform and desktop application."
+    ],
+    "tags": [
+      "OpenCode",
+      "Claude Agent",
+      "Developer Tools"
+    ],
+    "impact_score": 4,
+    "sources": [
+      {
+        "url": "https://github.com/anomalyco/opencode/releases/tag/v2.4.3",
+        "title": "OpenCode v2.4.3",
+        "publisher": "OpenCode"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
     "id": "e9d4642a1f7c3555",
     "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
     "company": "Simon Willison's Weblog",
