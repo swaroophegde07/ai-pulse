@@ -217,16 +217,16 @@
     "api_available": true,
     "consumer_available": false,
     "pricing": {
-      "input_per_1m": 0.15,
-      "output_per_1m": 0.6,
+      "input_per_1m": 0.02,
+      "output_per_1m": 0.2,
       "unit": "USD"
     },
     "documentation_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
     "source_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
-    "last_verified": "2026-11-27",
+    "last_verified": "2026-12-01",
     "verification_sources": {
-      "telemetry": "OpenRouter (2026-11-27)",
-      "pricing": "OpenRouter (2026-11-27)"
+      "telemetry": "OpenRouter (2026-12-01)",
+      "pricing": "OpenRouter (2026-12-01)"
     },
     "notes": "Discovered via OpenRouter catalog API. Telemetry specifications verified as of 2026-10-17."
   },
@@ -282,16 +282,16 @@
     "api_available": true,
     "consumer_available": false,
     "pricing": {
-      "input_per_1m": 0.0999,
-      "output_per_1m": 5.0,
+      "input_per_1m": 0.111,
+      "output_per_1m": 4.3,
       "unit": "USD"
     },
     "documentation_url": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813",
     "source_url": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813",
-    "last_verified": "2026-11-27",
+    "last_verified": "2026-12-01",
     "verification_sources": {
-      "telemetry": "OpenRouter (2026-11-27)",
-      "pricing": "OpenRouter (2026-11-27)"
+      "telemetry": "OpenRouter (2026-12-01)",
+      "pricing": "OpenRouter (2026-12-01)"
     },
     "notes": "Discovered via OpenRouter catalog API. Telemetry specifications verified as of 2026-10-11.",
     "is_featured_frontier": false
@@ -1140,16 +1140,16 @@
     "api_available": true,
     "consumer_available": false,
     "pricing": {
-      "input_per_1m": 0.7066,
-      "output_per_1m": 1.5287,
+      "input_per_1m": 0.8882,
+      "output_per_1m": 1.5082,
       "unit": "USD"
     },
     "documentation_url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
     "source_url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
-    "last_verified": "2026-11-30",
+    "last_verified": "2026-12-01",
     "verification_sources": {
-      "telemetry": "OpenRouter (2026-11-30)",
-      "pricing": "OpenRouter (2026-11-30)"
+      "telemetry": "OpenRouter (2026-12-01)",
+      "pricing": "OpenRouter (2026-12-01)"
     },
     "notes": "Discovered via OpenRouter catalog API. Telemetry specifications verified as of 2026-10-11.",
     "is_featured_frontier": false

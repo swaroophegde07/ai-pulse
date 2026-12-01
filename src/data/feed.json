@@ -1,5 +1,137 @@
 [
   {
+    "id": "7aadc3b33890a245",
+    "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+    "company": "Ars Technica",
+    "source": "Ars Technica – AI",
+    "summary": "Valve has canceled the February 2027 Steam Next Fest event due to a massive backlog in its game and demo review pipeline caused by a surge in platform submissions. The company is halting the event to work on onboarding improvements, self-service tools, and staff expansion to address review delays stretching from days into weeks. Indie developers seeking to launch new games or participate in promotional demo showcases are directly affected by these operational changes.",
+    "summary_status": "generated",
+    "content_fingerprint": "60efe24b31776c67",
+    "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos",
+    "date": "2026-11-30T22:19:21+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-01T08:48:34.979761+00:00",
+    "topics": [
+      "Coding and Developer Tools"
+    ],
+    "source_type": "Independent Reporting",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "key_points": [
+      "Valve canceled the February 2027 Steam Next Fest event because an influx of game submissions severely delayed its review pipeline.",
+      "The backlog exposes structural bottlenecks at Valve where routine three-to-five-day reviews are stretching into multiple weeks.",
+      "Indie developers and new Steam creators relying on timely demo onboarding and promotional windows face prolonged publishing delays."
+    ],
+    "tags": [
+      "Valve",
+      "Steam",
+      "Steam Next Fest",
+      "Indie Games"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos",
+        "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+        "publisher": "Ars Technica"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/steamface-500x366.png"
+  },
+  {
+    "id": "10d2162787d225eb",
+    "title": "State of Open Source on Hugging Face: Fall 2026",
+    "company": "Hugging Face",
+    "source": "Hugging Face Blog",
+    "summary": "The state of open-source artificial intelligence on Hugging Face as of Fall 2026, analyzing current trends in model releases, community growth, and dataset adoption. It provides empirical data on how open-source model repositories and developer engagement have evolved over the preceding months.",
+    "summary_status": "generated",
+    "content_fingerprint": "69240aef09e2eb63",
+    "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+    "date": "2026-11-30T22:15:02+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-01T08:48:34.979684+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Open Source"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "key_points": [
+      "Hugging Face published an overview detailing the state and trends of open-source AI development in Fall 2026.",
+      "The analysis offers insight into shifting preferences and adoption metrics for community-driven models and datasets.",
+      "Open-source AI developers, researchers, and platform users are affected by these ecosystem trends."
+    ],
+    "tags": [
+      "Hugging Face",
+      "Open-Source AI",
+      "Machine Learning Models"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+        "title": "State of Open Source on Hugging Face: Fall 2026",
+        "publisher": "Hugging Face"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "5390c0ef27917529",
+    "title": "Amazon takes another shot at productivity software, this time with AI agents",
+    "company": "Ars Technica",
+    "source": "Ars Technica – AI",
+    "summary": "Amazon has introduced a business productivity suite featuring Quick Docs, Quick Sheets, and Quick Slides as part of its AWS Quick AI assistant platform. The cloud-based applications integrate AI agents capable of proactively making tracked edits, updating data, and collaborating alongside human workers using dedicated cursors. This launch expands Amazon's enterprise software offerings to directly compete with established productivity and AI assistant tools.",
+    "summary_status": "generated",
+    "content_fingerprint": "946ba9b0ddf92062",
+    "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents",
+    "date": "2026-11-30T20:13:36+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-01T08:48:34.979858+00:00",
+    "topics": [
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Business and Industry",
+      "Applications and Products"
+    ],
+    "source_type": "Independent Reporting",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Amazon launched Quick Docs, Quick Sheets, and Quick Slides integrated with AWS Quick AI agents for business productivity.",
+      "The tools allow AI agents to proactively make edits, manage data, and indicate their activity with dedicated cursors.",
+      "Enterprise employees and businesses utilizing AWS services are directly affected by these new productivity applications."
+    ],
+    "tags": [
+      "Amazon",
+      "AWS Quick",
+      "AI Agents",
+      "Productivity Software"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents",
+        "title": "Amazon takes another shot at productivity software, this time with AI agents",
+        "publisher": "Ars Technica"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/AWS-logo-500x500.jpg"
+  },
+  {
     "id": "7c1321a2c59ac1a5",
     "title": "AI has helped crack the No. 1 problem in math. What now?",
     "company": "MIT Technology Review",
@@ -144,21 +276,22 @@
     "title": "Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents",
     "company": "NVIDIA",
     "source": "NVIDIA Developer Blog",
-    "summary": "[Automated summary unavailable] Train Nemotron 3.5 Super VL on a browser workflow with NeMo Gym and NeMo RL, then measure where its behavior changes Computer-use agents must understand what is... Train Nemotron 3.5 Super VL on a…",
-    "summary_status": "pending_quota",
-    "content_fingerprint": "",
+    "summary": "NVIDIA discusses post-training the Nemotron 3.5 Super VL model using NeMo Gym and NeMo RL to develop specialized computer-use agents for browser workflows. The training enables vision-language models to better interpret screen contents and execute multi-step business tasks like data entry and verification. This customization allows developers to tailor agent behavior for precise desktop and web automation tasks.",
+    "summary_status": "generated",
+    "content_fingerprint": "3b6d76cbb4fef048",
     "url": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents",
     "date": "2026-11-30T17:00:00+00:00",
-    "category": "Product Release",
-    "fetched_at": "2026-11-30T19:59:04.766712+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-01T08:48:34.980307+00:00",
     "topics": [
       "Models and Releases",
       "AI Agents",
+      "Coding and Developer Tools",
       "Infrastructure and Hardware"
     ],
     "source_type": "Technical Publication",
-    "priority_score": 3,
-    "priority_label": "Must Know",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
     "priority_explanation": "Announces a model or architecture capability",
     "why_it_matters": "",
     "sources": [
@@ -170,10 +303,20 @@
     ],
     "image_url": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/11/agentic-ai-tech-blog-post-training-vlm-csi-nemotron-600x338-5983241.gif",
     "key_points": [
-      "NVIDIA Nemotron 3.5 Super VL was post-trained on browser workflows using NeMo Gym and NeMo RL to specialize in computer-use agent tasks.",
-      "The training pipeline enables measurement of behavioral changes in vision-language models when applied to interactive desktop environments.",
-      "AI developers and researchers building browser automation and computer-use agents are directly affected by these post-training methodologies."
-    ]
+      "NVIDIA post-trained the Nemotron 3.5 Super VL model on browser workflows using NeMo Gym and NeMo RL.",
+      "The training improves the ability of vision-language models to interpret screen interfaces and execute accurate multi-step business workflows.",
+      "AI developers and engineers building computer-use agents and automated browser navigation systems are directly affected."
+    ],
+    "tags": [
+      "NVIDIA",
+      "Nemotron",
+      "Vision-Language Models",
+      "AI Agents",
+      "Reinforcement Learning"
+    ],
+    "impact_score": 6,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "290e789f9c7ca5f7",
@@ -5742,6 +5885,48 @@
         "publisher": "OpenAI"
       }
     ]
+  },
+  {
+    "id": "8a1e43faf94f8f8a",
+    "title": "llm-glm 0.1",
+    "company": "Simon Willison's Weblog",
+    "source": "Simon Willison – AI",
+    "summary": "The release of llm-glm 0.1 introduces a new software version associated with the GLM language model ecosystem. This update expands the tooling available for working with generative artificial intelligence models.",
+    "summary_status": "generated",
+    "content_fingerprint": "1796ca3629aa6d55",
+    "url": "https://simonwillison.net/2026/Nov/23/llm-glm",
+    "date": "2026-11-23T20:19:15+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-01T08:48:34.980483+00:00",
+    "topics": [
+      "Models and Releases"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "The llm-glm 0.1 software package was released.",
+      "It provides updated integration and tooling for the GLM model family.",
+      "Developers and researchers working with GLM language models are affected."
+    ],
+    "tags": [
+      "GLM",
+      "Generative AI",
+      "LLMs",
+      "Open-Source"
+    ],
+    "impact_score": 4,
+    "sources": [
+      {
+        "url": "https://simonwillison.net/2026/Nov/23/llm-glm",
+        "title": "llm-glm 0.1",
+        "publisher": "Simon Willison's Weblog"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "c708d8c1e7cbbd50",
