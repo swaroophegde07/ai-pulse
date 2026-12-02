@@ -1,28 +1,1112 @@
 [
   {
-    "id": "068f78636796e5b6",
-    "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
-    "company": "NVIDIA",
-    "source": "NVIDIA Developer Blog",
-    "summary": "[Automated summary unavailable] Agentic AI is now doing real work across business functions, from coding agents that have transformed software engineering to agents that conduct deep research,... Agentic AI is now doing real work…",
-    "summary_status": "pending_quota",
-    "content_fingerprint": "",
-    "url": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx",
-    "date": "2026-12-01T19:58:05+00:00",
-    "category": "Product Release",
-    "fetched_at": "2026-12-02T03:59:13.857321+00:00",
+    "id": "8d911eb36001a8ea",
+    "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+    "company": "Hugging Face",
+    "source": "Hugging Face Blog",
+    "summary": "EVA-Bench has been expanded to support multilingual evaluation, exposing performance disparities that English-only benchmarks fail to capture. The evaluation framework reveals significant capability drops when models are tested across diverse non-English languages. This update provides researchers and developers with a more rigorous tool to measure true global competence in foundation models.",
+    "summary_status": "generated",
+    "content_fingerprint": "1b9c793883117793",
+    "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+    "date": "2026-12-02T15:06:47+00:00",
+    "category": "Benchmark",
+    "fetched_at": "2026-12-02T15:26:04.121547+00:00",
     "topics": [
       "Models and Releases",
-      "AI Agents",
       "Coding and Developer Tools",
-      "Safety and Security",
-      "Infrastructure and Hardware",
+      "Benchmarks and Evaluations",
       "Applications and Products"
     ],
     "source_type": "Technical Publication",
     "priority_score": 3,
     "priority_label": "Must Know",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "EVA-Bench was expanded to evaluate multilingual capabilities across various foundation models.",
+      "It uncovers critical performance gaps that remain hidden when models are solely tested in English.",
+      "AI researchers and developers building global applications are affected by these localized evaluation metrics."
+    ],
+    "tags": [
+      "EVA-Bench",
+      "Multilingual AI",
+      "Model Evaluation",
+      "NLP"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+        "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+        "publisher": "Hugging Face"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "b7aedcee88ff4b70",
+    "title": "The Download: Nvidia’s chip smuggling admission",
+    "company": "MIT Technology Review",
+    "source": "MIT Technology Review",
+    "summary": "Nvidia CEO Jensen Huang acknowledged for the first time that the company's chips have been smuggled into China, a development that intersects with regulatory pressures and geopolitical concerns regarding the AI supply chain. This admission comes as policymakers scrutinize hardware export controls and the viability of tracking mechanisms to prevent unauthorized diversion. The situation highlights ongoing vulnerabilities in global semiconductor distribution and potential regulatory impacts on open-source artificial intelligence.",
+    "summary_status": "generated",
+    "content_fingerprint": "48a27d84eb5a15c2",
+    "url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution",
+    "date": "2026-12-02T13:10:00+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-02T15:26:04.122058+00:00",
+    "topics": [
+      "Policy and Regulation",
+      "Infrastructure and Hardware"
+    ],
+    "source_type": "Independent Reporting",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "key_points": [
+      "Nvidia CEO Jensen Huang publicly admitted that company chips have been smuggled into China.",
+      "The acknowledgment raises regulatory scrutiny on hardware export controls and tracking feasibility, potentially impacting open-source AI development.",
+      "Policymakers, chip manufacturers, and open-source AI developers navigating export compliance and supply chain security are affected."
+    ],
+    "tags": [
+      "Nvidia",
+      "Jensen Huang",
+      "Semiconductors",
+      "Geopolitics",
+      "Export Controls"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution",
+        "title": "The Download: Nvidia’s chip smuggling admission",
+        "publisher": "MIT Technology Review"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/04/North_Pole_Expedition_MIT_Tech_Rev_TimK_002top.jpg?w=840"
+  },
+  {
+    "id": "146a711dbf1b5fef",
+    "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+    "company": "MIT Technology Review",
+    "source": "MIT Technology Review",
+    "summary": "MIT Technology Review editors hosted a live roundtable discussion reviewing the major artificial intelligence and climate tech developments of 2026. The session featured executive editor Niall Firth, climate reporter Casey Crownhart, and AI reporter Grace Huckins discussing emerging trends and looking ahead to 2027. Speakers analyzed key industry storylines and technological shifts from the past year.",
+    "summary_status": "generated",
+    "content_fingerprint": "c02d85bdb5f499e8",
+    "url": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027",
+    "date": "2026-12-02T10:00:00+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-02T15:26:04.122220+00:00",
+    "topics": [
+      "Applications and Products"
+    ],
+    "source_type": "Independent Reporting",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "key_points": [
+      "MIT Technology Review hosted a live roundtable discussion reviewing major AI and climate tech developments from 2026 and looking ahead to 2027.",
+      "The event provided an editorial recap of key industry storylines and technological shifts, contextualizing their impact on the future.",
+      "Readers, researchers, and technology professionals tracking AI and climate technology trends are the primary audience affected."
+    ],
+    "tags": [
+      "MIT Technology Review",
+      "AI Trends",
+      "Climate Tech",
+      "Industry Analysis"
+    ],
+    "impact_score": 3,
+    "sources": [
+      {
+        "url": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027",
+        "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+        "publisher": "MIT Technology Review"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://wp.technologyreview.com/wp-content/uploads/2024/01/Niall-Firth.png"
+  },
+  {
+    "id": "733ab663b5c6716b",
+    "title": "Awareness-Enabled Physics for Missing-Mechanism Discovery in Battery Ageing Dynamics",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers introduce the Awareness-enabled Associative Physics Network (A2PN) to autonomously identify missing physical mechanisms in battery ageing models through adaptive node-wise awareness. The model utilizes initial cycle data to successfully predict subsequent state-of-health trajectories across validation batteries and demonstrates feasibility for edge platform deployment. This approach allows electrochemical models to sense structural insufficiencies and evolve their governing representations during operation.",
+    "summary_status": "generated",
+    "content_fingerprint": "609c9feb5a1d9c68",
+    "url": "https://arxiv.org/abs/2612.00004",
+    "date": "2026-12-02T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-02T15:26:04.122456+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "An Awareness-enabled Associative Physics Network (A2PN) was developed to enable electrochemical models to autonomously sense structural insufficiencies and adapt to missing battery ageing mechanisms.",
+      "The framework reproduces subsequent state-of-health trajectories for 47 validation batteries with a mean prediction error of 0.016 using only the first 100 cycles for initialization, while supporting online operation on resource-constrained edge platforms.",
+      "Battery researchers, energy storage engineers, and developers of edge AI systems working on prognostic and health management for electrochemical cells are directly affected."
+    ],
+    "tags": [
+      "Battery Ageing",
+      "Physics-Informed Neural Networks",
+      "Edge AI",
+      "Electrochemical Modeling"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.00004",
+        "title": "Awareness-Enabled Physics for Missing-Mechanism Discovery in Battery Ageing Dynamics",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "b8dbb578a9698d43",
+    "title": "When Road IDs Do Not Transfer: Road-Set-Adaptive Trajectory Recovery Across Cities",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "The authors introduce Roamer, an ID-free, road-set-adaptive framework designed for direct cross-city road-level trajectory recovery from sparse GPS observations without relying on reusable road IDs or separate map-matching stages. Roamer integrates an ID-free road-scoring mechanism, a trip-conditioned road table, a directional gap-to-map retrieval module, and a LoRA-adapted pre-trained language model to jointly recover missing road sequences and moving ratios. Experimental results demonstrate that the proposed framework improves cross-city trajectory recovery accuracy by 18.75% to 44.64% and reduces mean absolute error by 23.73% to 51.83% compared to baseline methods.",
+    "summary_status": "generated",
+    "content_fingerprint": "e8a1811946055152",
+    "url": "https://arxiv.org/abs/2612.00012",
+    "date": "2026-12-02T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-02T15:26:04.122547+00:00",
+    "topics": [
+      "Models and Releases",
+      "Benchmarks and Evaluations"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Roamer was proposed as an ID-free, road-set-adaptive framework for direct cross-city road-level trajectory recovery from sparse GPS observations.",
+      "The method eliminates the need for reusable city-specific road IDs and separate map-matching stages, improving cross-city recovery accuracy by up to 44.64% over strong baselines.",
+      "Location-based service developers and researchers working on intelligent transportation systems and cross-city GPS trajectory analysis are directly affected."
+    ],
+    "tags": [
+      "Trajectory Recovery",
+      "GPS",
+      "Intelligent Transportation Systems",
+      "Location-Based Services"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.00012",
+        "title": "When Road IDs Do Not Transfer: Road-Set-Adaptive Trajectory Recovery Across Cities",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "c921e88872496aa2",
+    "title": "From Internal Evidence to Behavioral Commitment in Embodied Skill Selection",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "This study examines the failure modes of vision-language models when selecting agent skills for embodied tasks, finding an average accuracy of only 43 percent from metadata alone. The researchers demonstrate that probing hidden states reveals task-relevant information even during wrong selections, and show that editing skill libraries or applying targeted supervision significantly improves performance. These findings indicate that metadata utilization and library structure heavily influence embodied skill selection in vision-language models.",
+    "summary_status": "generated",
+    "content_fingerprint": "d1bee82718de28b1",
+    "url": "https://arxiv.org/abs/2612.00018",
+    "date": "2026-12-02T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-02T15:26:04.122636+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Vision-language models selected the correct embodied skill for only 43 percent of tasks based on metadata descriptions alone.",
+      "Cleaning skill libraries by removing incorrect options raised accuracy by up to 24 points, while token- and representation-level supervision further enhanced selection performance.",
+      "Researchers, developers, and practitioners working with embodied AI agents and vision-language skill libraries."
+    ],
+    "tags": [
+      "Embodied AI",
+      "AI Agents",
+      "Vision-Language Models",
+      "Skill Selection"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.00018",
+        "title": "From Internal Evidence to Behavioral Commitment in Embodied Skill Selection",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "ab73cf5116970a28",
+    "title": "Relational State Memory: Remembering What Relationships Become",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers introduce Relational State Memory (RSM), a persistent relationship layer designed for social agents to track trust, respect, dependence, and conflict alongside episodic evidence. Evaluations across 30 constructed dyads and multiple model families show that online RSM differs from one-shot reconstruction on up to 40% of categorical decisions and achieves higher human annotator agreement. This framework provides social agents with a structured approach to evaluate collaboration history beyond raw episodic recall.",
+    "summary_status": "generated",
+    "content_fingerprint": "c516ccaa8d5f169f",
+    "url": "https://arxiv.org/abs/2612.00020",
+    "date": "2026-12-02T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-02T15:26:04.122709+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Introduced Relational State Memory (RSM), a persistent relationship layer that updates trust, respect, dependence, and conflict alongside episodic evidence.",
+      "Online RSM differs from one-shot reconstruction on 32-40% of categorical decisions and achieves higher human annotator agreement across tested model families.",
+      "AI developers and researchers building multi-session social agents and Web assistants dealing with long-term collaborators are directly affected."
+    ],
+    "tags": [
+      "AI Agents",
+      "Memory Systems",
+      "Social Agents",
+      "Web Assistants"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.00020",
+        "title": "Relational State Memory: Remembering What Relationships Become",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "36876a11e431da2c",
+    "title": "When to Speculate, When to Learn: Workload-Aware Control for Online Self-Evolving Speculative Decoding",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "This research introduces a workload-aware control framework for online self-evolving speculative decoding that dynamically manages speculation and GPU training allocation under latency constraints. The controller combines a load-dependent performance frontier with calibrated learning curves to evaluate net token gains against immediate training costs. Integrated into vLLM and SGLang, the method improves saturated throughput by up to 87.7% across tested EAGLE-3 drafter configurations compared to static speculation.",
+    "summary_status": "generated",
+    "content_fingerprint": "3f8d966b384f2997",
+    "url": "https://arxiv.org/abs/2612.00081",
+    "date": "2026-12-02T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-02T15:26:04.122781+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "A new workload-aware controller was developed to jointly decide when to speculate, how much GPU time to allocate to online training, and when to stop training.",
+      "It improves saturated throughput by 8.0% to 87.7% over static speculation across various workloads by balancing training costs against future acceptance gains.",
+      "LLM serving operators and inference engine developers utilizing frameworks like vLLM and SGLang benefit from optimized resource allocation and latency-constrained throughput."
+    ],
+    "tags": [
+      "Speculative Decoding",
+      "vLLM",
+      "SGLang",
+      "Large Language Models",
+      "Inference Optimization"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.00081",
+        "title": "When to Speculate, When to Learn: Workload-Aware Control for Online Self-Evolving Speculative Decoding",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "60b3550d2bafff1d",
+    "title": "A Multi-Criteria Decision Support Framework for Agricultural Fuel Demand Forecasting: Comparative Analysis of Machine Learning Approaches with Domain-Specific Feature Engineering",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "This research introduces a multi-criteria decision support framework for forecasting agricultural fuel demand using real operational data from Tarnet A.S. spanning 2019 to 2021. The study proposes the Agricultural Fuel Demand Feature Taxonomy (AFDFT) with 844 features and evaluates eight machine learning algorithms, finding that XGBoost achieves the optimal classification accuracy of 78.01%.",
+    "summary_status": "generated",
+    "content_fingerprint": "53f6e356b0e8d876",
+    "url": "https://arxiv.org/abs/2612.00095",
+    "date": "2026-12-02T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-02T15:26:04.122863+00:00",
+    "topics": [
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers developed a novel feature taxonomy and evaluated eight machine learning models for agricultural fuel demand prediction using 21,187 daily transaction records.",
+      "The XGBoost algorithm proved to be the optimal solution with a 78.01% classification accuracy, supported by statistical significance tests like the Friedman test.",
+      "Agricultural cooperatives, resource management planners, and agricultural operations are affected by this framework for operational resource optimization."
+    ],
+    "tags": [
+      "XGBoost",
+      "Agricultural Fuel Demand",
+      "Machine Learning",
+      "Feature Engineering",
+      "Decision Support Systems"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.00095",
+        "title": "A Multi-Criteria Decision Support Framework for Agricultural Fuel Demand Forecasting: Comparative Analysis of Machine Learning Approaches with Domain-Specific Feature Engineering",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "cb7444581a13269f",
+    "title": "Beyond Theorem-Proving: How Hard Are Mathematical Conjectures for AI?",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "This research paper introduces a framework to formalize the AI-difficulty of mathematical conjectures to better understand AI progress. The study examines the distribution of difficulty across pure and applied mathematics and distinguishes between problems requiring advanced models versus those needing more compute. By leveraging mathematical expertise, the approach aims to establish mathematics as a reliable benchmark for evaluating broader AI capabilities.",
+    "summary_status": "generated",
+    "content_fingerprint": "67c2f6516a279f9d",
+    "url": "https://arxiv.org/abs/2612.00126",
+    "date": "2026-12-02T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-02T15:26:04.122944+00:00",
+    "topics": [
+      "Models and Releases",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "The authors proposed a formal method to measure the AI-difficulty of mathematical conjectures across pure and applied fields.",
+      "The study distinguishes between conjectures requiring architectural improvements versus those requiring additional computational scaling.",
+      "AI researchers, mathematicians, and developers of AI benchmarking suites are affected by this new evaluation framework."
+    ],
+    "tags": [
+      "AI Benchmarks",
+      "Mathematical Reasoning",
+      "Theorem-Proving",
+      "AI Progress"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.00126",
+        "title": "Beyond Theorem-Proving: How Hard Are Mathematical Conjectures for AI?",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "1f3bac79cc9b8e77",
+    "title": "Scaling Proactive Compute: When Agents Anticipate the Task",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "This research introduces proactive compute, a paradigm where AI agents utilize ambient environmental context before and during task execution to anticipate needs and precompute solutions. Evaluating four model families across nine benchmarks, the authors demonstrate that proactive studying significantly boosts accuracy, reduces test-time reasoning steps, and accelerates task completion. These findings establish proactive compute as a complementary scaling axis alongside traditional test-time compute.",
+    "summary_status": "generated",
+    "content_fingerprint": "0aab3def02b77ba8",
+    "url": "https://arxiv.org/abs/2612.00191",
+    "date": "2026-12-02T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-02T15:26:04.123006+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers scaled proactive compute at the token level using budget forcing across nine benchmarks in software engineering, legal work, algorithmic reasoning, and mathematics.",
+      "Pre-task studying achieved equivalent accuracy with substantially lower test-time compute, such as cutting tool calls tenfold on SWE-QA-Pro and reaching human performance 1.6 to 2.0x sooner on MLE-Bench tasks.",
+      "AI developers and engineers building autonomous agents for complex codebases, legal analysis, and multi-agent systems are directly affected by these efficiency gains."
+    ],
+    "tags": [
+      "AI Agents",
+      "Test-Time Compute",
+      "Software Engineering",
+      "Scaling Laws"
+    ],
+    "impact_score": 8,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.00191",
+        "title": "Scaling Proactive Compute: When Agents Anticipate the Task",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "3f775c518acab10f",
+    "title": "Improved Wire Lower Bounds for Constant-Depth Threshold Circuits Computing Parity",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers improved the wire lower bounds for constant-depth threshold circuits computing parity by establishing a base of 2, upgrading from previous bases like $1+\\sqrt{2}$ and $\\phi$. The proof extends Klein's fractional-shift method for hypercube edge slicing using dyadic weight decompositions and yields improved threshold-formula lower bounds. These findings separate the wire complexity of depth-$d$ threshold formulas and circuits for parity for constants $d \\ge 6$.",
+    "summary_status": "generated",
+    "content_fingerprint": "ae87e91885ba8145",
+    "url": "https://arxiv.org/abs/2612.00239",
+    "date": "2026-12-02T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-02T15:26:04.123088+00:00",
+    "topics": [
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers improved the wire lower bound base for constant-depth threshold circuits computing parity to 2, yielding at least $n^{1+\\frac{5}{3}2^{-d}}$ wires for fixed depth $d$.",
+      "The technical proof extends Klein's fractional-shift method for hypercube edge slicing to bounded variable read-degree layers with arbitrary weights using dyadic weight decomposition.",
+      "Theoretical computer scientists, circuit complexity researchers, and those studying Boolean functions and lower bounds are directly affected by these findings."
+    ],
+    "tags": [
+      "Circuit Complexity",
+      "Threshold Circuits",
+      "Wire Lower Bounds",
+      "Parity Function",
+      "Theoretical Computer Science"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.00239",
+        "title": "Improved Wire Lower Bounds for Constant-Depth Threshold Circuits Computing Parity",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "85699ac20c7893a3",
+    "title": "INTERACT-Med: Clinically Grounded and Controllable Patient Simulation for Medical Agent Evaluation",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "The authors introduce INTERACT-Med, a patient simulation framework based on a taxonomy of 107 patient behaviors derived from clinical communication literature. Using this framework to evaluate 27 medical agents via the INTERACT-MedQA benchmark, the study reveals significant agent limitations in information acquisition, history-taking, and handling information distortion or conversational friction.",
+    "summary_status": "generated",
+    "content_fingerprint": "33ab8a59e880aa20",
+    "url": "https://arxiv.org/abs/2612.00262",
+    "date": "2026-12-02T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-02T15:26:04.123170+00:00",
+    "topics": [
+      "AI Agents",
+      "Benchmarks and Evaluations",
+      "Business and Industry"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers developed INTERACT-Med, a patient simulation framework and benchmark (INTERACT-MedQA) grounded in 107 patient behaviors to evaluate medical agents.",
+      "The evaluation of 27 medical agents showed that mean coverage of key clinical facts dropped from 78.1% to 49.3% under information distortion, with agents struggling to elicit corrections or recognize when information requires verification.",
+      "Developers of medical AI agents and clinical evaluation researchers are directly affected by these findings, which highlight specific vulnerabilities in automated history-taking and consultation management."
+    ],
+    "tags": [
+      "INTERACT-Med",
+      "Medical AI",
+      "Patient Simulation",
+      "Agent Evaluation",
+      "Healthcare"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.00262",
+        "title": "INTERACT-Med: Clinically Grounded and Controllable Patient Simulation for Medical Agent Evaluation",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "8a4d53737b808efc",
+    "title": "Slate-ANN: A Scalable Locality-Aware Traversal Engine for Disk-Backed Approximate Nearest Neighbor Search",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers introduced Slate-ANN, a disk-backed approximate nearest neighbor engine written in Rust that optimizes storage-aware query execution for large-scale retrieval. By combining a sequential block layout, an elevator-style I/O scheduler, graph-aware relabeling, narrow on-disk vector representations, and a product-quantization fetch gate, the system minimizes expensive storage accesses while maintaining high recall. Evaluations on the SIFT1M dataset demonstrate that Slate-ANN achieves 0.97 recall while maintaining a compact in-memory footprint of approximately 247 MB.",
+    "summary_status": "generated",
+    "content_fingerprint": "9373a4a3bc6fad5a",
+    "url": "https://arxiv.org/abs/2612.00002",
+    "date": "2026-12-02T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-02T15:26:04.123251+00:00",
+    "topics": [
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Slate-ANN was introduced as a disk-backed approximate nearest neighbor search engine designed with storage-aware query execution in Rust.",
+      "The engine uses a sequential block layout, an elevator-style I/O scheduler, graph-aware relabeling, and quantization to reduce storage bottlenecks and memory footprints without sacrificing retrieval quality.",
+      "Engineers and developers working on large-scale retrieval-augmented generation, recommendation systems, and resource-constrained or memory-limited devices are directly affected."
+    ],
+    "tags": [
+      "Slate-ANN",
+      "Approximate Nearest Neighbor Search",
+      "Retrieval-Augmented Generation",
+      "FAISS",
+      "Rust"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.00002",
+        "title": "Slate-ANN: A Scalable Locality-Aware Traversal Engine for Disk-Backed Approximate Nearest Neighbor Search",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "749e64eba150975d",
+    "title": "Sparse Autoencoders Find Causal, Lineage-Specific Context Features in Chromatin Foundation Models",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers apply sparse autoencoders and a newly introduced Context Divergence Score to the epigenomics foundation model EpiBERT to investigate in vitro versus in vivo chromatin context representation. The study reveals a depth-stratified hierarchy of context-specific features that align with lineage-defining transcription factors and validate successfully through causal ablation and linear context-steering. These findings establish that mechanistic interpretability tools developed for language models transfer effectively to scientific foundation models.",
+    "summary_status": "generated",
+    "content_fingerprint": "dc57cbe813d71cd9",
+    "url": "https://arxiv.org/abs/2612.00003",
+    "date": "2026-12-02T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-02T15:26:04.123344+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Sparse autoencoders and the Context Divergence Score were applied to EpiBERT to identify lineage-specific chromatin context features.",
+      "The findings provide a method to uncover biologically grounded, contrastive concepts inside scientific transformers using causal interventions.",
+      "Computational biologists and researchers working with epigenomics foundation models are directly affected."
+    ],
+    "tags": [
+      "EpiBERT",
+      "Sparse Autoencoders",
+      "Mechanistic Interpretability",
+      "Genomics",
+      "Foundation Models"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.00003",
+        "title": "Sparse Autoencoders Find Causal, Lineage-Specific Context Features in Chromatin Foundation Models",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "a2bbf5c33bb348e5",
+    "title": "SURMA-Flow: A Deep Learning Rectified-Flow Rainfall Prior with Gauge and Satellite Guidance for 5-km Daily Analysis over Bangladesh",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "SURMA-Flow is a deep learning rectified-flow rainfall model designed to reconcile coarse gauge analyses, satellite retrievals, and uneven national networks for 5-km daily precipitation analysis over Bangladesh. By combining a learned U-Net prior with joint observation assimilation from local gauges and IMERG area means, the system generates 30-member ensembles that outperform native IMERG, CPC, and CHIRPS datasets in RMSE and continuous ranked probability scores. Evaluations across 2021-2024 wet seasons demonstrate that the model achieves lower error metrics while highlighting persistent challenges such as ensemble under-dispersion and heavy rain underestimation.",
+    "summary_status": "generated",
+    "content_fingerprint": "8fbb5ff10abad29f",
+    "url": "https://arxiv.org/abs/2612.00005",
+    "date": "2026-12-02T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-02T15:26:04.123418+00:00",
+    "topics": [
+      "Models and Releases",
+      "Benchmarks and Evaluations"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers developed SURMA-Flow, a conditional rectified-flow U-Net that assimilates local gauge networks and satellite retrievals to produce 5-km daily rainfall analyses for Bangladesh.",
+      "The method reduces RMSE to 17.1 mm/day and outperforms native IMERG, CPC, and CHIRPS datasets across 83 percent of withheld validation gauges.",
+      "Meteorologists, hydrological researchers, and regional climate forecasters operating in South Asia benefit from improved high-resolution precipitation tracking."
+    ],
+    "tags": [
+      "SURMA-Flow",
+      "Rectified Flow",
+      "Precipitation Modeling",
+      "Bangladesh",
+      "Deep Learning"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.00005",
+        "title": "SURMA-Flow: A Deep Learning Rectified-Flow Rainfall Prior with Gauge and Satellite Guidance for 5-km Daily Analysis over Bangladesh",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "23760dfb32e69ae4",
+    "title": "Evaluating Mars 2.0 Across Past and Present Climates: Interpolation, Extrapolation, and Reanalysis",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers evaluated the Mars 2.0 deep-learning atmospheric emulator under various climate regimes, including early-Mars configurations and present-day reanalysis data. The model demonstrated strong generalization capabilities during interpolation and extrapolation across obliquity-driven climate regimes and successfully adapted to present-day Mars via fine-tuning. These results show that planetary climate surrogates can accurately simulate diverse atmospheric conditions beyond their initial training distributions.",
+    "summary_status": "generated",
+    "content_fingerprint": "9e2e9ce7bd914677",
+    "url": "https://arxiv.org/abs/2612.00007",
+    "date": "2026-12-02T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-02T15:26:04.123508+00:00",
+    "topics": [
+      "Models and Releases",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Mars 2.0, a HEALPix U-Net surrogate of the Generic Planetary Climate Model, was evaluated across in-domain, interpolation, extrapolation, and transfer-learning scenarios.",
+      "The model achieved stable multi-year rollouts and accurately reproduced the annual surface-temperature cycle on present-day Mars after fine-tuning on a small fraction of reanalysis data.",
+      "Planetary scientists and developers of atmospheric deep-learning emulators can use these findings to validate climate generalization and out-of-distribution performance."
+    ],
+    "tags": [
+      "Mars 2.0",
+      "Climate Modeling",
+      "Deep Learning",
+      "Planetary Atmospheres",
+      "Neural Surrogates"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.00007",
+        "title": "Evaluating Mars 2.0 Across Past and Present Climates: Interpolation, Extrapolation, and Reanalysis",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "71dfc15c0fd4a228",
+    "title": "Safe Multi-Agent Spacecraft Docking with Control Barrier Functions and Reinforcement Learning",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers introduce a safe multi-agent spacecraft docking framework combining Multi-Agent Proximal Policy Optimisation (MAPPO) with control barrier functions (CBFs) for communication-constrained environments. Evaluated in a 6-DOF simulation with nine CubeSat chasers, the approach achieved a 99.54% docking success rate with zero collisions across 5000 Monte Carlo episodes. The study demonstrates that integrating CBF safety filters during training and execution enables decentralized policies to successfully handle tight spatial constraints where unfiltered policies deadlock or fail.",
+    "summary_status": "generated",
+    "content_fingerprint": "79ebe3f4da7be439",
+    "url": "https://arxiv.org/abs/2612.00011",
+    "date": "2026-12-02T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-02T15:26:04.123591+00:00",
+    "topics": [
+      "AI Agents",
+      "Benchmarks and Evaluations",
+      "Safety and Security",
+      "Policy and Regulation",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "A multi-agent reinforcement learning approach using MAPPO and control barrier functions was developed for decentralized spacecraft docking of nine CubeSats.",
+      "The method achieved a 99.54% success rate with zero collisions across 5000 Monte Carlo episodes, outperforming unconstrained and deadlock-prone baseline controllers.",
+      "Aerospace engineers and researchers designing autonomous multi-agent space systems and decentralised control architectures are directly impacted."
+    ],
+    "tags": [
+      "Multi-Agent Reinforcement Learning",
+      "Control Barrier Functions",
+      "Spacecraft Docking",
+      "MAPPO",
+      "Autonomous Systems"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.00011",
+        "title": "Safe Multi-Agent Spacecraft Docking with Control Barrier Functions and Reinforcement Learning",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "6b56f6b984243d3f",
+    "title": "PatientSpace: A multimodal graph-based latent representation framework for modeling neurodegenerative disease heterogeneity",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers introduce PatientSpace, a multimodal graph-based latent representation framework utilizing T1-weighted MRI and FDG-PET to model neurodegenerative disease heterogeneity. The framework employs a structured variational autoencoder constrained by demographic and consistency regularization to construct an interpretable patient graph that captures biological similarity and disease progression. Applied to cohorts including Alzheimer's disease and frontotemporal dementia, the method identifies distinct neuroimaging clusters and predicts clinical severity and conversion risks.",
+    "summary_status": "generated",
+    "content_fingerprint": "6d36157c46f33587",
+    "url": "https://arxiv.org/abs/2612.00036",
+    "date": "2026-12-02T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-02T15:26:04.123671+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "PatientSpace, a multimodal graph-based latent representation framework using structured variational autoencoders, was introduced to model neurodegenerative disease heterogeneity.",
+      "It enables interpretable patient graphs from T1-weighted MRI and FDG-PET data that reveal disease clusters, predict clinical severity, and estimate conversion risks for mild cognitive impairment.",
+      "Neurologists, neuroimaging researchers, and clinicians studying neurodegenerative conditions such as Alzheimer's disease and frontotemporal dementia are affected."
+    ],
+    "tags": [
+      "PatientSpace",
+      "Neurodegenerative Diseases",
+      "Multimodal Learning",
+      "Variational Autoencoders",
+      "Medical Imaging"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.00036",
+        "title": "PatientSpace: A multimodal graph-based latent representation framework for modeling neurodegenerative disease heterogeneity",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "d3979c99090e29ef",
+    "title": "SDVD Fine-Tuning with One Trainable Scale per Singular Value",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers introduce Singular Diagonal Value Decomposition (SDVD), a parameter-efficient adapter method that uses one trainable scale per singular value to update frozen projections while keeping a centered residual at initialization. Evaluated on Qwen3 and Llama models up to 8B parameters, SDVD trains fewer than 0.015% of base parameters while achieving competitive performance compared to LoRA and IA3 across tasks like TabFact, HiTab, and WikiSQL. The approach demonstrates that tuning single scales per singular direction can maintain task performance with substantially reduced parameter budgets.",
+    "summary_status": "generated",
+    "content_fingerprint": "54d1730972b153db",
+    "url": "https://arxiv.org/abs/2612.00071",
+    "date": "2026-12-02T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-02T15:26:04.123751+00:00",
+    "topics": [
+      "Models and Releases",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers developed Singular Diagonal Value Decomposition (SDVD), adapting frozen projections with one trainable scale per singular value.",
+      "SDVD matches or improves upon baseline methods like LoRA and IA3 while training significantly fewer parameters (using 5% of rank-four LoRA parameters on Llama 3.2 1B).",
+      "AI researchers and practitioners working with parameter-efficient fine-tuning on large language models like Llama and Qwen are directly affected."
+    ],
+    "tags": [
+      "Parameter-Efficient Fine-Tuning",
+      "LoRA",
+      "Llama",
+      "Qwen",
+      "Adapter"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.00071",
+        "title": "SDVD Fine-Tuning with One Trainable Scale per Singular Value",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "fe3e4827dbb891c2",
+    "title": "Polaris-Mist: Enterprise Semantic Redaction via Unmasked Bidirectional LLMs and Punctuation-Isolated CRFs",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Polaris-Mist is a non-autoregressive enterprise semantic redaction architecture that combines unmasked bidirectional LLMs with punctuation-isolated linear-chain CRFs to eliminate inference-time regexes and blacklists. It achieves high performance across benchmarks like Nemotron-PII and Gretel PII while avoiding false positives on benign technical identifiers. The system operates efficiently on 2.1B to 14.7B parameter models with low latency and memory footprints.",
+    "summary_status": "generated",
+    "content_fingerprint": "cc9f019eb22a1e4a",
+    "url": "https://arxiv.org/abs/2612.00074",
+    "date": "2026-12-02T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-02T15:26:04.123830+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Business and Industry",
+      "Infrastructure and Hardware"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Polaris-Mist was introduced as a non-autoregressive model architecture for enterprise semantic redaction using unmasked bidirectional LLMs and constrained CRFs.",
+      "It resolves the trade-off between missing context-dependent trade secrets and triggering false positives on technical identifiers, raising exact match rates and achieving strong F1 scores across multiple PII benchmarks.",
+      "Enterprise engineering teams and organizations deploying large language models across organizational boundaries are affected, gaining low-latency and memory-efficient de-identification capabilities."
+    ],
+    "tags": [
+      "Polaris-Mist",
+      "Semantic Redaction",
+      "PII Detection",
+      "Large Language Models",
+      "CRF"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.00074",
+        "title": "Polaris-Mist: Enterprise Semantic Redaction via Unmasked Bidirectional LLMs and Punctuation-Isolated CRFs",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "71f4b457c5c91d1e",
+    "title": "PureLoRA+: Rethinking Joint Training for Multimodal Continual Instruction Tuning",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "The authors introduce PureLoRA+, an improved approach for multimodal continual instruction tuning that addresses cross-task update interference and asynchronous learning progress in joint training. By employing independent expert learning combined with Expert Checkpoint Selection, Whitened Prototype Matching, and Routing Scale Calibration, the method avoids raw-image replay. Evaluated on the 34-task FLEX benchmark, PureLoRA+ achieves a MacroScore of 59.80.",
+    "summary_status": "generated",
+    "content_fingerprint": "4943c6b685d2adf2",
+    "url": "https://arxiv.org/abs/2612.00077",
+    "date": "2026-12-02T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-02T15:26:04.123907+00:00",
+    "topics": [
+      "Models and Releases",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "PureLoRA+ was introduced to improve multimodal continual instruction tuning by independently training task-specific adapters and composing them via specialized routing strategies.",
+      "This approach eliminates cross-task update interference and asynchronous learning costs without requiring raw-image replay or generative-model forward passes.",
+      "Researchers and practitioners working on multimodal instruction tuning and continual learning systems benefit from these efficiency gains and improved benchmark performance."
+    ],
+    "tags": [
+      "LoRA",
+      "Multimodal Learning",
+      "Continual Learning",
+      "FLEX Benchmark"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.00077",
+        "title": "PureLoRA+: Rethinking Joint Training for Multimodal Continual Instruction Tuning",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "4f97e3db6585e62e",
+    "title": "AdaOPD: Multi-Turn Adaptive On-Policy Distillation of LLM Agents with Prefix Replay",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "The authors introduce AdaOPD, an adaptive on-policy distillation method for multi-turn language model agents using prefix replay to avoid environment interaction costs. The approach uses adaptive history sampling and adaptive token weighting derived from a KL projection over states. Evaluated on mathematical reasoning tasks by distilling Qwen3-30B-A3B-Instruct into Qwen3-8B, AdaOPD achieves state-of-the-art accuracy across six benchmarks while reducing rollout time per update by 75%.",
+    "summary_status": "generated",
+    "content_fingerprint": "78339c314ea2d6c2",
+    "url": "https://arxiv.org/abs/2612.00078",
+    "date": "2026-12-02T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-02T15:26:04.123980+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Benchmarks and Evaluations",
+      "Policy and Regulation",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "AdaOPD was introduced as a multi-turn adaptive on-policy distillation method that uses prefix replay to eliminate per-update environment interaction overhead.",
+      "It addresses distributional mismatch in prefix replay via adaptive history sampling and token weighting based on KL divergence projections, achieving state-of-the-art macro-average accuracy on six mathematical reasoning benchmarks while reducing rollout time by 75%.",
+      "AI researchers and developers training smaller multi-turn LLM agents from larger teacher models benefit from the improved training efficiency and accuracy."
+    ],
+    "tags": [
+      "On-Policy Distillation",
+      "LLM Agents",
+      "Qwen3",
+      "Prefix Replay",
+      "Model Distillation"
+    ],
+    "impact_score": 8,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.00078",
+        "title": "AdaOPD: Multi-Turn Adaptive On-Policy Distillation of LLM Agents with Prefix Replay",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "02aec8b53abe4b23",
+    "title": "Bringing dots to more people in ChatGPT",
+    "company": "OpenAI",
+    "source": "OpenAI News",
+    "summary": "Dots is now rolled out worldwide to ChatGPT Plus subscribers, providing a proactive assistant for daily tasks across applications. The feature is designed to support users both at home and in professional work environments.",
+    "summary_status": "generated",
+    "content_fingerprint": "bf3691f4c78cd6c5",
+    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "date": "2026-12-02T00:00:00+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-02T15:26:04.121285+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Applications and Products"
+    ],
+    "source_type": "Primary Source",
+    "priority_score": 4,
+    "priority_label": "Must Know",
     "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Dots is now globally available for ChatGPT Plus users as a proactive assistant for everyday tasks.",
+      "It integrates across multiple applications to assist users at home and in the workplace.",
+      "ChatGPT Plus subscribers gain expanded assistant capabilities."
+    ],
+    "tags": [
+      "ChatGPT",
+      "ChatGPT Plus",
+      "Product Release"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+        "title": "Bringing dots to more people in ChatGPT",
+        "publisher": "OpenAI"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "068f78636796e5b6",
+    "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+    "company": "NVIDIA",
+    "source": "NVIDIA Developer Blog",
+    "summary": "Agentic AI systems handling complex enterprise workloads face growing security risks from prompts, responses, and tool calls. To address this, organizations must evaluate security interactions while managing decision-model latency using specialized hardware infrastructure.",
+    "summary_status": "generated",
+    "content_fingerprint": "1cb037dff80e32b6",
+    "url": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx",
+    "date": "2026-12-01T19:58:05+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-02T15:26:04.124120+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Benchmarks and Evaluations",
+      "Safety and Security",
+      "Business and Industry",
+      "Infrastructure and Hardware"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
     "why_it_matters": "",
     "sources": [
       {
@@ -33,10 +1117,19 @@
     ],
     "image_url": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/11/featured_image_1600x900-768x432.jpg",
     "key_points": [
-      "NVIDIA and Groq 3 LPX hardware integrations are applied to reduce decision-model latency in agent security workflows.",
-      "Lowering inference latency is critical for scaling real-world agentic AI deployments safely and efficiently across business operations.",
-      "Enterprise developers and organizations deploying agentic AI systems for coding and research are directly impacted."
-    ]
+      "Agentic AI systems handling coding, research, and data generation introduced new attack vectors through prompts and tool calls.",
+      "Reducing decision-model latency is critical for maintaining performance while securing agentic workflows.",
+      "Enterprise developers and security teams deploying autonomous AI agents are directly affected by these operational latency and security challenges."
+    ],
+    "tags": [
+      "AI Agents",
+      "NVIDIA",
+      "Groq",
+      "AI Security"
+    ],
+    "impact_score": 6,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "d6f9aa998252f104",
@@ -123,18 +1216,17 @@
     "title": "Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture",
     "company": "NVIDIA",
     "source": "NVIDIA Developer Blog",
-    "summary": "[Automated summary unavailable] To do useful work, AI agents need access to company knowledge and the tools to act on it. Proprietary data distributed across enterprise applications,... To do useful work, AI agents need access to…",
-    "summary_status": "pending_quota",
-    "content_fingerprint": "",
+    "summary": "NVIDIA introduced a new reference architecture designed to help enterprises scale data processing for agentic workloads. The architecture addresses the growing pressure that complex AI agent demands place on distributed enterprise data platforms.",
+    "summary_status": "generated",
+    "content_fingerprint": "b92f2a55a09f47d1",
     "url": "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture",
     "date": "2026-12-01T19:00:00+00:00",
     "category": "Product Release",
-    "fetched_at": "2026-12-02T03:59:13.857379+00:00",
+    "fetched_at": "2026-12-02T15:26:04.124245+00:00",
     "topics": [
       "AI Agents",
       "Business and Industry",
-      "Infrastructure and Hardware",
-      "Applications and Products"
+      "Infrastructure and Hardware"
     ],
     "source_type": "Technical Publication",
     "priority_score": 3,
@@ -150,10 +1242,19 @@
     ],
     "image_url": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/11/data-processing-768x432.png",
     "key_points": [
-      "NVIDIA released a reference architecture focused on scaling data processing for AI agents.",
-      "It addresses enterprise data fragmentation by enabling agents to connect with distributed proprietary knowledge and tools.",
-      "Enterprise developers and organizations building agentic AI workflows are directly affected."
-    ]
+      "NVIDIA released a reference architecture targeting data processing bottlenecks for agentic workloads.",
+      "It addresses the challenge of scaling enterprise data platforms to support frequent agent retrievals, queries, and predictions.",
+      "Enterprise data engineers and organizations deploying AI agents are directly affected by this infrastructure guidance."
+    ],
+    "tags": [
+      "NVIDIA",
+      "AI Agents",
+      "Enterprise Data",
+      "Reference Architecture"
+    ],
+    "impact_score": 6,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "a65a484546ff728e",

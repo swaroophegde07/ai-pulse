@@ -448,15 +448,15 @@
     "consumer_available": false,
     "pricing": {
       "input_per_1m": 0.051,
-      "output_per_1m": 0.567,
+      "output_per_1m": 0.48,
       "unit": "USD"
     },
     "documentation_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash",
     "source_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash",
-    "last_verified": "2026-11-27",
+    "last_verified": "2026-12-02",
     "verification_sources": {
-      "telemetry": "OpenRouter (2026-11-27)",
-      "pricing": "OpenRouter (2026-11-27)"
+      "telemetry": "OpenRouter (2026-12-02)",
+      "pricing": "OpenRouter (2026-12-02)"
     },
     "notes": "Discovered via OpenRouter catalog API. Telemetry specifications verified as of 2026-10-11.",
     "is_featured_frontier": true
@@ -1140,16 +1140,16 @@
     "api_available": true,
     "consumer_available": false,
     "pricing": {
-      "input_per_1m": 0.8882,
-      "output_per_1m": 1.5082,
+      "input_per_1m": 0.8146,
+      "output_per_1m": 1.5581,
       "unit": "USD"
     },
     "documentation_url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
     "source_url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
-    "last_verified": "2026-12-01",
+    "last_verified": "2026-12-02",
     "verification_sources": {
-      "telemetry": "OpenRouter (2026-12-01)",
-      "pricing": "OpenRouter (2026-12-01)"
+      "telemetry": "OpenRouter (2026-12-02)",
+      "pricing": "OpenRouter (2026-12-02)"
     },
     "notes": "Discovered via OpenRouter catalog API. Telemetry specifications verified as of 2026-10-11.",
     "is_featured_frontier": false
