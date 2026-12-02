@@ -1,5 +1,1421 @@
 [
   {
+    "id": "068f78636796e5b6",
+    "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+    "company": "NVIDIA",
+    "source": "NVIDIA Developer Blog",
+    "summary": "[Automated summary unavailable] Agentic AI is now doing real work across business functions, from coding agents that have transformed software engineering to agents that conduct deep research,... Agentic AI is now doing real work…",
+    "summary_status": "pending_quota",
+    "content_fingerprint": "",
+    "url": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx",
+    "date": "2026-12-01T19:58:05+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-02T03:59:13.857321+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Safety and Security",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx",
+        "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+        "publisher": "NVIDIA"
+      }
+    ],
+    "image_url": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/11/featured_image_1600x900-768x432.jpg",
+    "key_points": [
+      "NVIDIA and Groq 3 LPX hardware integrations are applied to reduce decision-model latency in agent security workflows.",
+      "Lowering inference latency is critical for scaling real-world agentic AI deployments safely and efficiently across business operations.",
+      "Enterprise developers and organizations deploying agentic AI systems for coding and research are directly impacted."
+    ]
+  },
+  {
+    "id": "d6f9aa998252f104",
+    "title": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
+    "company": "NVIDIA",
+    "source": "NVIDIA Developer Blog",
+    "summary": "[Automated summary unavailable] Full-stack platform expands AI computing capacity beyond Earth and accelerates satellite-to-insight workflows that help protect our planet. The global space... Full-stack platform expands AI…",
+    "summary_status": "pending_quota",
+    "content_fingerprint": "",
+    "url": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents",
+    "date": "2026-12-01T19:40:00+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-02T03:59:13.857346+00:00",
+    "topics": [
+      "AI Agents",
+      "Infrastructure and Hardware"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents",
+        "title": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
+        "publisher": "NVIDIA"
+      }
+    ],
+    "image_url": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/11/earth-with-satellite-768x432.jpg",
+    "key_points": [
+      "NVIDIA launched a full-stack space computing platform for in-orbit AI and satellite-to-insight workflows.",
+      "It enhances orbital computing capabilities to process geospatial data directly in space.",
+      "Aerospace engineers, satellite operators, and organizations utilizing geospatial intelligence are affected."
+    ]
+  },
+  {
+    "id": "6ee8995c8d951989",
+    "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+    "company": "Ars Technica",
+    "source": "Ars Technica – AI",
+    "summary": "Anthropic published a research paper detailing a theoretical attack against post-quantum cryptography based on module learning with errors. Social media hype around the release incorrectly claimed it would immediately defeat current encryption systems. In reality, the described attack requires solving mathematical problems with dimensions numbering in the thousands, making it purely theoretical.",
+    "summary_status": "generated",
+    "content_fingerprint": "d7fb1a51e8e652b4",
+    "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means",
+    "date": "2026-12-01T19:17:08+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-02T03:59:13.855795+00:00",
+    "topics": [
+      "Models and Releases",
+      "Research and Breakthroughs",
+      "Applications and Products"
+    ],
+    "source_type": "Independent Reporting",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Anthropic released a research paper exploring a theoretical attack vector against post-quantum cryptography standards like ML-KEM and ML-DSA.",
+      "Social media speculation incorrectly hyped the paper as an imminent threat to global encryption, whereas the actual algorithm generates impractically massive mathematical dimensions.",
+      "Cryptographers, security professionals, and enterprises relying on post-quantum cryptography standards are affected by the context and clarification."
+    ],
+    "tags": [
+      "Anthropic",
+      "Post-Quantum Cryptography",
+      "ML-KEM",
+      "Encryption"
+    ],
+    "impact_score": 4,
+    "sources": [
+      {
+        "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means",
+        "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+        "publisher": "Ars Technica"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/quantum-cryptography-500x500.jpg"
+  },
+  {
+    "id": "49f1c76ba4385c28",
+    "title": "Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture",
+    "company": "NVIDIA",
+    "source": "NVIDIA Developer Blog",
+    "summary": "[Automated summary unavailable] To do useful work, AI agents need access to company knowledge and the tools to act on it. Proprietary data distributed across enterprise applications,... To do useful work, AI agents need access to…",
+    "summary_status": "pending_quota",
+    "content_fingerprint": "",
+    "url": "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture",
+    "date": "2026-12-01T19:00:00+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-02T03:59:13.857379+00:00",
+    "topics": [
+      "AI Agents",
+      "Business and Industry",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture",
+        "title": "Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture",
+        "publisher": "NVIDIA"
+      }
+    ],
+    "image_url": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/11/data-processing-768x432.png",
+    "key_points": [
+      "NVIDIA released a reference architecture focused on scaling data processing for AI agents.",
+      "It addresses enterprise data fragmentation by enabling agents to connect with distributed proprietary knowledge and tools.",
+      "Enterprise developers and organizations building agentic AI workflows are directly affected."
+    ]
+  },
+  {
+    "id": "a65a484546ff728e",
+    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+    "company": "Google DeepMind",
+    "source": "Google DeepMind Blog",
+    "summary": "Google has released CellGemma, an open-source model designed to predict cellular responses to therapeutic interventions and genetic perturbations. Built on top of Gemma architectures, the tool aims to accelerate cancer research and biological discovery. Researchers and computational biologists can leverage this model to analyze complex cellular dynamics and drug screening data.",
+    "summary_status": "generated",
+    "content_fingerprint": "9e1ac72e6ad17250",
+    "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+    "date": "2026-12-01T17:01:46+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-02T03:59:13.854932+00:00",
+    "topics": [
+      "Models and Releases",
+      "Applications and Products"
+    ],
+    "source_type": "Research Laboratory",
+    "priority_score": 4,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Google introduced CellGemma, an open-source model focused on predicting cell responses to treatments and genetic changes.",
+      "The release provides computational biologists with specialized tools to accelerate cancer research and drug discovery workflows.",
+      "Computational biologists, cancer researchers, and open-source AI developers working in life sciences are directly affected."
+    ],
+    "tags": [
+      "CellGemma",
+      "Google",
+      "Gemma",
+      "Cancer Research",
+      "Biology"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+        "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+        "publisher": "Google DeepMind"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "8a3a6b050a30c2cc",
+    "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+    "company": "Google DeepMind",
+    "source": "Google DeepMind Blog",
+    "summary": "Google Antigravity introduces new Scientific Literature customizations designed to transform research papers into structured datasets. The tool facilitates citation verification and enhances the reliability of scientific data management.",
+    "summary_status": "generated",
+    "content_fingerprint": "4cf00a9b9f1b5157",
+    "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+    "date": "2026-12-01T16:58:29+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-02T03:59:13.854997+00:00",
+    "topics": [
+      "Research and Breakthroughs",
+      "Applications and Products"
+    ],
+    "source_type": "Research Laboratory",
+    "priority_score": 4,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Google Antigravity launched Scientific Literature customizations to convert research papers into datasets and verified manuscripts.",
+      "It improves citation accuracy and data integrity for scientific literature processing.",
+      "Researchers and data scientists working with academic papers and datasets are directly affected."
+    ],
+    "tags": [
+      "Google",
+      "Google Antigravity",
+      "Data Curation",
+      "Scientific Literature"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+        "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+        "publisher": "Google DeepMind"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://lh3.googleusercontent.com/ekkQ6Btl85pQ3igeIjWSa4QxXw_zZDmP_UCzT1wPNQvevAb7eyrgl2BEeUK31HvN0ElX1H8kiDADcz26CslS_kvoa3t30JLB9fGhxL3eOk5wQ7pV3g=w528-h297-n-nu-rw-lo"
+  },
+  {
+    "id": "0578a492dd719d53",
+    "title": "OpenAI and AWS expand partnership at re:Invent",
+    "company": "OpenAI",
+    "source": "OpenAI News",
+    "summary": "OpenAI and AWS have expanded their commercial partnership at the re:Invent conference. The collaboration aims to help enterprise organizations strengthen their cyber defenses and successfully deploy artificial intelligence workloads into production.",
+    "summary_status": "generated",
+    "content_fingerprint": "fac6c497a2118ad2",
+    "url": "https://openai.com/index/openai-aws-reinvent-2026",
+    "date": "2026-12-01T16:30:00+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-02T03:59:13.854751+00:00",
+    "topics": [
+      "Business and Industry",
+      "Applications and Products"
+    ],
+    "source_type": "Primary Source",
+    "priority_score": 1,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Primary lab announcement from OpenAI",
+    "why_it_matters": "",
+    "key_points": [
+      "OpenAI and AWS expanded their partnership at the re:Invent conference.",
+      "The collaboration provides enterprise tools for strengthening cyber defenses and scaling AI production workloads.",
+      "Enterprise organizations looking to deploy AI and cloud security solutions are affected."
+    ],
+    "tags": [
+      "OpenAI",
+      "AWS",
+      "Enterprise AI",
+      "Cloud Computing",
+      "Cybersecurity"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://openai.com/index/openai-aws-reinvent-2026",
+        "title": "OpenAI and AWS expand partnership at re:Invent",
+        "publisher": "OpenAI"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "167cc122864d48b1",
+    "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+    "company": "Hugging Face",
+    "source": "Hugging Face Blog",
+    "summary": "This article explores harness engineering through configuration, detailing lessons learned from applying the VAKRA framework to CUGA. It examines how structured configuration techniques can improve software development and system architecture.",
+    "summary_status": "generated",
+    "content_fingerprint": "d07c93881688e9e4",
+    "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+    "date": "2026-12-01T15:50:26+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-02T03:59:13.855151+00:00",
+    "topics": [
+      "Applications and Products"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "VAKRA framework principles were applied to configure CUGA in harness engineering.",
+      "Provides structured insights into improving system configuration and architecture.",
+      "Software engineers and system architects working with CUGA and VAKRA."
+    ],
+    "tags": [
+      "Harness Engineering",
+      "Configuration Management",
+      "CUGA",
+      "VAKRA"
+    ],
+    "impact_score": 4,
+    "sources": [
+      {
+        "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+        "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+        "publisher": "Hugging Face"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "47039b6f15b88294",
+    "title": "Building the next cognitive network",
+    "company": "MIT Technology Review",
+    "source": "MIT Technology Review",
+    "summary": "Cisco's incubation engine Outshift is exploring how quantum and physics-based computing can handle increasingly probabilistic workloads like agentic AI and molecular simulations. To support these evolving demands, networks must evolve from passively moving bits to functioning as active cognitive ecosystems that connect multi-agent systems and physics-based hardware. Projects like AGNTCY, along with protocols from Anthropic and Google, are enabling agent connectivity, though systems still lack shared reasoning capabilities.",
+    "summary_status": "generated",
+    "content_fingerprint": "f3915a98635318bb",
+    "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network",
+    "date": "2026-12-01T15:00:00+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-02T03:59:13.855856+00:00",
+    "topics": [
+      "AI Agents"
+    ],
+    "source_type": "Independent Reporting",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Outshift by Cisco is investigating quantum, oscillator, and thermodynamic computing architectures to support probabilistic workloads such as agentic AI and drug discovery.",
+      "Networks must transition from passively routing bits to acting as cognitive ecosystems that support multi-agent systems and hardware-level quantum entanglement.",
+      "Enterprise infrastructure teams, AI developers, and networking architects are affected as multi-agent frameworks increasingly require shared reasoning and cross-vendor interoperability."
+    ],
+    "tags": [
+      "Cisco",
+      "Outshift",
+      "AI Agents",
+      "Quantum Computing",
+      "AGNTCY"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network",
+        "title": "Building the next cognitive network",
+        "publisher": "MIT Technology Review"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2261705846.jpg?w=840"
+  },
+  {
+    "id": "e2b9edc46877db1f",
+    "title": "The Download: AI’s impacts on cryptography",
+    "company": "MIT Technology Review",
+    "source": "MIT Technology Review",
+    "summary": "Anthropic has published new findings in lattice cryptography that affect algorithms designed to secure data against quantum attacks, though the immediate risk to current systems remains minimal. Meanwhile, recent developments highlight broader cybersecurity challenges, including AI-powered cyberattacks in the US, Canada, and the UK, alongside new compliance measures from Nvidia.",
+    "summary_status": "generated",
+    "content_fingerprint": "8dad73048042b30a",
+    "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine",
+    "date": "2026-12-01T13:10:00+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-02T03:59:13.855924+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Safety and Security",
+      "Infrastructure and Hardware"
+    ],
+    "source_type": "Independent Reporting",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "key_points": [
+      "Anthropic published new findings in lattice-based cryptography concerning algorithms that secure data against potential quantum attacks.",
+      "The findings alleviate fears of an immediate crisis for financial and healthcare systems while raising long-term security questions for post-quantum encryption.",
+      "Cryptographers, cybersecurity professionals, and organizations relying on encryption for data protection are directly affected by these evolving cryptographic and threat landscapes."
+    ],
+    "tags": [
+      "Anthropic",
+      "Cryptography",
+      "Nvidia",
+      "Cybersecurity"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine",
+        "title": "The Download: AI’s impacts on cryptography",
+        "publisher": "MIT Technology Review"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://wp.technologyreview.com/wp-content/uploads/2024/08/woman-walking-with-bacteria-attacking-her_thumb.jpg?w=840"
+  },
+  {
+    "id": "24020cfb18c1da36",
+    "title": "Securing the enterprise with AI detection and response",
+    "company": "MIT Technology Review",
+    "source": "MIT Technology Review",
+    "summary": "AI agents operating across endpoints, SaaS applications, and cloud environments introduce new enterprise security risks by taking actions and accessing sensitive systems rather than just generating text. A report highlighted by CrowdStrike notes that organizations are increasingly scaling computer-using agents, driving the need for AI detection and response (AIDR) to trace agent activity and enforce runtime policies. Security controls must evolve from static boundaries to active detection, investigation, and response mechanisms capable of monitoring autonomous execution chains.",
+    "summary_status": "generated",
+    "content_fingerprint": "577842a1ee0174c3",
+    "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response",
+    "date": "2026-12-01T13:00:00+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-02T03:59:13.856043+00:00",
+    "topics": [
+      "AI Agents",
+      "Safety and Security",
+      "Business and Industry",
+      "Applications and Products"
+    ],
+    "source_type": "Independent Reporting",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "key_points": [
+      "Autonomous AI agents are being scaled across large enterprise business functions to access tools, files, and operating systems.",
+      "Traditional security controls fail to track the fragmented chains of action initiated by agents, creating blind spots for sensitive data exposure.",
+      "Enterprise security leaders and IT organizations must implement AI detection and response (AIDR) to monitor and govern runtime agent behavior."
+    ],
+    "tags": [
+      "CrowdStrike",
+      "AI Agents",
+      "Enterprise Security",
+      "AIDR"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response",
+        "title": "Securing the enterprise with AI detection and response",
+        "publisher": "MIT Technology Review"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Crowdstrike-e-Brief-cover.png"
+  },
+  {
+    "id": "10d091ae75cc53d7",
+    "title": "Raising the stakes for enterprise networks with AI modernization",
+    "company": "MIT Technology Review",
+    "source": "MIT Technology Review",
+    "summary": "Enterprise networks face severe strain as AI deployments and agentic AI agents generate massive spikes in traffic, consuming up to 450% more network load than human counterparts. The shift of AI inference from distant hyperscale clouds to latency-sensitive on-premises infrastructure is forcing organizations to reconsider traditional cloud-first strategies. As a result, network modernization, Network-as-a-Service (NaaS), and AI-driven observability are becoming critical for enterprises to handle bandwidth demands and data sovereignty requirements.",
+    "summary_status": "generated",
+    "content_fingerprint": "84100655a419b1ce",
+    "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization",
+    "date": "2026-12-01T12:00:00+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-02T03:59:13.856108+00:00",
+    "topics": [
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Business and Industry",
+      "Infrastructure and Hardware"
+    ],
+    "source_type": "Independent Reporting",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "key_points": [
+      "Agentic AI workloads generate approximately 450% more network traffic than equivalent tasks performed by human workers, heavily straining existing enterprise infrastructure.",
+      "The demand for low-latency AI inference is driving a shift back toward on-premises and near-premises infrastructure, challenging long-standing cloud-first consolidation strategies.",
+      "Enterprise network architects, IT leaders, and global organizations managing bandwidth bottlenecks and data sovereignty regulations are directly impacted."
+    ],
+    "tags": [
+      "AI Agents",
+      "Enterprise Networks",
+      "Network-as-a-Service",
+      "Infrastructure"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization",
+        "title": "Raising the stakes for enterprise networks with AI modernization",
+        "publisher": "MIT Technology Review"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR-Tata-report-cover.jpg?w=840"
+  },
+  {
+    "id": "bed660c75f46d5cd",
+    "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+    "company": "MIT Technology Review",
+    "source": "MIT Technology Review",
+    "summary": "Anthropic has published new research in lattice cryptography detailing an algorithm that solves underlying math problems for post-quantum standards ML-KEM and ML-DSA faster for very large key sizes. Security experts and the company emphasize that the findings have no immediate practical consequences for current security systems, as the attacks require galactic computational scale. However, the results slightly reduce long-term confidence in structured lattices used for post-quantum cryptography.",
+    "summary_status": "generated",
+    "content_fingerprint": "684791b20097cee0",
+    "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually",
+    "date": "2026-12-01T10:25:16+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-02T03:59:13.856176+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Safety and Security",
+      "Applications and Products"
+    ],
+    "source_type": "Independent Reporting",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Anthropic discovered an algorithm capable of solving math problems underpinning post-quantum standards ML-KEM and ML-DSA faster than previous methods for very large key sizes.",
+      "The theoretical breakthrough lowers long-term confidence in structured lattices but poses no immediate real-world threat because the required computational scale is currently impractical.",
+      "Cryptographers, financial institutions, healthcare organizations, and communication systems relying on post-quantum encryption standards are affected by these long-term security implications."
+    ],
+    "tags": [
+      "Anthropic",
+      "Cryptography",
+      "Quantum Computing",
+      "Post-Quantum Cryptography"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually",
+        "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+        "publisher": "MIT Technology Review"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "2c584bc05db7be5f",
+    "title": "TextCanvasBench: A Comprehensive Benchmark for Complex and Long-Text Image Generation",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers introduce TextCanvasBench, a new benchmark containing 1,600 specification-guided samples across 8 domains to evaluate complex and long-text image generation in text-to-image models. The benchmark assesses glyph quality, textual correctness, layout and style, and prompt-image semantic alignment across text regions ranging from short labels to over 1,000 characters. Experiments across nine open- and closed-source models demonstrate that the benchmark effectively distinguishes model capabilities and correlates closely with human judgment.",
+    "summary_status": "generated",
+    "content_fingerprint": "24f8a3e59eee9435",
+    "url": "https://arxiv.org/abs/2611.38066",
+    "date": "2026-12-01T05:00:00+00:00",
+    "category": "Benchmark",
+    "fetched_at": "2026-12-02T03:59:13.856323+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Safety and Security",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "TextCanvasBench was introduced as a benchmark comprising 1,600 specification-guided samples across 8 domains and 38 subcategories to test long-text image generation.",
+      "It addresses limitations in existing benchmarks by evaluating multi-region layouts, reading orders, typography, and content correctness up to over 1,000 characters.",
+      "Developers and researchers working on text-to-image models are affected, as the benchmark provides a more reliable reflection of human judgment than previous evaluation methods."
+    ],
+    "tags": [
+      "TextCanvasBench",
+      "Text-to-Image",
+      "Benchmark",
+      "OCR"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.38066",
+        "title": "TextCanvasBench: A Comprehensive Benchmark for Complex and Long-Text Image Generation",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "7d723d764446a4e8",
+    "title": "Monitoring Untrusted Cyber-Offense Agents: A Control Evaluation on Real-Vulnerability Reproduction Tasks",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "This study evaluates chain-of-thought monitoring of untrusted AI agents on 300 real-vulnerability reproduction episodes using CyberGym. The findings reveal that scoring usefulness via submission calls is flawed because weaker models run to step limits while stronger models abandon unfinished tasks, and removing numeric anchors from monitor rubrics improves action-only AUC. Furthermore, trusted monitoring at a pre-registered 2 percent budget did not significantly outperform upfront auditing.",
+    "summary_status": "generated",
+    "content_fingerprint": "ee456255fadcc73b",
+    "url": "https://arxiv.org/abs/2611.38092",
+    "date": "2026-12-01T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-02T03:59:13.856384+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Benchmarks and Evaluations",
+      "Safety and Security",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers evaluated chain-of-thought monitoring on 300 CyberGym episodes using an untrusted qwen3:14b agent and trusted monitors.",
+      "The evaluation showed that removing numeric anchors from monitor rubrics significantly improves action-only AUC and lowers false-positive rates.",
+      "AI safety researchers, model developers, and organizations deploying cyber-offense or dual-use AI agents are affected by these monitoring constraints."
+    ],
+    "tags": [
+      "AI Safety",
+      "Chain-of-Thought",
+      "Cybersecurity",
+      "Agent Monitoring"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.38092",
+        "title": "Monitoring Untrusted Cyber-Offense Agents: A Control Evaluation on Real-Vulnerability Reproduction Tasks",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "f75cbb7882e7abdc",
+    "title": "Beyond Group Size: The Spectral Geometry of Plackett-Luce Supervision",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "This research analyzes the spectral geometry of Plackett-Luce supervision in LLM post-training, demonstrating that ranking information depends on both classical pairwise discriminability and listwise exposure. The authors derive universal bounds and show that weakest-direction information can diverge dramatically from total Fisher information across 9,696 evaluated instances. These findings provide a local information-geometric characterization of ranked group supervision rather than downstream training guarantees.",
+    "summary_status": "generated",
+    "content_fingerprint": "266c0768cb4850bf",
+    "url": "https://arxiv.org/abs/2611.38105",
+    "date": "2026-12-01T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-02T03:59:13.856440+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Derived an exact graph representation and universal bounds for the Fisher information in Plackett-Luce complete rankings during LLM post-training.",
+      "Proved that group size and reward range do not determine the weakest-identifiable relative-score direction, which can vary by factors of thousands even in trace-matched configurations.",
+      "Researchers and practitioners optimizing LLM post-training pipelines using ranked candidate groups."
+    ],
+    "tags": [
+      "Plackett-Luce",
+      "Fisher Information",
+      "LLM Post-Training",
+      "Spectral Geometry"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.38105",
+        "title": "Beyond Group Size: The Spectral Geometry of Plackett-Luce Supervision",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "c754b5cf36e68703",
+    "title": "Weaving 3D Physics and Property Models on a Self-Improving Molecular Loom",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers introduced Loom, a composable framework that integrates 3D molecular generators, property predictors, and interatomic potentials into a physics-grounded recursive self-improvement loop. The system utilizes a unified asset protocol, a heteroscedastic Gaussian-process atlas, and scale-decoupled topological policy optimization to mitigate surrogate errors and gradient interference. Benchmarks on scaffold-disjoint OE62 demonstrate significant reductions in reinforcement learning hacking gaps and marked improvements in blind hit growth compared to traditional offline and live methods.",
+    "summary_status": "generated",
+    "content_fingerprint": "6ff0fb31c800a2a1",
+    "url": "https://arxiv.org/abs/2611.38107",
+    "date": "2026-12-01T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-02T03:59:13.856506+00:00",
+    "topics": [
+      "Models and Releases",
+      "Benchmarks and Evaluations",
+      "Policy and Regulation",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers developed Loom, a composable framework weaving 3D molecular generators, property predictors, and interatomic potentials into a self-improvement loop.",
+      "The method addresses reward hacking, out-of-distribution surrogate errors, and cross-scale gradient interference in industrial drug and material discovery pipelines.",
+      "Computational chemists and machine learning teams building molecular generation and property prediction pipelines are directly affected."
+    ],
+    "tags": [
+      "Molecular Generation",
+      "Physics-Informed Machine Learning",
+      "Interatomic Potentials",
+      "Drug Discovery"
+    ],
+    "impact_score": 8,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.38107",
+        "title": "Weaving 3D Physics and Property Models on a Self-Improving Molecular Loom",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "8f6543ec7523cdf4",
+    "title": "StateForge: Synthesizing Verifiable Long-Horizon Data for Tool-Using Agents via State-Change Supervision",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "StateForge is a new framework that unifies data synthesis, supervised fine-tuning, and reinforcement learning through state-change supervision to generate verifiable long-horizon training data for tool-using agents. By utilizing explicit state spaces and dependency-guided tool workflows, the framework produces 544 environments and 1,697 tasks averaging 69 tool calls each. A 4B-parameter model trained with StateForge achieves state-of-the-art performance on representative benchmarks, including 91.17% macro-average success on tau^2-Bench and 43.33% accuracy on DeepPlanning Shopping.",
+    "summary_status": "generated",
+    "content_fingerprint": "f4ca3e9c6bf44782",
+    "url": "https://arxiv.org/abs/2611.38108",
+    "date": "2026-12-01T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-02T03:59:13.856565+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "StateForge was introduced as a framework to synthesize verifiable long-horizon training data for tool-using agents using state-change supervision.",
+      "It enables a 4B-parameter model to achieve state-of-the-art results on tool-use benchmarks like tau^2-Bench and BFCL-v3 Multi-Turn without relying on reference-call matching.",
+      "AI researchers and developers working on tool-using language agents and long-horizon planning tasks are directly affected."
+    ],
+    "tags": [
+      "AI Agents",
+      "Tool Use",
+      "Reinforcement Learning",
+      "Supervised Fine-Tuning"
+    ],
+    "impact_score": 8,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.38108",
+        "title": "StateForge: Synthesizing Verifiable Long-Horizon Data for Tool-Using Agents via State-Change Supervision",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "bbfda5604d9442d1",
+    "title": "Rethinking Decomposition: A Controlled Pilot Study of Agentic Text-to-SQL",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "A controlled pilot study investigating agentic Text-to-SQL systems finds that manager-orchestrated decomposition does not yield statistically significant performance improvements over direct generation. The evaluation, covering human-crafted and BIRD benchmark queries, reveals that direct generation achieves higher execution accuracy with significantly fewer inference calls and lower latency. These findings indicate that decomposition should be applied selectively rather than as a default architectural component.",
+    "summary_status": "generated",
+    "content_fingerprint": "c70a1a897154a871",
+    "url": "https://arxiv.org/abs/2611.38183",
+    "date": "2026-12-01T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-02T03:59:13.856628+00:00",
+    "topics": [
+      "AI Agents",
+      "Benchmarks and Evaluations",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers conducted a controlled pilot study isolating the effects of LLM-based manager-orchestrated decomposition in Text-to-SQL systems across multiple model families.",
+      "Direct generation achieved up to 92% accuracy with lower latency and fewer inference calls, outperforming decomposition which more than doubled end-to-end latency without boosting accuracy.",
+      "AI developers and researchers building agentic Text-to-SQL pipelines are affected, as the results challenge the assumption that query decomposition universally improves system reliability."
+    ],
+    "tags": [
+      "Text-to-SQL",
+      "AI Agents",
+      "Large Language Models",
+      "BIRD Benchmark"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.38183",
+        "title": "Rethinking Decomposition: A Controlled Pilot Study of Agentic Text-to-SQL",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "999945dd323da298",
+    "title": "Selective Verification of Transferred Evidence-Interaction Explanations in Retrieval-Augmented Language Models",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "This research presents a selective verification method for transferring evidence-interaction explanations across different language models in retrieval-augmented generation systems. Using a coefficient-wise mixture prior and Sequential Monte Carlo, the approach successfully audits target-reader explanations under a limited response budget across multiple datasets.",
+    "summary_status": "generated",
+    "content_fingerprint": "f6e9f660d967cb7c",
+    "url": "https://arxiv.org/abs/2611.38190",
+    "date": "2026-12-01T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-02T03:59:13.856694+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers developed a selective verification framework using Sequential Monte Carlo and a coefficient-wise mixture prior to transfer evidence-use explanations across different language models.",
+      "Bayesian verification attained a mean noise-corrected contrast error of 0.025 at 32 target responses compared to 0.040 for target-only inference across tested models and datasets.",
+      "Developers and researchers working with retrieval-augmented generation systems and multi-hop question-answering models are affected by this reliable explanation-transfer mechanism."
+    ],
+    "tags": [
+      "Retrieval-Augmented Generation",
+      "Language Models",
+      "Bayesian Verification",
+      "Explainable AI"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.38190",
+        "title": "Selective Verification of Transferred Evidence-Interaction Explanations in Retrieval-Augmented Language Models",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "ffce0df4ad39eeca",
+    "title": "Contingency Planning with Latent World Models under Irreversible Outcomes",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers introduce Contingent Latent Planning (CoLaP), a method that enables latent world models to handle stochastic environments with irreversible outcomes by sampling multiple futures and branching actions based on observations. Evaluated across nine stochastic navigation, reaching, and manipulation tasks, CoLaP achieves the highest average success rate compared to traditional deterministic single-rollout planners. The approach trains from offline data without rewards using a learned asymmetric time-to-goal metric to heavily penalize irreversible failures.",
+    "summary_status": "generated",
+    "content_fingerprint": "912a03fdfb031dd3",
+    "url": "https://arxiv.org/abs/2611.38195",
+    "date": "2026-12-01T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-02T03:59:13.856754+00:00",
+    "topics": [
+      "Models and Releases",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers developed Contingent Latent Planning (CoLaP) to enable latent world models to account for stochastic environments and irreversible outcomes.",
+      "The method improves planning safety and success rates by sampling multiple futures, branching actions based on new observations, and using a learned asymmetric time-to-goal metric.",
+      "Robotics researchers and practitioners working on autonomous navigation, reaching, and manipulation tasks in stochastic environments are directly affected."
+    ],
+    "tags": [
+      "Latent World Models",
+      "Reinforcement Learning",
+      "Robotics",
+      "Autonomous Navigation"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.38195",
+        "title": "Contingency Planning with Latent World Models under Irreversible Outcomes",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "908dc05def51d277",
+    "title": "What Is a Simulated Respondent Worth? Stretching Survey Budgets with Language Models",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "This research paper evaluates the value of using language models as simulated survey respondents by measuring their accuracy in units of real people. The findings indicate that individual simulators are worth between 6 and 49 real respondents depending on the question set, but combining multiple simulators yields negligible gains due to shared error patterns. Conversely, incorporating a small amount of real survey data dramatically improves simulation accuracy and budget efficiency.",
+    "summary_status": "generated",
+    "content_fingerprint": "bf7715619ff3a0c8",
+    "url": "https://arxiv.org/abs/2611.38214",
+    "date": "2026-12-01T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-02T03:59:13.856822+00:00",
+    "topics": [
+      "Models and Releases",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Sixteen language model simulators from six developers were tested across 961 survey questions and found to be worth between 6 and 23 real respondents.",
+      "Combining multiple simulators provides almost no benefit because the models share similar error patterns, whereas real survey answers dramatically improve accuracy.",
+      "Researchers, pollsters, and organizations conducting survey research are affected by this evaluation of AI-driven survey simulation budgets."
+    ],
+    "tags": [
+      "Language Models",
+      "Survey Research",
+      "Simulation",
+      "Polling"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.38214",
+        "title": "What Is a Simulated Respondent Worth? Stretching Survey Budgets with Language Models",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "acddcac113acbe69",
+    "title": "TesseraKV: KV Paging via Co-retrieval",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "TesseraKV introduces a co-retrieval approach for KV paging that unifies page construction and scoring based on key attention logit covariance. By estimating the query geometry from prefill and instruction queries, the method optimizes memory bandwidth for long-context and agentic workloads. Evaluations demonstrate significant generation quality improvements and a higher success rate on tasks like Claw-Eval compared to existing KV retrieval methods.",
+    "summary_status": "generated",
+    "content_fingerprint": "3f8d8790bff564b6",
+    "url": "https://arxiv.org/abs/2611.38220",
+    "date": "2026-12-01T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-02T03:59:13.856879+00:00",
+    "topics": [
+      "AI Agents",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "TesseraKV derives KV page construction and scoring from a shared co-retrieval objective based on attention logit covariance under a head's query distribution.",
+      "Unifying page partitioning and scoring resolves memory bandwidth bottlenecks in long-context agentic workloads while maintaining matched KV budgets.",
+      "LLM developers and system engineers optimizing long-context inference and KV cache management for agentic workloads."
+    ],
+    "tags": [
+      "KV Cache",
+      "Memory Management",
+      "AI Agents",
+      "Long-Context LLMs"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.38220",
+        "title": "TesseraKV: KV Paging via Co-retrieval",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "459551f50675a73e",
+    "title": "Uncertainty in Machine Learning: A Gente Introduction to Uncertainty Quantification for Neural Networks",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "This article presents the lecture notes for the \"Uncertainty in Machine Learning\" course at the University of Groningen, focusing on uncertainty quantification for neural networks. The material covers basics of uncertainty quantification, out-of-distribution detection, and practical applications for advanced students in artificial intelligence and machine learning. These notes bridge statistics and machine learning to help models estimate confidence alongside predictions.",
+    "summary_status": "generated",
+    "content_fingerprint": "50e1a9a58d784621",
+    "url": "https://arxiv.org/abs/2611.37960",
+    "date": "2026-12-01T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-02T03:59:13.856932+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "University of Groningen published comprehensive lecture notes for a course on uncertainty quantification in machine learning models.",
+      "Provides essential mathematical derivations and out-of-distribution detection methods to help neural networks estimate prediction confidence.",
+      "Aimed at advanced bachelor, master, and PhD students studying artificial intelligence and machine learning."
+    ],
+    "tags": [
+      "Uncertainty Quantification",
+      "Neural Networks",
+      "University of Groningen",
+      "Machine Learning Education"
+    ],
+    "impact_score": 4,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.37960",
+        "title": "Uncertainty in Machine Learning: A Gente Introduction to Uncertainty Quantification for Neural Networks",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "247d578cf54a9292",
+    "title": "Structural Imagination Spaces: A Formal Theory of Layered Internal Structure",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "The paper introduces the Theory of Structural Imagination (TSI), proposing a formal framework where internal reasoning representations are defined by preserved structures and supported transformations rather than storage formats alone. It establishes conditional mathematical results including quantitative capacity bounds, equivalence properties, and a quotient-level rollout bound under specific equivariance and Lipschitz assumptions. The authors emphasize that these results apply to the specified representation class and do not claim implementation by human cognition or unconstrained neural networks.",
+    "summary_status": "generated",
+    "content_fingerprint": "eab8745506ec5906",
+    "url": "https://arxiv.org/abs/2611.37961",
+    "date": "2026-12-01T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-02T03:59:13.856992+00:00",
+    "topics": [
+      "Research and Breakthroughs",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "The Theory of Structural Imagination (TSI) is introduced as a formal framework defining internal reasoning representations through preserved structures and transformations.",
+      "Mathematical proofs are established for quantitative capacity bounds, five-layer survivor preservation, equivalence properties, and quotient-level rollout bounds.",
+      "Theoretical researchers and representation learning scientists studying internal state structures and reasoning spaces are affected."
+    ],
+    "tags": [
+      "Theory of Structural Imagination",
+      "Representation Learning",
+      "Internal Representations",
+      "Mathematical Formalization"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.37961",
+        "title": "Structural Imagination Spaces: A Formal Theory of Layered Internal Structure",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "e448a1c8e55ee4c8",
+    "title": "Redefining the Pareto Frontier with AWX, a Swarm-Native Agent Orchestration with Cost-Aware Multi-Tier Intelligence",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "[Automated summary unavailable] arXiv:2611.37962v1 Announce Type: new Abstract: Production deployments of large language models face a cost-quality dilemma: frontier models are expensive at scale, while cheaper models fail…",
+    "summary_status": "pending_quota",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2611.37962",
+    "date": "2026-12-01T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-02T03:59:13.857058+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Research and Breakthroughs",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.37962",
+        "title": "Redefining the Pareto Frontier with AWX, a Swarm-Native Agent Orchestration with Cost-Aware Multi-Tier Intelligence",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "key_points": [
+      "AWX, a swarm-native agent orchestration framework with cost-aware multi-tier intelligence, was introduced via an arXiv preprint.",
+      "It addresses the production cost-quality dilemma by optimizing the Pareto frontier between expensive frontier models and cheaper, less capable alternatives.",
+      "Engineers and organizations deploying large-scale language model systems in production are directly affected."
+    ]
+  },
+  {
+    "id": "611c068e136d1b2a",
+    "title": "UAVCAN-Graph: Temporal Graph Construction and Residual GNN for Multi-Class Attack Detection in UAV Systems",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "[Automated summary unavailable] arXiv:2611.37963v1 Announce Type: new Abstract: Unmanned Aerial Vehicles (UAVs) rely on Controller Area Network (CAN) bus communication governed by the UAVCAN protocol for real-time data exchange…",
+    "summary_status": "pending_quota",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2611.37963",
+    "date": "2026-12-01T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-02T03:59:13.857090+00:00",
+    "topics": [
+      "Research and Breakthroughs"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.37963",
+        "title": "UAVCAN-Graph: Temporal Graph Construction and Residual GNN for Multi-Class Attack Detection in UAV Systems",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "key_points": [
+      "UAVCAN-Graph was introduced to detect multi-class attacks in UAV systems using temporal graph construction and residual GNNs.",
+      "The framework secures real-time data exchange on CAN bus communication governed by the UAVCAN protocol.",
+      "UAV developers, aerial robotics engineers, and cybersecurity researchers working on drone communication systems are directly affected."
+    ]
+  },
+  {
+    "id": "387ed8ab265c23bc",
+    "title": "Quantum Kernel Based Classification for Quishing Detection: A Comparative Study of QKNN and QSVM",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "[Automated summary unavailable] arXiv:2611.37964v1 Announce Type: new Abstract: Quishing , QR code based phishing poses a rapidly grow ing threat in modern cybersecurity yet its automated detection via ma chine learning remains…",
+    "summary_status": "pending_quota",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2611.37964",
+    "date": "2026-12-01T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-02T03:59:13.857127+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Safety and Security"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.37964",
+        "title": "Quantum Kernel Based Classification for Quishing Detection: A Comparative Study of QKNN and QSVM",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "key_points": [
+      "Researchers evaluated Quantum K-Nearest Neighbors and Quantum Support Vector Machines for automated quishing detection.",
+      "The study provides a comparative assessment of quantum machine learning versus classical methods for emerging QR code cybersecurity threats.",
+      "Cybersecurity researchers and developers building anti-phishing systems are affected by these evaluated detection strategies."
+    ]
+  },
+  {
+    "id": "44c1fb562ef49121",
+    "title": "Using Action-Conditioned Lookahead in a Learned Game Policy: A Tank Trouble Case Study",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "[Automated summary unavailable] arXiv:2611.37965v1 Announce Type: new Abstract: Short-horizon simulation can provide a game policy with action-dependent predictions, but those predictions can enter the policy in different ways. We…",
+    "summary_status": "pending_quota",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2611.37965",
+    "date": "2026-12-01T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-02T03:59:13.857158+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Policy and Regulation"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.37965",
+        "title": "Using Action-Conditioned Lookahead in a Learned Game Policy: A Tank Trouble Case Study",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "key_points": [
+      "Researchers analyzed methods for incorporating short-horizon, action-conditioned predictions into learned game policies using Tank Trouble.",
+      "The findings demonstrate how simulation-based lookahead strategies can be structured to improve strategic policy execution in games.",
+      "Game AI developers and reinforcement learning researchers utilizing simulation environments are affected by these architectural insights."
+    ]
+  },
+  {
+    "id": "91ddae7da9358788",
+    "title": "Empirical Reset Pose Curriculum for Multi-Step Manipulation Task",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "[Automated summary unavailable] arXiv:2611.37967v1 Announce Type: new Abstract: In reinforcement learning for robotics, particularly for long-horizon manipulation tasks, a fixed reset distribution forces the agent to keep…",
+    "summary_status": "pending_quota",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2611.37967",
+    "date": "2026-12-01T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-02T03:59:13.857191+00:00",
+    "topics": [
+      "AI Agents",
+      "Research and Breakthroughs"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.37967",
+        "title": "Empirical Reset Pose Curriculum for Multi-Step Manipulation Task",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "key_points": [
+      "An empirical reset pose curriculum was developed for multi-step robotic manipulation tasks trained via reinforcement learning.",
+      "It addresses the performance bottlenecks of fixed reset distributions in long-horizon robotics scenarios.",
+      "Robotics researchers and engineers training multi-step manipulation policies are directly affected."
+    ]
+  },
+  {
+    "id": "1c6e1c2cb3d0a1b3",
+    "title": "Position: Predictive Uncertainty Is Not Enough -- Joint Distribution for Full Uncertainty Representation",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "[Automated summary unavailable] arXiv:2611.37968v1 Announce Type: new Abstract: When AI is deployed in safety-critical domains, erroneous and overconfident predictions can have severe consequences, making comprehensive uncertainty…",
+    "summary_status": "pending_quota",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2611.37968",
+    "date": "2026-12-01T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-02T03:59:13.857222+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Safety and Security"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.37968",
+        "title": "Position: Predictive Uncertainty Is Not Enough -- Joint Distribution for Full Uncertainty Representation",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "key_points": [
+      "Researchers proposed a joint distribution approach to represent full uncertainty instead of relying solely on predictive uncertainty.",
+      "The method aims to prevent erroneous and overconfident AI predictions in safety-critical applications.",
+      "AI developers and practitioners deploying models in high-stakes domains are directly affected."
+    ]
+  },
+  {
+    "id": "1427fd336e1f3874",
+    "title": "Trustworthy Knowledge Distillation in Federated Learning: A Systematic Review of Proxy Strategies",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "[Automated summary unavailable] arXiv:2611.37969v1 Announce Type: new Abstract: Knowledge distillation is a communication-efficient alternative to parameter averaging in federated learning, but it requires a shared non-private…",
+    "summary_status": "pending_quota",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2611.37969",
+    "date": "2026-12-01T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-02T03:59:13.857254+00:00",
+    "topics": [
+      "Research and Breakthroughs"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.37969",
+        "title": "Trustworthy Knowledge Distillation in Federated Learning: A Systematic Review of Proxy Strategies",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "key_points": [
+      "A systematic review of proxy strategies for knowledge distillation in federated learning was published on arXiv.",
+      "The research analyzes knowledge distillation as a communication-efficient alternative to parameter averaging.",
+      "Federated learning practitioners and researchers focusing on distributed machine learning efficiency are affected."
+    ]
+  },
+  {
+    "id": "46245ec9d0a528c7",
+    "title": "Does Image Disagreement Help Decide Which Breast Ultrasound Predictions to Defer?",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "[Automated summary unavailable] arXiv:2611.38027v1 Announce Type: new Abstract: Purpose: We test whether disagreement between two breast ultrasound image scores helps rank patient-level errors after accounting for confidence in…",
+    "summary_status": "pending_quota",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2611.38027",
+    "date": "2026-12-01T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-02T03:59:13.857289+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Research and Breakthroughs"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.38027",
+        "title": "Does Image Disagreement Help Decide Which Breast Ultrasound Predictions to Defer?",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "key_points": [
+      "Disagreement between two breast ultrasound image scores was evaluated for ranking patient-level prediction errors.",
+      "The method accounts for model confidence to better determine when automated medical predictions should be deferred.",
+      "Clinicians, medical imaging researchers, and healthcare AI developers are affected by these uncertainty estimation techniques."
+    ]
+  },
+  {
+    "id": "104cd0f440bfcd27",
+    "title": "Technical report on the unified GitHub Copilot inline suggestions model",
+    "company": "Microsoft VS Code",
+    "source": "VS Code Updates",
+    "summary": "GitHub released a technical report detailing the training, evaluation, and editor design behind its new unified inline code editing model for GitHub Copilot. The documentation covers how the unified model powers enhanced inline suggestions within developer environments. Developers and engineering teams utilizing GitHub Copilot are the primary audience for these performance and integration updates.",
+    "summary_status": "generated",
+    "content_fingerprint": "658dc840177dd6c2",
+    "url": "https://code.visualstudio.com/blogs/2026/12/01/technical-report-building-unified-inline-code-editing-model",
+    "date": "2026-12-01T00:00:00+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-02T03:59:13.855743+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Open Source",
+      "Applications and Products"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 6,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "GitHub published a technical report detailing the training, evaluation, and editor design of its unified inline code editing model.",
+      "The unified model standardizes and improves the performance of inline code suggestions within developer environments.",
+      "Developers and users of GitHub Copilot benefit from the upgraded editing capabilities and refined model architecture."
+    ],
+    "tags": [
+      "GitHub Copilot",
+      "Code Editing",
+      "AI Assistants",
+      "Developer Tools"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://code.visualstudio.com/blogs/2026/12/01/technical-report-building-unified-inline-code-editing-model",
+        "title": "Technical report on the unified GitHub Copilot inline suggestions model",
+        "publisher": "Microsoft VS Code"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
     "id": "7aadc3b33890a245",
     "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
     "company": "Ars Technica",
@@ -218,6 +1634,11 @@
         "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
         "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
         "publisher": "GitHub"
+      },
+      {
+        "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+        "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
+        "publisher": "GitHub"
       }
     ],
     "summary_provider": "gemini",
@@ -391,13 +1812,20 @@
     "tags": [
       "Olmicro",
       "Open-Source",
-      "Hybrid Models"
+      "Hybrid Models",
+      "DR Tulu 2",
+      "Allen Institute for AI"
     ],
-    "impact_score": 6,
+    "impact_score": 7,
     "sources": [
       {
         "url": "https://huggingface.co/blog/allenai/olmicro",
         "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+        "publisher": "Hugging Face"
+      },
+      {
+        "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+        "url": "https://huggingface.co/blog/allenai/dr-tulu2",
         "publisher": "Hugging Face"
       }
     ],
@@ -3006,6 +4434,51 @@
     "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2289651678-500x500.jpg"
   },
   {
+    "id": "4a39cf57bb34d2ba",
+    "title": "Art of play in the age of AI",
+    "company": "GitHub",
+    "source": "GitHub AI & Copilot",
+    "summary": "The GitHub Universe conference badge evolved into a hackable hardware device featuring a color screen, accelerometer sensors, and touch-sensitive gaming controls, encouraging developer experimentation. According to the Octoverse report, 40 percent of pull requests were initiated by AI agents by September, reflecting a rapid increase in AI-assisted development. This integration of AI allows developers to quickly build custom, single-use tools and prototype ideas through rapid tinkering and play.",
+    "summary_status": "generated",
+    "content_fingerprint": "923a8f2a7b067090",
+    "url": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai",
+    "date": "2026-11-25T16:00:00+00:00",
+    "category": "Opinion",
+    "fetched_at": "2026-12-02T03:59:13.855259+00:00",
+    "topics": [
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Open Source"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "key_points": [
+      "GitHub introduced an upgraded conference badge featuring a color screen, rechargeable battery, accelerometer, and gaming controls to encourage hardware hacking.",
+      "The Octoverse report revealed that AI agents initiated 40 percent of pull requests by September, up from 17 percent in March.",
+      "Software developers and conference attendees are affected, as accelerated AI tooling enables faster prototyping and custom tool creation for specific local use cases."
+    ],
+    "tags": [
+      "GitHub",
+      "GitHub Universe",
+      "GitHub Copilot",
+      "AI Agents"
+    ],
+    "impact_score": 4,
+    "sources": [
+      {
+        "url": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai",
+        "title": "Art of play in the age of AI",
+        "publisher": "GitHub"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://i.ytimg.com/vi/FAjvVlHRfy8/hqdefault.jpg"
+  },
+  {
     "id": "bbd93c6708a57349",
     "title": "How to choose the next safe step in application modernization",
     "company": "GitHub",
@@ -3044,6 +4517,11 @@
       {
         "url": "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization",
         "title": "How to choose the next safe step in application modernization",
+        "publisher": "GitHub"
+      },
+      {
+        "title": "How to choose the next safe step in application modernization",
+        "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization",
         "publisher": "GitHub"
       }
     ]
@@ -4329,6 +5807,11 @@
       {
         "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-ai-animation-and-rtx-tools",
         "title": "What’s New for Game Developers: AI Animation and RTX Tools",
+        "publisher": "NVIDIA"
+      },
+      {
+        "title": "What’s New for Game Developers: AI Animation and RTX Tools",
+        "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-ai-animation-and-rtx-tools-2",
         "publisher": "NVIDIA"
       }
     ],
@@ -8740,6 +10223,51 @@
     ]
   },
   {
+    "id": "998e79986e86429e",
+    "title": "The best things in open source are built together",
+    "company": "GitHub",
+    "source": "GitHub AI & Copilot",
+    "summary": "GitHub reported that public contributions on its platform reached 2.5 billion in 2026, driven heavily by open-source AI projects. To support this growth, GitHub launched two new open-source projects, including Replica, a design harness utilizing reinforcement learning for AI prototyping.",
+    "summary_status": "generated",
+    "content_fingerprint": "c26ea058342488e0",
+    "url": "https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together",
+    "date": "2026-11-19T16:00:00+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-02T03:59:13.855439+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Open Source"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "key_points": [
+      "Public contributions on GitHub more than doubled to 2.5 billion in 2026, with AI projects driving 60 percent of top growing repositories.",
+      "GitHub launched Replica, an open-source design harness that uses reinforcement learning to help designers and developers create AI-generated prototypes.",
+      "Open-source developers, designers, and AI tool builders benefit from these newly released frameworks and community growth."
+    ],
+    "tags": [
+      "GitHub",
+      "Replica",
+      "Open-Source",
+      "AI Prototyping",
+      "Reinforcement Learning"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together",
+        "title": "The best things in open source are built together",
+        "publisher": "GitHub"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://i.ytimg.com/vi/dcLy_Tq8LO4/hqdefault.jpg"
+  },
+  {
     "id": "c6b540ac1bf58e99",
     "title": "The Download: AI hype",
     "company": "MIT Technology Review",
@@ -11677,6 +13205,100 @@
         "publisher": "Simon Willison's Weblog"
       }
     ]
+  },
+  {
+    "id": "e43a708838a75f17",
+    "title": "Maintainers don’t need more AI bug reports. They need fixes.",
+    "company": "GitHub",
+    "source": "GitHub AI & Copilot",
+    "summary": "GitHub and Microsoft ran a pilot using an agentic scanning harness called Codename MDASH to find and fix security vulnerabilities in six open-source projects without overwhelming maintainers with raw scan reports. The pilot utilized Microsoft's MAI Cyber model alongside human verification from the Microsoft FORGE Lab to filter, verify, and privately report high-impact vulnerabilities with suggested fixes.",
+    "summary_status": "generated",
+    "content_fingerprint": "1477fde79ac44822",
+    "url": "https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes",
+    "date": "2026-11-17T18:29:29+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-02T03:59:13.855491+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Safety and Security",
+      "Open Source"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Microsoft and GitHub tested Codename MDASH and GitHub Security Lab triage agents to deliver verified vulnerability reports with human-checked fixes rather than raw, unverified AI scans to open-source maintainers.",
+      "Out of thousands of flagged issues across six open-source projects, rigorous filtering and human review resulted in 99 private reports sent to maintainers, leading to 55 fixes as of November 15.",
+      "Open-source maintainers, GitHub, and Microsoft benefit from reducing noise and focusing engineering effort directly on actionable vulnerability remediation."
+    ],
+    "tags": [
+      "GitHub",
+      "Microsoft",
+      "Codename MDASH",
+      "Open Source",
+      "Security Vulnerabilities"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes",
+        "title": "Maintainers don’t need more AI bug reports. They need fixes.",
+        "publisher": "GitHub"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://blog.github.com/wp-content/uploads/2026/11/01-participating-projects.png"
+  },
+  {
+    "id": "69bbd8eee6f197d0",
+    "title": "Building the Agent Host Protocol for sessions that continue across devices",
+    "company": "GitHub",
+    "source": "GitHub AI & Copilot",
+    "summary": "GitHub introduced the Agent Host Protocol (AHP), an open standard designed to enable continuous AI agent sessions across multiple devices and applications. The protocol decouples agent lifetimes from specific host environments like VS Code, allowing users to seamlessly transition agent workflows between desktop editors, mobile apps, and cloud environments.",
+    "summary_status": "generated",
+    "content_fingerprint": "3b9deef9b750aae7",
+    "url": "https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices",
+    "date": "2026-11-17T18:20:40+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-02T03:59:13.855562+00:00",
+    "topics": [
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Open Source",
+      "Applications and Products"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "GitHub developed the Agent Host Protocol (AHP) to support cross-device AI agent session continuity.",
+      "The standard prevents agents from being tied to a single application lifecycle, such as a local VS Code window.",
+      "Developers, IDE creators, and mobile application maintainers can use AHP to integrate cloud-based agents into custom workflows."
+    ],
+    "tags": [
+      "GitHub Copilot",
+      "Agent Host Protocol",
+      "AI Agents",
+      "VS Code"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices",
+        "title": "Building the Agent Host Protocol for sessions that continue across devices",
+        "publisher": "GitHub"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://blog.github.com/wp-content/uploads/2026/11/ahp-protocol-state.png"
   },
   {
     "id": "8f6af8c44a4a1bfb",
@@ -16185,6 +17807,11 @@
       {
         "url": "https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills",
         "title": "Build once, run on any agent: A practical guide to agent skills",
+        "publisher": "GitHub"
+      },
+      {
+        "title": "Build once, run on any agent: A practical guide to agent skills",
+        "url": "https://blog.github.com/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills",
         "publisher": "GitHub"
       }
     ]
