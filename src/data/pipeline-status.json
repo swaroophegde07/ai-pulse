@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-03T08:43:44.590764+00:00",
-  "overall_status": "degraded",
+  "generated_at": "2026-12-03T20:04:53.017024+00:00",
+  "overall_status": "healthy",
   "feed_health": {
     "total_configured_sources": 15,
     "enabled_sources": 14,
     "active_sources": 14,
-    "total_retained_articles": 1169
+    "total_retained_articles": 1178
   },
   "rss_sources": [
     {
@@ -14,9 +14,9 @@
       "url": "https://openai.com/news/rss.xml",
       "category": "Product Release",
       "status": "active",
-      "retained_articles_count": 147,
-      "last_checked": "2026-12-03T08:39:57.826018+00:00",
-      "raw_entries_count": 1441,
+      "retained_articles_count": 150,
+      "last_checked": "2026-12-03T20:02:15.040608+00:00",
+      "raw_entries_count": 1444,
       "relevant_articles_count": 10
     },
     {
@@ -26,7 +26,7 @@
       "category": "Research",
       "status": "active",
       "retained_articles_count": 32,
-      "last_checked": "2026-12-03T08:39:58.787693+00:00",
+      "last_checked": "2026-12-03T20:02:15.982457+00:00",
       "raw_entries_count": 100,
       "relevant_articles_count": 10
     },
@@ -36,9 +36,9 @@
       "url": "https://huggingface.co/blog/feed.xml",
       "category": "News",
       "status": "active",
-      "retained_articles_count": 82,
-      "last_checked": "2026-12-03T08:39:59.647786+00:00",
-      "raw_entries_count": 925,
+      "retained_articles_count": 84,
+      "last_checked": "2026-12-03T20:02:16.682447+00:00",
+      "raw_entries_count": 926,
       "relevant_articles_count": 10
     },
     {
@@ -48,7 +48,7 @@
       "category": "Product Release",
       "status": "active",
       "retained_articles_count": 23,
-      "last_checked": "2026-12-03T08:40:00.404123+00:00",
+      "last_checked": "2026-12-03T20:02:17.414649+00:00",
       "raw_entries_count": 10,
       "relevant_articles_count": 9
     },
@@ -59,7 +59,7 @@
       "category": "Product Release",
       "status": "active",
       "retained_articles_count": 5,
-      "last_checked": "2026-12-03T08:40:01.576606+00:00",
+      "last_checked": "2026-12-03T20:02:18.103081+00:00",
       "raw_entries_count": 50,
       "relevant_articles_count": 2
     },
@@ -70,7 +70,7 @@
       "category": "Research",
       "status": "active",
       "retained_articles_count": 22,
-      "last_checked": "2026-12-03T08:40:02.182665+00:00",
+      "last_checked": "2026-12-03T20:02:19.821410+00:00",
       "raw_entries_count": 10,
       "relevant_articles_count": 10
     },
@@ -81,7 +81,7 @@
       "category": "Research",
       "status": "active",
       "retained_articles_count": 10,
-      "last_checked": "2026-12-03T08:40:03.259911+00:00",
+      "last_checked": "2026-12-03T20:02:20.803210+00:00",
       "raw_entries_count": 15,
       "relevant_articles_count": 10
     },
@@ -92,7 +92,7 @@
       "category": "News",
       "status": "active",
       "retained_articles_count": 31,
-      "last_checked": "2026-12-03T08:40:05.257968+00:00",
+      "last_checked": "2026-12-03T20:02:22.271684+00:00",
       "raw_entries_count": 20,
       "relevant_articles_count": 9
     },
@@ -102,10 +102,10 @@
       "url": "https://www.technologyreview.com/feed/",
       "category": "News",
       "status": "active",
-      "retained_articles_count": 82,
-      "last_checked": "2026-12-03T08:40:06.245208+00:00",
+      "retained_articles_count": 84,
+      "last_checked": "2026-12-03T20:02:22.941640+00:00",
       "raw_entries_count": 10,
-      "relevant_articles_count": 11
+      "relevant_articles_count": 12
     },
     {
       "name": "arXiv cs.AI (Artificial Intelligence)",
@@ -114,7 +114,7 @@
       "category": "Research",
       "status": "active",
       "retained_articles_count": 293,
-      "last_checked": "2026-12-03T08:40:06.888978+00:00",
+      "last_checked": "2026-12-03T20:02:23.542459+00:00",
       "raw_entries_count": 408,
       "relevant_articles_count": 10
     },
@@ -125,7 +125,7 @@
       "category": "Research",
       "status": "active",
       "retained_articles_count": 276,
-      "last_checked": "2026-12-03T08:40:07.644283+00:00",
+      "last_checked": "2026-12-03T20:02:24.281651+00:00",
       "raw_entries_count": 398,
       "relevant_articles_count": 10
     },
@@ -144,10 +144,10 @@
       "url": "https://developer.nvidia.com/blog/feed",
       "category": "Product Release",
       "status": "active",
-      "retained_articles_count": 68,
-      "last_checked": "2026-12-03T08:40:08.359995+00:00",
+      "retained_articles_count": 69,
+      "last_checked": "2026-12-03T20:02:24.993941+00:00",
       "raw_entries_count": 100,
-      "relevant_articles_count": 8
+      "relevant_articles_count": 6
     },
     {
       "name": "OpenCode Updates",
@@ -156,7 +156,7 @@
       "category": "Product Release",
       "status": "active",
       "retained_articles_count": 37,
-      "last_checked": "2026-12-03T08:40:09.083650+00:00",
+      "last_checked": "2026-12-03T20:02:25.793714+00:00",
       "raw_entries_count": 10,
       "relevant_articles_count": 10
     },
@@ -166,8 +166,8 @@
       "url": "https://simonwillison.net/tags/ai.atom",
       "category": "Opinion",
       "status": "active",
-      "retained_articles_count": 61,
-      "last_checked": "2026-12-03T08:40:10.800185+00:00",
+      "retained_articles_count": 62,
+      "last_checked": "2026-12-03T20:02:27.047876+00:00",
       "raw_entries_count": 30,
       "relevant_articles_count": 9
     }
@@ -176,28 +176,26 @@
     {
       "name": "LiveBench",
       "type": "Benchmark Suite",
-      "status": "stale_fallback",
+      "status": "active",
       "release": "2026-10-14",
       "provenance": "Independent Evaluation",
       "url": "https://livebench.ai/",
       "license": "Apache-2.0",
-      "last_known_good_timestamp": "2026-12-02T15:26:04.268873+00:00",
-      "last_retrieval_time": "2026-12-03T08:43:38.259748+00:00",
+      "last_known_good_timestamp": "2026-12-03T20:04:45.818893+00:00",
+      "last_retrieval_time": "2026-12-03T20:04:45.818893+00:00",
       "last_successful_evaluation_date": null,
-      "warnings": [
-        "Preserved last-known-good benchmark snapshot from 2026-12-02T15:26:04.268873+00:00."
-      ],
-      "notes": "Contamination-free evaluations with monthly updated problems across reasoning, coding, and mathematics. (Preserved last-known-good fallback snapshot; live refresh degraded.)"
+      "warnings": [],
+      "notes": "Contamination-free evaluations with monthly updated problems across reasoning, coding, and mathematics."
     },
     {
       "name": "Chatbot Arena",
       "type": "Benchmark Suite",
-      "status": "stale_fallback",
+      "status": "active",
       "provenance": "Independent Evaluation",
       "url": "https://arena.ai/leaderboard",
       "license": "Apache-2.0 / CC-BY",
-      "last_known_good_timestamp": "2026-12-02T15:26:04.268873+00:00",
-      "last_retrieval_time": "2026-12-03T08:43:38.259748+00:00",
+      "last_known_good_timestamp": "2026-12-03T20:04:45.818893+00:00",
+      "last_retrieval_time": "2026-12-03T20:04:45.818893+00:00",
       "last_successful_evaluation_date": null,
       "notes": "Crowdsourced blind pairwise battles evaluated with Bradley-Terry Elo ratings across human preference and coding."
     },
@@ -230,8 +228,8 @@
   ],
   "summary": {
     "total_rss_sources": 15,
-    "active_benchmark_sources": 0,
-    "fallback_benchmark_sources": 2,
+    "active_benchmark_sources": 2,
+    "fallback_benchmark_sources": 0,
     "disabled_benchmark_sources": 3
   }
 }

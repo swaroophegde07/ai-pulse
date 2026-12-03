@@ -1,5 +1,312 @@
 [
   {
+    "id": "c67e06cdec4ecc76",
+    "title": "How to Validate an AI Factory Software Stack Ahead of Hardware Delivery",
+    "company": "NVIDIA",
+    "source": "NVIDIA Developer Blog",
+    "summary": "NVIDIA introduced Mokka and the DSX Air simulation platform to validate AI factory software stacks prior to physical hardware delivery. Platform teams can use these tools to test GPU software stacks without needing actual GPU hardware. This validation process helps ensure that complex data center infrastructure is fully operational before cluster deployment.",
+    "summary_status": "generated",
+    "content_fingerprint": "bc6d9d356f924d08",
+    "url": "https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery",
+    "date": "2026-12-03T17:56:44+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-03T20:04:45.623752+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Infrastructure and Hardware"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "NVIDIA launched Mokka and the DSX Air simulation platform for validating AI factory software stacks.",
+      "It enables software testing and validation of GPU stacks prior to receiving physical GPU hardware.",
+      "Data center platform teams and infrastructure engineers can use it to verify cluster readiness ahead of deployment."
+    ],
+    "tags": [
+      "NVIDIA",
+      "NVIDIA Mokka",
+      "DSX Air",
+      "AI Factory",
+      "GPU Infrastructure"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery",
+        "title": "How to Validate an AI Factory Software Stack Ahead of Hardware Delivery",
+        "publisher": "NVIDIA"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/nvidia-mokka-dsx-air-768x432.png"
+  },
+  {
+    "id": "c86dc9c84cf7f490",
+    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+    "company": "Hugging Face",
+    "source": "Hugging Face Blog",
+    "summary": "Molmo 3 extends open-source vision-language models by introducing native 3D spatial understanding and grounding capabilities. This development enables the model to reason about object locations and geometry within three-dimensional environments.",
+    "summary_status": "generated",
+    "content_fingerprint": "0841485e7399cc4b",
+    "url": "https://huggingface.co/blog/allenai/molmo3",
+    "date": "2026-12-03T15:55:32+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-03T20:04:45.622710+00:00",
+    "topics": [
+      "Models and Releases"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Molmo 3 added 3D understanding and grounding capabilities to an open vision-language model.",
+      "It enables precise spatial reasoning and object localization in three-dimensional environments.",
+      "Open-source AI researchers and developers working on embodied AI and robotics are affected."
+    ],
+    "tags": [
+      "Molmo",
+      "Vision-Language Models",
+      "3D Understanding",
+      "Open-Source"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://huggingface.co/blog/allenai/molmo3",
+        "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+        "publisher": "Hugging Face"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "4cb875fa8c036c79",
+    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "company": "OpenAI",
+    "source": "OpenAI News",
+    "summary": "Intuit and OpenAI have developed NightFalcon, a new system that combines business context with cyber capabilities to automate investigations. The tool aims to streamline security workflows and guide remediation for complex operations.",
+    "summary_status": "generated",
+    "content_fingerprint": "7621d506c73984b8",
+    "url": "https://openai.com/business/customer-stories/intuit",
+    "date": "2026-12-03T14:00:00+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-03T20:04:45.622455+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Safety and Security"
+    ],
+    "source_type": "Primary Source",
+    "priority_score": 4,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Intuit and OpenAI collaborated to build NightFalcon, combining business context with AI cyber capabilities.",
+      "It automates security investigations and provides guidance for remediation workflows.",
+      "Security teams and enterprise organizations managing complex workflows are directly affected."
+    ],
+    "tags": [
+      "Intuit",
+      "OpenAI",
+      "NightFalcon",
+      "Cybersecurity"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://openai.com/business/customer-stories/intuit",
+        "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+        "publisher": "OpenAI"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "fa27759fa4a0de69",
+    "title": "Rethinking governance for AI at scale",
+    "company": "MIT Technology Review",
+    "source": "MIT Technology Review",
+    "summary": "MIT Technology Review Insights surveyed 250 enterprise leaders across seven industries regarding their AI governance preparedness and vendor requirements. Mastercard chief AI and data officer Greg Ulrich emphasizes that effective AI governance must function as structural bedrock embedded in workflows rather than external scaffolding. The findings indicate that while embedded governance is not yet universal, adoption varies across different industry sectors.",
+    "summary_status": "generated",
+    "content_fingerprint": "0952449f0e21728c",
+    "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale",
+    "date": "2026-12-03T14:00:00+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-03T20:04:45.623089+00:00",
+    "topics": [
+      "Policy and Regulation",
+      "Business and Industry"
+    ],
+    "source_type": "Independent Reporting",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "key_points": [
+      "MIT Technology Review Insights surveyed 250 enterprise leaders across seven industries regarding enterprise AI governance preparedness and practices.",
+      "Mastercard chief AI and data officer Greg Ulrich highlights that effective governance must be embedded as structural bedrock within all workflows rather than added as an external layer.",
+      "Enterprise leaders, AI vendors, and organizations scaling AI deployments are affected by varying levels of governance adoption across sectors."
+    ],
+    "tags": [
+      "Mastercard",
+      "MIT Technology Review",
+      "AI Governance",
+      "Enterprise AI"
+    ],
+    "impact_score": 4,
+    "sources": [
+      {
+        "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale",
+        "title": "Rethinking governance for AI at scale",
+        "publisher": "MIT Technology Review"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Mastercard-e-Brief-cover.png"
+  },
+  {
+    "id": "7a799ca8f4754927",
+    "title": "Building for two complementary modes of AI work",
+    "company": "MIT Technology Review",
+    "source": "MIT Technology Review",
+    "summary": "Enterprise software firm DevRev outlines a workflow design framework dividing AI work into complementary 'teammates' and 'operators' modes. This approach is structured around a four-level autonomy scale ranging from information retrieval to cross-system coordination. The strategy addresses how organizations balance AI autonomy with human oversight in customer service and internal operations.",
+    "summary_status": "generated",
+    "content_fingerprint": "e516bec68e122cc1",
+    "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work",
+    "date": "2026-12-03T14:00:00+00:00",
+    "category": "Opinion",
+    "fetched_at": "2026-12-03T20:04:45.623167+00:00",
+    "topics": [
+      "Benchmarks and Evaluations",
+      "Business and Industry",
+      "Applications and Products"
+    ],
+    "source_type": "Independent Reporting",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "key_points": [
+      "DevRev CTO Ahmed Bashir proposed a framework separating AI work into assistive 'teammates' and autonomous 'operators'.",
+      "It establishes a four-level AI autonomy hierarchy to help organizations determine appropriate levels of workflow delegation and human oversight.",
+      "Enterprise software architects, IT administrators, and customer service leaders deploying AI systems are directly impacted."
+    ],
+    "tags": [
+      "DevRev",
+      "AI Agents",
+      "Workflow Automation",
+      "Enterprise AI"
+    ],
+    "impact_score": 4,
+    "sources": [
+      {
+        "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work",
+        "title": "Building for two complementary modes of AI work",
+        "publisher": "MIT Technology Review"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2242086687_c42369.jpg"
+  },
+  {
+    "id": "945434b71ed25cba",
+    "title": "How we measure alignment",
+    "company": "OpenAI",
+    "source": "OpenAI News",
+    "summary": "Alignment is measured using static evaluations, training and deployment monitoring, and adversarial auditing methods. Each approach provides distinct insights into model behavior while possessing specific limitations.",
+    "summary_status": "generated",
+    "content_fingerprint": "87f79632a0e4022c",
+    "url": "https://openai.com/index/how-we-measure-alignment",
+    "date": "2026-12-03T12:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-03T20:04:45.622336+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Safety and Security",
+      "Applications and Products"
+    ],
+    "source_type": "Primary Source",
+    "priority_score": 6,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Static evaluations, monitoring, and adversarial auditing are applied to measure AI alignment.",
+      "Understanding the capabilities and shortcomings of each evaluation method helps identify hidden risks in model behavior.",
+      "AI safety researchers and developers relying on robust model evaluation and safety verification are affected."
+    ],
+    "tags": [
+      "AI Alignment",
+      "Model Evaluation",
+      "Adversarial Auditing",
+      "AI Safety"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://openai.com/index/how-we-measure-alignment",
+        "title": "How we measure alignment",
+        "publisher": "OpenAI"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "3e66faa090f5761e",
+    "title": "Pillsbury is rethinking access to its collective legal knowledge",
+    "company": "OpenAI",
+    "source": "OpenAI News",
+    "summary": "Pillsbury is rethinking how it provides access to its collective legal knowledge by exploring artificial intelligence integration. Chief AI Officer Oz Benamram explains that the technology aims to help lawyers leverage prior work while keeping legal judgment strictly in human hands.",
+    "summary_status": "generated",
+    "content_fingerprint": "ac3cde9cf85d5ffc",
+    "url": "https://openai.com/business/customer-stories/pillsbury",
+    "date": "2026-12-03T08:00:00+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-03T20:04:45.622524+00:00",
+    "topics": [
+      "Coding and Developer Tools"
+    ],
+    "source_type": "Primary Source",
+    "priority_score": 1,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Primary lab announcement from OpenAI",
+    "why_it_matters": "",
+    "key_points": [
+      "Pillsbury's Chief AI Officer Oz Benamram discussed how the firm is leveraging AI to access prior legal work.",
+      "The initiative aims to improve legal efficiency by making past firm knowledge easily searchable while preserving human legal judgment.",
+      "Lawyers and legal professionals at Pillsbury are directly affected by this internal workflow evolution."
+    ],
+    "tags": [
+      "Legal Tech",
+      "Pillsbury",
+      "Artificial Intelligence"
+    ],
+    "impact_score": 4,
+    "sources": [
+      {
+        "url": "https://openai.com/business/customer-stories/pillsbury",
+        "title": "Pillsbury is rethinking access to its collective legal knowledge",
+        "publisher": "OpenAI"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
     "id": "cbe7fe7c43bf2c42",
     "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
     "company": "Hugging Face",
@@ -806,22 +1113,22 @@
     "title": "Tokens in Orbit: Collaborative Large AI Inference across Space, Aerial, and Ground Networks",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.LG (Machine Learning)",
-    "summary": "[Automated summary unavailable] arXiv:2612.02465v1 Announce Type: new Abstract: Large AI models are drastically reshaping human lives, but their surging inference demand is rapidly straining the existing ground-centric…",
-    "summary_status": "pending_quota",
-    "content_fingerprint": "",
+    "summary": "This article introduces space computing as a collaborative large AI inference infrastructure and presents SAGE-SD, a framework orchestrating terrestrial clouds, aerial nodes, and satellites. SAGE-SD distributes token drafting near ground users while utilizing orbital platforms for delayed verification, expert tasks, and caching. Evaluations demonstrate that SAGE-SD increases token throughput and reduces latency metrics compared to baseline approaches.",
+    "summary_status": "generated",
+    "content_fingerprint": "016f904e0955b067",
     "url": "https://arxiv.org/abs/2612.02465",
     "date": "2026-12-03T05:00:00+00:00",
     "category": "Research",
-    "fetched_at": "2026-12-03T08:43:07.035448+00:00",
+    "fetched_at": "2026-12-03T20:04:45.623509+00:00",
     "topics": [
-      "Models and Releases",
-      "Research and Breakthroughs",
-      "Infrastructure and Hardware"
+      "Benchmarks and Evaluations",
+      "Infrastructure and Hardware",
+      "Applications and Products"
     ],
     "source_type": "Research or Preprint",
-    "priority_score": 2,
-    "priority_label": "Worth a Look",
-    "priority_explanation": "Original research or technical finding",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
     "why_it_matters": "",
     "sources": [
       {
@@ -831,27 +1138,35 @@
       }
     ],
     "key_points": [
-      "A collaborative inference framework distributing large AI workloads across space, aerial, and ground networks was introduced.",
-      "It mitigates the infrastructure strain and capacity bottlenecks currently facing ground-centric AI inference systems.",
-      "Telecommunications providers, aerospace companies, and large-scale AI service operators are affected."
-    ]
+      "Proposed SAGE-SD, a collaborative inference framework integrating space, aerial, and ground networks to offload terrestrial cloud infrastructure.",
+      "Enables distributed AI processing by placing lightweight token drafting on the ground and leveraging orbital platforms for verification and caching.",
+      "Researchers and network engineers working on distributed AI inference and satellite computing systems are directly affected."
+    ],
+    "tags": [
+      "Edge AI",
+      "Satellite Computing",
+      "Large Language Models",
+      "Inference Optimization"
+    ],
+    "impact_score": 6,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "ed3913bfa13a95c7",
     "title": "Predicting Sepsis in Low-Resource Environments: A Deployable, Light Mixture of Experts Model",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.LG (Machine Learning)",
-    "summary": "[Automated summary unavailable] arXiv:2612.02472v1 Announce Type: new Abstract: Background: Sepsis is a leading cause of mortality inside and outside hospital settings worldwide. Because laboratory panels require specialized…",
-    "summary_status": "pending_quota",
-    "content_fingerprint": "",
+    "summary": "Researchers developed SEER, a tri-modal meta-ensemble machine learning model designed to predict sepsis within the first 30 minutes of patient arrival using routine vital signs and triage chief complaints. Trained on the MIMIC-IV-ED cohort and validated externally on Stanford MC-MED and eICU databases, SEER combines CatBoost, TriageCLIP, and velocity-aware GRU-D networks. The model achieved an AUROC of 0.909 on blind internal validation and outperformed traditional clinical scores like NEWS2, SIRS, and qSOFA on external test sets.",
+    "summary_status": "generated",
+    "content_fingerprint": "967d694fe0bf2f1f",
     "url": "https://arxiv.org/abs/2612.02472",
     "date": "2026-12-03T05:00:00+00:00",
     "category": "Research",
-    "fetched_at": "2026-12-03T08:43:07.035485+00:00",
+    "fetched_at": "2026-12-03T20:04:45.623586+00:00",
     "topics": [
       "Models and Releases",
-      "Coding and Developer Tools",
-      "Research and Breakthroughs"
+      "Applications and Products"
     ],
     "source_type": "Research or Preprint",
     "priority_score": 2,
@@ -866,25 +1181,35 @@
       }
     ],
     "key_points": [
-      "A lightweight Mixture of Experts model was developed to predict sepsis without relying on specialized laboratory panels.",
-      "The method enables deployable, data-efficient medical diagnostics in resource-constrained healthcare settings.",
-      "Healthcare providers and patients in low-resource environments affected by sepsis mortality stand to benefit."
-    ]
+      "SEER, a tri-modal meta-ensemble model utilizing routine vitals and triage notes, was developed and validated for early sepsis prediction.",
+      "The model achieved 0.909 AUROC on internal validation and surpassed traditional clinical scoring systems like NEWS2 and qSOFA on external datasets.",
+      "Emergency department clinicians, healthcare providers in low-resource environments, and emergency medicine researchers are affected by this deployable diagnostic tool."
+    ],
+    "tags": [
+      "Healthcare AI",
+      "Sepsis Prediction",
+      "Clinical Machine Learning",
+      "MIMIC-IV"
+    ],
+    "impact_score": 7,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "2e5acd0bb6dd0540",
     "title": "Weighing the World: How Physical Systems Can Hold Knowledge and Know",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.LG (Machine Learning)",
-    "summary": "[Automated summary unavailable] arXiv:2612.02590v1 Announce Type: new Abstract: What is it for a physical system to know about the world? We propose that knowledge is tracking, and knowing is intrinsic knowledge. A system holds…",
-    "summary_status": "pending_quota",
-    "content_fingerprint": "",
+    "summary": "This research paper proposes a formal framework defining knowledge in physical systems as tracking and intrinsic knowing, formalized through states and gradient descent. It demonstrates how components like attention heads and gated recurrent units develop intrinsic predictions during training to track causal relationships and compose explanations. The findings establish that capabilities such as two-hop question answering and induction head formation operate as physical systems holding and applying structured knowledge.",
+    "summary_status": "generated",
+    "content_fingerprint": "be5beb5da5c59832",
     "url": "https://arxiv.org/abs/2612.02590",
     "date": "2026-12-03T05:00:00+00:00",
     "category": "Research",
-    "fetched_at": "2026-12-03T08:43:07.035520+00:00",
+    "fetched_at": "2026-12-03T20:04:45.623665+00:00",
     "topics": [
-      "Research and Breakthroughs"
+      "Research and Breakthroughs",
+      "Applications and Products"
     ],
     "source_type": "Research or Preprint",
     "priority_score": 2,
@@ -899,23 +1224,32 @@
       }
     ],
     "key_points": [
-      "Proposed a theoretical framework defining knowledge as tracking and knowing as intrinsic knowledge within physical systems.",
-      "Provides a foundational perspective on how physical structures can hold and process knowledge beyond traditional symbolic models.",
-      "Affects cognitive scientists, physicists, and artificial intelligence researchers studying the philosophical and physical foundations of knowledge."
-    ]
+      "The authors propose a theoretical framework defining knowledge as tracking and intrinsic knowing within physical systems, mapped specifically to neural network mechanisms like gradient descent, attention heads, and gated recurrent units.",
+      "This perspective provides a rigorous mechanistic bridge between low-level network parameters and high-level cognitive properties like explanation, understanding, and causal tracking.",
+      "AI researchers, mechanistic interpretability practitioners, and foundational model developers gain a new theoretical lens for evaluating how transformers store and compose knowledge."
+    ],
+    "tags": [
+      "Mechanistic Interpretability",
+      "Transformers",
+      "Knowledge Representation",
+      "Attention Heads"
+    ],
+    "impact_score": 6,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "ff65bede6b8d5c7f",
     "title": "OpenCode v2.4.4",
     "company": "OpenCode",
     "source": "OpenCode Updates",
-    "summary": "[Automated summary unavailable] Highlights Custom Model Responses in HTTP Hooks : Plugins using the session.http.request hook can now set event.response to answer model HTTP requests directly, making custom gateways, mocks, and…",
-    "summary_status": "pending_quota",
-    "content_fingerprint": "",
+    "summary": "OpenCode v2.4.4 introduces custom model responses in HTTP hooks, pop-out settings windows with live synchronization, and deep linking for direct session navigation. The release also enables recommended APIs by default, updates workspace sandboxing, and includes numerous bug fixes for token counts, retries, and tool errors.",
+    "summary_status": "generated",
+    "content_fingerprint": "3514de63a5665278",
     "url": "https://github.com/anomalyco/opencode/releases/tag/v2.4.4",
     "date": "2026-12-03T00:37:51+00:00",
     "category": "Product Release",
-    "fetched_at": "2026-12-03T08:43:07.035651+00:00",
+    "fetched_at": "2026-12-03T20:04:45.623985+00:00",
     "topics": [
       "Models and Releases",
       "Coding and Developer Tools"
@@ -933,10 +1267,19 @@
       }
     ],
     "key_points": [
-      "OpenCode v2.4.4 introduced the ability for plugins utilizing the session.http.request hook to set event.response directly.",
-      "This enables developers to build custom gateways, mocks, and direct answers for model HTTP requests.",
-      "OpenCode users, plugin developers, and administrators managing custom model integrations are affected."
-    ]
+      "OpenCode released version 2.4.4 with updates including HTTP hook response interception, pop-out settings, and deep link session navigation.",
+      "The update improves core reliability by enabling recommended APIs by default, enhancing shell output handling, and tightening workspace sandbox security.",
+      "Developers, system administrators, and end-users leveraging OpenCode desktop and TUI environments are affected by these tool and UI improvements."
+    ],
+    "tags": [
+      "OpenCode",
+      "HTTP Hooks",
+      "MCP",
+      "Developer Tools"
+    ],
+    "impact_score": 4,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "b29cd02dde08de01",
@@ -1027,14 +1370,15 @@
     "title": "OpenCode vscode-v1.0.1: fix(tui): reload textarea keybindings live (#66127)",
     "company": "OpenCode",
     "source": "OpenCode Updates",
-    "summary": "[Automated summary unavailable] Co-authored-by: Dan Smolsky dannysmo@gmail.com",
-    "summary_status": "pending_quota",
-    "content_fingerprint": "",
+    "summary": "OpenCode has released vscode-v1.0.1, which includes a fix for reloading text area keybindings live in the terminal user interface. The update addresses issue #66127 and was co-authored by Dan Smolsky.",
+    "summary_status": "generated",
+    "content_fingerprint": "20c65caf76ecc73f",
     "url": "https://github.com/anomalyco/opencode/releases/tag/vscode-v1.0.1",
     "date": "2026-12-02T19:56:20+00:00",
     "category": "Product Release",
-    "fetched_at": "2026-12-03T08:43:07.035631+00:00",
+    "fetched_at": "2026-12-03T20:04:45.623937+00:00",
     "topics": [
+      "Models and Releases",
       "Coding and Developer Tools"
     ],
     "source_type": "Technical Publication",
@@ -1050,10 +1394,18 @@
       }
     ],
     "key_points": [
-      "OpenCode released version v1.0.1 of its VS Code integration to fix live reloading of text area keybindings in the TUI.",
-      "The patch resolves issue #66127, improving keyboard configuration responsiveness for developers.",
-      "Developers and users utilizing OpenCode within VS Code are affected by this update."
-    ]
+      "OpenCode released version vscode-v1.0.1 to fix live reloading of text area keybindings in the terminal user interface.",
+      "This patch improves responsiveness and configuration management for developers using the TUI.",
+      "Developers and users utilizing the OpenCode VS Code extension or TUI environment are affected."
+    ],
+    "tags": [
+      "OpenCode",
+      "VS Code",
+      "Developer Tools"
+    ],
+    "impact_score": 2,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "85f785e2b7269ec7",
@@ -5531,6 +5883,50 @@
     "summary_model": "gemini-3.5-flash-lite"
   },
   {
+    "id": "e079ec726cf17149",
+    "title": "Lenny's Podcast: Coding is solved—now what do we do?",
+    "company": "Simon Willison's Weblog",
+    "source": "Simon Willison – AI",
+    "summary": "An appearance on Lenny's Podcast discusses how widespread adoption of coding agents is shifting the role of software engineers away from writing code and toward architectural decision-making, management, and technical oversight. The conversation also explores broader industry topics including AI safety, human agency, and rapid changes across technical careers.",
+    "summary_status": "generated",
+    "content_fingerprint": "f6a76fd452cb678b",
+    "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast",
+    "date": "2026-11-29T23:58:09+00:00",
+    "category": "Opinion",
+    "fetched_at": "2026-12-03T20:04:45.624099+00:00",
+    "topics": [
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Safety and Security",
+      "Applications and Products"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "key_points": [
+      "Software engineering roles are shifting away from manual code authoring toward system design, performance trade-offs, and managing coding agents.",
+      "The conversation provides insider perspectives on the societal and operational impact of rapid AI adoption in software development.",
+      "Software engineers, technical leads, and industry observers tracking the evolution of AI-driven development workflows are directly affected."
+    ],
+    "tags": [
+      "AI Agents",
+      "Software Engineering",
+      "Lenny's Podcast"
+    ],
+    "impact_score": 4,
+    "sources": [
+      {
+        "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast",
+        "title": "Lenny's Podcast: Coding is solved—now what do we do?",
+        "publisher": "Simon Willison's Weblog"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
     "id": "d937d914194ad45a",
     "title": "OpenCode v2.4.3",
     "company": "OpenCode",
@@ -5619,6 +6015,48 @@
     "summary_provider": "gemini",
     "summary_model": "gemini-3.5-flash-lite",
     "image_url": "https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp"
+  },
+  {
+    "id": "edaed740a3692733",
+    "title": "Evaluating agents entirely on the Hub",
+    "company": "Hugging Face",
+    "source": "Hugging Face Blog",
+    "summary": "The evaluation of AI agents directly on the Hub platform. It outlines methodologies and frameworks for assessing agent performance in real-world environments.",
+    "summary_status": "generated",
+    "content_fingerprint": "fffca23b49d19beb",
+    "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+    "date": "2026-11-28T00:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-03T20:04:45.622767+00:00",
+    "topics": [
+      "AI Agents",
+      "Benchmarks and Evaluations"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "AI agents were evaluated entirely within the Hub environment.",
+      "This approach provides a standardized baseline for comparing agent capabilities in realistic deployment scenarios.",
+      "AI researchers and developers working on autonomous agent workflows are directly affected."
+    ],
+    "tags": [
+      "AI Agents",
+      "Evaluation",
+      "Hub"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+        "title": "Evaluating agents entirely on the Hub",
+        "publisher": "Hugging Face"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "c2bd7953104652e4",
