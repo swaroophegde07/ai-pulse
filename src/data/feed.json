@@ -1,5 +1,1145 @@
 [
   {
+    "id": "cbe7fe7c43bf2c42",
+    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+    "company": "Hugging Face",
+    "source": "Hugging Face Blog",
+    "summary": "VisionPsy2 is introduced as a new vision-language model designed to push performance boundaries for sub-1B parameter models running on-device. The model aims to achieve competitive multimodal capabilities while maintaining a compact footprint suitable for resource-constrained edge hardware.",
+    "summary_status": "generated",
+    "content_fingerprint": "a9e2c4f53f1698c0",
+    "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+    "date": "2026-12-03T05:01:31+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-03T08:43:07.033799+00:00",
+    "topics": [
+      "Models and Releases",
+      "Research and Breakthroughs"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "VisionPsy2 was released as a sub-1B parameter vision-language model optimized for on-device deployment.",
+      "It addresses the computational and memory constraints of edge hardware without sacrificing multimodal reasoning capabilities.",
+      "Edge AI developers and hardware manufacturers benefit from efficient vision-language models capable of local execution."
+    ],
+    "tags": [
+      "VisionPsy2",
+      "Vision-Language Models",
+      "On-Device AI",
+      "Edge AI",
+      "Small Language Models"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+        "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+        "publisher": "Hugging Face"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "0ebc61e33958e28f",
+    "title": "Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "This research evaluates how seven language model deployments respond to false verification reports in the Lean 4 proof assistant. The study measures initial decisions alongside final proof submissions across 14 pairs of elementary statements, finding that fabricated errors and successes significantly alter model behavior. The results demonstrate that initial decisions do not always predict final correctness in formal verification tasks.",
+    "summary_status": "generated",
+    "content_fingerprint": "0193db209fa0d722",
+    "url": "https://arxiv.org/abs/2612.02471",
+    "date": "2026-12-03T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-03T08:43:07.034366+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Seven language model deployments were tested on Lean 4 statements paired with intentionally misleading verification reports to evaluate proof handling.",
+      "Fabricated errors and successes heavily disrupted model performance, reducing correct keeps and revisions while showing that initial decisions do not guarantee final correctness.",
+      "Researchers, developers, and users of AI-assisted formal verification and automated theorem proving systems are directly affected by these reliability vulnerabilities."
+    ],
+    "tags": [
+      "Lean 4",
+      "Proof Assistant",
+      "Language Models",
+      "Formal Verification"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.02471",
+        "title": "Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "2ae32666a24a964b",
+    "title": "A possible path towards intelligence",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers propose a toy model of a critical neural network poised at a structural phase transition between large-world and small-world architectures. The network self-organises into a random tiling with a spectral dimension matching the human connectome, enabling optimal learning and Levy-distributed jumps between distant cognitive attractors. This structural criticality supports simultaneous coherent computation and distant conceptual associations.",
+    "summary_status": "generated",
+    "content_fingerprint": "ce8fcfe589b0c073",
+    "url": "https://arxiv.org/abs/2612.02533",
+    "date": "2026-12-03T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-03T08:43:07.034426+00:00",
+    "topics": [
+      "Models and Releases",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "A neural network model was developed that operates at a structural phase transition between recurrent and random architectures, matching the human connectome's spectral dimension.",
+      "This critical network organization achieves optimal learning of fine details and broad features while producing Levy-distributed jumps associated with creative thinking.",
+      "AI researchers and neuroscientists studying neural network architectures, cognitive modeling, and the structural foundations of intelligence are affected."
+    ],
+    "tags": [
+      "Neural Networks",
+      "Cognitive Architecture",
+      "Human Connectome",
+      "Criticality",
+      "Theoretical Neuroscience"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.02533",
+        "title": "A possible path towards intelligence",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "ad1d68cc6de66734",
+    "title": "Language models as blind estimators of real-world health data",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers tested nineteen current and eight earlier large language models from Anthropic, OpenAI, and Google on estimating unpublished figures derived from real-world health datasets such as NHANES, MIMIC-IV, and All of Us. The top-performing model configuration achieved an error ratio of 0.56, with its 90 percent intervals capturing the true values 89 to 91 percent of the time, demonstrating that frontier models can accurately estimate unpublished data and exhibit good calibration. However, most errors remained systematic and shared across different vendors.",
+    "summary_status": "generated",
+    "content_fingerprint": "237c0f6bd2f7a513",
+    "url": "https://arxiv.org/abs/2612.02538",
+    "date": "2026-12-03T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-03T08:43:07.034487+00:00",
+    "topics": [
+      "Models and Releases",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Evaluated 27 LLM configurations across 150 unpublished quantitative questions from major real-world health datasets.",
+      "Demonstrates that frontier models can estimate unpublished health figures within 10 percent of the truth for up to half of questions while remaining well-calibrated.",
+      "Health researchers, clinical data analysts, and AI developers utilizing foundation models for quantitative health data estimation."
+    ],
+    "tags": [
+      "Large Language Models",
+      "Healthcare AI",
+      "Benchmark",
+      "Anthropic",
+      "OpenAI"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.02538",
+        "title": "Language models as blind estimators of real-world health data",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "61c712001709de06",
+    "title": "Answer-Only Accuracy Measures the Wrong Construct: An Anti-Guessing Verification-Gap Protocol for Trustworthy Olympiad-Math Evaluation",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers demonstrate that answer-only accuracy in LLM math evaluation fails to measure valid reasoning on olympiad problems, allowing models to score through guessing. To address this, they introduce a filtering pipeline that removes guessable problems and present Numina-HARD-guess, a new benchmark of 881 problems with a significantly lower relative verification gap than AIME baselines. The methodology utilizes a triple-judge consensus aggregator validated against human-graded International Mathematical Olympiad examples.",
+    "summary_status": "generated",
+    "content_fingerprint": "1cdbaeb198da571e",
+    "url": "https://arxiv.org/abs/2612.02543",
+    "date": "2026-12-03T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-03T08:43:07.034550+00:00",
+    "topics": [
+      "Models and Releases",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers identified a measurement failure in answer-only LLM math evaluation and introduced a multi-stage filtering pipeline to create the Numina-HARD-guess benchmark of 881 olympiad problems.",
+      "This matters because it mitigates the impact of lucky guessing on reasoning benchmarks, yielding a lower relative verification gap of 21.4% across 8 held-out models compared to the 41.74% AIME baseline.",
+      "LLM developers and researchers evaluating mathematical reasoning capabilities on complex olympiad-style problems are directly affected by this benchmarking protocol."
+    ],
+    "tags": [
+      "Mathematical Reasoning",
+      "LLM Evaluation",
+      "NuminaMath",
+      "Benchmarks",
+      "Olympiad Math"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.02543",
+        "title": "Answer-Only Accuracy Measures the Wrong Construct: An Anti-Guessing Verification-Gap Protocol for Trustworthy Olympiad-Math Evaluation",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "f2bd9a461633128b",
+    "title": "Multimodal AI Detection In Two Words",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers propose a unified multimodal AI detection method that extends neologism learning by adding two tokens to a frozen multimodal LLM vocabulary and training only their embedding rows. This approach enables a single model to classify real versus AI-generated content across text, image, audio, and video without modality-specific heads or human-annotated explanations. The trained tokens encode predictions in the next-token distribution and transfer effectively to held-out modalities.",
+    "summary_status": "generated",
+    "content_fingerprint": "4a6229ce8cb514d6",
+    "url": "https://arxiv.org/abs/2612.02621",
+    "date": "2026-12-03T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-03T08:43:07.034616+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "A unified multimodal detection method was developed by training only two vocabulary tokens on top of a frozen multimodal LLM.",
+      "It enables explainable classification across text, image, audio, and video modalities using a shared embedding space without modality-specific heads.",
+      "AI developers and security researchers working on content authentication and automated detection systems are directly affected."
+    ],
+    "tags": [
+      "Multimodal AI",
+      "AI Detection",
+      "Multimodal LLM",
+      "Neologism Learning"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.02621",
+        "title": "Multimodal AI Detection In Two Words",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "f45dbace57f81ae9",
+    "title": "Detecting Abliteration as a Projection of the Base Weights",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers propose a novel statistic to detect abliteration, a technique used to remove refusal behavior from open-weight language models, by measuring the deviation of weight differences from a projection of the base weights. Evaluated across 72 labeled public derivatives from five base models, the proposed statistic successfully distinguished all 14 abliterated models from the 58 others. The method remains effective even when multiple directions are removed or when followed by fine-tuning, provided the subsequent change is not significantly larger than the initial edit.",
+    "summary_status": "generated",
+    "content_fingerprint": "9cb8481adca39adb",
+    "url": "https://arxiv.org/abs/2612.02704",
+    "date": "2026-12-03T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-03T08:43:07.034667+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "A new statistical method was developed to detect abliteration in open-weight language models by analyzing weight matrix differences as projections of base weights.",
+      "The statistic successfully separates abliterated models from non-abliterated variants and remains robust against multiple removed directions and subsequent fine-tuning.",
+      "Open-weight model developers, security researchers, and safety auditors can use this detection statistic to identify modified models."
+    ],
+    "tags": [
+      "Abliteration",
+      "Open-Weight Models",
+      "Model Safety",
+      "Weight Analysis"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.02704",
+        "title": "Detecting Abliteration as a Projection of the Base Weights",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "1b7b17ee6bceae46",
+    "title": "Language as a First-Class Citizen in Multimodal Representation Learning",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers introduce Language-Native representations to decouple perceptual encoders from specific language models, allowing any frozen encoder to connect to arbitrary unseen LLMs without retraining or multimodal pairs. The framework optimizes the language-shared variance fraction during training by orthogonally splitting features into shared and private subspaces. This approach enables modular transfer across six LLM families for vision, audio, video, and 3D fMRI modalities with zero target-LLM weight updates.",
+    "summary_status": "generated",
+    "content_fingerprint": "659264952148d740",
+    "url": "https://arxiv.org/abs/2612.02712",
+    "date": "2026-12-03T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-03T08:43:07.034736+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "A new framework was developed to train perceptual encoders that arbitrary unseen LLMs can read directly via Language-Native representations, optimizing the language-shared variance fraction during training.",
+      "It eliminates the need to retrain encoders for new language backbones or use target-LLM multimodal pairs, enabling any frozen LLM to connect in under a minute.",
+      "Multimodal researchers, AI developers, and system architects working with MLLMs across vision, audio, video, and 3D fMRI are affected."
+    ],
+    "tags": [
+      "Multimodal Large Language Models",
+      "Representation Learning",
+      "Perceptual Encoders",
+      "Modular AI"
+    ],
+    "impact_score": 8,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.02712",
+        "title": "Language as a First-Class Citizen in Multimodal Representation Learning",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "f9342788291e72fe",
+    "title": "Learning from Failures via Privileged Self-Distillation in VLAs for Autonomous Driving",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "The researchers introduce CritiqueWheel, a privileged self-distillation framework designed to improve vision-language-action models for autonomous driving by leveraging textual critiques of model failures during training. A teacher model uses failed trajectories and ground-truth critiques as privileged context, and its behavior is then distilled into an unprivileged student model using a privileged information bottleneck. Evaluations on the WOD-E2E and NAVSIM benchmarks demonstrate that this approach achieves state-of-the-art rater feedback scores and improves pseudo-closed-loop planning across multiple VLA backbones.",
+    "summary_status": "generated",
+    "content_fingerprint": "e0fa0949b868a1a0",
+    "url": "https://arxiv.org/abs/2612.02720",
+    "date": "2026-12-03T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-03T08:43:07.034796+00:00",
+    "topics": [
+      "Models and Releases",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "CritiqueWheel uses VLM-generated textual critiques of trajectory failures as privileged supervision to distill robust deployment policies in vision-language-action models.",
+      "The method addresses the trade-off between corrective feedback exploitation and distillability by introducing a privileged information bottleneck that regularizes the teacher model.",
+      "Autonomous driving developers and researchers utilizing open-source vision-language-action models benefit from improved downstream driving metrics and pseudo-closed-loop planning."
+    ],
+    "tags": [
+      "Vision-Language-Action Models",
+      "Autonomous Driving",
+      "Self-Distillation",
+      "Robotics"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.02720",
+        "title": "Learning from Failures via Privileged Self-Distillation in VLAs for Autonomous Driving",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "cce751d54fea4266",
+    "title": "CogArch: An Empirical Study of Human-Inspired Components in a Self-Improving Language Model Team",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "The researchers developed CogArch, a multi-agent language model team using Qwen2.5-1.5B-Instruct that combines persona-prompted specialists, a learned coordinator, and episodic memory to improve through self-fine-tuning. Empirical evaluations across eight benchmarks showed that learning to select among diverse specialist answers improves performance, whereas episodic memory and specific personas can degrade accuracy. These findings demonstrate how selective coordination enables smaller models to improve from their own outcomes without narrowing problem-solving capabilities.",
+    "summary_status": "generated",
+    "content_fingerprint": "0520c9e1326fc158",
+    "url": "https://arxiv.org/abs/2612.02741",
+    "date": "2026-12-03T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-03T08:43:07.034862+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "CogArch was introduced as a multi-agent language model team architecture featuring four persona specialists, a learned coordinator, and episodic memory, evaluated across 21 preregistered runs on eight benchmarks.",
+      "The study demonstrated that a learned coordinator successfully selects correct specialist answers better than majority voting, but raw episodic memory and personas can actually lower model accuracy.",
+      "AI researchers and developers working on multi-agent systems, self-improving language models, and architectural components for small language models are directly affected."
+    ],
+    "tags": [
+      "CogArch",
+      "Qwen2.5-1.5B-Instruct",
+      "Multi-Agent Systems",
+      "Self-Improving Models",
+      "Cognitive Architecture"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.02741",
+        "title": "CogArch: An Empirical Study of Human-Inspired Components in a Self-Improving Language Model Team",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "496594eab05e582d",
+    "title": "HELIOS: Generative Multi-modal Imputation Preserves Turbulent Instability Signatures in Fusion Plasmas",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers introduce HELIOS, a self-supervised flow-matching generative model designed for multi-modal imputation in fusion plasmas using DIII-D measurements. The model conditionally reconstructs any-to-any diagnostic families while preserving global temperature profile structures and turbulent fluctuation signatures. Furthermore, downstream applications demonstrate that HELIOS maintains critical physical information needed for confinement-state recognition and edge-localized-mode onset detection.",
+    "summary_status": "generated",
+    "content_fingerprint": "82a67fddfccb293e",
+    "url": "https://arxiv.org/abs/2612.02743",
+    "date": "2026-12-03T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-03T08:43:07.034925+00:00",
+    "topics": [
+      "Models and Releases",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "HELIOS, a self-supervised flow-matching generative model, was developed to handle multi-modal imputation and reconstruct missing diagnostic waveforms in fusion plasmas.",
+      "The model successfully preserves global temperature profile structures and turbulent fluctuation relationships, preventing the distortions introduced by standard local interpolation.",
+      "Fusion researchers, plasma-state inference systems, and diagnostic modeling teams benefit from the reusable interface that preserves critical downstream physical information."
+    ],
+    "tags": [
+      "HELIOS",
+      "Fusion Plasmas",
+      "Generative Models",
+      "Multi-modal Imputation",
+      "Diagnostics"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.02743",
+        "title": "HELIOS: Generative Multi-modal Imputation Preserves Turbulent Instability Signatures in Fusion Plasmas",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "805c6d090dac7680",
+    "title": "Bipartite Edge Recovery in Formalized Mathematics",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers introduce a method for bipartite edge recovery and autoformalization to link natural-language mathematics sources to formal-language libraries using gradient-boosted edge scores, global assignment, and LLM deferral. Evaluated across six Lean and LaTeX projects, the pipeline improves precision and F1 score compared to an LLM-only baseline while reducing API costs by more than half. This approach enhances the verification and translation of machine-checked mathematics libraries.",
+    "summary_status": "generated",
+    "content_fingerprint": "a791b5b19679fd15",
+    "url": "https://arxiv.org/abs/2612.02458",
+    "date": "2026-12-03T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-03T08:43:07.034992+00:00",
+    "topics": [
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "A pipeline combining gradient-boosted edge scores, global assignment, and LLM deferral was developed to recover and generate cross-edges between natural-language LaTeX and formal Lean libraries.",
+      "The method improves edge precision and F1 score over an LLM-only baseline at less than half the API cost and transfers to improved formalization of research mathematics.",
+      "Mathematicians, automated theorem proving researchers, and developers of machine-checked math libraries are affected by this advancement."
+    ],
+    "tags": [
+      "Formal Verification",
+      "Autoformalization",
+      "Lean",
+      "Knowledge Graphs"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.02458",
+        "title": "Bipartite Edge Recovery in Formalized Mathematics",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "5117fd0ec4d0a219",
+    "title": "Born Attention is Linear: Exact Sub-Quadratic Attention and Constant-State Inference from Quantum Measurement",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers introduce Born-rule attention, an exact sub-quadratic attention mechanism derived from quantum measurement probabilities that enables O(T d^2) causal recurrence and constant-state decoding independent of sequence length. Implemented on an A100 GPU, the approach achieves constant-state decoding using 6.4 MB per layer at 0.12 ms per token at any length while matching softmax performance under complex residual streams. At 128k context on PG-19, the method outperforms standard softmax and enables efficient long-context language modeling.",
+    "summary_status": "generated",
+    "content_fingerprint": "965032a977dc80cb",
+    "url": "https://arxiv.org/abs/2612.02459",
+    "date": "2026-12-03T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-03T08:43:07.035057+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Born-rule attention uses a finite rank-one density-matrix feature map to provide an exact sub-quadratic linear attention variant with constant-state decoding.",
+      "It reduces memory consumption to 6.4 MB per layer at 0.12 ms per token on an A100 and outperforms softmax at 128k context on PG-19.",
+      "Machine learning researchers and developers building long-context transformer architectures are directly affected."
+    ],
+    "tags": [
+      "Linear Attention",
+      "Quantum Measurement",
+      "Transformer Architecture",
+      "Long-Context Modeling"
+    ],
+    "impact_score": 8,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.02459",
+        "title": "Born Attention is Linear: Exact Sub-Quadratic Attention and Constant-State Inference from Quantum Measurement",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "69e16888d31f6dea",
+    "title": "Linked flows - accelerating flow matching using instantaneous transformations",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers proposed linked flows, a novel framework that enables fast and accurate one-step sample generation and density estimation by solving an optimal transport problem to link data and latent samples. This method eliminates the need for expensive differential equation evaluations required by traditional flow matching. Experimental results demonstrate that linked flows outperform conventional flow matching approaches in both speed and accuracy by an order of magnitude.",
+    "summary_status": "generated",
+    "content_fingerprint": "aa559f3d99148659",
+    "url": "https://arxiv.org/abs/2612.02460",
+    "date": "2026-12-03T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-03T08:43:07.035131+00:00",
+    "topics": [
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "A new framework called linked flow was introduced to enable one-step generation and density estimation via optimal transport.",
+      "It removes the need for expensive differential equation evaluations, achieving speed and accuracy improvements of at least an order of magnitude over traditional flow matching.",
+      "Machine learning researchers and practitioners utilizing generative modeling and normalizing flows are directly affected."
+    ],
+    "tags": [
+      "Flow Matching",
+      "Normalizing Flows",
+      "Optimal Transport",
+      "Generative Modeling"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.02460",
+        "title": "Linked flows - accelerating flow matching using instantaneous transformations",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "930bdbcf057a7cbd",
+    "title": "Convolutional Neural Network-Driven Item Response Theory: Mechanisms for Accuracy Improvement in Computerized Adaptive Testing",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "This study proposes a novel fusion framework that integrates Convolutional Neural Networks with Item Response Theory to address limitations in Computerized Adaptive Testing. The approach leverages CNN's feature extraction capabilities to improve parameter estimation accuracy and adaptability to small-sample data.",
+    "summary_status": "generated",
+    "content_fingerprint": "8c34c01868e8d1a7",
+    "url": "https://arxiv.org/abs/2612.02461",
+    "date": "2026-12-03T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-03T08:43:07.035196+00:00",
+    "topics": [
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "A novel fusion framework integrating Convolutional Neural Networks with Item Response Theory was proposed for Computerized Adaptive Testing.",
+      "The method resolves traditional challenges including poor small-sample data adaptability, insufficient parameter estimation accuracy, and dynamic response lag.",
+      "Psychometric researchers and educational technology developers utilizing Computerized Adaptive Testing are directly affected."
+    ],
+    "tags": [
+      "Convolutional Neural Networks",
+      "Item Response Theory",
+      "Computerized Adaptive Testing",
+      "Psychometrics"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.02461",
+        "title": "Convolutional Neural Network-Driven Item Response Theory: Mechanisms for Accuracy Improvement in Computerized Adaptive Testing",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "8c78ea2e900efaab",
+    "title": "SympNO: Intrinsic structure-preserving symplectic neural operator for Hamiltonian PDEs",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers introduce SympNO, an intrinsically structure-preserving symplectic neural operator designed to learn flow maps of Hamiltonian PDEs by extending G-SympNet into an operator setting with a functional gradient module. The method proves capable of approximating fixed-time flow maps of autonomous Hamiltonian PDEs to arbitrary accuracy. Numerical experiments demonstrate that SympNO outperforms G-SympNet, standard FNO, and SNO on the wave, Klein-Gordon, and Schrodinger equations in both one-step and long-time predictions.",
+    "summary_status": "generated",
+    "content_fingerprint": "d2b9abadc15d056a",
+    "url": "https://arxiv.org/abs/2612.02462",
+    "date": "2026-12-03T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-03T08:43:07.035255+00:00",
+    "topics": [
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers developed SympNO, a symplectic neural operator that extends G-SympNet to infinite-dimensional function spaces using a functional gradient module.",
+      "It accurately approximates fixed-time flow maps of autonomous Hamiltonian PDEs while outperforming baseline models like G-SympNet, FNO, and SNO on long-time predictions.",
+      "Machine learning researchers and scientists modeling physical systems governed by Hamiltonian PDEs are directly impacted by this architecture."
+    ],
+    "tags": [
+      "Neural Operators",
+      "Hamiltonian PDEs",
+      "Symplectic Neural Networks",
+      "Mathematical Physics"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.02462",
+        "title": "SympNO: Intrinsic structure-preserving symplectic neural operator for Hamiltonian PDEs",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "77111037ace308cd",
+    "title": "SCOPE: Decoupling Condition Scaffolds from Diffusion Targets for Probabilistic Traffic Imputation",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "The authors introduce SCOPE, a boundary-scaffolded conditional diffusion model designed for probabilistic traffic imputation under incomplete observations and contiguous sensor outages. SCOPE utilizes a fixed bidirectional scaffold combined with structured state-space modeling and parallel temporal and sensor attention to reconstruct missing values. Evaluations on the PeMS08 dataset demonstrate significant error reductions compared to baseline models like CSDI, particularly in block-missing scenarios.",
+    "summary_status": "generated",
+    "content_fingerprint": "7f61c5e0f5689614",
+    "url": "https://arxiv.org/abs/2612.02463",
+    "date": "2026-12-03T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-03T08:43:07.035326+00:00",
+    "topics": [
+      "Models and Releases",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "SCOPE, a conditional diffusion model that decouples condition scaffolds from diffusion targets, was introduced for probabilistic traffic imputation.",
+      "The method reduces block-missing MAE by 21.61% and MSE by 47.59% relative to CSDI on the PeMS08 dataset by using an explicit boundary scaffold and state-space modeling.",
+      "Intelligent transportation system researchers and engineers working on sensor network data imputation and traffic forecasting are directly affected."
+    ],
+    "tags": [
+      "Diffusion Models",
+      "Traffic Imputation",
+      "Time Series",
+      "State-Space Models"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.02463",
+        "title": "SCOPE: Decoupling Condition Scaffolds from Diffusion Targets for Probabilistic Traffic Imputation",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "2b7cd68f83ca637f",
+    "title": "SOM-Gold: Comparative Representation Learning Framework for Hyperspectral Mineral Exploration",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "The researchers present SOM-Gold, a comparative representation learning framework for hyperspectral mineral exploration using EnMAP imagery over the Tibooburra gold district in Australia. They evaluate Self-Organising Maps against dimensionality reduction methods like PCA and autoencoders combined with k-means clustering to discriminate basement rocks from sedimentary cover. Results indicate that while dimensionality reduction yields higher overall accuracy, SOMs achieve superior balanced accuracy and basement recall for target identification.",
+    "summary_status": "generated",
+    "content_fingerprint": "5803853aaef7073a",
+    "url": "https://arxiv.org/abs/2612.02464",
+    "date": "2026-12-03T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-03T08:43:07.035386+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "A comparative framework was developed evaluating Self-Organising Maps against PCA and autoencoders with k-means clustering for hyperspectral mineral exploration.",
+      "Self-Organising Maps achieved the highest balanced accuracy (0.563) and Kanimblan basement recall (0.766) compared to alternative approaches.",
+      "Geologists and remote sensing researchers conducting reconnaissance mineral exploration in data-scarce regions are affected."
+    ],
+    "tags": [
+      "Hyperspectral Imaging",
+      "Representation Learning",
+      "Mineral Exploration",
+      "Self-Organising Maps"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.02464",
+        "title": "SOM-Gold: Comparative Representation Learning Framework for Hyperspectral Mineral Exploration",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "331b06e0f1d89a00",
+    "title": "Tokens in Orbit: Collaborative Large AI Inference across Space, Aerial, and Ground Networks",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "[Automated summary unavailable] arXiv:2612.02465v1 Announce Type: new Abstract: Large AI models are drastically reshaping human lives, but their surging inference demand is rapidly straining the existing ground-centric…",
+    "summary_status": "pending_quota",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2612.02465",
+    "date": "2026-12-03T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-03T08:43:07.035448+00:00",
+    "topics": [
+      "Models and Releases",
+      "Research and Breakthroughs",
+      "Infrastructure and Hardware"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.02465",
+        "title": "Tokens in Orbit: Collaborative Large AI Inference across Space, Aerial, and Ground Networks",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "key_points": [
+      "A collaborative inference framework distributing large AI workloads across space, aerial, and ground networks was introduced.",
+      "It mitigates the infrastructure strain and capacity bottlenecks currently facing ground-centric AI inference systems.",
+      "Telecommunications providers, aerospace companies, and large-scale AI service operators are affected."
+    ]
+  },
+  {
+    "id": "ed3913bfa13a95c7",
+    "title": "Predicting Sepsis in Low-Resource Environments: A Deployable, Light Mixture of Experts Model",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "[Automated summary unavailable] arXiv:2612.02472v1 Announce Type: new Abstract: Background: Sepsis is a leading cause of mortality inside and outside hospital settings worldwide. Because laboratory panels require specialized…",
+    "summary_status": "pending_quota",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2612.02472",
+    "date": "2026-12-03T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-03T08:43:07.035485+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.02472",
+        "title": "Predicting Sepsis in Low-Resource Environments: A Deployable, Light Mixture of Experts Model",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "key_points": [
+      "A lightweight Mixture of Experts model was developed to predict sepsis without relying on specialized laboratory panels.",
+      "The method enables deployable, data-efficient medical diagnostics in resource-constrained healthcare settings.",
+      "Healthcare providers and patients in low-resource environments affected by sepsis mortality stand to benefit."
+    ]
+  },
+  {
+    "id": "2e5acd0bb6dd0540",
+    "title": "Weighing the World: How Physical Systems Can Hold Knowledge and Know",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "[Automated summary unavailable] arXiv:2612.02590v1 Announce Type: new Abstract: What is it for a physical system to know about the world? We propose that knowledge is tracking, and knowing is intrinsic knowledge. A system holds…",
+    "summary_status": "pending_quota",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2612.02590",
+    "date": "2026-12-03T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-03T08:43:07.035520+00:00",
+    "topics": [
+      "Research and Breakthroughs"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.02590",
+        "title": "Weighing the World: How Physical Systems Can Hold Knowledge and Know",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "key_points": [
+      "Proposed a theoretical framework defining knowledge as tracking and knowing as intrinsic knowledge within physical systems.",
+      "Provides a foundational perspective on how physical structures can hold and process knowledge beyond traditional symbolic models.",
+      "Affects cognitive scientists, physicists, and artificial intelligence researchers studying the philosophical and physical foundations of knowledge."
+    ]
+  },
+  {
+    "id": "ff65bede6b8d5c7f",
+    "title": "OpenCode v2.4.4",
+    "company": "OpenCode",
+    "source": "OpenCode Updates",
+    "summary": "[Automated summary unavailable] Highlights Custom Model Responses in HTTP Hooks : Plugins using the session.http.request hook can now set event.response to answer model HTTP requests directly, making custom gateways, mocks, and…",
+    "summary_status": "pending_quota",
+    "content_fingerprint": "",
+    "url": "https://github.com/anomalyco/opencode/releases/tag/v2.4.4",
+    "date": "2026-12-03T00:37:51+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-03T08:43:07.035651+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://github.com/anomalyco/opencode/releases/tag/v2.4.4",
+        "title": "OpenCode v2.4.4",
+        "publisher": "OpenCode"
+      }
+    ],
+    "key_points": [
+      "OpenCode v2.4.4 introduced the ability for plugins utilizing the session.http.request hook to set event.response directly.",
+      "This enables developers to build custom gateways, mocks, and direct answers for model HTTP requests.",
+      "OpenCode users, plugin developers, and administrators managing custom model integrations are affected."
+    ]
+  },
+  {
+    "id": "b29cd02dde08de01",
+    "title": "The demand for frontier intelligence",
+    "company": "OpenAI",
+    "source": "OpenAI News",
+    "summary": "OpenAI Economic Research investigated how businesses utilize frontier reasoning models. The study details how usage patterns and demand vary across different professional roles and organizational capabilities.",
+    "summary_status": "generated",
+    "content_fingerprint": "87790117cebb069b",
+    "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "date": "2026-12-02T20:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-03T08:43:07.033288+00:00",
+    "topics": [
+      "Models and Releases",
+      "Applications and Products"
+    ],
+    "source_type": "Primary Source",
+    "priority_score": 6,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "OpenAI Economic Research analyzed the enterprise adoption and usage patterns of frontier reasoning models.",
+      "The findings provide empirical insight into how specific business roles and capabilities leverage advanced AI reasoning.",
+      "Enterprise leaders, economists, and organizations deploying frontier AI models are affected by these insights."
+    ],
+    "tags": [
+      "OpenAI",
+      "Economic Research",
+      "Frontier Models",
+      "AI Adoption"
+    ],
+    "impact_score": 4,
+    "sources": [
+      {
+        "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+        "title": "The demand for frontier intelligence",
+        "publisher": "OpenAI"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "cb268dfcb2ffdabc",
+    "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+    "company": "OpenAI",
+    "source": "OpenAI News",
+    "summary": "George Yoshida, CIO of Leave a Nest, utilized a dot device to identify an outdated slide the day before a scheduled seminar. He also employs the dot to manage IT-related requests within Slack.",
+    "summary_status": "generated",
+    "content_fingerprint": "0721740271f75418",
+    "url": "https://openai.com/business/customer-stories/leave-a-nest",
+    "date": "2026-12-02T20:00:00+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-03T08:43:07.033389+00:00",
+    "topics": [
+      "Coding and Developer Tools"
+    ],
+    "source_type": "Primary Source",
+    "priority_score": 1,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Primary lab announcement from OpenAI",
+    "why_it_matters": "",
+    "key_points": [
+      "George Yoshida used a dot to catch an outdated presentation slide prior to a seminar and manage Slack IT requests.",
+      "Demonstrates practical internal workflows and tool utilization for enterprise IT and operational management.",
+      "Leave a Nest employees and internal IT operations teams are affected."
+    ],
+    "tags": [
+      "Leave a Nest",
+      "IT Operations",
+      "Slack"
+    ],
+    "impact_score": 2,
+    "sources": [
+      {
+        "url": "https://openai.com/business/customer-stories/leave-a-nest",
+        "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+        "publisher": "OpenAI"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "0a1fd75d7ee04478",
+    "title": "OpenCode vscode-v1.0.1: fix(tui): reload textarea keybindings live (#66127)",
+    "company": "OpenCode",
+    "source": "OpenCode Updates",
+    "summary": "[Automated summary unavailable] Co-authored-by: Dan Smolsky dannysmo@gmail.com",
+    "summary_status": "pending_quota",
+    "content_fingerprint": "",
+    "url": "https://github.com/anomalyco/opencode/releases/tag/vscode-v1.0.1",
+    "date": "2026-12-02T19:56:20+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-03T08:43:07.035631+00:00",
+    "topics": [
+      "Coding and Developer Tools"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://github.com/anomalyco/opencode/releases/tag/vscode-v1.0.1",
+        "title": "OpenCode vscode-v1.0.1: fix(tui): reload textarea keybindings live (#66127)",
+        "publisher": "OpenCode"
+      }
+    ],
+    "key_points": [
+      "OpenCode released version v1.0.1 of its VS Code integration to fix live reloading of text area keybindings in the TUI.",
+      "The patch resolves issue #66127, improving keyboard configuration responsiveness for developers.",
+      "Developers and users utilizing OpenCode within VS Code are affected by this update."
+    ]
+  },
+  {
+    "id": "85f785e2b7269ec7",
+    "title": "How do you build securely when AI is writing more of the code?",
+    "company": "GitHub",
+    "source": "GitHub AI & Copilot",
+    "summary": "GitHub reports that its platform detected over 200 million vulnerabilities between January and October 2026, representing a 100% year-over-year increase driven by accelerating AI-generated code. To address security risks introduced by AI coding agents—such as SQL injection flaws—developers can use integrated tools like GitHub Copilot security reviews to scan local changes and pull requests before merging. These workflows allow engineering teams to identify vulnerabilities and apply remediation suggestions directly within their development environments without switching tools.",
+    "summary_status": "generated",
+    "content_fingerprint": "ef8ba939ddf3b360",
+    "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
+    "date": "2026-12-02T18:30:34+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-03T08:43:07.033944+00:00",
+    "topics": [
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Safety and Security",
+      "Open Source",
+      "Applications and Products"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "key_points": [
+      "GitHub detected over 200 million vulnerabilities from January to October 2026, marking a 100% year-over-year increase driven in part by AI-generated code.",
+      "Developers can run local security reviews using GitHub Copilot to catch vulnerabilities like SQL injection before opening pull requests.",
+      "Software engineers and security teams using AI coding agents on GitHub repositories are affected by these scaling security challenges and mitigation tools."
+    ],
+    "tags": [
+      "GitHub",
+      "GitHub Copilot",
+      "AI Agents",
+      "Application Security",
+      "Vulnerability Management"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
+        "title": "How do you build securely when AI is writing more of the code?",
+        "publisher": "GitHub"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://blog.github.com/media/blog/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/image-1.png"
+  },
+  {
+    "id": "c304407594bd76da",
+    "title": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
+    "company": "NVIDIA",
+    "source": "NVIDIA Developer Blog",
+    "summary": "[Automated summary unavailable] Designed for low-latency AI inference, the language processing units (LPUs) within NVIDIA Groq 3 LPX offer a new approach to quantum error correction decoding.... Designed for low-latency AI…",
+    "summary_status": "pending_quota",
+    "content_fingerprint": "",
+    "url": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx",
+    "date": "2026-12-02T15:10:00+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-03T08:43:07.035557+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx",
+        "title": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
+        "publisher": "NVIDIA"
+      }
+    ],
+    "image_url": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/11/gtc26-dc-groq-3-lpu-featured-768x432.jpg",
+    "key_points": [
+      "NVIDIA Groq 3 LPX introduced language processing units optimized for low-latency AI inference and quantum error correction decoding.",
+      "This hardware design provides a new approach to accelerating quantum error correction workloads.",
+      "Quantum computing researchers and engineers developing low-latency quantum error correction systems are directly affected."
+    ]
+  },
+  {
     "id": "8d911eb36001a8ea",
     "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
     "company": "Hugging Face",
@@ -131,6 +1271,47 @@
     "summary_provider": "gemini",
     "summary_model": "gemini-3.5-flash-lite",
     "image_url": "https://wp.technologyreview.com/wp-content/uploads/2024/01/Niall-Firth.png"
+  },
+  {
+    "id": "5bd1befd09e03063",
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "company": "OpenAI",
+    "source": "OpenAI News",
+    "summary": "Major technology companies including Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle have issued a joint statement backing the U.S. call for faster adoption of NIST's post-quantum cryptography standards. This coalition highlights a unified industry push to migrate vulnerable cryptographic systems ahead of anticipated quantum computing advances.",
+    "summary_status": "generated",
+    "content_fingerprint": "9dcc522fa42df773",
+    "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+    "date": "2026-12-02T08:00:00+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-03T08:43:07.033524+00:00",
+    "topics": [
+      "Applications and Products"
+    ],
+    "source_type": "Primary Source",
+    "priority_score": 1,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Primary lab announcement from OpenAI",
+    "why_it_matters": "",
+    "key_points": [
+      "Major technology companies issued a joint statement supporting accelerated adoption of NIST post-quantum cryptography standards.",
+      "This coordination accelerates industry-wide migration to quantum-resistant encryption protocols to protect sensitive data against future decryption threats.",
+      "Global cloud providers, AI labs, and hardware platforms are affected as they align their security roadmaps with government cryptographic guidelines."
+    ],
+    "tags": [
+      "Post-Quantum Cryptography",
+      "NIST",
+      "Cybersecurity"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+        "title": "Joint statement on transition to post-quantum cryptography",
+        "publisher": "OpenAI"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "733ab663b5c6716b",
@@ -797,12 +1978,17 @@
       "MAPPO",
       "Autonomous Systems"
     ],
-    "impact_score": 6,
+    "impact_score": 7,
     "sources": [
       {
         "url": "https://arxiv.org/abs/2612.00011",
         "title": "Safe Multi-Agent Spacecraft Docking with Control Barrier Functions and Reinforcement Learning",
         "publisher": "arXiv (Cornell University)"
+      },
+      {
+        "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+        "url": "https://huggingface.co/blog/allenai/molmoweb2",
+        "publisher": "Hugging Face"
       }
     ],
     "summary_provider": "gemini",
@@ -1041,6 +2227,50 @@
     "summary_model": "gemini-3.5-flash-lite"
   },
   {
+    "id": "1e64b36b869d8d72",
+    "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+    "company": "OpenAI",
+    "source": "OpenAI News",
+    "summary": "OpenAI and Salesforce are expanding their existing partnership to integrate sales, marketing, and revenue operations workflows directly into ChatGPT and dots. This integration is delivered through an updated plugin that connects enterprise CRM workflows with conversational AI interfaces.",
+    "summary_status": "generated",
+    "content_fingerprint": "798ffb9fe4da67a4",
+    "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+    "date": "2026-12-02T01:05:00+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-03T08:43:07.033461+00:00",
+    "topics": [
+      "Models and Releases",
+      "Business and Industry",
+      "Applications and Products"
+    ],
+    "source_type": "Primary Source",
+    "priority_score": 4,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "OpenAI and Salesforce updated their integration plugin to bring sales, marketing, and revenue operations workflows into ChatGPT and dots.",
+      "The collaboration bridges enterprise customer relationship management data with conversational AI capabilities to streamline business operations.",
+      "Enterprise users, sales professionals, and organizations utilizing Salesforce and ChatGPT are affected by this workflow integration."
+    ],
+    "tags": [
+      "OpenAI",
+      "Salesforce",
+      "ChatGPT",
+      "Enterprise AI"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+        "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+        "publisher": "OpenAI"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
     "id": "02aec8b53abe4b23",
     "title": "Bringing dots to more people in ChatGPT",
     "company": "OpenAI",
@@ -1078,6 +2308,140 @@
         "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
         "title": "Bringing dots to more people in ChatGPT",
         "publisher": "OpenAI"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "29451cfad35c65c6",
+    "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+    "company": "OpenAI",
+    "source": "OpenAI News",
+    "summary": "GoDaddy adopted OpenAI Daybreak to accelerate code review, enhance vulnerability triage, and bolster red teaming exercises. The tool is integrated directly into the product development lifecycle to improve internal security testing workflows.",
+    "summary_status": "generated",
+    "content_fingerprint": "3196aea43fbdf5bf",
+    "url": "https://openai.com/business/customer-stories/godaddy",
+    "date": "2026-12-02T00:00:00+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-03T08:43:07.033587+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Safety and Security",
+      "Applications and Products"
+    ],
+    "source_type": "Primary Source",
+    "priority_score": 4,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "GoDaddy integrated OpenAI Daybreak into its security operations for code review, vulnerability triage, and red teaming.",
+      "This integration embeds automated security testing directly into standard product development workflows.",
+      "GoDaddy's security and engineering teams, along with developers utilizing OpenAI enterprise tools, are directly impacted."
+    ],
+    "tags": [
+      "GoDaddy",
+      "OpenAI Daybreak",
+      "Security",
+      "Vulnerability Triage"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://openai.com/business/customer-stories/godaddy",
+        "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+        "publisher": "OpenAI"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "b0b0d8a03e09294c",
+    "title": "Momentic builds software tests that adapt as products change",
+    "company": "OpenAI",
+    "source": "OpenAI News",
+    "summary": "Momentic has developed automated software testing agents powered by GPT-6.2 Sol and GPT-6 Luna. These agents handle workflow testing, bug bashing, and failure diagnosis to assist software engineering teams.",
+    "summary_status": "generated",
+    "content_fingerprint": "a00c0e03e5de4775",
+    "url": "https://openai.com/business/customer-stories/momentic",
+    "date": "2026-12-02T00:00:00+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-03T08:43:07.033635+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Applications and Products"
+    ],
+    "source_type": "Primary Source",
+    "priority_score": 4,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Momentic launched AI agents powered by GPT-6.2 Sol and GPT-6 Luna to automate software testing and bug diagnosis.",
+      "This tooling reduces manual QA overhead by adapting tests dynamically as software products change.",
+      "Software engineers and QA teams are affected by the automation of testing workflows."
+    ],
+    "tags": [
+      "Momentic",
+      "GPT-6.2 Sol",
+      "GPT-6 Luna",
+      "AI Agents",
+      "Software Testing"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://openai.com/business/customer-stories/momentic",
+        "title": "Momentic builds software tests that adapt as products change",
+        "publisher": "OpenAI"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "8fe571ad384ef01f",
+    "title": "Voice Code Bench joins the Open ASR Leaderboard",
+    "company": "Hugging Face",
+    "source": "Hugging Face Blog",
+    "summary": "Voice Code Bench has been integrated into the Open ASR Leaderboard, providing a specialized evaluation framework for assessing automatic speech recognition systems on programming tasks. This addition allows developers to systematically measure how well speech models handle source code vocabulary and syntax. The update directly impacts speech recognition researchers and developers building voice-controlled programming assistants.",
+    "summary_status": "generated",
+    "content_fingerprint": "16313932c7885cd3",
+    "url": "https://huggingface.co/blog/voice-code-bench",
+    "date": "2026-12-02T00:00:00+00:00",
+    "category": "Benchmark",
+    "fetched_at": "2026-12-03T08:43:07.033899+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Voice Code Bench was added to the Open ASR Leaderboard.",
+      "It provides standardized evaluation metrics for automatic speech recognition performance on programming tasks.",
+      "AI researchers and developers working on voice-driven coding tools are affected."
+    ],
+    "tags": [
+      "Voice Code Bench",
+      "Open ASR Leaderboard",
+      "Speech Recognition",
+      "Evaluation"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://huggingface.co/blog/voice-code-bench",
+        "title": "Voice Code Bench joins the Open ASR Leaderboard",
+        "publisher": "Hugging Face"
       }
     ],
     "summary_provider": "gemini",
@@ -1164,6 +2528,10 @@
       "NVIDIA launched a full-stack space computing platform for in-orbit AI and satellite-to-insight workflows.",
       "It enhances orbital computing capabilities to process geospatial data directly in space.",
       "Aerospace engineers, satellite operators, and organizations utilizing geospatial intelligence are affected."
+    ],
+    "tags": [
+      "AI Agents",
+      "Infrastructure and Hardware"
     ]
   },
   {
@@ -12526,13 +13894,19 @@
       "Google",
       "Gemini 4 Neon",
       "Edge AI",
-      "Product Release"
+      "Product Release",
+      "Gemini 4 Live"
     ],
-    "impact_score": 7,
+    "impact_score": 8,
     "sources": [
       {
         "url": "https://deepmind.google/blog/introducing-gemini-4-neon",
         "title": "Introducing Gemini 4 Neon",
+        "publisher": "Google DeepMind"
+      },
+      {
+        "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+        "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate",
         "publisher": "Google DeepMind"
       }
     ]
@@ -15986,7 +17360,8 @@
       "AI Agents",
       "Scientific Research"
     ],
-    "impact_score": 6
+    "impact_score": 6,
+    "image_url": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/11/image4-5-768x432.png"
   },
   {
     "id": "bd4930e0839976d3",
