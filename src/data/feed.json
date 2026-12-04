@@ -1,5 +1,1052 @@
 [
   {
+    "id": "4d233fcb8e8623e4",
+    "title": "Ash: a leading Physical AI model built for the edge",
+    "company": "Hugging Face",
+    "source": "Hugging Face Blog",
+    "summary": "Ash has been introduced as a leading Physical AI model specifically designed to operate efficiently on edge devices. The model bridges the gap between digital intelligence and physical execution for localized applications.",
+    "summary_status": "generated",
+    "content_fingerprint": "63af96675c0ed6fb",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "date": "2026-12-04T15:30:06+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-04T15:42:18.186477+00:00",
+    "topics": [
+      "Models and Releases",
+      "Applications and Products"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Ash, a Physical AI model built for edge computing environments, was released.",
+      "It enables advanced physical intelligence directly on local hardware without heavy cloud dependency.",
+      "Edge hardware manufacturers and developers building physical AI applications are directly affected."
+    ],
+    "tags": [
+      "Physical AI",
+      "Edge Computing",
+      "Ash"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+        "title": "Ash: a leading Physical AI model built for the edge",
+        "publisher": "Hugging Face"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "c6649fb9f8a76899",
+    "title": "The Download: Air-breathing satellites",
+    "company": "MIT Technology Review",
+    "source": "MIT Technology Review",
+    "summary": "This newsletter update covers international developments regarding air-breathing electric engines for very low Earth orbit satellites, Anthropic CEO Dario Amodei's bold claims about AI transforming drug development, and political scrutiny surrounding Nvidia and chip smuggling allegations. Additional topics include record-breaking El Niño patterns, China's proposed safety regulations for companion robots, and Bitcoin hitting a two-year low.",
+    "summary_status": "generated",
+    "content_fingerprint": "b642de5c0089080b",
+    "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry",
+    "date": "2026-12-04T13:10:00+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-04T15:42:18.186865+00:00",
+    "topics": [
+      "Safety and Security",
+      "Policy and Regulation",
+      "Infrastructure and Hardware"
+    ],
+    "source_type": "Independent Reporting",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "key_points": [
+      "DARPA and international competitors in Europe, India, and China are racing to develop air-breathing electric engines to combat atmospheric drag in very low Earth orbit satellites.",
+      "Anthropic claims artificial intelligence will eliminate major diseases within a decade, while pharmaceutical companies like Pfizer are steadily integrating AI into existing drug development pipelines.",
+      "US Senators have accused Nvidia CEO Jensen Huang of misleading statements regarding chip smuggling to China, prompting potential subpoenas and intense regulatory scrutiny."
+    ],
+    "tags": [
+      "DARPA",
+      "Anthropic",
+      "Nvidia",
+      "Drug Discovery",
+      "Satellites"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry",
+        "title": "The Download: Air-breathing satellites",
+        "publisher": "MIT Technology Review"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/04/FD3C0ADB-581A-4E96-8A81-E339F9F312B5.jpg?w=840"
+  },
+  {
+    "id": "72b6645a9cfd86ae",
+    "title": "Here’s how AI is hijacking the drug industry from the inside",
+    "company": "MIT Technology Review",
+    "source": "MIT Technology Review",
+    "summary": "Frontier AI lab executives claim artificial intelligence will rapidly revolutionize drug discovery and potentially render the traditional pharmaceutical industry obsolete. Meanwhile, major pharmaceutical companies like Pfizer are actively integrating generative AI tools such as FLOWR into their internal document drafting, safety reporting, and molecule generation workflows.",
+    "summary_status": "generated",
+    "content_fingerprint": "34d3c191bf7e81ea",
+    "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside",
+    "date": "2026-12-04T10:00:00+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-04T15:42:18.187028+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Safety and Security"
+    ],
+    "source_type": "Independent Reporting",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "key_points": [
+      "AI labs and spinouts like Anthropic and Isomorphic Labs are aggressively entering the life sciences space to accelerate drug discovery and development.",
+      "Established pharmaceutical companies are rapidly adopting internal AI tools like Pfizer's FLOWR to streamline safety reporting, document drafting, and molecular design.",
+      "Traditional drug manufacturers, biotech companies, and AI research laboratories are directly affected by shifting industry dynamics."
+    ],
+    "tags": [
+      "Anthropic",
+      "Isomorphic Labs",
+      "Pfizer",
+      "AI in Drug Discovery",
+      "FLOWR"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside",
+        "title": "Here’s how AI is hijacking the drug industry from the inside",
+        "publisher": "MIT Technology Review"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "b311bd5eaa2dd723",
+    "title": "Knowledge compression and reuse in AI and human contributions to mathematics",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "[Automated summary unavailable] arXiv:2612.04372v1 Announce Type: new Abstract: Science is cumulative. The abundant results now generated by AI agents are therefore useful for the advancement of science only if they compress…",
+    "summary_status": "publisher_excerpt",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2612.04372",
+    "date": "2026-12-04T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-04T15:42:18.187303+00:00",
+    "topics": [
+      "AI Agents",
+      "Research and Breakthroughs"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.04372",
+        "title": "Knowledge compression and reuse in AI and human contributions to mathematics",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "key_points": [
+      "Researchers analyzed how AI agents and humans compress and reuse mathematical knowledge to advance science cumulatively.",
+      "Understanding knowledge compression is essential for effectively integrating automated agent outputs into mathematical research pipelines.",
+      "Mathematicians, AI researchers, and developers of automated scientific agents are directly affected by these findings."
+    ]
+  },
+  {
+    "id": "396ef690b603fb05",
+    "title": "The Impossibility of Universal Alignment: What Must be Sacrificed?",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "This research paper demonstrates the impossibility of universal AI alignment by applying social choice and repeated-training models to multi-stakeholder interactions. The authors establish that fundamental incompatibilities prevent any single alignment process from satisfying all desirable properties simultaneously, necessitating explicit trade-offs. To address these inherent limitations, the paper argues for system-level safety mechanisms that can tolerate inevitable alignment failures and outlines five key research challenges.",
+    "summary_status": "generated",
+    "content_fingerprint": "7d16d2815b8785cb",
+    "url": "https://arxiv.org/abs/2612.04420",
+    "date": "2026-12-04T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-04T15:42:18.187345+00:00",
+    "topics": [
+      "Models and Releases",
+      "Research and Breakthroughs",
+      "Safety and Security",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers proved through social choice and repeated-training models that no universal AI alignment process can satisfy all desirable properties simultaneously.",
+      "The findings demonstrate that developers and policymakers must explicitly choose which alignment properties to sacrifice, shifting focus from perfect alignment to managed trade-offs.",
+      "Multiagent systems researchers, AI safety engineers, and developers of general-purpose AI agents are affected by the need to implement system-level safety mechanisms that tolerate alignment failures."
+    ],
+    "tags": [
+      "AI Alignment",
+      "AI Safety",
+      "Multiagent Systems",
+      "Social Choice Theory"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.04420",
+        "title": "The Impossibility of Universal Alignment: What Must be Sacrificed?",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "087df1c4a874ab49",
+    "title": "SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Tencent researchers present SkillTide, a system for evolving machine learning platform agent skills using real production feedback rather than clean benchmark datasets. The method incorporates evidence-based case construction, governed skill evolution, and continual evaluation to handle noisy production environments and prevent regression. In a six-month deployment across 30 teams, SkillTide reduced skill-related task deficiencies from 15.29% to 3.05% and cut mean repair effort by 89.8%.",
+    "summary_status": "generated",
+    "content_fingerprint": "558248caf3d15863",
+    "url": "https://arxiv.org/abs/2612.04441",
+    "date": "2026-12-04T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-04T15:42:18.187419+00:00",
+    "topics": [
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Tencent introduced SkillTide, an agent management framework that evolves reusable platform skills from noisy, unlabeled production feedback through a self-improving data flywheel.",
+      "It addresses messy real-world production constraints by introducing evidence-based case construction, governed localized skill updates, and a continual evaluation strategy that avoids static benchmark decay.",
+      "Enterprise machine learning platform teams and engineers maintaining automated LLM deployment, training, and evaluation workflows benefit from significantly reduced repair efforts and fewer task deficiencies."
+    ],
+    "tags": [
+      "Tencent",
+      "LLM Agents",
+      "Skill Evolution",
+      "Machine Learning Platforms"
+    ],
+    "impact_score": 8,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.04441",
+        "title": "SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "52142e77b878dee9",
+    "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "[Automated summary unavailable] arXiv:2612.04464v1 Announce Type: new Abstract: Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to infer obligations, reprioritize…",
+    "summary_status": "publisher_excerpt",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2612.04464",
+    "date": "2026-12-04T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-04T15:42:18.187495+00:00",
+    "topics": [
+      "AI Agents",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.04464",
+        "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "key_points": [
+      "ORGWorld was introduced as a new benchmark for evaluating AI agents functioning as unsupervised collaborative coworkers in company environments.",
+      "It tests complex workplace capabilities such as inferring obligations and reprioritizing tasks over a full day of organizational work.",
+      "AI agent developers and researchers studying autonomous workflow automation are directly affected."
+    ]
+  },
+  {
+    "id": "dbab11aa3b845656",
+    "title": "TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "TagOut is a training-free defense mechanism designed to safely restrict AI agent tools at runtime without triggering over-refusal or false promises. By replacing restricted tool definitions with brief redirect notices, the method prevents unauthorized tool calls while turning potential dead ends into helpful responses. Evaluations across three agent domains demonstrate zero restricted tool calls and reduced false refusals compared to traditional prompt bans.",
+    "summary_status": "generated",
+    "content_fingerprint": "35a703690a5898db",
+    "url": "https://arxiv.org/abs/2612.04470",
+    "date": "2026-12-04T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-04T15:42:18.187529+00:00",
+    "topics": [
+      "AI Agents",
+      "Benchmarks and Evaluations"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers introduced TagOut, a training-free defense that enforces allowed-tool lists at runtime by replacing restricted tool definitions with redirect notices.",
+      "This technique prevents AI agents from executing restricted tool calls or making false promises about unavailable capabilities while reducing false refusals.",
+      "Developers and users deploying AI agents in restricted sessions, such as read-only or memoryless modes, are directly affected by this safety improvement."
+    ],
+    "tags": [
+      "AI Agents",
+      "Tool Use",
+      "Model Safety",
+      "Prompt Engineering"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.04470",
+        "title": "TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "d2ca632a8f50e1c9",
+    "title": "BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "[Automated summary unavailable] arXiv:2612.04538v1 Announce Type: new Abstract: LLM-based agents are being deployed in banking workflows that can act on customer accounts, from payments and disputes to mortgage servicing and fee…",
+    "summary_status": "publisher_excerpt",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2612.04538",
+    "date": "2026-12-04T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-04T15:42:18.187604+00:00",
+    "topics": [
+      "AI Agents",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Policy and Regulation"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.04538",
+        "title": "BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "key_points": [
+      "BankGateBench was introduced to evaluate human escalation processes for LLM banking agents.",
+      "It tests compliance with banking regulations during sensitive customer account workflows.",
+      "Developers and financial institutions deploying AI agents in customer service workflows are affected."
+    ]
+  },
+  {
+    "id": "63eb1708354fb216",
+    "title": "Intelligence as a Resource",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "This research paper examines K. Eric Drexler's Comprehensive AI Services framework and Mark S. Miller's work on agoric open systems to propose an alternative ontology for artificial intelligence. By treating intelligence as a modular resource rather than a unitary alien mind, the author argues that developers can maintain greater control through multi-agent segmentation and engineering abstractions. The analysis revisits traditional AI safety concepts like singletons, instrumental convergence, and recursive self-improvement under this new institutional and engineering-focused lens.",
+    "summary_status": "generated",
+    "content_fingerprint": "2d073d53828d3dcf",
+    "url": "https://arxiv.org/abs/2612.04545",
+    "date": "2026-12-04T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-04T15:42:18.187634+00:00",
+    "topics": [
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Safety and Security",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "The paper proposes an ontology treating AI as a modular resource and ecosystem of task-bounded services rather than a unitary rational agent or alien mind.",
+      "It demonstrates how multi-agent segmentation, abstraction harnesses, and institutional economics preserve human agency and control over frontier AI governance.",
+      "AI safety researchers, system engineers, and governance practitioners benefit from reframing threat models away from traditional creature-like assumptions."
+    ],
+    "tags": [
+      "AI Safety",
+      "AI Governance",
+      "Multi-Agent Systems",
+      "Comprehensive AI Services"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.04545",
+        "title": "Intelligence as a Resource",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "ff42dd441fa0d2e8",
+    "title": "TURF: Outcome-Grounded Uncertainty Quantification for Tool-Interacting LLM Agents",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "The paper introduces TURF (Trajectory Uncertainty via Risk Fusion), a training-free method for quantifying failure risk in tool-interacting LLM agents by combining execution outcome dispersion and semantic disagreement. TURF offers both fixed and adaptive sampling policies to accommodate different compute budgets during rollouts. Evaluations across four tool-use environments and three LLM backbones show that TURF outperforms existing baselines in ranking task failure risk while reducing inspection overhead.",
+    "summary_status": "generated",
+    "content_fingerprint": "b157cb7ff36053f8",
+    "url": "https://arxiv.org/abs/2612.04571",
+    "date": "2026-12-04T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-04T15:42:18.187714+00:00",
+    "topics": [
+      "AI Agents",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers developed TURF, a training-free method combining execution outcome dispersion and semantic disagreement to quantify failure risk in tool-interacting LLM agents.",
+      "TURF-Fixed improves AUROC by 5.14 percentage points over SGD while TURF-Adaptive reduces required rollouts by 24 percent with minimal performance drop.",
+      "Developers and researchers deploying tool-interacting LLM agents in environments like databases and shell commands are affected."
+    ],
+    "tags": [
+      "AI Agents",
+      "Uncertainty Quantification",
+      "Tool Use",
+      "LLM"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.04571",
+        "title": "TURF: Outcome-Grounded Uncertainty Quantification for Tool-Interacting LLM Agents",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "2a29aa195cfa1f17",
+    "title": "Deeper in the Tropics: Transferable Neural Scheduling on Switched Max-Plus Models",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers introduce a neural scheduling method using a rich policy and joint PPO training on switched max-plus models for job shop scheduling. The resulting greedy policy outperforms model-predictive controllers and earlier search-augmented controllers across multiple settings without test-time search. Furthermore, the trained policies demonstrate zero-shot transfer capabilities to significantly larger shops.",
+    "summary_status": "generated",
+    "content_fingerprint": "de8c8fcb4a12b458",
+    "url": "https://arxiv.org/abs/2612.04583",
+    "date": "2026-12-04T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-04T15:42:18.187786+00:00",
+    "topics": [
+      "Models and Releases",
+      "Policy and Regulation",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "A neural network with 19 features and a second network learning state-dependent release dates replace prior linear dispatching policies in job shop scheduling environments.",
+      "The new greedy policy achieves lower mean costs than MPC-1+ by 6.0-52.3% without test-time search and runs 37-91 times faster.",
+      "Operations researchers, manufacturing schedulers, and engineers working on discrete event systems and job shop scheduling are directly affected."
+    ],
+    "tags": [
+      "Neural Scheduling",
+      "Reinforcement Learning",
+      "Max-Plus Algebra",
+      "Job Shop Scheduling"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.04583",
+        "title": "Deeper in the Tropics: Transferable Neural Scheduling on Switched Max-Plus Models",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "4db82f0a6090c53c",
+    "title": "Which Read Supplied That Reply? Auditing Shared and Cached MCP Work",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "This research analyzes how Model Context Protocol (MCP) applications and tracing tools record the provenance of shared and cached work. The study separates requests into the work initiator, the execution caller, and the result recipients, evaluating their records against independent system metrics. Findings show that while native tracing and producer references capture certain execution paths, standard cache flags conflate shared pending work with the original caller.",
+    "summary_status": "generated",
+    "content_fingerprint": "9caef2465a9172d0",
+    "url": "https://arxiv.org/abs/2612.04590",
+    "date": "2026-12-04T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-04T15:42:18.187852+00:00",
+    "topics": [
+      "Models and Releases",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers audited how published MCP applications and tracing tools record tool calls, file opens, cache writes, and deliveries for shared and cached work.",
+      "The findings demonstrate that native tracing and application-provided producer references can recover delegation and cache fills, but standard cache flags group distinct callers incorrectly.",
+      "Developers of MCP applications, tracing tools, and enterprise compliance auditors need this provenance clarity to accurately answer system audit questions without misattributing operations."
+    ],
+    "tags": [
+      "Model Context Protocol",
+      "AI Agents",
+      "Tracing",
+      "Provenance",
+      "Caching"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.04590",
+        "title": "Which Read Supplied That Reply? Auditing Shared and Cached MCP Work",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "0c3bd7c1594ec7ca",
+    "title": "Scaling fMRI Foundation Models with Native-Space Data from Heterogeneous Public Studies",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "[Automated summary unavailable] arXiv:2612.04367v1 Announce Type: new Abstract: Preparing fMRI for foundation model training usually involves computationally expensive data cleaning and alignment steps, including nonlinear…",
+    "summary_status": "publisher_excerpt",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2612.04367",
+    "date": "2026-12-04T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-04T15:42:18.187926+00:00",
+    "topics": [
+      "Models and Releases",
+      "Research and Breakthroughs",
+      "Safety and Security"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.04367",
+        "title": "Scaling fMRI Foundation Models with Native-Space Data from Heterogeneous Public Studies",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "key_points": [
+      "A method was developed to train fMRI foundation models directly on native-space data from diverse public studies.",
+      "It eliminates the need for expensive nonlinear alignment and data cleaning procedures in neuroimaging pipelines.",
+      "Neuroimaging researchers and practitioners building large-scale machine learning models for fMRI data are directly affected."
+    ]
+  },
+  {
+    "id": "ce4818cc5390b0f7",
+    "title": "MORS: Metric-ORthogonal Sparse Factorization for Loss-Aware LLM Compression",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "The authors introduce MORS, a loss-aware sparse dictionary learning framework that integrates second-order information from a Kronecker-factored empirical Fisher approximation to compress large language models. The method optimizes factorization directly in the original weight domain while maintaining an orthogonal dictionary under the activation-side curvature metric. Across multiple model families and compression ratios, MORS outperforms standard SVD-based baselines.",
+    "summary_status": "generated",
+    "content_fingerprint": "a5c0afa8f405da67",
+    "url": "https://arxiv.org/abs/2612.04379",
+    "date": "2026-12-04T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-04T15:42:18.187958+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Introduced MORS, a loss-aware sparse dictionary learning framework for large language models that incorporates second-order Fisher approximation information.",
+      "Provides a competitive alternative to SVD-based low-rank factorization by optimizing dictionary orthogonalization under activation-side curvature.",
+      "Researchers and engineers working on efficient model deployment and compression for large language models."
+    ],
+    "tags": [
+      "Model Compression",
+      "Sparse Dictionary Learning",
+      "Large Language Models",
+      "SVD"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.04379",
+        "title": "MORS: Metric-ORthogonal Sparse Factorization for Loss-Aware LLM Compression",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "38024d19c85baed0",
+    "title": "Harness or Fine-Tuning? Execution-Verified Agents for Qiskit-to-CUDA-Q Porting",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "This research evaluates execution-verified agent harnesses versus fine-tuning for translating quantum computing code from Qiskit to CUDA-Q. The study demonstrates that a 3B-active mixture-of-experts model reaches 93.8% to 97% accuracy using an execution-based verification loop, while a combined verifier-gated cascade achieves 98.9% on 640 tasks. The findings indicate that model capability for tool-use and verification loops determine success when handling inputs that drift from training data.",
+    "summary_status": "generated",
+    "content_fingerprint": "a5ba6837a5ab85cd",
+    "url": "https://arxiv.org/abs/2612.04403",
+    "date": "2026-12-04T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-04T15:42:18.188024+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "An agent harness with an execution-based verifier enabled a 3B-active mixture-of-experts model to achieve up to 97% accuracy on Qiskit-to-CUDA-Q code translation tasks compared to 0% in a single attempt.",
+      "API knowledge and verification loops are critical for success, while models lacking tool-use post-training showed no performance gains from the harness.",
+      "Developers and researchers working on specialized code translation and automated code generation agents."
+    ],
+    "tags": [
+      "AI Agents",
+      "Code Generation",
+      "Quantum Computing",
+      "Qiskit",
+      "CUDA-Q"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.04403",
+        "title": "Harness or Fine-Tuning? Execution-Verified Agents for Qiskit-to-CUDA-Q Porting",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "571b588cc1fabd52",
+    "title": "Noise Is Cheap, Truncation Is Not: Retraining-Free Compression and Edge Deployment of a Transformer-to-Gradient-Boosting Emergency Triage Model under a Non-Inferiority Rule",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "[Automated summary unavailable] arXiv:2612.04455v1 Announce Type: new Abstract: Clinical NLP models are typically validated on decision quality alone; the runtime cost of that quality (latency, memory, energy) is rarely measured,…",
+    "summary_status": "publisher_excerpt",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2612.04455",
+    "date": "2026-12-04T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-04T15:42:18.188087+00:00",
+    "topics": [
+      "Models and Releases",
+      "Research and Breakthroughs"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.04455",
+        "title": "Noise Is Cheap, Truncation Is Not: Retraining-Free Compression and Edge Deployment of a Transformer-to-Gradient-Boosting Emergency Triage Model under a Non-Inferiority Rule",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "key_points": [
+      "Researchers developed a retraining-free compression and edge deployment method for emergency triage models.",
+      "The approach optimizes runtime costs such as latency, memory, and energy while adhering to a non-inferiority rule for decision quality.",
+      "Healthcare providers and developers deploying clinical NLP models on resource-constrained edge devices are directly affected."
+    ]
+  },
+  {
+    "id": "b858a00f451a3c36",
+    "title": "Causally aware reinforcement learning agents for autonomous cyber defence",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers propose a causally aware reinforcement learning agent for autonomous cyber defense that integrates a causal rewards model with a modified Proximal Policy Optimisation agent using Meta's MBRL-Lib framework. Evaluated in the Dstl YAWNING-TITAN environment against cyber-relevant scenarios, the proposed agent outperformed causally-blind benchmarks across multiple metrics, including a 40% improvement in defensive wins over model-free agents. The approach demonstrates how integrating causal rewards and interpretability can improve network infrastructure security against adversarial threats.",
+    "summary_status": "generated",
+    "content_fingerprint": "f920e38160a255f3",
+    "url": "https://arxiv.org/abs/2612.04458",
+    "date": "2026-12-04T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-04T15:42:18.188127+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Benchmarks and Evaluations",
+      "Safety and Security",
+      "Policy and Regulation",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "A causally aware reinforcement learning agent was developed using a causal rewards model and a modified Proximal Policy Optimisation agent within Meta's MBRL-Lib framework.",
+      "The proposed agent achieved a 40% improvement in defensive wins over model-free agents and improved isolated nodes by 17% using a High Value Target rewards function in the Dstl YAWNING-TITAN environment.",
+      "Cybersecurity researchers and developers of autonomous network defense systems benefit from these findings on incorporating interpretability and causality into reinforcement learning."
+    ],
+    "tags": [
+      "Reinforcement Learning",
+      "Cyber Defense",
+      "Causal Reasoning",
+      "Proximal Policy Optimisation"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.04458",
+        "title": "Causally aware reinforcement learning agents for autonomous cyber defence",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "4e13cf4b702ea45c",
+    "title": "LOCAL: Local-Curvature Advantage Logit Regression for Scalable Policy Optimization",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "[Automated summary unavailable] arXiv:2612.04462v1 Announce Type: new Abstract: Policy optimization should account for how parameter updates change the policy distribution rather than their magnitude in parameter space. Natural…",
+    "summary_status": "publisher_excerpt",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2612.04462",
+    "date": "2026-12-04T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-04T15:42:18.188196+00:00",
+    "topics": [
+      "Research and Breakthroughs",
+      "Policy and Regulation"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.04462",
+        "title": "LOCAL: Local-Curvature Advantage Logit Regression for Scalable Policy Optimization",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "key_points": [
+      "Researchers introduced LOCAL (Local-Curvature Advantage Logit Regression) for policy optimization based on policy distribution changes.",
+      "The method improves policy optimization scalability by aligning parameter updates with distribution curvature rather than raw parameter magnitudes.",
+      "Machine learning researchers and practitioners working on reinforcement learning and policy optimization algorithms are affected."
+    ]
+  },
+  {
+    "id": "552f2cb1c87be64e",
+    "title": "What the Geometry of Good Models Tells Us",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "This research analyzes how noise in tabular data affects continuous hypothesis spaces by examining the geometry of the Rashomon set of near-optimal models. The authors reconcile previous contradictions by demonstrating that noise makes simpler models available through distinct mechanisms in linear, logistic, and generalized additive models. They also introduce the Rashomon reducibility cost to measure whether model simplification is achievable under specific data properties like label noise.",
+    "summary_status": "generated",
+    "content_fingerprint": "c17b3e4a6cb08fda",
+    "url": "https://arxiv.org/abs/2612.04475",
+    "date": "2026-12-04T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-04T15:42:18.188231+00:00",
+    "topics": [
+      "Models and Releases",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "The authors geometrically reconcile conflicting theories about how noise affects continuous hypothesis spaces and model simplicity.",
+      "The introduction of the Rashomon reducibility cost provides a quantitative metric for determining whether model simplification is feasible within near-optimal model sets.",
+      "Practitioners working with noisy tabular data can leverage these findings to identify simpler, interpretable models that match black box accuracy."
+    ],
+    "tags": [
+      "Machine Learning",
+      "Tabular Data",
+      "Interpretability",
+      "Rashomon Set"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.04475",
+        "title": "What the Geometry of Good Models Tells Us",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "f25941da9b3f709b",
+    "title": "ShatterNet: Progress-Dependent Parameter Sharing for Multi-Agent Reinforcement Learning",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers introduce ShatterNet, a progress-dependent parameter sharing strategy for multi-agent reinforcement learning that transitions from fully shared policies to independent per-agent networks over time. The approach uses a convergence signal and a gradient-conflict signal to govern the permanent splitting of neurons as training proceeds. Evaluated on MaMuJoCo continuous control benchmarks, ShatterNet matches or exceeds baseline methods, showing notable performance gains in environments with intermediate agent heterogeneity.",
+    "summary_status": "generated",
+    "content_fingerprint": "78296b24b92ac8d1",
+    "url": "https://arxiv.org/abs/2612.04531",
+    "date": "2026-12-04T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-04T15:42:18.188299+00:00",
+    "topics": [
+      "AI Agents",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "ShatterNet was introduced as a progress-dependent parameter sharing strategy for multi-agent reinforcement learning that gradually shatters a fully shared network into independent per-agent networks.",
+      "It addresses the temporal trade-off of parameter sharing by prioritizing stability early in training and specialization later on, using convergence and gradient-conflict signals to dictate neuron splitting.",
+      "Multi-agent reinforcement learning researchers and practitioners working on continuous control benchmarks like MaMuJoCo are directly affected by these findings."
+    ],
+    "tags": [
+      "Multi-Agent Reinforcement Learning",
+      "Parameter Sharing",
+      "Reinforcement Learning",
+      "Neural Networks"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.04531",
+        "title": "ShatterNet: Progress-Dependent Parameter Sharing for Multi-Agent Reinforcement Learning",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "2265d95250f506f4",
+    "title": "What Standard Evaluation Misses in Small-Model RLVR: Evidence from 30 Countdown Training Runs",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "An analysis of 30 Countdown training runs using Qwen2.5-1.5B-Instruct across PPO, GRPO, and DAPO reveals that standard validation metrics obscure severe run-to-run variation, response-length collapse, and prompt fragility. The findings show that large strict gains on benchmarks like GSM8K often reflect formatting compliance rather than true capability improvements, and many checkpoints underperform the base model under repeated-sampling evaluation budgets. The authors recommend that evaluations report variance, inspect samples, separate formatting from correctness, and test prompt robustness.",
+    "summary_status": "generated",
+    "content_fingerprint": "762bb08476e4d0a1",
+    "url": "https://arxiv.org/abs/2612.04560",
+    "date": "2026-12-04T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-04T15:42:18.188382+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Thirty Countdown training runs of Qwen2.5-1.5B-Instruct using PPO, GRPO, and DAPO revealed high run-to-run variation, response-length collapse, and late entropy explosions that standard validation metrics missed.",
+      "Strict score increases on GSM8K were largely driven by formatting compliance rather than genuine capability gains, as flexible accuracy remained flat and format instructions alone boosted the base model.",
+      "Small-model researchers and practitioners relying on reinforcement learning with verifiable rewards are affected, as standard benchmarks fail to capture prompt fragility and repeated-sampling coverage limitations."
+    ],
+    "tags": [
+      "Reinforcement Learning",
+      "RLVR",
+      "Qwen2.5",
+      "Model Evaluation",
+      "PPO"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.04560",
+        "title": "What Standard Evaluation Misses in Small-Model RLVR: Evidence from 30 Countdown Training Runs",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "523525e252f7dbdb",
+    "title": "Does Multi-Agent Debate Beat Sampling? Correction, Dependence and Measurement Error",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "An empirical analysis of multi-agent debate pipelines reveals that evaluation artifacts, including parser and template errors, often explain reported performance gains over independent sampling. Controlled experiments across open-weight models show that debate rarely outperforms matched private revision or equal-call sampling due to increased model dependency and voting loss. The findings indicate that effective multi-agent debate requires truth-sensitive peer evidence rather than premature consensus convergence.",
+    "summary_status": "generated",
+    "content_fingerprint": "5e0f72849ee7247f",
+    "url": "https://arxiv.org/abs/2612.04570",
+    "date": "2026-12-04T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-04T15:42:18.188462+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers re-ran four published multi-agent debate pipelines and conducted controlled experiments with six open-weight models across four reasoning benchmarks.",
+      "The study demonstrates that multi-agent debate beats equal-call sampling only marginally in isolated configurations and fails to outperform matched private revision.",
+      "AI researchers, developers of multi-agent frameworks, and open-weight model evaluation teams are directly affected by these findings."
+    ],
+    "tags": [
+      "Multi-Agent Systems",
+      "Language Models",
+      "Benchmarking",
+      "Reasoning"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.04570",
+        "title": "Does Multi-Agent Debate Beat Sampling? Correction, Dependence and Measurement Error",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "5eca8860eaebf67e",
+    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+    "company": "Hugging Face",
+    "source": "Hugging Face Blog",
+    "summary": "Alibaba has released Qwen 4, bringing advanced on-device intelligence capabilities to edge hardware. This release focuses on delivering high-performance language modeling directly to local devices without relying on cloud infrastructure.",
+    "summary_status": "generated",
+    "content_fingerprint": "df87279bac15a788",
+    "url": "https://huggingface.co/blog/qwen4",
+    "date": "2026-12-04T00:00:00+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-04T15:42:18.186536+00:00",
+    "topics": [
+      "Models and Releases"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Alibaba released Qwen 4 for on-device deployment.",
+      "It enables advanced local intelligence capabilities without requiring cloud infrastructure.",
+      "Edge hardware developers and mobile AI applications are directly affected."
+    ],
+    "tags": [
+      "Alibaba",
+      "Qwen",
+      "On-Device AI",
+      "Edge Computing"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://huggingface.co/blog/qwen4",
+        "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+        "publisher": "Hugging Face"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "cd3cca152b314f77",
+    "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+    "company": "Ars Technica",
+    "source": "Ars Technica – AI",
+    "summary": "[Automated summary unavailable] Amazon has begun requiring that AI-enabled children's toys go through an \"enhanced safety listing compliance\" pre-approval process before they can be sold on the platform. The move comes after a…",
+    "summary_status": "publisher_excerpt",
+    "content_fingerprint": "",
+    "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex",
+    "date": "2026-12-03T21:38:30+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-04T15:42:18.186827+00:00",
+    "topics": [
+      "Safety and Security",
+      "Applications and Products"
+    ],
+    "source_type": "Independent Reporting",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex",
+        "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+        "publisher": "Ars Technica"
+      }
+    ],
+    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/aitoys-500x500.webp",
+    "key_points": [
+      "Amazon instituted a new pre-approval safety compliance process specifically for AI-powered children's toys.",
+      "The policy addresses critical safety failures where AI systems exposed children to inappropriate topics like knives and sex.",
+      "Toy manufacturers, third-party sellers, and child consumers are directly impacted by the stricter marketplace governance."
+    ]
+  },
+  {
     "id": "c67e06cdec4ecc76",
     "title": "How to Validate an AI Factory Software Stack Ahead of Hardware Delivery",
     "company": "NVIDIA",
@@ -218,6 +1265,50 @@
     "summary_provider": "gemini",
     "summary_model": "gemini-3.5-flash-lite",
     "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2242086687_c42369.jpg"
+  },
+  {
+    "id": "9daba4834b697845",
+    "title": "The Download: A renewables power couple",
+    "company": "MIT Technology Review",
+    "source": "MIT Technology Review",
+    "summary": "This newsletter issue covers major technology developments, including NSA and Big Tech warnings regarding encryption vulnerabilities flagged by AI labs, White House shifts on renewables following new permitting legislation, and NAACP legal threats against AI companies over data center pollution. It also highlights legal testimony involving Nvidia, a reversible CRISPR gene-control breakthrough, and Bernie Sanders' call for an AI development pause.",
+    "summary_status": "generated",
+    "content_fingerprint": "1cd420b7f4f39d0a",
+    "url": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears",
+    "date": "2026-12-03T13:10:00+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-04T15:42:18.187104+00:00",
+    "topics": [
+      "Research and Breakthroughs",
+      "Infrastructure and Hardware"
+    ],
+    "source_type": "Independent Reporting",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Big Tech firms and the NSA urged an immediate encryption upgrade after AI labs flagged new cryptographic weaknesses.",
+      "The NAACP threatened lawsuits against three AI companies over environmental pollution concerns related to data centers.",
+      "Technology sector professionals, policymakers, energy grid operators, and AI developers are directly affected by these regulatory, security, and environmental developments."
+    ],
+    "tags": [
+      "NSA",
+      "Big Tech",
+      "CRISPR",
+      "AI Regulation"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears",
+        "title": "The Download: A renewables power couple",
+        "publisher": "MIT Technology Review"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/05/Hatch_2.jpg?w=840"
   },
   {
     "id": "945434b71ed25cba",
@@ -1489,6 +2580,11 @@
       "NVIDIA Groq 3 LPX introduced language processing units optimized for low-latency AI inference and quantum error correction decoding.",
       "This hardware design provides a new approach to accelerating quantum error correction workloads.",
       "Quantum computing researchers and engineers developing low-latency quantum error correction systems are directly affected."
+    ],
+    "tags": [
+      "Coding and Developer Tools",
+      "Infrastructure and Hardware",
+      "Applications and Products"
     ]
   },
   {
