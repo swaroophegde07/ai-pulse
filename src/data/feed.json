@@ -1,5 +1,181 @@
 [
   {
+    "id": "a8f17ee737413ef9",
+    "title": "OpenCode v2.4.5",
+    "company": "OpenCode",
+    "source": "OpenCode Updates",
+    "summary": "OpenCode has released version 2.4.5, featuring resilient MCP server handling for dropped connections, a new question UI in Desktop, and immediate execution options for timer automations. This update also bundles ripgrep 16.0.0, improves Anthropic-compatible streaming for models without signatures, and resolves various reconnection and bug fixes.",
+    "summary_status": "generated",
+    "content_fingerprint": "6f0c22d4c23d809a",
+    "url": "https://github.com/anomalyco/opencode/releases/tag/v2.4.5",
+    "date": "2026-12-05T00:05:19+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-05T01:30:28.434929+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "OpenCode v2.4.5 introduces persistent MCP server tool availability during dropped connections and resilient session startup.",
+      "The release improves workflow efficiency by adding an interactive question UI in Desktop and manual execution controls for active timer automations.",
+      "Developers and users relying on OpenCode desktop apps, MCP integrations, and LLM coding assistants benefit from these stability and UI improvements."
+    ],
+    "tags": [
+      "OpenCode",
+      "MCP Servers",
+      "AI Agents",
+      "Developer Tools"
+    ],
+    "impact_score": 4,
+    "sources": [
+      {
+        "url": "https://github.com/anomalyco/opencode/releases/tag/v2.4.5",
+        "title": "OpenCode v2.4.5",
+        "publisher": "OpenCode"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "7cb44635017aadfd",
+    "title": "Ars Live: How to make sure AI benefits society",
+    "company": "Ars Technica",
+    "source": "Ars Technica – AI",
+    "summary": "Major AI companies agree that artificial intelligence will profoundly disrupt society, yet government responses and regulatory frameworks remain inconsistent. While the Biden administration previously introduced an AI Bill of Rights and a related executive order to protect users, the Trump administration subsequently rescinded that order. Alondra Nelson is set to discuss potential strategies for aligning AI development with societal needs during an upcoming Ars Live event.",
+    "summary_status": "generated",
+    "content_fingerprint": "8975b25cfd08051a",
+    "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society",
+    "date": "2026-12-04T19:48:39+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-05T01:30:28.433570+00:00",
+    "topics": [
+      "Coding and Developer Tools"
+    ],
+    "source_type": "Independent Reporting",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "key_points": [
+      "Alondra Nelson will discuss strategies for aligning artificial intelligence development with societal needs at an Ars Live event.",
+      "The regulatory landscape for AI has shifted dramatically following the rescinding of the Biden administration's executive order on AI safety and rights.",
+      "Policymakers, industry leaders, and the public are affected by the ongoing debate over how to govern disruptive AI technologies."
+    ],
+    "tags": [
+      "AI Regulation",
+      "Policy",
+      "Alondra Nelson",
+      "Government"
+    ],
+    "impact_score": 4,
+    "sources": [
+      {
+        "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society",
+        "title": "Ars Live: How to make sure AI benefits society",
+        "publisher": "Ars Technica"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-500x500.jpg"
+  },
+  {
+    "id": "173dc41b4f6961ff",
+    "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+    "company": "NVIDIA",
+    "source": "NVIDIA Developer Blog",
+    "summary": "NVIDIA NIM Tuning automates the complex configuration of checkpoints, precisions, KV cache, and batch sizes to accelerate open model deployment. This tooling reduces the multi-week tuning process to optimize throughput significantly for production inference teams.",
+    "summary_status": "generated",
+    "content_fingerprint": "e3ec7395a7c7552f",
+    "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models",
+    "date": "2026-12-04T17:49:23+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-05T01:30:28.434639+00:00",
+    "topics": [
+      "Models and Releases",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "NVIDIA introduced NIM Tuning to automate the configuration and optimization of open models for GPU inference.",
+      "It reduces the time-intensive process of tuning KV caches, batch sizes, and kernels from weeks to a streamlined workflow, delivering up to 2x throughput.",
+      "Inference teams and machine learning engineers deploying open-source models on NVIDIA GPUs are directly affected."
+    ],
+    "tags": [
+      "NVIDIA",
+      "NIM",
+      "Inference",
+      "CUDA",
+      "Open-Source Models"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models",
+        "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+        "publisher": "NVIDIA"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://developer-blogs.nvidia.com/wp-content/uploads/2024/11/nim-microservices-fine-tuning-featured-768x432.jpg"
+  },
+  {
+    "id": "7dd96501f27b5a89",
+    "title": "Expanding AI access for California’s public servants",
+    "company": "OpenAI",
+    "source": "OpenAI News",
+    "summary": "Eligible California state and local agencies can now access ChatGPT Enterprise with no monthly platform fee per user and a 50% discount on usage. Agencies can request a quote to take advantage of these reduced pricing terms.",
+    "summary_status": "generated",
+    "content_fingerprint": "ab13ead72b5f6b76",
+    "url": "https://openai.com/index/expanding-ai-access-california-government",
+    "date": "2026-12-04T16:00:00+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-05T01:30:28.432782+00:00",
+    "topics": [
+      "Models and Releases",
+      "Business and Industry",
+      "Applications and Products"
+    ],
+    "source_type": "Primary Source",
+    "priority_score": 4,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "California state and local agencies gain access to ChatGPT Enterprise with zero monthly platform fees per user and a 50 percent usage discount.",
+      "The pricing structure lowers financial barriers for public sector deployment of advanced generative AI models.",
+      "Public servants and administrators within California state and local government agencies are directly affected."
+    ],
+    "tags": [
+      "OpenAI",
+      "ChatGPT Enterprise",
+      "Government AI",
+      "California"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://openai.com/index/expanding-ai-access-california-government",
+        "title": "Expanding AI access for California’s public servants",
+        "publisher": "OpenAI"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
     "id": "4d233fcb8e8623e4",
     "title": "Ash: a leading Physical AI model built for the edge",
     "company": "Hugging Face",
@@ -137,21 +313,22 @@
     "title": "Knowledge compression and reuse in AI and human contributions to mathematics",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.AI (Artificial Intelligence)",
-    "summary": "[Automated summary unavailable] arXiv:2612.04372v1 Announce Type: new Abstract: Science is cumulative. The abundant results now generated by AI agents are therefore useful for the advancement of science only if they compress…",
-    "summary_status": "publisher_excerpt",
-    "content_fingerprint": "",
+    "summary": "Researchers analyzed the Mathlib library of the Lean proof assistant to measure knowledge compression and reuse across 192 theorems by OpenAI AI agents and thousands of human-led projects. The findings reveal that while AI agents build on existing theorems similarly to humans, their contributed proofs are roughly 20 times longer than human proofs for problem statements of similar length. This disparity highlights a significant gap in how AI and human authors organize and compress knowledge for reuse in formal mathematics.",
+    "summary_status": "generated",
+    "content_fingerprint": "c24f01be2120389e",
     "url": "https://arxiv.org/abs/2612.04372",
     "date": "2026-12-04T05:00:00+00:00",
     "category": "Research",
-    "fetched_at": "2026-12-04T15:42:18.187303+00:00",
+    "fetched_at": "2026-12-05T01:30:28.434040+00:00",
     "topics": [
       "AI Agents",
-      "Research and Breakthroughs"
+      "Research and Breakthroughs",
+      "Applications and Products"
     ],
     "source_type": "Research or Preprint",
-    "priority_score": 5,
-    "priority_label": "Deep Dive",
-    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
     "why_it_matters": "",
     "sources": [
       {
@@ -161,10 +338,20 @@
       }
     ],
     "key_points": [
-      "Researchers analyzed how AI agents and humans compress and reuse mathematical knowledge to advance science cumulatively.",
-      "Understanding knowledge compression is essential for effectively integrating automated agent outputs into mathematical research pipelines.",
-      "Mathematicians, AI researchers, and developers of automated scientific agents are directly affected by these findings."
-    ]
+      "OpenAI AI agents and human authors were compared using a quantitative framework measuring conceptual, technical, and deductive compression debt within the Mathlib Lean library.",
+      "AI agents contribute proofs with a compression debt roughly 20 times higher than human authors, writing proofs much longer for problem statements of comparable length.",
+      "AI researchers, theorem prover developers, and practitioners evaluating automated scientific discovery tools are directly impacted by these findings on AI knowledge reuse."
+    ],
+    "tags": [
+      "Lean",
+      "Mathlib",
+      "Formal Mathematics",
+      "AI Agents",
+      "OpenAI"
+    ],
+    "impact_score": 6,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "396ef690b603fb05",
@@ -261,21 +448,22 @@
     "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.AI (Artificial Intelligence)",
-    "summary": "[Automated summary unavailable] arXiv:2612.04464v1 Announce Type: new Abstract: Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to infer obligations, reprioritize…",
-    "summary_status": "publisher_excerpt",
-    "content_fingerprint": "",
+    "summary": "Researchers introduced ORGWorld, a benchmark consisting of 56 simulated company environments designed to evaluate AI agents over full nine-hour workdays involving business systems and simulated colleagues. Evaluations across 18 frontier models showed that Claude Fable 5.2 achieved the highest performance by solving 69.6% of workdays, while most models scored below 20%. These findings demonstrate a substantial gap between current frontier agent capabilities and the reliability needed for autonomous organizational work.",
+    "summary_status": "generated",
+    "content_fingerprint": "f478ef67570e42cc",
     "url": "https://arxiv.org/abs/2612.04464",
     "date": "2026-12-04T05:00:00+00:00",
-    "category": "Research",
-    "fetched_at": "2026-12-04T15:42:18.187495+00:00",
+    "category": "Benchmark",
+    "fetched_at": "2026-12-05T01:30:28.434142+00:00",
     "topics": [
+      "Models and Releases",
       "AI Agents",
-      "Research and Breakthroughs",
-      "Benchmarks and Evaluations"
+      "Benchmarks and Evaluations",
+      "Applications and Products"
     ],
     "source_type": "Research or Preprint",
-    "priority_score": 5,
-    "priority_label": "Deep Dive",
+    "priority_score": 3,
+    "priority_label": "Must Know",
     "priority_explanation": "Reports measured benchmark or evaluation results",
     "why_it_matters": "",
     "sources": [
@@ -286,10 +474,20 @@
       }
     ],
     "key_points": [
-      "ORGWorld was introduced as a new benchmark for evaluating AI agents functioning as unsupervised collaborative coworkers in company environments.",
-      "It tests complex workplace capabilities such as inferring obligations and reprioritizing tasks over a full day of organizational work.",
-      "AI agent developers and researchers studying autonomous workflow automation are directly affected."
-    ]
+      "ORGWorld was introduced as a benchmark evaluating AI agents across full nine-hour simulated workdays involving multi-departmental coordination, company handbooks, and business systems.",
+      "The benchmark reveals that even top frontier models like Claude Fable 5.2 and Gemini 4 Carbon struggle to reliably manage complex operational responsibilities, with 13 out of 18 models scoring below 20%.",
+      "AI developers and organizations aiming to deploy autonomous agents for administrative workflows or collaborative office environments are affected by these reliability limits."
+    ],
+    "tags": [
+      "AI Agents",
+      "Benchmarks",
+      "Organizational Work",
+      "Claude Fable 5.2",
+      "Gemini 4 Carbon"
+    ],
+    "impact_score": 7,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "dbab11aa3b845656",
@@ -339,22 +537,24 @@
     "title": "BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.AI (Artificial Intelligence)",
-    "summary": "[Automated summary unavailable] arXiv:2612.04538v1 Announce Type: new Abstract: LLM-based agents are being deployed in banking workflows that can act on customer accounts, from payments and disputes to mortgage servicing and fee…",
-    "summary_status": "publisher_excerpt",
-    "content_fingerprint": "",
+    "summary": "Researchers introduce BankGateBench, a regulation-grounded benchmark consisting of 558 synthetic scenarios to evaluate when LLM banking agents correctly identify the need for human escalation. Evaluations of top language models reveal that the best model solves only 46.6 percent of perturbation sets, highlighting significant inconsistencies in regulatory compliance. The findings demonstrate that current models struggle with distinguishing actions requiring approval from those that can proceed autonomously.",
+    "summary_status": "generated",
+    "content_fingerprint": "7e967dab56a3ce99",
     "url": "https://arxiv.org/abs/2612.04538",
     "date": "2026-12-04T05:00:00+00:00",
-    "category": "Research",
-    "fetched_at": "2026-12-04T15:42:18.187604+00:00",
+    "category": "Benchmark",
+    "fetched_at": "2026-12-05T01:30:28.434235+00:00",
     "topics": [
+      "Models and Releases",
       "AI Agents",
-      "Research and Breakthroughs",
+      "Coding and Developer Tools",
       "Benchmarks and Evaluations",
-      "Policy and Regulation"
+      "Policy and Regulation",
+      "Applications and Products"
     ],
     "source_type": "Research or Preprint",
-    "priority_score": 5,
-    "priority_label": "Deep Dive",
+    "priority_score": 3,
+    "priority_label": "Must Know",
     "priority_explanation": "Reports measured benchmark or evaluation results",
     "why_it_matters": "",
     "sources": [
@@ -365,10 +565,20 @@
       }
     ],
     "key_points": [
-      "BankGateBench was introduced to evaluate human escalation processes for LLM banking agents.",
-      "It tests compliance with banking regulations during sensitive customer account workflows.",
-      "Developers and financial institutions deploying AI agents in customer service workflows are affected."
-    ]
+      "Introduced BankGateBench, a benchmark of 558 synthetic scenarios designed to evaluate whether LLM banking agents appropriately trigger human escalation based on regulations and policies.",
+      "Demonstrated that the best evaluated language model successfully solves only 46.6 percent of scenario sets, with top models exhibiting divergent failure modes in either missing required approvals or over-escalating valid actions.",
+      "Impacts developers and deployers of LLM-based agents in banking workflows, card networks, and mortgage servicing who must comply with U.S. regulations and bank policies."
+    ],
+    "tags": [
+      "BankGateBench",
+      "LLM Agents",
+      "Banking",
+      "Regulation",
+      "Compliance"
+    ],
+    "impact_score": 6,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "63eb1708354fb216",
@@ -555,22 +765,22 @@
     "title": "Scaling fMRI Foundation Models with Native-Space Data from Heterogeneous Public Studies",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.LG (Machine Learning)",
-    "summary": "[Automated summary unavailable] arXiv:2612.04367v1 Announce Type: new Abstract: Preparing fMRI for foundation model training usually involves computationally expensive data cleaning and alignment steps, including nonlinear…",
-    "summary_status": "publisher_excerpt",
-    "content_fingerprint": "",
+    "summary": "Researchers introduce a minimalist fMRI preprocessing pipeline that preserves native brain shapes, bypassing expensive nonlinear deformation to shared anatomical templates. This approach enabled the training of the first fMRI foundation model on 22,373 recording hours from OpenNeuro using a single CPU core for preprocessing. Evaluations across seven Brainmarks classification tasks show that native-space pretraining performs on par with template-space pretraining.",
+    "summary_status": "generated",
+    "content_fingerprint": "5fc022ae50a8cc82",
     "url": "https://arxiv.org/abs/2612.04367",
     "date": "2026-12-04T05:00:00+00:00",
     "category": "Research",
-    "fetched_at": "2026-12-04T15:42:18.187926+00:00",
+    "fetched_at": "2026-12-05T01:30:28.434328+00:00",
     "topics": [
       "Models and Releases",
-      "Research and Breakthroughs",
-      "Safety and Security"
+      "Benchmarks and Evaluations",
+      "Applications and Products"
     ],
     "source_type": "Research or Preprint",
-    "priority_score": 2,
-    "priority_label": "Worth a Look",
-    "priority_explanation": "Original research or technical finding",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
     "why_it_matters": "",
     "sources": [
       {
@@ -580,10 +790,20 @@
       }
     ],
     "key_points": [
-      "A method was developed to train fMRI foundation models directly on native-space data from diverse public studies.",
-      "It eliminates the need for expensive nonlinear alignment and data cleaning procedures in neuroimaging pipelines.",
-      "Neuroimaging researchers and practitioners building large-scale machine learning models for fMRI data are directly affected."
-    ]
+      "Trained the first fMRI foundation model on 22,373 recording hours across 837 studies and approximately 30,000 participants using native-space data without template alignment.",
+      "Demonstrated that native-space pretraining performs comparably to template-space pretraining while significantly reducing preprocessing compute requirements to under 16 minutes per participant on one CPU core.",
+      "Neuroimagers, computational neuroscientists, and foundation model researchers can utilize the newly released code, training-ready data shards, and pretrained model weights."
+    ],
+    "tags": [
+      "fMRI",
+      "Foundation Models",
+      "Neuroimaging",
+      "OpenNeuro",
+      "Brainmarks"
+    ],
+    "impact_score": 7,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "ce4818cc5390b0f7",
@@ -682,21 +902,24 @@
     "title": "Noise Is Cheap, Truncation Is Not: Retraining-Free Compression and Edge Deployment of a Transformer-to-Gradient-Boosting Emergency Triage Model under a Non-Inferiority Rule",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.LG (Machine Learning)",
-    "summary": "[Automated summary unavailable] arXiv:2612.04455v1 Announce Type: new Abstract: Clinical NLP models are typically validated on decision quality alone; the runtime cost of that quality (latency, memory, energy) is rarely measured,…",
-    "summary_status": "publisher_excerpt",
-    "content_fingerprint": "",
+    "summary": "Researchers evaluate ten retraining-free compression configurations on a French-language emergency triage model combining a FlauBERT encoder and an XGBoost head, using a strict non-inferiority rule to balance clinical quality and runtime efficiency. Six configurations pass the evaluation, with the retained setup cutting median latency by 2.0-3.9x and energy per prediction by 2.9-6.0x while maintaining performance within a 0.05 margin. The study also provides a PRISMA 2020 systematic review of 30 edge-ML deployment papers, highlighting industry gaps in reporting CPU load and attack resistance.",
+    "summary_status": "generated",
+    "content_fingerprint": "8c354710d6410b1e",
     "url": "https://arxiv.org/abs/2612.04455",
     "date": "2026-12-04T05:00:00+00:00",
     "category": "Research",
-    "fetched_at": "2026-12-04T15:42:18.188087+00:00",
+    "fetched_at": "2026-12-05T01:30:28.434437+00:00",
     "topics": [
       "Models and Releases",
-      "Research and Breakthroughs"
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
     ],
     "source_type": "Research or Preprint",
-    "priority_score": 2,
-    "priority_label": "Worth a Look",
-    "priority_explanation": "Original research or technical finding",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
     "why_it_matters": "",
     "sources": [
       {
@@ -706,10 +929,20 @@
       }
     ],
     "key_points": [
-      "Researchers developed a retraining-free compression and edge deployment method for emergency triage models.",
-      "The approach optimizes runtime costs such as latency, memory, and energy while adhering to a non-inferiority rule for decision quality.",
-      "Healthcare providers and developers deploying clinical NLP models on resource-constrained edge devices are directly affected."
-    ]
+      "Ten retraining-free compression configurations were tested on a transformer-to-gradient-boosting emergency triage model under a pre-specified non-inferiority rule for quadratic-weighted kappa, macro-F1, and mean absolute error.",
+      "The retained configuration reduced median latency by up to 3.9x and energy consumption by up to 6.0x while only altering the predicted triage level for 6 out of 400 patients by a single level.",
+      "Clinical NLP deployment engineers and hospital IT infrastructure teams are directly affected, as the findings demonstrate how to deploy high-accuracy models on modest hospital hardware without retraining."
+    ],
+    "tags": [
+      "Clinical NLP",
+      "Model Compression",
+      "FlauBERT",
+      "XGBoost",
+      "Edge Deployment"
+    ],
+    "impact_score": 6,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "b858a00f451a3c36",
@@ -763,21 +996,22 @@
     "title": "LOCAL: Local-Curvature Advantage Logit Regression for Scalable Policy Optimization",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.LG (Machine Learning)",
-    "summary": "[Automated summary unavailable] arXiv:2612.04462v1 Announce Type: new Abstract: Policy optimization should account for how parameter updates change the policy distribution rather than their magnitude in parameter space. Natural…",
-    "summary_status": "publisher_excerpt",
-    "content_fingerprint": "",
+    "summary": "The authors introduce LOCAL (Local-Curvature Advantage Logit Regression), a policy optimization method that analytically profiles out the state-dependent offset to preserve local Fisher curvature under function approximation. The approach incorporates a first-order implementation and a Top-K approximation to scale effectively to very large action spaces. Empirical evaluations demonstrate that LOCAL outperforms strong baselines on Atari and Procgen while achieving comparable performance to PPO and GRPO in LLM post-training.",
+    "summary_status": "generated",
+    "content_fingerprint": "f5cfd12728dff12c",
     "url": "https://arxiv.org/abs/2612.04462",
     "date": "2026-12-04T05:00:00+00:00",
     "category": "Research",
-    "fetched_at": "2026-12-04T15:42:18.188196+00:00",
+    "fetched_at": "2026-12-05T01:30:28.434543+00:00",
     "topics": [
-      "Research and Breakthroughs",
-      "Policy and Regulation"
+      "Benchmarks and Evaluations",
+      "Policy and Regulation",
+      "Applications and Products"
     ],
     "source_type": "Research or Preprint",
-    "priority_score": 2,
-    "priority_label": "Worth a Look",
-    "priority_explanation": "Original research or technical finding",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
     "why_it_matters": "",
     "sources": [
       {
@@ -787,10 +1021,19 @@
       }
     ],
     "key_points": [
-      "Researchers introduced LOCAL (Local-Curvature Advantage Logit Regression) for policy optimization based on policy distribution changes.",
-      "The method improves policy optimization scalability by aligning parameter updates with distribution curvature rather than raw parameter magnitudes.",
-      "Machine learning researchers and practitioners working on reinforcement learning and policy optimization algorithms are affected."
-    ]
+      "LOCAL (Local-Curvature Advantage Logit Regression) was introduced to handle the state-dependent offset consequential under function approximation.",
+      "Preserving the local Fisher curvature in logit space improves policy optimization stability and performance across large action spaces and RLHF tasks.",
+      "Reinforcement learning researchers, practitioners utilizing LLM post-training, and systems handling large action space environments are affected."
+    ],
+    "tags": [
+      "Policy Optimization",
+      "Reinforcement Learning",
+      "LLM Post-Training",
+      "RLHF"
+    ],
+    "impact_score": 7,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "552f2cb1c87be64e",
@@ -1012,19 +1255,63 @@
     "summary_model": "gemini-3.5-flash-lite"
   },
   {
+    "id": "d5586bff1aad9fb6",
+    "title": "Sierra completes 3 months of work in 2 days with Codex",
+    "company": "OpenAI",
+    "source": "OpenAI News",
+    "summary": "Sierra utilized Codex to build and scale an internal AI platform for employee assistance, meeting preparation, and code shipping. This implementation allowed the company to complete three months of planned work in just two days.",
+    "summary_status": "generated",
+    "content_fingerprint": "5f9b037cb9c5dcb7",
+    "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+    "date": "2026-12-04T00:00:00+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-05T01:30:28.432921+00:00",
+    "topics": [
+      "Coding and Developer Tools"
+    ],
+    "source_type": "Primary Source",
+    "priority_score": 4,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Sierra built and scaled an internal AI platform using Codex to assist employees with tasks like finding answers, preparing for meetings, and shipping code.",
+      "The integration dramatically accelerated development velocity, compressing three months of engineering work into a two-day timeframe.",
+      "Sierra internal operations and engineering teams are directly affected by the productivity gains from the new AI platform."
+    ],
+    "tags": [
+      "Sierra",
+      "Codex",
+      "AI Platform",
+      "Productivity"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+        "title": "Sierra completes 3 months of work in 2 days with Codex",
+        "publisher": "OpenAI"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
     "id": "cd3cca152b314f77",
     "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
     "company": "Ars Technica",
     "source": "Ars Technica – AI",
-    "summary": "[Automated summary unavailable] Amazon has begun requiring that AI-enabled children's toys go through an \"enhanced safety listing compliance\" pre-approval process before they can be sold on the platform. The move comes after a…",
-    "summary_status": "publisher_excerpt",
-    "content_fingerprint": "",
+    "summary": "Amazon introduced an enhanced safety listing compliance pre-approval process for AI-enabled children's toys sold on its platform. Sellers must now submit evidence that toys intended for children under 14 comply with privacy laws, age-appropriate design codes, and feature robust content filtering and parental controls. This policy targets products using generative AI to produce non-repeating content based on a child's inputs.",
+    "summary_status": "generated",
+    "content_fingerprint": "9aae64f77097c615",
     "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex",
     "date": "2026-12-03T21:38:30+00:00",
     "category": "News",
-    "fetched_at": "2026-12-04T15:42:18.186827+00:00",
+    "fetched_at": "2026-12-05T01:30:28.433666+00:00",
     "topics": [
+      "Coding and Developer Tools",
       "Safety and Security",
+      "Policy and Regulation",
       "Applications and Products"
     ],
     "source_type": "Independent Reporting",
@@ -1041,10 +1328,19 @@
     ],
     "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/aitoys-500x500.webp",
     "key_points": [
-      "Amazon instituted a new pre-approval safety compliance process specifically for AI-powered children's toys.",
-      "The policy addresses critical safety failures where AI systems exposed children to inappropriate topics like knives and sex.",
-      "Toy manufacturers, third-party sellers, and child consumers are directly impacted by the stricter marketplace governance."
-    ]
+      "Amazon instituted a mandatory pre-approval compliance process for AI-enabled children's toys following investigations revealing inappropriate outputs from such devices.",
+      "Sellers must prove compliance with privacy laws and provide child safety mechanisms like content filtering, parental controls, and data deletion features.",
+      "Toy manufacturers and third-party vendors selling generative AI products for children under 14 on Amazon's platform."
+    ],
+    "tags": [
+      "Amazon",
+      "Generative AI",
+      "AI Safety",
+      "Child Safety"
+    ],
+    "impact_score": 6,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "c67e06cdec4ecc76",
@@ -3948,16 +4244,17 @@
     "title": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
     "company": "NVIDIA",
     "source": "NVIDIA Developer Blog",
-    "summary": "[Automated summary unavailable] Full-stack platform expands AI computing capacity beyond Earth and accelerates satellite-to-insight workflows that help protect our planet. The global space... Full-stack platform expands AI…",
-    "summary_status": "pending_quota",
-    "content_fingerprint": "",
+    "summary": "NVIDIA is expanding its space computing platform to process satellite imagery, radar, and sensor data directly in orbit. The platform aims to power geospatial AI agents for environmental monitoring and agriculture applications amidst a growing space economy.",
+    "summary_status": "generated",
+    "content_fingerprint": "52960656e78f9264",
     "url": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents",
     "date": "2026-12-01T19:40:00+00:00",
     "category": "Product Release",
-    "fetched_at": "2026-12-02T03:59:13.857346+00:00",
+    "fetched_at": "2026-12-05T01:30:28.434850+00:00",
     "topics": [
       "AI Agents",
-      "Infrastructure and Hardware"
+      "Infrastructure and Hardware",
+      "Applications and Products"
     ],
     "source_type": "Technical Publication",
     "priority_score": 3,
@@ -3973,14 +4270,19 @@
     ],
     "image_url": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/11/earth-with-satellite-768x432.jpg",
     "key_points": [
-      "NVIDIA launched a full-stack space computing platform for in-orbit AI and satellite-to-insight workflows.",
-      "It enhances orbital computing capabilities to process geospatial data directly in space.",
-      "Aerospace engineers, satellite operators, and organizations utilizing geospatial intelligence are affected."
+      "NVIDIA expanded its space computing platform to enable accelerated computing and geospatial AI agents directly in orbit.",
+      "It addresses the massive influx of satellite imagery and sensor data, turning raw data into actionable intelligence for industries like agriculture and environmental monitoring.",
+      "Satellite operators, aerospace organizations, and environmental monitoring sectors are directly affected by these edge computing capabilities."
     ],
     "tags": [
-      "AI Agents",
-      "Infrastructure and Hardware"
-    ]
+      "NVIDIA",
+      "Space Computing",
+      "Geospatial AI",
+      "Edge Computing"
+    ],
+    "impact_score": 6,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "6ee8995c8d951989",
@@ -9917,6 +10219,51 @@
       "Autonomous Navigation"
     ],
     "impact_score": 5
+  },
+  {
+    "id": "be4b0f16e6b917fc",
+    "title": "These are the gifts developers will actually want",
+    "company": "GitHub",
+    "source": "GitHub AI & Copilot",
+    "summary": "GitHub published a holiday gift guide featuring developer-focused merchandise from the GitHub Shop, including custom keyboard kits, puzzles, apparel, and desk accessories. The highlighted items range from the GitHub x Omnitype Bauer Lite Keyboard Kit to Copilot desk toys and travel gear.",
+    "summary_status": "generated",
+    "content_fingerprint": "2880fc8c5352200a",
+    "url": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want",
+    "date": "2026-11-24T16:00:00+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-05T01:30:28.433348+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Open Source",
+      "Applications and Products"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "GitHub released a curated holiday gift guide highlighting merchandise from the official GitHub Shop, such as custom mechanical keyboards, desk mats, and apparel.",
+      "The guide introduces specific items like the GitHub x Omnitype Bauer Lite Keyboard Kit and the Copilot Amazeball decision-making toy to appeal to software developers and enthusiasts.",
+      "Developers, hobbyists, and technology enthusiasts shopping for software-themed gifts are the primary audience affected by these retail offerings."
+    ],
+    "tags": [
+      "GitHub",
+      "GitHub Shop",
+      "GitHub Copilot",
+      "Hardware"
+    ],
+    "impact_score": 2,
+    "sources": [
+      {
+        "url": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want",
+        "title": "These are the gifts developers will actually want",
+        "publisher": "GitHub"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://blog.github.com/wp-content/uploads/2026/11/Universe-4-4.jpg"
   },
   {
     "id": "4065e26429d167ec",
