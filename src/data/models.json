@@ -348,16 +348,16 @@
     "api_available": true,
     "consumer_available": false,
     "pricing": {
-      "input_per_1m": 0.0458,
-      "output_per_1m": 0.27,
+      "input_per_1m": 0.06,
+      "output_per_1m": 0.18,
       "unit": "USD"
     },
     "documentation_url": "https://openrouter.ai/deepseek/deepseek-v4-flash-0731",
     "source_url": "https://openrouter.ai/deepseek/deepseek-v4-flash-0731",
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-06",
     "verification_sources": {
-      "telemetry": "OpenRouter (2026-12-04)",
-      "pricing": "OpenRouter (2026-12-04)"
+      "telemetry": "OpenRouter (2026-12-06)",
+      "pricing": "OpenRouter (2026-12-06)"
     },
     "notes": "Discovered via OpenRouter catalog API. Telemetry specifications verified as of 2026-10-11.",
     "is_featured_frontier": false
@@ -2955,17 +2955,17 @@
     "api_available": true,
     "consumer_available": true,
     "pricing": {
-      "input_per_1m": 0.2574,
-      "output_per_1m": 1.0287,
+      "input_per_1m": 0.32,
+      "output_per_1m": 0.89,
       "unit": "USD"
     },
     "documentation_url": "https://api-docs.deepseek.com/",
     "source_url": "https://github.com/deepseek-ai/DeepSeek-V3",
-    "last_verified": "2026-11-14",
+    "last_verified": "2026-12-06",
     "notes": "671B MoE base/instruct model utilizing multi-head latent attention (MLA).",
     "verification_sources": {
-      "telemetry": "OpenRouter (2026-11-14)",
-      "pricing": "OpenRouter (2026-11-14)"
+      "telemetry": "OpenRouter (2026-12-06)",
+      "pricing": "OpenRouter (2026-12-06)"
     },
     "category": "General Chat & Language",
     "is_featured_frontier": true

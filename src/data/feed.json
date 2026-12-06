@@ -1,5 +1,141 @@
 [
   {
+    "id": "bca1cbf98923deb0",
+    "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+    "company": "Simon Willison's Weblog",
+    "source": "Simon Willison – AI",
+    "summary": "The author introduced Datasette Agent, an AI assistant designed to analyze and explore data stored in SQLite databases using a preview instance. The demonstration highlights the assistant's integration with Datasette Charts, including its ability to generate chart annotations explaining data gaps. Additionally, the main datasette.io homepage was updated to feature an advent calendar highlighting daily tool releases.",
+    "summary_status": "generated",
+    "content_fingerprint": "ac586fa35975b772",
+    "url": "https://simonwillison.net/2026/Dec/5/datasette-agent",
+    "date": "2026-12-05T23:57:34+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-06T00:42:22.477283+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Applications and Products"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Datasette Agent was released as a preview AI assistant for exploring and analyzing SQLite data.",
+      "The tool integrates with Datasette Charts to automatically generate visual annotations and explain data gaps.",
+      "Developers and data analysts utilizing SQLite and Datasette platforms are the primary audience affected."
+    ],
+    "tags": [
+      "Datasette",
+      "SQLite",
+      "AI Agents",
+      "Generative AI",
+      "Datasette Agent"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://simonwillison.net/2026/Dec/5/datasette-agent",
+        "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+        "publisher": "Simon Willison's Weblog"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://static.simonwillison.net/static/2026/datasette-advent.webp"
+  },
+  {
+    "id": "09824f11674c20af",
+    "title": "datasette-llm 0.2a0",
+    "company": "Simon Willison's Weblog",
+    "source": "Simon Willison – AI",
+    "summary": "Datasette-llm 0.2a0 introduces a new datasette llm sub-command that exposes standard LLM commands directly within Datasette. This update simplifies API key configuration for users who installed Datasette via tools like Homebrew or uv tool install and previously lacked LLM on their PATH.",
+    "summary_status": "generated",
+    "content_fingerprint": "300dd1f779ea4afe",
+    "url": "https://simonwillison.net/2026/Dec/5/datasette-llm",
+    "date": "2026-12-05T23:12:52+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-06T00:42:22.477348+00:00",
+    "topics": [
+      "Models and Releases"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Datasette-llm 0.2a0 added a datasette llm sub-command to expose standard LLM CLI commands inside Datasette.",
+      "It solves path availability issues for users who installed Datasette via Homebrew or uv tool install.",
+      "Developers and users working with Datasette and LLM integration plugins are directly affected."
+    ],
+    "tags": [
+      "datasette",
+      "llm",
+      "generative-ai",
+      "datasette-agent"
+    ],
+    "impact_score": 3,
+    "sources": [
+      {
+        "url": "https://simonwillison.net/2026/Dec/5/datasette-llm",
+        "title": "datasette-llm 0.2a0",
+        "publisher": "Simon Willison's Weblog"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "4f74d0be62886077",
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "company": "OpenAI",
+    "source": "OpenAI News",
+    "summary": "OpenAI and Anthropic have jointly reported vulnerabilities in certain online cryptographic protocols currently in use. Both organizations advocate for the accelerated implementation of National Institute of Standards and Technology post-quantum standards, which remain secure against these weaknesses.",
+    "summary_status": "generated",
+    "content_fingerprint": "81a9352b98e131af",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "date": "2026-12-05T09:00:00+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-06T00:42:22.476427+00:00",
+    "topics": [
+      "Business and Industry"
+    ],
+    "source_type": "Primary Source",
+    "priority_score": 1,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Primary lab announcement from OpenAI",
+    "why_it_matters": "",
+    "key_points": [
+      "OpenAI and Anthropic jointly identified weaknesses in existing online cryptography.",
+      "The findings emphasize the urgency of adopting NIST post-quantum standards to secure digital infrastructure.",
+      "Organizations and developers relying on current web encryption and security protocols are affected."
+    ],
+    "tags": [
+      "OpenAI",
+      "Anthropic",
+      "NIST",
+      "Cryptography",
+      "AI Security Research"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+        "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+        "publisher": "OpenAI"
+      },
+      {
+        "title": "Quoting Joint statement from OpenAI and Anthropic",
+        "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic",
+        "publisher": "Simon Willison's Weblog"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
     "id": "d213939f5ce16c78",
     "title": "Quoting Lawrence Lessig",
     "company": "Simon Willison's Weblog",
