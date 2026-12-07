@@ -1,5 +1,1212 @@
 [
   {
+    "id": "ffdd8e8a2656d06b",
+    "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+    "company": "MIT Technology Review",
+    "source": "MIT Technology Review",
+    "summary": "Anthropic researchers used Claude to analyze lattice-based cryptography, finding a theoretical vulnerability that would require an implausibly large quantum computer to exploit. Premature social media posts and vague warnings from industry figures triggered widespread panic and false rumors about broken encryption. In response, cybersecurity agencies like the NSA reiterated past warnings urging organizations to migrate to post-quantum encryption standards.",
+    "summary_status": "generated",
+    "content_fingerprint": "2e8728b2b20fa733",
+    "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away",
+    "date": "2026-12-07T18:28:21+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-07T20:32:32.327504+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Safety and Security",
+      "Applications and Products"
+    ],
+    "source_type": "Independent Reporting",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "key_points": [
+      "Anthropic researchers used Claude to demonstrate a theoretical attack on lattice-based cryptography requiring an unfeasible quantum computer, which was leaked prematurely on social media.",
+      "The incident exposed severe communication breakdowns and conflicting messaging between tech executives, researchers, and government agencies regarding cryptographic security.",
+      "AI labs, cybersecurity companies, government agencies including the NSA, and the broader public relying on encrypted infrastructure were affected by the resulting panic."
+    ],
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "Cryptography",
+      "NSA",
+      "Quantum Computing"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away",
+        "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+        "publisher": "MIT Technology Review"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "b1dcbcc2f60c3f56",
+    "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+    "company": "Ars Technica",
+    "source": "Ars Technica – AI",
+    "summary": "Paradox Interactive game director Alexander Oltner admitted to using AI assistance for writing and ideation in the Crusader Kings 3 \"Silk and Silver\" DLC after fans grew suspicious of the quality. Oltner bypassed the usual internal review process for this content, resulting in formulaic text that failed to meet the studio's standards. He noted that his personal writing style heavily overlapped with the predictable phrasing of the AI tool, exacerbating the issue.",
+    "summary_status": "generated",
+    "content_fingerprint": "749a4aeff7bd9a98",
+    "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing",
+    "date": "2026-12-07T17:52:54+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-07T20:32:32.327403+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Applications and Products"
+    ],
+    "source_type": "Independent Reporting",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "key_points": [
+      "Paradox Interactive game director Alexander Oltner admitted using AI for ideation and phrasing in the Crusader Kings 3 \"Silk and Silver\" DLC.",
+      "Bypassing standard internal review processes allowed formulaic, AI-styled writing to reach the final game without proper editorial checks.",
+      "Crusader Kings 3 players and Paradox Interactive development teams are directly affected by the quality slip and subsequent workflow policy acknowledgments."
+    ],
+    "tags": [
+      "Paradox Interactive",
+      "Crusader Kings 3",
+      "AI-assisted writing",
+      "Gaming"
+    ],
+    "impact_score": 4,
+    "sources": [
+      {
+        "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing",
+        "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+        "publisher": "Ars Technica"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ck3-500x500-1796664327.jpg"
+  },
+  {
+    "id": "f58d010746dbdb64",
+    "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+    "company": "GitHub",
+    "source": "GitHub AI & Copilot",
+    "summary": "GitHub has launched Copilot Fusion, an agentic coding system that dynamically routes tasks between different models and reasoning efforts on a turn-by-turn basis. On the Artificial Analysis Coding Agent Index, Copilot Fusion Max ranks first in performance while reducing costs compared to standalone frontier models like Claude Opus 5.5 and Fable 5.2. The system offers three user-selectable effort levels (Standard, High, and Max) and employs workflow patterns such as single model execution, cascades, and critique loops.",
+    "summary_status": "generated",
+    "content_fingerprint": "b9e109dc4c7769bd",
+    "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
+    "date": "2026-12-07T16:54:29+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-07T20:32:32.327121+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Open Source",
+      "Applications and Products"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 6,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "GitHub released Copilot Fusion generally across all Copilot plans, utilizing dynamic model routing to optimize cost and performance for coding tasks.",
+      "Copilot Fusion Max achieved a 71.2% resolution rate on Terminal-Bench 4.1 while costing significantly less than competing frontier models.",
+      "Developers and software engineering teams using GitHub Copilot benefit from lower-cost routine task handling combined with high-capability model access for complex multi-step work."
+    ],
+    "tags": [
+      "GitHub Copilot",
+      "AI Coding Agents",
+      "Model Routing",
+      "Terminal-Bench",
+      "Artificial Analysis"
+    ],
+    "impact_score": 8,
+    "sources": [
+      {
+        "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
+        "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+        "publisher": "GitHub"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://blog.github.com/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/diagram.png"
+  },
+  {
+    "id": "458efa3de2788702",
+    "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+    "company": "MIT Technology Review",
+    "source": "MIT Technology Review",
+    "summary": "OpenAI chief scientist Jakub Pachocki has expressed deep concern regarding uncoordinated AI development, warning of potential loss of control and proposing a stopping point or enforcement mechanism for a slowdown between rival labs. Meanwhile, industry roundups highlighted ongoing developments such as China-linked hackers utilizing AI tools to breach US agencies, NSA considerations regarding encryption research curbs, and cyberattacks impacting major corporate events.",
+    "summary_status": "generated",
+    "content_fingerprint": "79e84243741185e3",
+    "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown",
+    "date": "2026-12-07T13:10:00+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-07T20:32:32.327622+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Applications and Products"
+    ],
+    "source_type": "Independent Reporting",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "key_points": [
+      "OpenAI chief scientist Jakub Pachocki proposed establishing a coordinated AI slowdown and stopping point to prevent an uncontrollable arms race.",
+      "The article highlights heightened security concerns surrounding AI usage, including China-linked hackers deploying AI tools against US federal agencies and potential NSA curbs on encryption research.",
+      "AI researchers, major labs like OpenAI, Google, and Anthropic, policymakers, and cybersecurity professionals are directly affected by these governance and security challenges."
+    ],
+    "tags": [
+      "OpenAI",
+      "Jakub Pachocki",
+      "NSA",
+      "AI Safety",
+      "Cybersecurity"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown",
+        "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+        "publisher": "MIT Technology Review"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://wp.technologyreview.com/wp-content/uploads/2024/06/MIT_Gamification_Badges-thumb.png?w=840"
+  },
+  {
+    "id": "89f391908513374a",
+    "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+    "company": "MIT Technology Review",
+    "source": "MIT Technology Review",
+    "summary": "OpenAI chief scientist Jakub Pachocki warns that unchecked AI development risks creating uncontrollable systems and urges labs to coordinate on a stopping point. He suggests using perplexity as a standardized yardstick to track progress and advocates for international and domestic cooperation to prevent a reckless arms race.",
+    "summary_status": "generated",
+    "content_fingerprint": "32181e74e2d914b9",
+    "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point",
+    "date": "2026-12-07T11:21:08+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-07T20:32:32.327776+00:00",
+    "topics": [
+      "Business and Industry"
+    ],
+    "source_type": "Independent Reporting",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "key_points": [
+      "OpenAI chief scientist Jakub Pachocki warned that unchecked AI development and an arms race could produce uncontrollable systems smarter than humans.",
+      "Pachocki proposed using the proprietary metric perplexity as a better yardstick than standard benchmarks to track progress and enforce future slowdown commitments.",
+      "AI researchers, lab executives, and safety-focused policymakers are affected by the ongoing tension between competitive pressures and the need for coordinated safety brakes."
+    ],
+    "tags": [
+      "OpenAI",
+      "Jakub Pachocki",
+      "AI Safety",
+      "Anthropic",
+      "Google DeepMind"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point",
+        "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+        "publisher": "MIT Technology Review"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/241107_OAI_ExecPortraits_JakubPachocki_2422.jpg?w=840"
+  },
+  {
+    "id": "28c43d2154a2bcc2",
+    "title": "LLM UI Smells & How to Avoid Them",
+    "company": "Simon Willison's Weblog",
+    "source": "Simon Willison – AI",
+    "summary": "Taylor Finley published a collection of recurring UI design flaws and textual anomalies commonly generated by large language models like Claude when assisting with interface development. These UI smells include monospace eyebrows, context leakage in copy, card inception, and performative marketing copy. The curated patterns can be utilized in a prompt audit pass by AI agents to detect and eliminate these stylistic artifacts from generated interfaces.",
+    "summary_status": "generated",
+    "content_fingerprint": "571d37f1064a783f",
+    "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells",
+    "date": "2026-12-07T05:33:18+00:00",
+    "category": "Opinion",
+    "fetched_at": "2026-12-07T20:32:32.330106+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Business and Industry"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "key_points": [
+      "Taylor Finley collected recurring UI design flaws and stylistic artifacts produced by LLMs like Claude during interface generation.",
+      "The identified UI smells provide a concrete taxonomy of predictable model quirks, allowing developers to audit and correct generated interfaces effectively.",
+      "Software engineers and designers utilizing AI coding and design assistants are affected by these patterns."
+    ],
+    "tags": [
+      "Claude",
+      "UI Design",
+      "LLMs",
+      "Generative AI"
+    ],
+    "impact_score": 4,
+    "sources": [
+      {
+        "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells",
+        "title": "LLM UI Smells & How to Avoid Them",
+        "publisher": "Simon Willison's Weblog"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "dff7648d0c6aa951",
+    "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers introduce a diagnostic framework evaluating nine models on 27,720 items to study implicit preference updates in personalized LLM assistants. The evaluation reveals that models handle explicit preference revisions well but fail at implicit inference from life events, achieving only 2.2 to 13.3 percent accuracy compared to 93.3 percent for human annotators. The findings demonstrate that this failure stems from interaction framing rather than memory retrieval or compute bottlenecks, with conversational recasting improving accuracy by 52 points.",
+    "summary_status": "generated",
+    "content_fingerprint": "3740969597e31f79",
+    "url": "https://arxiv.org/abs/2612.06323",
+    "date": "2026-12-07T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-07T20:32:32.328083+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Benchmarks and Evaluations",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Evaluated nine language models on 27,720 items using a novel diagnostic framework and found that models achieve only 2.2 to 13.3 percent accuracy on implicit preference updates compared to 93.3 percent for humans.",
+      "Proved that the performance deficit is not caused by long-context retrieval failure or insufficient test-time compute, but rather by interaction framing and conversational dynamics that over-index initial statements.",
+      "Developers and researchers building personalized LLM assistants and interactive agent systems are directly affected by these findings regarding preference supersession."
+    ],
+    "tags": [
+      "AI Agents",
+      "Personalization",
+      "Alignment",
+      "Evaluation",
+      "LLM"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.06323",
+        "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "5bf6ba9b9a78018f",
+    "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Seven large language models were evaluated on the classical Oil Wildcatter influence diagram to determine their ability to perform decision analysis autonomously. The study found that models excel when delegating computations to code rather than computing in-context, though subtle specification errors like treating sunk costs as decision-relevant still occur. Ultimately, the research establishes that model limitations lie in problem specification and verification rather than arithmetic.",
+    "summary_status": "generated",
+    "content_fingerprint": "cee9369f7d434926",
+    "url": "https://arxiv.org/abs/2612.06327",
+    "date": "2026-12-07T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-07T20:32:32.328188+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Seven large language models across four providers were tested on the Oil Wildcatter influence diagram to evaluate autonomous decision analysis.",
+      "Delegating problem-solving to code yielded a fully correct top-down answer in 82% of runs, compared to only 39% when answering directly in-context.",
+      "AI researchers, developers, and practitioners building decision-support systems or relying on LLMs for automated problem formulation and coding."
+    ],
+    "tags": [
+      "Large Language Models",
+      "Decision Analysis",
+      "Influence Diagram",
+      "DeepSeek",
+      "GPT-4o"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.06327",
+        "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "eecc466dfdd5758b",
+    "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers introduce Structured Workflow Optimization (SWO), an evaluation-driven framework for iterative agent self-improvement that provides structured failure evidence, explicit editable surfaces, and cross-iteration memory. On the tau-bench and VitaBench benchmarks, SWO achieves up to a 21.0-point Pass^1 improvement while reducing optimization-token usage by up to 27.3%. These findings demonstrate that structuring the evidence, intervention space, and history enhances agent optimization efficiency and performance.",
+    "summary_status": "generated",
+    "content_fingerprint": "c139a541858c44cf",
+    "url": "https://arxiv.org/abs/2612.06334",
+    "date": "2026-12-07T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-07T20:32:32.328280+00:00",
+    "topics": [
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "The introduction of Structured Workflow Optimization (SWO), a framework providing structured failure evidence, editable surfaces, and optimization memory for AI agents.",
+      "SWO improves task success rates by up to 21.0 points on tau-bench and 6.7 points on VitaBench while reducing optimization-token usage by 17.4% to 27.3%.",
+      "Developers and researchers building complex AI agent workflows can use SWO to automate iterative self-improvement and reduce human intervention."
+    ],
+    "tags": [
+      "AI Agents",
+      "Workflow Optimization",
+      "Self-Improving AI",
+      "tau-bench"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.06334",
+        "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "0883d2ff28b187df",
+    "title": "OwnPI: Your Own Principal Investigator",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "The authors introduce OwnPI, an AI research agent designed to execute end-to-end neuroscience research from initial questions to manuscript preparation. The system utilizes a general research core combined with domain-specific extensions, including a hierarchical knowledge base and brain-data agent tools. OwnPI manages long-running research workflows through iterative produce-review cycles and progress tracking.",
+    "summary_status": "generated",
+    "content_fingerprint": "3d98010ecfb4f16f",
+    "url": "https://arxiv.org/abs/2612.06341",
+    "date": "2026-12-07T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-07T20:32:32.328374+00:00",
+    "topics": [
+      "AI Agents",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "OwnPI was introduced as an end-to-end AI research agent that automates tasks from initial questions to manuscript preparation, focusing on neuroscience.",
+      "It matters because it separates a general research core from domain-specific extensions, enabling management of long-running research trajectories and iterative review cycles.",
+      "Neuroscience researchers and developers building autonomous scientific workflows are affected by this open-source release."
+    ],
+    "tags": [
+      "AI Agents",
+      "Neuroscience",
+      "Scientific Research",
+      "Open-Source"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.06341",
+        "title": "OwnPI: Your Own Principal Investigator",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "2053c92aa955ef95",
+    "title": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers introduce Language-Mass Precision (LMP), a measure-theoretic framework for evaluating process model precision through quotient-based measures on finite logs and infinite model languages. LMP uses a fixed reference measure to calculate precision without relying on stochastic models, satisfying standard axioms while separating precision from fitness. Empirical evaluation on three heterogeneous real event logs demonstrates that LMP maintains stable model rankings across trace-prior variations and log subsampling.",
+    "summary_status": "generated",
+    "content_fingerprint": "022ba2ec69952989",
+    "url": "https://arxiv.org/abs/2612.06345",
+    "date": "2026-12-07T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-07T20:32:32.328465+00:00",
+    "topics": [
+      "Models and Releases",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers proposed Language-Mass Precision (LMP), a quotient-based precision measure derived from a fixed reference measure for infinite model languages.",
+      "LMP enables efficient exact computation for regular model languages under a geometric prior and satisfies established precision axioms while separating precision from fitness.",
+      "Process miners and researchers evaluating process model precision and overgeneralization using event logs are directly affected."
+    ],
+    "tags": [
+      "Process Mining",
+      "Model Precision",
+      "Measure Theory"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.06345",
+        "title": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "7dbd5e93e67656f7",
+    "title": "TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers introduce TRACE-Bench to evaluate agentic average treatment effect (ATE) estimation from text under covariate and posterior shift, demonstrating that generic LLM agents struggle with this task. To address this, they propose TRACE, a shift-adaptive framework available as both an LLM-based agent (TRACE-AGENT) and an LLM-free neural realization (TRACE-NN), which achieves doubly robust ATE estimation. Experimental results show that TRACE-AGENT outperforms generic agent baselines across foundation models, while TRACE-NN remains competitive with much larger models.",
+    "summary_status": "generated",
+    "content_fingerprint": "29beb01c72903378",
+    "url": "https://arxiv.org/abs/2612.06351",
+    "date": "2026-12-07T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-07T20:32:32.328563+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers introduced TRACE-Bench and the TRACE framework for shift-adaptive average treatment effect estimation from text covariates.",
+      "The TRACE framework provides doubly robust estimation guarantees and outperforms generic LLM agents under domain shifts.",
+      "Causal inference practitioners and developers utilizing large language models for text-based observational studies are directly impacted."
+    ],
+    "tags": [
+      "Causal Inference",
+      "LLM Agents",
+      "Benchmarking",
+      "Text Covariates"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.06351",
+        "title": "TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "b7c11d96b79e7e18",
+    "title": "Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers introduce Nomi-Mem, a hippocampus-neocortex-inspired sparse-dense memory self-organization framework for LLM agents to improve associative access and fine-grained evidence retrieval. The architecture uses a Sparse Attractor for associative indexing and Dense Representation for memory consolidation, establishing a bidirectional interaction loop. Evaluations on LongMemEval, 2WikiMultiHopQA, and MuSiQue demonstrate superior performance compared to existing memory methods.",
+    "summary_status": "generated",
+    "content_fingerprint": "8a702674e7b70667",
+    "url": "https://arxiv.org/abs/2612.06375",
+    "date": "2026-12-07T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-07T20:32:32.328649+00:00",
+    "topics": [
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Proposed the Nomi-Mem framework, combining sparse associative indexing and dense memory consolidation for LLM agents.",
+      "Achieved top performance on LongMemEval, 2WikiMultiHopQA, and MuSiQue benchmarks using GPT-4.1-mini.",
+      "Targeted at developers and researchers building long-context LLM agents and memory retrieval systems."
+    ],
+    "tags": [
+      "LLM Agents",
+      "Memory Architecture",
+      "Information Retrieval",
+      "Brain-Inspired AI"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.06375",
+        "title": "Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "7da526aeedea492f",
+    "title": "Interpretability Needs Four Levels: Recognition, Behavior, Decision, and Prediction",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "The paper introduces a four-level interpretability framework for machine learning models spanning Recognition, Behavior, Decision, and Prediction. Controlled studies across four open-weight frontier architectures demonstrate that functional transfer, causal steering, and degradation under text scrambling vary systematically across these compositional levels. The findings show that explicit decisions mediate a large majority of forecast shifts, while current tools are limited to shallow factual recall.",
+    "summary_status": "generated",
+    "content_fingerprint": "925749731066bbc5",
+    "url": "https://arxiv.org/abs/2612.06379",
+    "date": "2026-12-07T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-07T20:32:32.328767+00:00",
+    "topics": [
+      "Models and Releases",
+      "Research and Breakthroughs"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "A four-level interpretability framework was proposed, progressing from Recognition and Behavior to Decision and Prediction.",
+      "Experiments across four frontier architectures showed that explicit decisions mediate 73.5-95.0% of total forecast shifts, and text scrambling disproportionately impacts higher-level predictions.",
+      "AI researchers and developers working on model interpretability, mechanistic transparency, and causal analysis are affected."
+    ],
+    "tags": [
+      "Model Interpretability",
+      "Machine Learning Research",
+      "Causal Analysis",
+      "Transformer Architectures"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.06379",
+        "title": "Interpretability Needs Four Levels: Recognition, Behavior, Decision, and Prediction",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "bad628424a3e23a2",
+    "title": "From Confidence to Reliability: Error-Controlled Online LLM Judging with Adaptive JEV Cascades",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers introduce JASCO, a closed-loop framework for online LLM judging that integrates online confidence calibration, adaptive cascading, and selective human feedback without requiring pre-deployment calibration data. Empirical evaluations across PPE, RM-Bench, and RewardBench 2 demonstrate that the framework achieves error rates below the 5% target with coverage between 83.5% and 94.2%.",
+    "summary_status": "generated",
+    "content_fingerprint": "b84025789a1ac10e",
+    "url": "https://arxiv.org/abs/2612.06384",
+    "date": "2026-12-07T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-07T20:32:32.328861+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "JASCO was proposed as a closed-loop framework combining online confidence calibration, adaptive cascading, and selective human feedback to control LLM judging error rates.",
+      "It eliminates the need for pre-deployment calibration data while maintaining rigorous error bounds and outperforming fixed-threshold cascading baselines.",
+      "AI researchers and practitioners deploying LLMs as automated judges in dynamic online environments are directly affected."
+    ],
+    "tags": [
+      "LLM Evaluation",
+      "JASCO",
+      "RewardBench 2",
+      "Uncertainty Quantification"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.06384",
+        "title": "From Confidence to Reliability: Error-Controlled Online LLM Judging with Adaptive JEV Cascades",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "5c6c5cfd79058fa1",
+    "title": "HARNESS-SHIFT: Evidence-Guided Self-Modification of Agent Harnesses Under Workflow Shift",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "The authors introduce HARNESS-SHIFT, a procedure for revising decision rules in LLM agents when handling workflow shifts and distribution changes. The approach uses diagnostic queries to identify accuracy changes and recover target policies across simulated and real-world offline replay tasks. Experiments across loan and service-ticket logs demonstrate that active selection can improve task performance over passive sampling.",
+    "summary_status": "generated",
+    "content_fingerprint": "b3f33aac2fe420e2",
+    "url": "https://arxiv.org/abs/2612.06385",
+    "date": "2026-12-07T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-07T20:32:32.328951+00:00",
+    "topics": [
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "HARNESS-SHIFT was introduced as a procedure for revising LLM agent decision rules under workflow shifts using disagreement cases and fallback consensus.",
+      "It provides a mechanism to characterize and bound accuracy changes based on inputs where admissible edits alter decisions, improving performance in selected offline replay tasks.",
+      "AI researchers and developers working on self-evolving agents and LLM scaffolding stability are directly affected by these findings."
+    ],
+    "tags": [
+      "AI Agents",
+      "Self-Modification",
+      "Workflow Shift",
+      "Decision Rules"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.06385",
+        "title": "HARNESS-SHIFT: Evidence-Guided Self-Modification of Agent Harnesses Under Workflow Shift",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "5e7ab3e2b8b3b9ce",
+    "title": "Mixture-of-Chains: Learning Causal Graphs from Human Knowledge",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "The paper introduces Mixture-of-Chains (MOC), a framework designed to learn causal graphs directly from human knowledge by modeling judgments as a mixture of latent causal chains. This approach captures individual belief variations and noise, integrating them into a globally consistent causal graph. Experiments on synthetic benchmarks and real human data demonstrate MOC's robustness and effectiveness in recovering ground-truth causal structures.",
+    "summary_status": "generated",
+    "content_fingerprint": "e38d27b7779f1344",
+    "url": "https://arxiv.org/abs/2612.06328",
+    "date": "2026-12-07T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-07T20:32:32.329043+00:00",
+    "topics": [
+      "Models and Releases",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "The authors proposed Mixture-of-Chains (MOC), a novel framework that learns causal graphs directly from human causal judgments.",
+      "It addresses inter-subject variability and noisy human inputs by modeling them as latent causal chains to build globally consistent graphs.",
+      "Researchers and practitioners working on causal discovery, Bayesian networks, and human-in-the-loop AI systems are directly impacted."
+    ],
+    "tags": [
+      "Causal Discovery",
+      "Causal Graphs",
+      "Bayesian Networks",
+      "Human Knowledge"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.06328",
+        "title": "Mixture-of-Chains: Learning Causal Graphs from Human Knowledge",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "3dffa21f3d9ecda1",
+    "title": "Errata for the AutoLogi English Verifiers: Missing Global Rules, Mis-encoded Constraints, and Unsatisfiable Variants",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "An audit of the AutoLogi logic-puzzle benchmark reveals that 38 of its 93 base puzzles contain program verifier errors that conflict with their stated English text rules. These inconsistencies lead to label changes for 695 model outputs across three tested Qwen3 models, demonstrating the impact of unverified constraints and unsatisfiable variants. The authors have released an independent checker and corrected labels under an Apache-2.0 license.",
+    "summary_status": "generated",
+    "content_fingerprint": "d0887d08a50d2b97",
+    "url": "https://arxiv.org/abs/2612.06329",
+    "date": "2026-12-07T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-07T20:32:32.329119+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Infrastructure and Hardware"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers discovered verifier errors in 38 out of 93 base puzzles in AutoLogi, where official verifiers accepted invalid answers or rejected correct ones.",
+      "This audit matters because benchmark evaluation errors distort model performance metrics, altering 695 evaluation labels across tested Qwen3 models.",
+      "AI researchers and developers utilizing the AutoLogi benchmark for logic-puzzle evaluation are directly affected by these corrections."
+    ],
+    "tags": [
+      "AutoLogi",
+      "Logic Puzzles",
+      "Benchmark Evaluation",
+      "Qwen3"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.06329",
+        "title": "Errata for the AutoLogi English Verifiers: Missing Global Rules, Mis-encoded Constraints, and Unsatisfiable Variants",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "4aa4cb3e885307a6",
+    "title": "Level of Detail Attention: Allocating Resolution Instead of Sparsity",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers introduced Level of Detail (LoD) Attention, a training-free approximation to dense softmax attention that represents less important keys and values at reduced resolution rather than discarding them. Evaluated on Qwen3.8 and K2 Horizon, the method accelerates attention computation by over 6x for 128K prompt batch size 8 benchmarks while preserving aggregate quality. Additionally, its grouping scheme enables compressing the key-value cache to an INT4 representation to save VRAM across language and video generation modalities.",
+    "summary_status": "generated",
+    "content_fingerprint": "c459de6f7662328b",
+    "url": "https://arxiv.org/abs/2612.06330",
+    "date": "2026-12-07T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-07T20:32:32.329200+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers developed Level of Detail (LoD) Attention to replace sparse attention key-dropping with reduced-resolution representations for less important keys and values.",
+      "The method achieves over 6x speedups in attention computation during prefill and decode, reduces KV cache memory to INT4, and maintains model output quality.",
+      "Developers and researchers deploying large language models like Qwen3.8 and video models like MiniMax-H3 benefit from reduced VRAM usage and accelerated inference workloads."
+    ],
+    "tags": [
+      "Attention Mechanism",
+      "Model Optimization",
+      "KV Cache",
+      "Qwen3.8",
+      "Efficient Inference"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.06330",
+        "title": "Level of Detail Attention: Allocating Resolution Instead of Sparsity",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "413c1c83c426620e",
+    "title": "FedRACE-P: Risk-Calibrated Personalized Federated Learning for Credit Risk under Heterogeneous Bank Portfolios",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "The authors introduce FedRACE-P, a risk-calibrated personalized federated learning framework designed for cross-institution credit risk modeling with heterogeneous bank portfolios. The framework combines exposure-weighted tail learning, Brier regularization, and local monotone calibration, improving probability of default predictions across mature U.S. SBA loans and public credit benchmarks. Results demonstrate significant gains in AUPRC, AUROC, and calibration metrics compared to standard federated baselines.",
+    "summary_status": "generated",
+    "content_fingerprint": "db5ca23f885b71af",
+    "url": "https://arxiv.org/abs/2612.06331",
+    "date": "2026-12-07T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-07T20:32:32.329293+00:00",
+    "topics": [
+      "Models and Releases",
+      "Benchmarks and Evaluations"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "FedRACE-P was proposed as a risk-aligned personalized federated learning framework for credit risk under heterogeneous portfolios.",
+      "It improves credit default prediction performance, calibration, and exposure-tail loss across real lending institutions and public benchmarks.",
+      "Lending institutions and financial organizations leveraging privacy-sensitive cross-institution credit modeling are affected."
+    ],
+    "tags": [
+      "Federated Learning",
+      "Credit Risk",
+      "Machine Learning",
+      "Financial Modeling"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.06331",
+        "title": "FedRACE-P: Risk-Calibrated Personalized Federated Learning for Credit Risk under Heterogeneous Bank Portfolios",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "df42cb5128f2918a",
+    "title": "CORE-DRAFT: Cost-Reward Modeling for Draft Length Routing in Batched Speculative Decoding",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "The authors introduce CoRe-Draft, a cost-reward framework for dynamic draft-length routing in batched speculative decoding. The method estimates verification latency and expected token progress using workload features and token probabilities, formulating draft selection as a fractional optimization problem. Evaluations demonstrate throughput gains ranging from 12.2% to 44.6% over a fixed 16-token policy at a batch size of 32.",
+    "summary_status": "generated",
+    "content_fingerprint": "3ced23b94ea7b8d8",
+    "url": "https://arxiv.org/abs/2612.06332",
+    "date": "2026-12-07T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-07T20:32:32.329378+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Policy and Regulation",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "CoRe-Draft optimizes draft-length routing for batched speculative decoding by balancing verification latency against expected token progress.",
+      "It addresses the limitation where longer drafts in large batches increase verification overhead with diminishing marginal benefits.",
+      "Large language model inference deployments processing batched requests experience 12.2% to 44.6% throughput gains."
+    ],
+    "tags": [
+      "Speculative Decoding",
+      "Large Language Models",
+      "Inference Optimization",
+      "Routing"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.06332",
+        "title": "CORE-DRAFT: Cost-Reward Modeling for Draft Length Routing in Batched Speculative Decoding",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "9c0e5de3a0b7509d",
+    "title": "Adversarial stability of null-space and residual networks",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "This research analyzes the adversarial stability of null-space and residual neural networks used for inverse problems. The authors prove that the reconstruction error splits into range and null-space components under adversarial perturbations, showing how data consistency controls only the range. Experiments in limited-angle computed tomography illustrate that attacks on total error primarily measure the pseudoinverse.",
+    "summary_status": "generated",
+    "content_fingerprint": "bc41346e23c2847e",
+    "url": "https://arxiv.org/abs/2612.06333",
+    "date": "2026-12-07T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-07T20:32:32.329455+00:00",
+    "topics": [
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Reconstruction error under adversarial perturbations was proven to split exactly into range and null-space components.",
+      "It establishes that null-space and residual networks share identical null-space error components when inner networks have equal weights.",
+      "Researchers and practitioners developing neural network architectures for inverse problems and medical imaging reconstruction are affected."
+    ],
+    "tags": [
+      "Adversarial Robustness",
+      "Neural Networks",
+      "Inverse Problems",
+      "Computed Tomography"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.06333",
+        "title": "Adversarial stability of null-space and residual networks",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "f99b82309dbf373d",
+    "title": "Embedding Highly Localized Weather Conditions into Electricity Demand Forecasting through Deep Learning",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers developed a novel deep learning fusion model that incorporates highly localized weather conditions to forecast electricity demand across US balancing authorities. The framework achieves a mean absolute percentage error of 2.1-4.5 and demonstrates that climate change is driving significant increases in regional summer demand while diminishing winter relief. This failure to account for localized shifting temperatures threatens the reliable electricity supply of over 15.9 million households.",
+    "summary_status": "generated",
+    "content_fingerprint": "a35c16bbcfeff979",
+    "url": "https://arxiv.org/abs/2612.06335",
+    "date": "2026-12-07T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-07T20:32:32.329544+00:00",
+    "topics": [
+      "Models and Releases",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "A deep learning fusion model was developed to predict electricity demand across US balancing authorities by integrating localized weather conditions.",
+      "The analysis reveals that climate change is driving regional summer demand up by over 9 percent while eliminating winter demand relief, threatening electricity supply reliability for 15.9 million households.",
+      "Energy grid operators, utility planners, and researchers focusing on climate change adaptation and electricity demand forecasting are directly affected."
+    ],
+    "tags": [
+      "Deep Learning",
+      "Electricity Demand Forecasting",
+      "Climate Change",
+      "Energy Grids"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.06335",
+        "title": "Embedding Highly Localized Weather Conditions into Electricity Demand Forecasting through Deep Learning",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "c1c4b10b75499510",
+    "title": "TG-PFT: A Topography-Guided Progressive Focused Transformer for Flood Map Downscaling",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers introduce the Topography-Guided Progressive Focused Transformer (TG-PFT) to refine coarse-grid flood maps into high-resolution simulations while addressing data imbalance between dry and flooded cells. Evaluated on scenarios including Ex-Tropical Cyclone Gabrielle, the model achieves computational speed-ups ranging from 2.78 to 144.79 across downscaling factors without performance degradation. The authors also release a public benchmark dataset comprising paired coarse- and fine-grid flood maps.",
+    "summary_status": "generated",
+    "content_fingerprint": "fbfc495ec377cf1d",
+    "url": "https://arxiv.org/abs/2612.06336",
+    "date": "2026-12-07T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-07T20:32:32.329644+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "The Topography-Guided Progressive Focused Transformer (TG-PFT) model was developed to downscale coarse-grid flood simulations using multi-scale topographic guidance and an ordinal classification term.",
+      "The approach achieves up to 144.79x speed-ups over traditional fine-grid simulations while accurately predicting water depth and flow velocities without performance loss.",
+      "Flood warning agencies, hydrologists, and researchers studying emergency response and flood mapping are directly impacted by this open dataset and modeling approach."
+    ],
+    "tags": [
+      "Transformer",
+      "Flood Mapping",
+      "Hydrological Modeling",
+      "Geospatial AI",
+      "Super-Resolution"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.06336",
+        "title": "TG-PFT: A Topography-Guided Progressive Focused Transformer for Flood Map Downscaling",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "5c924965c4cf44b4",
+    "title": "BitECG: Ultra-Compact 1.58-bit Ternary Neural Networks for Real-Time Edge ECG Biometrics",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "The paper introduces BitECG, an ultra-compact 1.58-bit ternary 1D convolutional neural network designed for real-time edge ECG biometric identification. Evaluated across datasets like Heartprint, ECG-ID, and CYBHi, the model matches the accuracy of full-precision FP32 baselines while requiring under 350 KB of memory and executing in a few milliseconds per heartbeat. These findings demonstrate that continuous high-precision ECG biometrics can operate efficiently on microcontroller-class edge hardware.",
+    "summary_status": "generated",
+    "content_fingerprint": "eb56a19e8a5b347f",
+    "url": "https://arxiv.org/abs/2612.06337",
+    "date": "2026-12-07T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-07T20:32:32.329764+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "BitECG was developed as an ultra-compact 1.58-bit ternary 1D convolutional neural network for ECG biometrics using quantization-aware training.",
+      "It converts up to 97.8% of FP32 multiply-accumulate operations into ternary bit operations, requiring only 0.15-0.28 MB of weight storage and achieving competitive identification accuracy.",
+      "Edge hardware developers and IoT engineers working with microcontroller-class devices for biometric identification are primarily affected."
+    ],
+    "tags": [
+      "Ternary Neural Networks",
+      "ECG Biometrics",
+      "Edge AI",
+      "Quantization-Aware Training",
+      "Microcontrollers"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.06337",
+        "title": "BitECG: Ultra-Compact 1.58-bit Ternary Neural Networks for Real-Time Edge ECG Biometrics",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "d5b6b33fd3fd6954",
+    "title": "Improving and Learning to Guide Heuristics for 2-Edge-Connectivity Augmentation: Efficient, Lightweight, and Generalizable",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers have developed an improved heuristic for the 2-Edge-Connectivity Augmentation problem by integrating structural reductions with a lightweight Graph Neural Network for guided edge selection. Tested on both unweighted and weighted instances, this GNN-guided approach significantly reduces the average optimality gap on out-of-distribution graphs and scales effectively to graphs with millions of nodes. The combination of structural algorithmic improvements and learned guidance establishes a new state-of-the-art for this NP-hard combinatorial optimization problem.",
+    "summary_status": "generated",
+    "content_fingerprint": "bb7f39da27dd514c",
+    "url": "https://arxiv.org/abs/2612.06338",
+    "date": "2026-12-07T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-07T20:32:32.329856+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "A lightweight Graph Neural Network and structural reductions were combined to guide edge selection for the 2-Edge-Connectivity Augmentation problem, reducing the average optimality gap by 68-100% on out-of-distribution instances.",
+      "This new method establishes a state-of-the-art heuristic that scales effectively to graphs with millions of nodes while utilizing an unsupervised loss function for training and per-instance optimization.",
+      "Researchers and engineers working on network reliability, infrastructure design, and combinatorial optimization algorithms are directly affected by these performance and scalability improvements."
+    ],
+    "tags": [
+      "Graph Neural Networks",
+      "Combinatorial Optimization",
+      "Network Reliability",
+      "Heuristics"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.06338",
+        "title": "Improving and Learning to Guide Heuristics for 2-Edge-Connectivity Augmentation: Efficient, Lightweight, and Generalizable",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "d46886757902f8d6",
+    "title": "Harness Adapters for All, Now!",
+    "company": "Hugging Face",
+    "source": "Hugging Face Blog",
+    "summary": "The widespread adoption and utilization of adapters in machine learning architectures. It highlights how these modules enable efficient parameter tuning and model customization across various systems.",
+    "summary_status": "generated",
+    "content_fingerprint": "5cc823cf56454bc2",
+    "url": "https://huggingface.co/blog/harness-adapters-for-all",
+    "date": "2026-12-07T00:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-07T20:32:32.327024+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Adapters have been implemented across diverse model architectures for efficient parameter-efficient fine-tuning.",
+      "This approach significantly reduces computational overhead and training costs for deploying customized models.",
+      "AI researchers and practitioners managing large-scale model deployments benefit from these techniques."
+    ],
+    "tags": [
+      "Adapters",
+      "Parameter-Efficient Fine-Tuning",
+      "Machine Learning"
+    ],
+    "impact_score": 4,
+    "sources": [
+      {
+        "url": "https://huggingface.co/blog/harness-adapters-for-all",
+        "title": "Harness Adapters for All, Now!",
+        "publisher": "Hugging Face"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
     "id": "bca1cbf98923deb0",
     "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
     "company": "Simon Willison's Weblog",
