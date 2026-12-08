@@ -1,5 +1,278 @@
 [
   {
+    "id": "4be7f359805b1b5a",
+    "title": "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
+    "company": "NVIDIA",
+    "source": "NVIDIA Developer Blog",
+    "summary": "NVIDIA discusses the importance of evaluating GPU node health in AI factories before assigning workloads or returning repaired nodes to service. The article highlights how unhealthy nodes can disrupt distributed training jobs and waste GPU time.",
+    "summary_status": "generated",
+    "content_fingerprint": "56be1b30842815bf",
+    "url": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation",
+    "date": "2026-12-08T18:23:01+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-08T19:21:52.606019+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Infrastructure and Hardware"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "key_points": [
+      "GPU node health validation is performed before assigning workloads or returning repaired nodes to service.",
+      "Unhealthy nodes can disrupt distributed training jobs, waste GPU time, and delay results.",
+      "AI infrastructure operators and cluster administrators are affected by fragmented health checks."
+    ],
+    "tags": [
+      "NVIDIA",
+      "GPU",
+      "Hardware Health",
+      "Distributed Training"
+    ],
+    "impact_score": 4,
+    "sources": [
+      {
+        "url": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation",
+        "title": "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
+        "publisher": "NVIDIA"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/ai-factory-health-monitoring-1-768x432.jpg"
+  },
+  {
+    "id": "66e3763e1e9c90cb",
+    "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+    "company": "MIT Technology Review",
+    "source": "MIT Technology Review",
+    "summary": "Niantic Spatial has introduced Vega, an AI model that converts photos and sensor data into precise 3D neural maps of the real world significantly faster than previous systems. The model avoids the hallucinations common in generative video world models by using ground-truth physical data, allowing users to rapidly map spaces like entire cities or industrial sites. This capability enables machines and humanoid robots to accurately navigate and search physical environments using plain text queries.",
+    "summary_status": "generated",
+    "content_fingerprint": "8ccc34ade2ba6470",
+    "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world",
+    "date": "2026-12-08T17:00:00+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-08T19:21:52.603694+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Applications and Products"
+    ],
+    "source_type": "Independent Reporting",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Niantic Spatial unveiled Vega, an AI model that processes images and sensor inputs to generate accurate 3D neural maps of physical spaces.",
+      "It addresses the hallucination limitations of generative video world models by providing verifiable ground-truth representations of real-world environments.",
+      "Industrial operators, robotics developers, and infrastructure managers can use the system to rapidly map and text-search physical sites."
+    ],
+    "tags": [
+      "Niantic Spatial",
+      "Vega",
+      "3D Mapping",
+      "Computer Vision",
+      "Robotics"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world",
+        "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+        "publisher": "MIT Technology Review"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "d8b919d25b6982d0",
+    "title": "Nano Banana 3 brings precise creative control to your images",
+    "company": "Google DeepMind",
+    "source": "Google DeepMind Blog",
+    "summary": "Nano Banana 3 introduces precise creative control features for image generation and editing. The release enables users to execute targeted modifications while maintaining overall image consistency.",
+    "summary_status": "generated",
+    "content_fingerprint": "ae06146409c8cdb0",
+    "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
+    "date": "2026-12-08T14:20:38+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-08T19:21:52.603259+00:00",
+    "topics": [
+      "Models and Releases",
+      "Applications and Products"
+    ],
+    "source_type": "Research Laboratory",
+    "priority_score": 4,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Nano Banana 3 launched with new precise creative control tools for image manipulation.",
+      "This update improves user control over generated visual elements, addressing previous limitations in targeted editing.",
+      "Digital artists, designers, and AI image generation users are directly affected by these new capabilities."
+    ],
+    "tags": [
+      "Nano Banana 3",
+      "Image Generation",
+      "Creative Tools"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
+        "title": "Nano Banana 3 brings precise creative control to your images",
+        "publisher": "Google DeepMind"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "08942216837ada4d",
+    "title": "opencode-native 0.1.0-preview.2",
+    "company": "OpenCode",
+    "source": "OpenCode Updates",
+    "summary": "Anomaly Innovations has released opencode-native 0.1.0-preview.2, a new terminal client written in Rust that improves performance and reduces memory usage. This version features faster startup times, off-thread image decoding, optimized list rendering, and improved resource cleanup. It is available for Linux, macOS, and Windows platforms.",
+    "summary_status": "generated",
+    "content_fingerprint": "0fff0085a0b742b4",
+    "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.2",
+    "date": "2026-12-08T14:17:09+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-08T19:21:52.606163+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Business and Industry",
+      "Applications and Products"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Anomaly Innovations released version 0.1.0-preview.2 of opencode-native, a Rust-based terminal client for OpenCode.",
+      "The update introduces significant performance optimizations, including lower memory usage, faster application opens, off-thread image decoding, and efficient list rendering.",
+      "Developers and users utilizing the OpenCode terminal interface across Linux, macOS, and Windows platforms are affected by this release."
+    ],
+    "tags": [
+      "OpenCode",
+      "Rust",
+      "Terminal Client",
+      "Anomaly Innovations",
+      "Coding and Developer Tools"
+    ],
+    "impact_score": 4,
+    "sources": [
+      {
+        "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.2",
+        "title": "opencode-native 0.1.0-preview.2",
+        "publisher": "OpenCode"
+      },
+      {
+        "title": "opencode-native 0.1.0-preview.1",
+        "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.1",
+        "publisher": "OpenCode"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "6e3a195039a3d8f5",
+    "title": "The Download: The retro tech revival",
+    "company": "MIT Technology Review",
+    "source": "MIT Technology Review",
+    "summary": "Recent developments in technology include the mainstream resurgence of retro tech driven by Gen Z, a chaotic communications response to AI-driven cryptography breakthroughs, and the formation of an AI agent alliance by Nvidia, OpenAI, and Microsoft. Additionally, reports indicate that Chinese smugglers are rerouting restricted Nvidia chips through Europe, prompting calls for tightened export controls.",
+    "summary_status": "generated",
+    "content_fingerprint": "296e9b6ebf2c94d0",
+    "url": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication",
+    "date": "2026-12-08T13:10:00+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-08T19:21:52.603803+00:00",
+    "topics": [
+      "AI Agents",
+      "Research and Breakthroughs",
+      "Infrastructure and Hardware"
+    ],
+    "source_type": "Independent Reporting",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "key_points": [
+      "Nvidia, OpenAI, and Microsoft formed an AI agent alliance to ensure interoperability between agents from different platforms.",
+      "Chinese smugglers are rerouting restricted Nvidia chips through European countries like the UK, Germany, France, and Denmark.",
+      "The alliance and hardware smuggling affect enterprise AI developers, policymakers, and global supply chain stakeholders."
+    ],
+    "tags": [
+      "Nvidia",
+      "OpenAI",
+      "Microsoft",
+      "AI Agents"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication",
+        "title": "The Download: The retro tech revival",
+        "publisher": "MIT Technology Review"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://wp.technologyreview.com/wp-content/uploads/2024/04/Users_Glass-thumb.jpg?w=840"
+  },
+  {
+    "id": "6e720a665ec56d08",
+    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "company": "OpenAI",
+    "source": "OpenAI News",
+    "summary": "Perplexity incorporates models such as GPT-6 Astra and GPT-6 Sol to help users handle complex search tasks. Simultaneously, its engineering team utilizes Codex and Daybreak to build and secure software infrastructure.",
+    "summary_status": "generated",
+    "content_fingerprint": "b47ff24f99fc968a",
+    "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "date": "2026-12-08T08:00:00+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-08T19:21:52.603052+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Applications and Products"
+    ],
+    "source_type": "Primary Source",
+    "priority_score": 4,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Perplexity integrated GPT-6 Astra, GPT-6 Sol, Codex, and Daybreak into its search and software development workflows.",
+      "The deployment enables users to execute complex tasks while empowering engineers to build and secure applications more efficiently.",
+      "Perplexity users and software engineers benefit directly from these integrated models and tools."
+    ],
+    "tags": [
+      "Perplexity",
+      "GPT-6 Astra",
+      "GPT-6 Sol",
+      "Codex",
+      "Daybreak"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+        "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+        "publisher": "OpenAI"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
     "id": "9a38283a3da589b7",
     "title": "OpenCode v2.4.6",
     "company": "OpenCode",
@@ -35,6 +308,976 @@
         "url": "https://github.com/anomalyco/opencode/releases/tag/v2.4.6",
         "title": "OpenCode v2.4.6",
         "publisher": "OpenCode"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "9d9823e93f22dcd6",
+    "title": "Millennium expands access to OpenAI models and expertise",
+    "company": "OpenAI",
+    "source": "OpenAI News",
+    "summary": "Millennium has renewed and expanded its multiyear agreement to access OpenAI models, including ChatGPT and Codex. Additionally, OpenAI engineers will continue collaborating directly with the investment firm's technical teams.",
+    "summary_status": "generated",
+    "content_fingerprint": "b9a457fd32a29132",
+    "url": "https://openai.com/index/millennium-expands-openai-access",
+    "date": "2026-12-08T05:00:00+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-08T19:21:52.603181+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Applications and Products"
+    ],
+    "source_type": "Primary Source",
+    "priority_score": 1,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Primary lab announcement from OpenAI",
+    "why_it_matters": "",
+    "key_points": [
+      "Millennium expanded its multiyear agreement to access OpenAI models like ChatGPT and Codex.",
+      "OpenAI engineers will continue working directly with Millennium's internal teams to apply the technology.",
+      "Financial services firms and enterprise adopters of advanced AI models are affected."
+    ],
+    "tags": [
+      "OpenAI",
+      "ChatGPT",
+      "Codex",
+      "Millennium"
+    ],
+    "impact_score": 4,
+    "sources": [
+      {
+        "url": "https://openai.com/index/millennium-expands-openai-access",
+        "title": "Millennium expands access to OpenAI models and expertise",
+        "publisher": "OpenAI"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "0df759eb585486b7",
+    "title": "TraceGate: Cross-Runtime Trace Normalization and Layered Quality Gates for Local Agents",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers introduce TraceGate, a local-first trace normalization substrate and evaluation protocol designed for heterogeneous agent runtimes. The system utilizes a layered evaluation approach ranging from task status to typed trace graphs, demonstrating that graph-integrity checks significantly improve fault detection over outcome-only evaluations. The findings reveal that while structural trace checks close operational blind spots, they cannot catch silent tool-output corruptions, necessitating independent semantic verification.",
+    "summary_status": "generated",
+    "content_fingerprint": "bc4b798f706f6d4f",
+    "url": "https://arxiv.org/abs/2612.08011",
+    "date": "2026-12-08T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-08T19:21:52.604168+00:00",
+    "topics": [
+      "AI Agents",
+      "Benchmarks and Evaluations",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "TraceGate was introduced as a trace normalization substrate and layered quality gate framework for heterogeneous agent runtimes.",
+      "Graph-integrity checks achieved a 93.7% recall and 0.968 F1 score, outperforming outcome-only gating at 50.6% recall.",
+      "Developers and teams deploying local AI agents face persistent operational blind spots from silent tool-output corruptions that structure checks alone cannot resolve."
+    ],
+    "tags": [
+      "AI Agents",
+      "TraceGate",
+      "Evaluation Protocol",
+      "Rust",
+      "Tauri"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.08011",
+        "title": "TraceGate: Cross-Runtime Trace Normalization and Layered Quality Gates for Local Agents",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "d5c40dd94a562c85",
+    "title": "State Tokens for Learning Agents: Steering Values After Training",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers introduce state tokens as task-relation propositions fixed by constructed supervision, demonstrating their ability to steer model values at inference without retraining. Experiments show that dense supervision successfully calibrates models while sparse tuning fails, and a DistilBERT bridge replicates these steering and auditing mechanisms on text-rendered games.",
+    "summary_status": "generated",
+    "content_fingerprint": "929d20f57da16609",
+    "url": "https://arxiv.org/abs/2612.08012",
+    "date": "2026-12-08T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-08T19:21:52.604263+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "State tokens were introduced as special proposition-based tokens supervised directly by experimenters rather than estimated from text, enabling post-training model steering.",
+      "Dense supervision successfully calibrates models while sparse tuning fails and destroys audit readouts, establishing that supervision coverage drives proper calibration.",
+      "AI researchers, alignment engineers, and developers working on post-training control and auditing for language models are directly affected by these findings."
+    ],
+    "tags": [
+      "State Tokens",
+      "DistilBERT",
+      "Alignment",
+      "Model Steering",
+      "Supervision"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.08012",
+        "title": "State Tokens for Learning Agents: Steering Values After Training",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "2eb57b1e6804dad7",
+    "title": "EdgeTal: On-Device Agentic RAG for Privacy-Preserving Talent Discovery",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers introduce EdgeTal, a native Android application that implements an on-device agentic Retrieval-Augmented Generation pipeline using Google MediaPipe, ObjectBox, and a quantized Gemma-2B model. The system enables privacy-preserving candidate resume screening without cloud processing, complying with GDPR and CCPA regulations. Evaluations on commodity mobile hardware demonstrate practical retrieval speeds under 300 milliseconds and strong semantic search performance compared to traditional keyword methods.",
+    "summary_status": "generated",
+    "content_fingerprint": "ade5268a79f568c6",
+    "url": "https://arxiv.org/abs/2612.08013",
+    "date": "2026-12-08T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-08T19:21:52.604354+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Benchmarks and Evaluations",
+      "Policy and Regulation",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "EdgeTal was developed as a native Android application executing an on-device agentic RAG pipeline using Google MediaPipe, ObjectBox, and a quantized Gemma-2B model.",
+      "The system eliminates cloud processing of Personally Identifiable Information from resumes, achieving sub-300ms retrieval speeds and a mean Precision@10 of 0.48 on abstract queries where keyword search failed.",
+      "Recruitment professionals and mobile software developers handling sensitive candidate data are directly affected by this privacy-preserving approach."
+    ],
+    "tags": [
+      "Edge AI",
+      "RAG",
+      "Android",
+      "Gemma-2B",
+      "Privacy"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.08013",
+        "title": "EdgeTal: On-Device Agentic RAG for Privacy-Preserving Talent Discovery",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "752b25979533d315",
+    "title": "Answer Set Programs with Intensional Functions and Aggregates",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "[Automated summary unavailable] arXiv:2612.08207v1 Announce Type: new Abstract: We introduce a new framework for Answer Set Programming (ASP) with intensional functions and aggregates that generalizes several existing approaches.…",
+    "summary_status": "publisher_excerpt",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2612.08207",
+    "date": "2026-12-08T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-08T19:21:52.604463+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.08207",
+        "title": "Answer Set Programs with Intensional Functions and Aggregates",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "key_points": [
+      "A new framework for Answer Set Programming featuring intensional functions and aggregates was introduced.",
+      "It generalizes multiple existing logic programming approaches to enhance declarative problem-solving expressiveness.",
+      "Logic programmers, knowledge representation researchers, and automated reasoning system developers are affected."
+    ]
+  },
+  {
+    "id": "8ab6a3a3af4861d5",
+    "title": "The Riemann Proof Atlas: organising a distributed human audit of a Lean 4 development that targets Mathlib's Riemann hypothesis",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers introduce the Riemann Proof Atlas, an open infrastructure designed to distribute the human audit of a 300,000-line Lean 4 formalisation of the Riemann hypothesis. The system breaks the compiled environment into dependency graph review units across 802 source files, managing peer reviews via GitHub or email. This initiative addresses the challenge of verifying machine-generated formal proofs that pass kernel checking but require human validation for semantic correctness and understanding.",
+    "summary_status": "generated",
+    "content_fingerprint": "6b0b97cd54d03f12",
+    "url": "https://arxiv.org/abs/2612.08225",
+    "date": "2026-12-08T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-08T19:21:52.604508+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Open Source",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers launched the Riemann Proof Atlas to coordinate a distributed human audit of a 300,000-line Lean 4 formalisation of the Riemann hypothesis generated by Claude and rewritten by Anthropic researchers.",
+      "The infrastructure extracts dependency graphs into 802 manageable review units and tracks approvals through a public register to verify both formal correctness and semantic intent beyond kernel checking.",
+      "Analytic number theorists, automorphic form specialists, and Lean users are invited to participate in the collaborative review process."
+    ],
+    "tags": [
+      "Lean 4",
+      "Riemann Hypothesis",
+      "Anthropic",
+      "Claude",
+      "Mathlib"
+    ],
+    "impact_score": 9,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.08225",
+        "title": "The Riemann Proof Atlas: organising a distributed human audit of a Lean 4 development that targets Mathlib's Riemann hypothesis",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "e49cc05c77ed1ea2",
+    "title": "Agent-as-a-Tool for Service Providers: Capability Transfer and Token Savings at Scale",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "This research paper evaluates the Agent-as-a-Tool (AaT) paradigm from the service provider's perspective, comparing it against Direct Tool Exposure (DTE). The authors find that wrapping low-level tools in an inner agent enables capability transfer to client agents while localizing tool schemas to achieve token savings at scale. The study provides controlled empirical comparisons addressing architectural trade-offs in multi-agent orchestration.",
+    "summary_status": "generated",
+    "content_fingerprint": "ecc12127de1d3e17",
+    "url": "https://arxiv.org/abs/2612.08227",
+    "date": "2026-12-08T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-08T19:21:52.604621+00:00",
+    "topics": [
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers conducted a systematic comparison between Direct Tool Exposure and Agent-as-a-Tool to measure client performance and token efficiency from the service provider's perspective.",
+      "Wrapping tools behind an agent wrapper enables capability transfer that helps client agents perform tasks largely independent of their own underlying LLM capabilities, while saving tokens on large tool catalogs.",
+      "AI service providers, multi-agent system developers, and client agent architects benefit by understanding how to optimize tool delegation and reduce token overhead."
+    ],
+    "tags": [
+      "AI Agents",
+      "LLM",
+      "Multi-Agent Systems",
+      "Token Efficiency"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.08227",
+        "title": "Agent-as-a-Tool for Service Providers: Capability Transfer and Token Savings at Scale",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "085c280a65c174f4",
+    "title": "A Common Decomposition of Errors in User Simulation",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "This research analyzes how aggregate fidelity scores in user simulation mask distinct failure modes across multiple axes such as persona controllability and behavioral realism. The authors propose a common decomposition framework and a reporting card system to evaluate these axes separately rather than relying on a single scalar metric. This structured approach helps researchers systematically isolate specific failure points in interactive system evaluations.",
+    "summary_status": "generated",
+    "content_fingerprint": "67f92ba305a95892",
+    "url": "https://arxiv.org/abs/2612.08240",
+    "date": "2026-12-08T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-08T19:21:52.604716+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers proposed a unified decomposition of user simulation errors across multiple distinct axes rather than using a single aggregate fidelity score.",
+      "The proposed framework prevents masked failure modes and clarifies which specific claims are supported by empirical evidence.",
+      "Developers and researchers evaluating interactive systems using simulated users will benefit from more precise diagnostic reporting."
+    ],
+    "tags": [
+      "User Simulation",
+      "Evaluation",
+      "Interactive Systems",
+      "Fidelity"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.08240",
+        "title": "A Common Decomposition of Errors in User Simulation",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "f501fe64c4c71af6",
+    "title": "The optimal solution to the wrong problem? Rethinking human-AI collaboration in optimization modeling",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "This research explores human-AI collaboration in optimization modeling, noting that while generative AI can efficiently formulate models and write solver code, ambiguous verbal requests risk producing technically correct solutions to the wrong problems. The authors categorize validation into contextual validation, requirement verification, and mathematical verification, demonstrating through an example how four AI systems gave discordant answers to an underspecified prompt. Ultimately, delegating formulation tasks to AI allows humans to focus on uncovering implicit assumptions and reviewing missing requirements to improve decision quality.",
+    "summary_status": "generated",
+    "content_fingerprint": "11166fd5e4345faa",
+    "url": "https://arxiv.org/abs/2612.08245",
+    "date": "2026-12-08T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-08T19:21:52.604806+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Generative AI tools were shown to produce discordant problem formulations and solver code when given the same underspecified prompt due to differing implicit assumptions.",
+      "Shifting the human role toward contextual validation and reviewing missing requirements is necessary to prevent technically correct models from misrepresenting actual decision problems.",
+      "Researchers, managers, and policy teams applying generative AI to operations research and mathematical optimization tasks are directly affected."
+    ],
+    "tags": [
+      "Generative AI",
+      "Optimization Modeling",
+      "Human-AI Collaboration",
+      "Operations Research"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.08245",
+        "title": "The optimal solution to the wrong problem? Rethinking human-AI collaboration in optimization modeling",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "c91ccfd7bf2ad24e",
+    "title": "Off-Policy Hindsight Distillation",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers introduce Off-Policy Hindsight Distillation (OPHD), a reinforcement learning method that replaces sparse outcome rewards with dense per-token signals generated during a single GRPO run. By replaying teacher batches with importance weighting and using a look-ahead teacher, the method reduces training overhead while improving mean accuracy on Qwen3-8B across instruction following, search QA, and tau2-bench tasks. OPHD provides a drop-in replacement for GRPO that eliminates the need for a separately pre-trained teacher.",
+    "summary_status": "generated",
+    "content_fingerprint": "4e31b89dad12d557",
+    "url": "https://arxiv.org/abs/2612.08251",
+    "date": "2026-12-08T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-08T19:21:52.604908+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Policy and Regulation",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers developed Off-Policy Hindsight Distillation (OPHD), enabling dense per-token reinforcement learning signals within a single GRPO run without requiring a pre-trained teacher.",
+      "The method improves mean accuracy by +3.2 points on Qwen3-8B across instruction following, search QA, and tau2-bench while reducing compute overhead compared to traditional on-policy distillation.",
+      "AI researchers and practitioners training large language models on multi-turn agentic tasks benefit from lower training costs and better tool use performance."
+    ],
+    "tags": [
+      "Reinforcement Learning",
+      "GRPO",
+      "Model Distillation",
+      "Qwen3-8B",
+      "AI Agents"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.08251",
+        "title": "Off-Policy Hindsight Distillation",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "b8431c7b643391f7",
+    "title": "Geometry and Causal Effects of Truth Directions During Roleplay",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "This research investigates how large language models represent truth versus character beliefs during roleplay scenarios using Qwen3-32B and Llama-3.3-70B-Instruct. The authors find that late-layer truth directions form a two-dimensional plane consisting of a planned-output axis that controls answers and a conflict axis active during false stances. These findings reveal that models maintain a linearly decodable representation of objective truth even when expressing a character's false beliefs.",
+    "summary_status": "generated",
+    "content_fingerprint": "56bbdd316ec72e4f",
+    "url": "https://arxiv.org/abs/2612.08258",
+    "date": "2026-12-08T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-08T19:21:52.605010+00:00",
+    "topics": [
+      "Models and Releases",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers analyzed truth probe directions in Qwen3-32B and Llama-3.3-70B-Instruct during roleplay of false belief systems.",
+      "Late-layer representations organize into a two-dimensional plane featuring a planned-output axis and a conflict axis.",
+      "AI researchers and interpretability practitioners studying internal representations of truth and roleplay dynamics in foundation models."
+    ],
+    "tags": [
+      "Model Interpretability",
+      "Truth Probes",
+      "Roleplay",
+      "Qwen3-32B",
+      "Llama-3.3"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.08258",
+        "title": "Geometry and Causal Effects of Truth Directions During Roleplay",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "f7f8d928029b5e9c",
+    "title": "Context-Enriched Graph Neural Networks for EV Charging Station Energy Demand Forecasting",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "This research proposes a context-enriched spatio-temporal graph neural network framework for forecasting electric vehicle charging station energy demand by integrating spatial dependencies, historical loads, and heterogeneous urban data. Evaluating four advanced architectures across datasets from Palo Alto and Yonne, the study demonstrates that spatio-temporal graph neural networks outperform traditional temporal baselines like LSTM and GRU in prediction accuracy. The findings highlight the effectiveness of graph-based modeling for managing grid stability and infrastructure planning across urban and semi-rural settings.",
+    "summary_status": "generated",
+    "content_fingerprint": "af20830c33e550f6",
+    "url": "https://arxiv.org/abs/2612.07986",
+    "date": "2026-12-08T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-08T19:21:52.605098+00:00",
+    "topics": [
+      "Models and Releases",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "A spatio-temporal graph neural network framework was proposed to forecast electric vehicle charging station energy demand by integrating spatial dependencies and heterogeneous urban data.",
+      "The framework reduces root mean squared error compared to traditional LSTM and GRU baselines, achieving R-squared values up to 0.86 on diverse geographic datasets.",
+      "Grid operators, urban planners, and electric vehicle charging station networks benefit from improved load forecasting and infrastructure planning capabilities."
+    ],
+    "tags": [
+      "Graph Neural Networks",
+      "Energy Demand Forecasting",
+      "Electric Vehicles",
+      "Spatio-Temporal Modeling"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.07986",
+        "title": "Context-Enriched Graph Neural Networks for EV Charging Station Energy Demand Forecasting",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "15f1294a0d6ab8b2",
+    "title": "Robust Interpretable Learning via a Single Optimal Classification Tree Trained Across Bagged Samples",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "[Automated summary unavailable] arXiv:2612.07988v1 Announce Type: new Abstract: Decision trees are among the most interpretable classifiers, offering transparent reasoning that practitioners can explain. Classical methods such as…",
+    "summary_status": "unverified_excerpt",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2612.07988",
+    "date": "2026-12-08T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-08T19:21:52.605205+00:00",
+    "topics": [
+      "Research and Breakthroughs"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.07988",
+        "title": "Robust Interpretable Learning via a Single Optimal Classification Tree Trained Across Bagged Samples",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "key_points": [
+      "A single optimal classification tree is trained across bagged samples to improve robustness.",
+      "The approach maintains the interpretability of classical decision tree classifiers while enhancing stability.",
+      "Practitioners and researchers relying on interpretable machine learning models are affected."
+    ]
+  },
+  {
+    "id": "d40890ba8507e036",
+    "title": "Adaptive Randomized Smoothing with Certified Robustness for Mitigating Tabular Adversarial Attacks",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers introduce an adaptive randomized smoothing methodology for tabular classification models that integrates entropy scaled smoothing during training and margin-confidence proxy-based resampling during certification. The approach maintains adversarial robustness while significantly lowering false positive rates and preserving clean input accuracy. Empirical evaluations across eight attacks, two classifiers, and three benchmark datasets demonstrate improved resilience and reduced false positives in binary and multi-class settings.",
+    "summary_status": "generated",
+    "content_fingerprint": "925f433a5190105b",
+    "url": "https://arxiv.org/abs/2612.07991",
+    "date": "2026-12-08T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-08T19:21:52.605254+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "An adaptive randomized smoothing methodology was developed using entropy scaled training and margin-confidence resampling during certification.",
+      "The approach lowers false positive rates and preserves clean input accuracy while maintaining certified robustness against tabular adversarial attacks.",
+      "Developers and researchers applying deep neural networks and TabNet to tabular datasets are affected by this improved defense mechanism."
+    ],
+    "tags": [
+      "Tabular Classification",
+      "Adversarial Robustness",
+      "Randomized Smoothing",
+      "TabNet"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.07991",
+        "title": "Adaptive Randomized Smoothing with Certified Robustness for Mitigating Tabular Adversarial Attacks",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "2567ebfe1ef069f6",
+    "title": "ZIGAT-MAE: A Context-Conditioned Zero-Inflated Graph Attention Network with Masked Autoencoders for Spatio-Temporal Urban Crime-Risk Forecasting",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers introduce ZIGAT-MAE, a context-conditioned zero-inflated graph attention network utilizing masked autoencoders for spatio-temporal urban crime-risk forecasting on hexagonal grids. Evaluated across nine Mexican cities, the model achieves a 0.942 ROC-AUC and captures 72% of incidents in the top 5% of flagged risky cells. This approach successfully addresses zero-inflated sparsity and irregular spatial grids without explicit temporal modules.",
+    "summary_status": "generated",
+    "content_fingerprint": "a900c92c10119435",
+    "url": "https://arxiv.org/abs/2612.07993",
+    "date": "2026-12-08T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-08T19:21:52.605347+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "ZIGAT-MAE was introduced as a new graph attention network with masked autoencoders for short-term urban crime-risk forecasting.",
+      "The model achieves a 0.942 ROC-AUC and captures 72% of incidents in the top 5% of predicted cells across nine Mexican cities.",
+      "Municipal police forces and urban security agencies relying on predictive policing models for resource deployment are directly affected."
+    ],
+    "tags": [
+      "Graph Attention Networks",
+      "Masked Autoencoders",
+      "Spatio-Temporal Forecasting",
+      "Urban Crime Risk",
+      "Zero-Inflated Poisson"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.07993",
+        "title": "ZIGAT-MAE: A Context-Conditioned Zero-Inflated Graph Attention Network with Masked Autoencoders for Spatio-Temporal Urban Crime-Risk Forecasting",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "76bf859c83048f01",
+    "title": "Taming the Long Tail in Federated Crop Disease Diagnosis: Adaptive-Threshold Semi-Supervised Learning Under Extreme Non-IID Heterogeneity",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers introduce AgriSSFL, a federated semi-supervised learning framework designed to combat severe class imbalance, non-IID distributions, and label scarcity in crop disease diagnosis. The approach utilizes an adaptive disease-prevalence threshold, a dual-path consistency objective with a Gaussian ramp-up schedule, and a cosine-similarity-weighted aggregation rule. Evaluated on a 38-class crop disease benchmark, AgriSSFL improves macro-F1 by 19.79 percentage points over existing baselines without increasing communication costs.",
+    "summary_status": "generated",
+    "content_fingerprint": "303e302cf78c60bd",
+    "url": "https://arxiv.org/abs/2612.07996",
+    "date": "2026-12-08T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-08T19:21:52.605443+00:00",
+    "topics": [
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "AgriSSFL was introduced as a federated semi-supervised learning framework featuring adaptive thresholds, dual-path consistency, and similarity-weighted aggregation to handle severe non-IID agricultural data.",
+      "The method successfully recovers all six previously failed classes and improves macro-F1 by 19.79 percentage points compared to baseline methods without incurring additional communication overhead.",
+      "Distributed agricultural networks, farm management systems, and researchers developing privacy-preserving crop disease diagnostic tools are directly affected."
+    ],
+    "tags": [
+      "Federated Learning",
+      "Semi-Supervised Learning",
+      "Crop Disease Diagnosis",
+      "Computer Vision"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.07996",
+        "title": "Taming the Long Tail in Federated Crop Disease Diagnosis: Adaptive-Threshold Semi-Supervised Learning Under Extreme Non-IID Heterogeneity",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "85420cefd05942ce",
+    "title": "Adaptive Curriculum Learning with Difficulty-Conditioned Entropy Regularization for RL Fine-Tuning of Large Language Models",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "The researchers propose combining adaptive curriculum reinforcement learning with difficulty-conditioned entropy regularization to optimize the RL fine-tuning of large language models on complex reasoning tasks. This method dynamically scales curriculum complexity based on training accuracy and modulates exploration according to problem difficulty, addressing sparse reward issues during early training. On the Countdown arithmetic reasoning benchmark, the combined technique achieved up to 44.7% and 51.2% pass@1 on medium and hard difficulty questions respectively while maintaining the knowledge ceiling at pass@16.",
+    "summary_status": "generated",
+    "content_fingerprint": "71e1364eccfe9a1b",
+    "url": "https://arxiv.org/abs/2612.08005",
+    "date": "2026-12-08T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-08T19:21:52.605555+00:00",
+    "topics": [
+      "Models and Releases",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "What happened?: The authors introduced an adaptive curriculum learning approach combined with difficulty-conditioned entropy regularization to enhance the Reinforce Leave-One-Out (RLOO) algorithm for LLM reinforcement learning fine-tuning.",
+      "Why does it matter?: It overcomes sparse reward challenges in early training stages and improves reasoning reliability on hard tasks without degrading the overall model knowledge ceiling.",
+      "Who is affected?: AI researchers and engineers working on reinforcement learning fine-tuning and reasoning capabilities for large language models."
+    ],
+    "tags": [
+      "Reinforcement Learning",
+      "Large Language Models",
+      "Curriculum Learning",
+      "Entropy Regularization",
+      "Arithmetic Reasoning"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.08005",
+        "title": "Adaptive Curriculum Learning with Difficulty-Conditioned Entropy Regularization for RL Fine-Tuning of Large Language Models",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "7afc893217f47c39",
+    "title": "A Temporal Concept Bottleneck Model for Interpretable Early Warning of Sepsis",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers proposed a temporal concept bottleneck model for sepsis early warning that uses a causal GRU concept encoder to track clinical sub-scores hour-by-hour. Evaluated on 40,336 ICU stays from the PhysioNet/CinC 2019 benchmark, the architecture achieves a mean utility of 0.292 compared to 0.399 for a black-box XGBoost model, trading off some predictive accuracy for inspectable and editable concept-level reasoning. Systematic concept-intervention testing revealed that 10 of 15 concepts move predictions in the clinically correct direction significantly more often than chance.",
+    "summary_status": "generated",
+    "content_fingerprint": "3a0157a5171ca2e9",
+    "url": "https://arxiv.org/abs/2612.08008",
+    "date": "2026-12-08T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-08T19:21:52.605660+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "A temporal concept bottleneck model was developed for interpretable sepsis early warning using standard clinical sub-scores updated hour-by-hour via a causal GRU encoder.",
+      "The model bridges the accuracy gap between naive concept-only models and black-box XGBoost while offering inspectable and editable concept-level reasoning.",
+      "Clinical researchers and healthcare data scientists working on ICU early-warning systems and interpretable machine learning."
+    ],
+    "tags": [
+      "Healthcare AI",
+      "Concept Bottleneck Model",
+      "Sepsis",
+      "Interpretable Machine Learning",
+      "Clinical Decision Support"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.08008",
+        "title": "A Temporal Concept Bottleneck Model for Interpretable Early Warning of Sepsis",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "731081f5ba110410",
+    "title": "Fast, Data-driven Congestion Management using Phase-shifting Transformers",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers introduce CANOS-PST, a graph neural network designed to manage power grid congestion through phase-shifting transformer tap optimization. The model integrates a differentiable power flow solver to enforce AC power balance, yielding near-optimal solutions in milliseconds across various synthetic grid sizes. This approach addresses limitations in traditional methods by supporting both time-sensitive operations and large-scale planning studies.",
+    "summary_status": "generated",
+    "content_fingerprint": "19cb11db47015f8c",
+    "url": "https://arxiv.org/abs/2612.08029",
+    "date": "2026-12-08T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-08T19:21:52.605748+00:00",
+    "topics": [
+      "Models and Releases",
+      "Research and Breakthroughs",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "CANOS-PST was introduced as a graph neural network for fast AC-accurate congestion management using phase-shifting transformer tap optimization.",
+      "The method uses a differentiable power flow solver to achieve near-optimal solutions in milliseconds without relying on slower metaheuristic techniques.",
+      "Power system operators and grid planners benefit from the model's ability to handle time-sensitive operational decisions and large-scale planning scenarios."
+    ],
+    "tags": [
+      "Graph Neural Networks",
+      "Power Grids",
+      "Optimization",
+      "Phase-Shifting Transformers"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.08029",
+        "title": "Fast, Data-driven Congestion Management using Phase-shifting Transformers",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "ed909a84f9167b09",
+    "title": "LAGEN: Are Vision-Language Agents Latency Aware?",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Vision-language-action policies suffer severe performance drops in real-time environments due to action latency, retaining only 6.6% of their zero-latency return when evaluated on an RTX 3090 GPU. The authors introduce a latency profiling and replay framework that models deployment delays and demonstrates that training under targeted profiles improves hardware-timed returns across multiple task-architecture pairs.",
+    "summary_status": "generated",
+    "content_fingerprint": "853d9e8ebc4ce3e4",
+    "url": "https://arxiv.org/abs/2612.08038",
+    "date": "2026-12-08T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-08T19:21:52.605837+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Infrastructure and Hardware"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "A latency profiling and replay framework was introduced to model deployment delays and replay new delay sequences in simulation.",
+      "Training under targeted latency profiles improves hardware-timed return by 16% to 86% of zero-latency return across 36 task-architecture pairs.",
+      "Researchers, developers, and practitioners deploying vision-language-action policies in real-time physical or simulated environments are affected."
+    ],
+    "tags": [
+      "Vision-Language-Action",
+      "AI Agents",
+      "Latency",
+      "Reinforcement Learning"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.08038",
+        "title": "LAGEN: Are Vision-Language Agents Latency Aware?",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "82d1abe6c8a712c1",
+    "title": "Universal Differential Equations for aquatic sciences: application to forecasting lake thermal stratification",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers apply Universal Differential Equations (UDEs), which combine neural networks with physics-based equations, to forecast lake thermal stratification on Lake Créteil. The resulting hybrid model outperforms purely data-driven and standard physics-based models in 7-day forecasting and long-term stratification reproduction while using significantly fewer parameters. The study also provides architectural and training guidelines that can be transferred to other aquatic variables and systems.",
+    "summary_status": "generated",
+    "content_fingerprint": "0de2e4db5f8e3162",
+    "url": "https://arxiv.org/abs/2612.08069",
+    "date": "2026-12-08T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-08T19:21:52.605916+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Universal Differential Equations were applied to forecast water temperatures and thermal stratification at five depths on Lake Créteil.",
+      "The UDE model achieved superior 7-day forecast accuracy and long-term stratification fidelity compared to traditional approaches, using roughly 90 times fewer parameters than purely data-driven models.",
+      "Environmental scientists, lake managers, and researchers studying aquatic systems can leverage these UDE architectures and training guidelines for better ecological forecasting."
+    ],
+    "tags": [
+      "Universal Differential Equations",
+      "Aquatic Sciences",
+      "Physics-Informed Machine Learning",
+      "Environmental Forecasting"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.08069",
+        "title": "Universal Differential Equations for aquatic sciences: application to forecasting lake thermal stratification",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "21baa3a3dd6fd4ff",
+    "title": "Post-quantum SSH on the Hub",
+    "company": "Hugging Face",
+    "source": "Hugging Face Blog",
+    "summary": "The platform now supports post-quantum SSH connections to enhance cryptographic security against future quantum computing threats. This update secures user interactions and repository management by integrating quantum-resistant algorithms into the standard authentication workflow. Developers and organizations utilizing the platform's infrastructure are directly affected by this security upgrade.",
+    "summary_status": "generated",
+    "content_fingerprint": "7167b202d890ed3b",
+    "url": "https://huggingface.co/blog/ssh-post-quantum",
+    "date": "2026-12-08T00:00:00+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-08T19:21:52.603433+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Safety and Security"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Post-quantum SSH support has been implemented on the Hub for secure repository access.",
+      "This update protects infrastructure and data from future quantum decryption threats.",
+      "Developers and enterprise users accessing the platform via SSH are affected."
+    ],
+    "tags": [
+      "Post-Quantum Cryptography",
+      "SSH",
+      "Security"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://huggingface.co/blog/ssh-post-quantum",
+        "title": "Post-quantum SSH on the Hub",
+        "publisher": "Hugging Face"
       }
     ],
     "summary_provider": "gemini",
