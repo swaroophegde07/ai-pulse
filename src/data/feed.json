@@ -1,5 +1,136 @@
 [
   {
+    "id": "9a38283a3da589b7",
+    "title": "OpenCode v2.4.6",
+    "company": "OpenCode",
+    "source": "OpenCode Updates",
+    "summary": "OpenCode has released version 2.4.6, delivering an incremental software update for the platform. The release focuses on minor maintenance and package updates.",
+    "summary_status": "generated",
+    "content_fingerprint": "1c96b02338c1e9d8",
+    "url": "https://github.com/anomalyco/opencode/releases/tag/v2.4.6",
+    "date": "2026-12-08T05:23:30+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-08T06:20:22.577253+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "OpenCode released version 2.4.6.",
+      "Provides routine software maintenance and updates for the tool.",
+      "OpenCode developers and users."
+    ],
+    "tags": [
+      "OpenCode",
+      "Software Release"
+    ],
+    "impact_score": 2,
+    "sources": [
+      {
+        "url": "https://github.com/anomalyco/opencode/releases/tag/v2.4.6",
+        "title": "OpenCode v2.4.6",
+        "publisher": "OpenCode"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "7945d83fb147ec41",
+    "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+    "company": "Simon Willison's Weblog",
+    "source": "Simon Willison – AI",
+    "summary": "The LLM command-line utility has added reasoning token support that displays and logs tokens from models, alongside a new openai endpoint command for querying any OpenAI-compatible API directly. Additionally, the datasette-llm plugin now includes a management interface to configure available models within LLM.",
+    "summary_status": "generated",
+    "content_fingerprint": "0ea69e2bf2da83ef",
+    "url": "https://simonwillison.net/2026/Dec/7/llm",
+    "date": "2026-12-07T23:57:32+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-08T06:20:22.577291+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 6,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "LLM version 0.32 introduced native reasoning token display and logging, plus an openai endpoint command for querying compatible endpoints.",
+      "These updates enable seamless integration with local inference servers like llama-server and unified management of models through Datasette plugins.",
+      "Developers and users of the LLM command-line tool, Datasette ecosystem, and local open-source models are directly affected."
+    ],
+    "tags": [
+      "Datasette",
+      "LLM",
+      "OpenAI",
+      "Open-Source"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://simonwillison.net/2026/Dec/7/llm",
+        "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+        "publisher": "Simon Willison's Weblog"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "6a8fb3d375a1a502",
+    "title": "A web app for running live transcription through Cohere Transcribe 2",
+    "company": "Simon Willison's Weblog",
+    "source": "Simon Willison – AI",
+    "summary": "Cohere released the Transcribe 2 family of speech-to-text models under the Apache 2.0 license, including a full-sized 4.32GB model and a 933MB nano variant. Using Claude Code and Claude Opus 5.5, a developer built an open-source web application featuring live transcription capabilities built on top of the models. The application processes audio chunks and pauses up to 20 seconds, allowing users to run live speech recognition locally.",
+    "summary_status": "generated",
+    "content_fingerprint": "22c538a3c7d3ef11",
+    "url": "https://simonwillison.net/2026/Dec/7/transcribe-2",
+    "date": "2026-12-07T21:46:56+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-08T06:20:22.577361+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Open Source",
+      "Applications and Products"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Cohere released the Transcribe 2 speech-to-text model family, featuring a full model and a nano variant under the Apache 2.0 license.",
+      "A developer utilized Claude Opus 5.5 and Claude Code to build a web application supporting live audio transcription by chunking audio around pauses.",
+      "Developers, speech-to-text practitioners, and users evaluating open-source audio models are affected by the new model release and implementation tools."
+    ],
+    "tags": [
+      "Cohere",
+      "Speech-to-Text",
+      "Claude Code",
+      "Open-Source",
+      "Audio Models"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://simonwillison.net/2026/Dec/7/transcribe-2",
+        "title": "A web app for running live transcription through Cohere Transcribe 2",
+        "publisher": "Simon Willison's Weblog"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://static.simonwillison.net/static/2026/cohere-transcribe-basic.webp"
+  },
+  {
     "id": "ffdd8e8a2656d06b",
     "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
     "company": "MIT Technology Review",
