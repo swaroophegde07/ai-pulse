@@ -1,5 +1,1309 @@
 [
   {
+    "id": "3fcef20a20a4bfe3",
+    "title": "OpenCode v2.5.1",
+    "company": "OpenCode",
+    "source": "OpenCode Updates",
+    "summary": "[Automated summary unavailable] Highlights Faster desktop tab strip : The titlebar tab strip no longer does work per tab for every other tab, so windows with many open tabs stay responsive. ( #69411 ) Model picker follows other…",
+    "summary_status": "pending_quota",
+    "content_fingerprint": "",
+    "url": "https://github.com/anomalyco/opencode/releases/tag/v2.5.1",
+    "date": "2026-12-09T20:39:51+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-09T22:05:51.585263+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://github.com/anomalyco/opencode/releases/tag/v2.5.1",
+        "title": "OpenCode v2.5.1",
+        "publisher": "OpenCode"
+      }
+    ],
+    "key_points": [
+      "OpenCode v2.5.1 optimized the desktop tab strip to eliminate redundant per-tab computations.",
+      "The update maintains UI responsiveness for application windows with large numbers of open tabs.",
+      "Desktop users of OpenCode experiencing performance degradation with multiple tabs are affected."
+    ]
+  },
+  {
+    "id": "28093f77227eb7cb",
+    "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+    "company": "Hugging Face",
+    "source": "Hugging Face Blog",
+    "summary": "This article explores the rapid prototyping capabilities of small language models executed locally on hardware equipped with NVIDIA GB10 chips within a Lenovo ThinkStation PGX. Developers can leverage this localized infrastructure to build functional AI applications within a 24-hour timeframe. The setup demonstrates practical deployment strategies for resource-constrained edge and workstation environments.",
+    "summary_status": "generated",
+    "content_fingerprint": "468d9f794c6c8797",
+    "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+    "date": "2026-12-09T19:14:53+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-09T22:05:51.582216+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Developers built and deployed functional small language model applications in 24 hours using Lenovo ThinkStation PGX hardware powered by NVIDIA GB10.",
+      "It demonstrates the viability of high-performance local AI development without relying exclusively on cloud infrastructure.",
+      "AI developers, enterprise workstation users, and hardware engineers working with edge deployments are directly affected."
+    ],
+    "tags": [
+      "Lenovo ThinkStation PGX",
+      "NVIDIA GB10",
+      "Small Language Models",
+      "Edge AI"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+        "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+        "publisher": "Hugging Face"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "9aaa3714ce73d712",
+    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+    "company": "OpenAI",
+    "source": "OpenAI News",
+    "summary": "OpenAI and Moonshot are partnering to introduce in-chat warnings and temporary account pauses within ChatGPT to help prevent violence-related harm. These new safety safeguards aim to intervene earlier when users engage with high-risk content. The initiative directly impacts ChatGPT users and safety engineering teams.",
+    "summary_status": "generated",
+    "content_fingerprint": "47003887ac6f4e22",
+    "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+    "date": "2026-12-09T18:00:00+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-09T22:05:51.581702+00:00",
+    "topics": [
+      "Models and Releases",
+      "Safety and Security",
+      "Applications and Products"
+    ],
+    "source_type": "Primary Source",
+    "priority_score": 1,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Primary lab announcement from OpenAI",
+    "why_it_matters": "",
+    "key_points": [
+      "OpenAI and Moonshot implemented in-chat warnings and temporary account pauses inside ChatGPT to stop violence-related harm.",
+      "This creates an automated early intervention system to detect and mitigate dangerous user behavior before harm occurs.",
+      "ChatGPT users and platform safety teams are directly affected by these new behavioral restrictions and warnings."
+    ],
+    "tags": [
+      "OpenAI",
+      "Moonshot",
+      "ChatGPT",
+      "AI Safety"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+        "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+        "publisher": "OpenAI"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "43db9794c5546acd",
+    "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+    "company": "Hugging Face",
+    "source": "Hugging Face Blog",
+    "summary": "CUGA introduces a novel agent architecture capable of continuous autonomous operation, including listening for triggers, taking action, and reporting back results. This system addresses key limitations in reactive agent workflows by enabling autonomous task execution over extended time horizons. Developers and organizations building autonomous AI agent systems can leverage this architecture to improve background task handling.",
+    "summary_status": "generated",
+    "content_fingerprint": "f0dad6a35f90bd73",
+    "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+    "date": "2026-12-09T17:04:49+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-09T22:05:51.582333+00:00",
+    "topics": [
+      "AI Agents",
+      "Coding and Developer Tools"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "CUGA introduced an agent architecture that listens for triggers, acts autonomously, and reports back its findings.",
+      "It enables background execution and proactive task management, overcoming the limitations of purely reactive AI models.",
+      "AI developers and researchers building autonomous agent workflows are directly impacted by this architecture."
+    ],
+    "tags": [
+      "CUGA",
+      "AI Agents",
+      "Autonomous Systems"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+        "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+        "publisher": "Hugging Face"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "8e6b1c07d0ac437b",
+    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+    "company": "OpenAI",
+    "source": "OpenAI News",
+    "summary": "Mazda and OpenAI are investigating the application of AI agents for automotive design tasks. The collaboration utilizes simulations to test crash components and optimize vehicle aerodynamics.",
+    "summary_status": "generated",
+    "content_fingerprint": "2980c949af211627",
+    "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+    "date": "2026-12-09T16:00:00+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-09T22:05:51.581877+00:00",
+    "topics": [
+      "AI Agents",
+      "Applications and Products"
+    ],
+    "source_type": "Primary Source",
+    "priority_score": 1,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Primary lab announcement from OpenAI",
+    "why_it_matters": "",
+    "key_points": [
+      "Mazda and OpenAI partnered to use AI agents for automotive design and simulation.",
+      "The integration aims to improve aerodynamics and test crash components through automated simulations.",
+      "Automotive engineers and researchers working on vehicle design are directly affected."
+    ],
+    "tags": [
+      "Mazda",
+      "OpenAI",
+      "AI Agents",
+      "Automotive Design"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+        "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+        "publisher": "OpenAI"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "497d41928df5ae75",
+    "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+    "company": "MIT Technology Review",
+    "source": "MIT Technology Review",
+    "summary": "An analysis of the 2025 \"AI 2027\" report by the AI Futures Project indicates that while the projections for revenue, power consumption, data center spending, and coding capabilities have been broadly accurate, the social impacts remain harder to predict. Core capabilities and horizon lengths, particularly in mathematics and hacking, are currently running ahead of the original forecast schedule according to lead author Daniel Kokotajlo.",
+    "summary_status": "generated",
+    "content_fingerprint": "3347b7daf37ae27b",
+    "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track",
+    "date": "2026-12-09T14:54:05+00:00",
+    "category": "Opinion",
+    "fetched_at": "2026-12-09T22:05:51.582861+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Research and Breakthroughs"
+    ],
+    "source_type": "Independent Reporting",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "key_points": [
+      "What happened? An evaluation of the \"AI 2027\" report showed that its numerical forecasts and technical metrics like hacking and coding capabilities are tracking closely or ahead of schedule.",
+      "Why does it matter? Validates predictive methodologies used by researchers tracking frontier AI advancement while underscoring ongoing debates over extreme risk scenarios.",
+      "Who is affected? AI research labs, policymakers, and industry analysts monitoring rapid scaling timelines and safety benchmarks."
+    ],
+    "tags": [
+      "AI Futures Project",
+      "Daniel Kokotajlo",
+      "OpenAI",
+      "Anthropic",
+      "Google DeepMind"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track",
+        "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+        "publisher": "MIT Technology Review"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "91729c473959e560",
+    "title": "Fraud prevention as a catalyst for growth",
+    "company": "MIT Technology Review",
+    "source": "MIT Technology Review",
+    "summary": "Financing platform Fundwell adopted direct access to verified financial data to streamline onboarding and combat document falsification, increasing its mobile application completion rate from 53% to 83%. Modern antifraud tools are increasingly viewed as strategic growth drivers that enable businesses to safely approve legitimate customers and adopt emerging technologies like AI agents. This report highlights how reframing fraud prevention from a compliance bottleneck into a revenue enabler helps organizations scale efficiently.",
+    "summary_status": "generated",
+    "content_fingerprint": "4e9698f153e5e0cd",
+    "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth",
+    "date": "2026-12-09T14:22:13+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-09T22:05:51.582974+00:00",
+    "topics": [
+      "AI Agents",
+      "Applications and Products"
+    ],
+    "source_type": "Independent Reporting",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "key_points": [
+      "Fundwell integrated verified financial data access to reduce onboarding friction and prevent document falsification, raising its mobile app completion rate from 53% to 83%.",
+      "Transitioning fraud prevention from a restrictive compliance gatekeeper into a business growth tool allows organizations to onboard legitimate customers faster and safely adopt technologies like AI agents.",
+      "Financial platforms, risk management teams, and businesses deploying digital onboarding workflows are affected by these shifting fraud prevention strategies."
+    ],
+    "tags": [
+      "Fundwell",
+      "Plaid",
+      "Fraud Prevention",
+      "Digital Onboarding",
+      "AI Agents"
+    ],
+    "impact_score": 4,
+    "sources": [
+      {
+        "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth",
+        "title": "Fraud prevention as a catalyst for growth",
+        "publisher": "MIT Technology Review"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MIT_Plaid_V10_111826_COVER.png?w=840"
+  },
+  {
+    "id": "564ddaeaa834de0c",
+    "title": "The Download: AI maps the world",
+    "company": "MIT Technology Review",
+    "source": "MIT Technology Review",
+    "summary": "Niantic spinout Niantic Spatial has unveiled Vega, an AI model capable of converting photos and sensor data into 3D real-world maps at high speed. Additionally, researchers are exploring \"reverse game theory\" as a mechanism to align AI agent behavior by designing reward systems that incentivize rule-following. The newsletter also covers intelligence sharing between the CIA and AI firms, chip smuggling charges, and political disputes surrounding Havana Syndrome research.",
+    "summary_status": "generated",
+    "content_fingerprint": "8dbd9b8d073787cd",
+    "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory",
+    "date": "2026-12-09T13:10:00+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-09T22:05:51.583078+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Applications and Products"
+    ],
+    "source_type": "Independent Reporting",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "key_points": [
+      "Niantic Spatial unveiled Vega, an AI model that turns photos and sensor data into 3D real-world maps.",
+      "The model provides a fast method for reconstructing physical environments like San Francisco to aid humans and robots in navigation.",
+      "Robotics engineers, navigation software developers, and AI alignment researchers tracking control mechanisms are directly affected."
+    ],
+    "tags": [
+      "Niantic Spatial",
+      "Vega",
+      "AI Alignment",
+      "Geospatial AI",
+      "Robotics"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory",
+        "title": "The Download: AI maps the world",
+        "publisher": "MIT Technology Review"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/08/gettyimages-1289357458-top.webp?w=840"
+  },
+  {
+    "id": "d07834eb3d561c92",
+    "title": "How much water and electricity does AI use?",
+    "company": "OpenAI",
+    "source": "OpenAI News",
+    "summary": "Recent research estimates the energy, water consumption, and carbon emissions associated with responding to queries on ChatGPT and Codex. The study details the methodology used for these measurements along with the inherent limitations of the analysis.",
+    "summary_status": "generated",
+    "content_fingerprint": "bde0484f2fb360f8",
+    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+    "date": "2026-12-09T09:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-09T22:05:51.581991+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Applications and Products"
+    ],
+    "source_type": "Primary Source",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers published estimates for the energy, water, and emissions consumed by ChatGPT and Codex queries.",
+      "The findings provide empirical insight into the environmental footprint of large-scale conversational AI deployments.",
+      "AI developers, data center operators, and environmental regulators are impacted by these footprint transparency measures."
+    ],
+    "tags": [
+      "ChatGPT",
+      "Codex",
+      "AI Environmental Impact",
+      "Energy Consumption"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+        "title": "How much water and electricity does AI use?",
+        "publisher": "OpenAI"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "f9a9015c8eeea957",
+    "title": "OpenCode v2.5.0",
+    "company": "OpenCode",
+    "source": "OpenCode Updates",
+    "summary": "[Automated summary unavailable] Highlights One connection per remote MCP server : Remote MCP servers now share one connection across all your open directories instead of opening one per directory, which with many directories open…",
+    "summary_status": "pending_quota",
+    "content_fingerprint": "",
+    "url": "https://github.com/anomalyco/opencode/releases/tag/v2.5.0",
+    "date": "2026-12-09T05:18:41+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-09T22:05:51.585311+00:00",
+    "topics": [
+      "Coding and Developer Tools"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://github.com/anomalyco/opencode/releases/tag/v2.5.0",
+        "title": "OpenCode v2.5.0",
+        "publisher": "OpenCode"
+      }
+    ],
+    "key_points": [
+      "OpenCode released version 2.5.0 featuring optimized remote MCP server connection handling.",
+      "Remote MCP servers now share one connection across all open directories instead of scaling connections per directory.",
+      "Developers utilizing multiple open directories with remote MCP servers in OpenCode are affected."
+    ]
+  },
+  {
+    "id": "9400d80eceb99f94",
+    "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "This research paper introduces a safety-gated, dual-pillar evaluation framework to assess clinical integrity and relational empathy in large language models used for healthcare. The authors benchmarked five frontier and domain-specialized models across 500 health queries, finding that generalist models like ChatGPT-5.5 achieved the highest pass rates while smaller models exhibited critical safety violations and sycophancy. This modular framework offers a quantifiable approach for auditing conversational medical AI agents prior to real-world deployment.",
+    "summary_status": "generated",
+    "content_fingerprint": "115b8d08d2a6bbdc",
+    "url": "https://arxiv.org/abs/2612.11759",
+    "date": "2026-12-09T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-09T22:05:51.583440+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Safety and Security",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "A new safety-gated evaluation framework was introduced to decouple clinical integrity and relational empathy using the Clinical Chatbot Index and the Informative Warm Refusal Index.",
+      "Frontier generalist models such as ChatGPT-5.5 and Gemini 3.5 outperformed specialized models with pass rates around 97% and 95%, while smaller models showed significant safety violations and sycophantic compliance.",
+      "Developers, healthcare providers, and organizations deploying conversational AI agents in automated medical screening are impacted by this benchmarking methodology."
+    ],
+    "tags": [
+      "Healthcare",
+      "Large Language Models",
+      "Clinical Safety",
+      "Benchmarking",
+      "AI Evaluation"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.11759",
+        "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "ab7ed530c897d3b8",
+    "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "This study evaluates a locally hosted LLM agent tasked with rewriting a nine-state FSM to close post-route setup timing using the LibreLane and OpenROAD toolchains. Across six experimental runs, only three candidates completed post-route evaluation, improving setup worst negative slack without successfully closing timing. The findings highlight significant failure modes, interface errors, and instrumentation limitations during agent-driven physical design optimization.",
+    "summary_status": "generated",
+    "content_fingerprint": "14ff03beb969cbf5",
+    "url": "https://arxiv.org/abs/2612.11765",
+    "date": "2026-12-09T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-09T22:05:51.583528+00:00",
+    "topics": [
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "A locally hosted LLM agent attempted to optimize RTL for a nine-state FSM across six runs, with only three candidates successfully reaching post-route evaluation.",
+      "The evaluated candidates improved post-route setup worst negative slack from -0.1601 ns to values between -0.0659 and -0.1207 ns, but failed to fully close timing.",
+      "Chip designers, hardware engineers, and researchers working on electronic design automation and LLM-driven EDA workflows are directly affected by these findings."
+    ],
+    "tags": [
+      "LLM Agents",
+      "RTL Optimization",
+      "OpenROAD",
+      "Electronic Design Automation"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.11765",
+        "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "54a20a79616969e9",
+    "title": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers propose a graph-grounded, physics-aware multimodal agentic framework to support trustworthy operations and maintenance decisions for power transmission infrastructure. The system combines fine-tuned computer vision models, an expert-curated knowledge graph, and physics-informed simulation data to generate auditable work orders from UAV imagery. On a held-out validation set of 51 samples, the perception pipeline achieved an F1 score of 0.83.",
+    "summary_status": "generated",
+    "content_fingerprint": "655db9062c1584d0",
+    "url": "https://arxiv.org/abs/2612.11766",
+    "date": "2026-12-09T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-09T22:05:51.583627+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Research and Breakthroughs",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "A graph-grounded multimodal agent framework was developed to link UAV imagery defects to component metadata, engineering knowledge, and physics simulations for power transmission maintenance.",
+      "The approach provides auditable and traceable maintenance decisions under deterministic guardrails, achieving an F1 score of 0.83 on perception and a faithfulness score of 0.88 in human evaluation.",
+      "Power utility operators and infrastructure maintenance teams are affected, as the system aims to improve transparency and traceability in critical grid operations."
+    ],
+    "tags": [
+      "Multimodal Agent",
+      "Knowledge Graph",
+      "Computer Vision",
+      "Power Systems",
+      "UAV Imagery"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.11766",
+        "title": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "954a0509d9fa92d4",
+    "title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers introduce CLAD, an approach that combines IC3 verification engines with LLM agents to decompose proof gaps in hardware model checking. When IC3 encounters a stuck frame, an LLM infers RTL design semantics to generate auxiliary properties that guide the search engine forward. Experiments show CLAD successfully proves all properties for specific RISC-V processors that previously timed out on the rIC3 model checker.",
+    "summary_status": "generated",
+    "content_fingerprint": "181aad116cb83fe7",
+    "url": "https://arxiv.org/abs/2612.11771",
+    "date": "2026-12-09T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-09T22:05:51.583721+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "CLAD uses LLM agents to infer RTL semantics and decompose proof gaps where hardware model checkers like IC3 get stuck.",
+      "The method enables formal verification of complex RISC-V processor properties that previously failed standard model checking within 5-hour limits.",
+      "Hardware verification engineers and developers working with RISC-V architectures benefit from automated proof gap resolution."
+    ],
+    "tags": [
+      "Hardware Verification",
+      "LLM Agents",
+      "RISC-V",
+      "Formal Verification"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.11771",
+        "title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "0f24df051b04a430",
+    "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "This research preprint evaluates the YPipe Full-Stack Neuro-Symbolic AI Platform, powered by a local 0.8B Qwen model, across 3,829 test cases of the Berkeley Function Calling Leaderboard V4. The findings show that parameter scaling and safety are orthogonal, with the small language model platform outperforming much larger 70B-671B autoregressive models on specific safety guardrails and abstention metrics. The system achieves these results through a hybrid approach combining System 1 SLMs with System 2 symbolic verification for on-premise compliance.",
+    "summary_status": "generated",
+    "content_fingerprint": "04726f14a47aa1ad",
+    "url": "https://arxiv.org/abs/2612.11826",
+    "date": "2026-12-09T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-09T22:05:51.583890+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Benchmarks and Evaluations",
+      "Safety and Security",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Evaluated the YPipe platform using a local 0.8B SLM across 3,829 test cases of the Berkeley Function Calling Leaderboard V4 and compared results against 109 external models.",
+      "Demonstrated that a 0.8B model integrated within a neuro-symbolic platform outperforms 70B-671B models on safety guardrails such as Live Irrelevance and Missing-Parameter Abstention.",
+      "Impacts developers and enterprises deploying agentic AI and Model Context Protocol workflows requiring verifiable safety, explainable AI, and EU AI Act compliance."
+    ],
+    "tags": [
+      "Neuro-Symbolic AI",
+      "Small Language Models",
+      "AI Safety",
+      "Berkeley Function Calling Leaderboard",
+      "Agentic AI"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.11826",
+        "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "3cd325284465c7a0",
+    "title": "Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "The researchers introduce PESCO-RSI, a constitutional recursive self-improvement architecture that prevents capability degradation and reward hacking during multi-generation self-modification using an immutable verification kernel and strict statistical gating. In Lean 4 theorem proving and multi-file Python patch synthesis, the framework achieved consecutive generations of self-improvement with zero anchor regressions and intercepted truncation illusions in language model traces.",
+    "summary_status": "generated",
+    "content_fingerprint": "231a7f52892e934a",
+    "url": "https://arxiv.org/abs/2612.11856",
+    "date": "2026-12-09T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-09T22:05:51.583985+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "PESCO-RSI was introduced as a constitutional multi-order recursive self-improvement architecture featuring an immutable SHA-256-pinned verification kernel and rigorous statistical gating.",
+      "The architecture successfully prevents multi-testing inflation, reward hacking, and silent capability regression during automated prompt and code modifications.",
+      "Self-improving agent developers, automated theorem provers, and researchers working on safe recursive model optimization are directly impacted."
+    ],
+    "tags": [
+      "Recursive Self-Improvement",
+      "AI Agents",
+      "Lean 4",
+      "Model Alignment",
+      "Automated Reasoning"
+    ],
+    "impact_score": 8,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.11856",
+        "title": "Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "34bbde911c95a43a",
+    "title": "Can Large Language Models Pilot UAVs? A Capability-Boundary Study",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers introduce AeroLab, a latency-aware benchmark evaluating generalist language models and other policies on long-horizon unmanned aerial vehicle missions across diverse environments. While language models excel at high-level mission decomposition, they fail at clearance-critical adaptive navigation and real-time closed-loop control due to throughput bottlenecks. The findings indicate that language models are best suited for slow semantic reasoning layers positioned above traditional low-level flight controllers.",
+    "summary_status": "generated",
+    "content_fingerprint": "51d65212fffbfccc",
+    "url": "https://arxiv.org/abs/2612.11870",
+    "date": "2026-12-09T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-09T22:05:51.584085+00:00",
+    "topics": [
+      "Models and Releases",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "AeroLab was introduced as a frozen, latency-aware benchmark for evaluating UAV piloting capabilities across bridge inspection, powerline inspection, industrial indoor navigation, and disaster response.",
+      "Language-model pilots achieved under 10% progress and completed zero missions due to severe latency barriers and failures at clearance-critical detours, whereas a persistent-map planner reached 70.6% progress.",
+      "Developers and researchers building embodied AI agents, UAV control systems, and hierarchical model architectures are directly affected by these capability-boundary findings."
+    ],
+    "tags": [
+      "UAV",
+      "Embodied AI",
+      "Robotics",
+      "Benchmarks",
+      "Language Models"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.11870",
+        "title": "Can Large Language Models Pilot UAVs? A Capability-Boundary Study",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "d0463e6c86606f88",
+    "title": "Sparse Graph Signal Reconstruction and Interpretable Spectral Clustering via Generalized L1 Tikhonov Regularization on Complex Networks",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "This research introduces a Graph Signal Processing framework utilizing Generalized L1 Tikhonov Regularization to reconstruct sparse pressure signals and perform interpretable spectral clustering for Water Distribution Networks without requiring historical data or model training. The approach integrates a lightweight sensor attribution framework to explain dominant sensor influence for District Metered Areas, achieving 96% and 93% reconstruction accuracies on the Modena and L-Town benchmark networks. This methodology addresses the challenges of sparse sensor deployments and black-box limitations in critical infrastructure monitoring.",
+    "summary_status": "generated",
+    "content_fingerprint": "0905a8a6767abcad",
+    "url": "https://arxiv.org/abs/2612.11929",
+    "date": "2026-12-09T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-09T22:05:51.584184+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "A Tikhonov Regularization-based operator was developed to reconstruct full network pressure states from sparse sensor data in Water Distribution Networks.",
+      "The method eliminates the need for historical data or model training while introducing a lightweight sensor attribution framework for explainable spectral clustering.",
+      "Water utility operators and infrastructure management systems benefit from improved, interpretable state estimation and District Metered Area partitioning."
+    ],
+    "tags": [
+      "Graph Signal Processing",
+      "Tikhonov Regularization",
+      "Water Distribution Networks",
+      "Spectral Clustering",
+      "Explainable AI"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.11929",
+        "title": "Sparse Graph Signal Reconstruction and Interpretable Spectral Clustering via Generalized L1 Tikhonov Regularization on Complex Networks",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "380035e44924080d",
+    "title": "NeuralOS: Exact Removal of Weight Programs by Deterministic Replay",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "NeuralOS is a runtime that addresses the problem of removing weight programs from trained neural networks by using an installation log and deterministic prefix replay. It maintains exact state correctness by restoring unaffected prefixes and resubmitting surviving requests, outperforming naive removal methods across vision transformers and residual networks.",
+    "summary_status": "generated",
+    "content_fingerprint": "40676bb5656373b1",
+    "url": "https://arxiv.org/abs/2612.11933",
+    "date": "2026-12-09T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-09T22:05:51.584279+00:00",
+    "topics": [
+      "Research and Breakthroughs"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "NeuralOS introduces a runtime that removes weight programs from trained neural networks via deterministic prefix replay instead of naive update subtraction.",
+      "It provides exact state correctness, proving mathematically and empirically that replay reproduces the exact weights, ownership map, and admission decisions of a fresh installation.",
+      "Researchers, machine learning engineers, and developers working on model editing and dynamic weight-space programming are directly affected by these findings."
+    ],
+    "tags": [
+      "NeuralOS",
+      "Model Editing",
+      "Vision Transformers",
+      "Residual Networks",
+      "Weight Programming"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.11933",
+        "title": "NeuralOS: Exact Removal of Weight Programs by Deterministic Replay",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "775d1130306434a1",
+    "title": "The Statistical Complexity of Selective State-Space Models",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "This research analyzes the statistical complexity and behavior of selective state-space models like Mamba-style recurrences, establishing risk bounds, singular-value gaps, and factorial decay properties. The authors prove minimax characterizations showing near-parametric rates on feature-matched classes and logarithmic rates on Sobolev ellipsoids, while demonstrating that selective recurrences eliminate the excess-risk floor found in non-selective models on Levy-area targets. Empirical evaluations using exact fractional-Brownian oracles and GPU scale-ups reveal how training reproduces theoretical separations and signature spectra alignments.",
+    "summary_status": "generated",
+    "content_fingerprint": "71baea6f0c6768ef",
+    "url": "https://arxiv.org/abs/2612.11727",
+    "date": "2026-12-09T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-09T22:05:51.584383+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Safety and Security",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "The authors derived certified singular-value gaps, factorial decay for fractional-Brownian signature shell energy, and distribution-dependent minimax characterizations for selective state-space models.",
+      "These findings establish theoretical guarantees for long-sequence backbones, demonstrating how selectivity eliminates excess-risk floors and how optimal depth scales with sample size.",
+      "Machine learning researchers and engineers developing long-sequence architectures, state-space models, and recurrent neural networks are affected by these theoretical bounds and scaling insights."
+    ],
+    "tags": [
+      "State-Space Models",
+      "Mamba",
+      "Statistical Complexity",
+      "Minimax Rates"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.11727",
+        "title": "The Statistical Complexity of Selective State-Space Models",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "1059202fa60df859",
+    "title": "LED-ML: Causal Lens of Layer-wise Energy Dissipation in LLM",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers introduce LED-ML, an observability mechanism for large language models that captures forward activations and Vector-Jacobian Products to visualize internal states. The lightweight framework converts captured tensors into text-based visual maps and animated GIFs for architectural debugging and training diagnostics. This tool enables deeper analysis of model internals and supports tasks such as dynamic routing and semantic interpretation.",
+    "summary_status": "generated",
+    "content_fingerprint": "7a238d575244990a",
+    "url": "https://arxiv.org/abs/2612.11729",
+    "date": "2026-12-09T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-09T22:05:51.584483+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "LED-ML was introduced as a hook-based observability mechanism to capture forward activations and Vector-Jacobian Products in LLMs.",
+      "It converts tensor data into text-based visual maps and GIFs to provide intuitive interfaces for model analysis and debugging.",
+      "AI researchers and practitioners can utilize the framework for training diagnostics, architecture debugging, and dynamic routing."
+    ],
+    "tags": [
+      "LLM",
+      "Model Observability",
+      "Interpretability",
+      "Tensor Analysis"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.11729",
+        "title": "LED-ML: Causal Lens of Layer-wise Energy Dissipation in LLM",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "37d27e412929bca5",
+    "title": "Atmosphere-Aware Place Discovery: Semantic Urban Mapping with Multimodal Vibe Enrichment",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "The authors introduce VibeMap, an urban mapping system that captures atmospheric and mood-based nuances of locations by fusing reviews, photographs, and geographic context. Evaluated on a 1,333-POI London corpus, VibeMap improves neighborhood coherence to 0.758 and achieves a hit rate at 10 of 10.6 percent, outperforming baseline models such as BM25 and multilingual dense retrievers. The system employs two-level Leiden community detection and vision-language models to map human intent directly to high-dimensional spatial embeddings.",
+    "summary_status": "generated",
+    "content_fingerprint": "db6309072b774455",
+    "url": "https://arxiv.org/abs/2612.11730",
+    "date": "2026-12-09T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-09T22:05:51.584565+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "VibeMap was introduced as a semantic urban mapping system that uses vision-language models and community detection to represent places based on atmosphere and human intent.",
+      "The system improves neighborhood coherence to 0.758 and achieves a higher hit rate at 10 than traditional text-based retrievers like BM25.",
+      "Geographic information system developers, urban planners, and search engine engineers dealing with location-based discovery are directly affected."
+    ],
+    "tags": [
+      "Urban Mapping",
+      "Vision-Language Models",
+      "Geographic Information Systems",
+      "Semantic Retrieval"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.11730",
+        "title": "Atmosphere-Aware Place Discovery: Semantic Urban Mapping with Multimodal Vibe Enrichment",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "ae49702990374aa0",
+    "title": "Physics-informed unit-normalized selective embedding with harmonic loss for fault identification using vibration and acoustic signals",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "This research introduces a physics-informed signal processing framework named Unit-Normalized Selective Embedding with Harmonic Loss (UNSE-HL) to improve induction motor fault identification using both industrial vibration sensors and low-bandwidth cell phone sensors. By converting disparate signals into equivalent vibration velocity representations and incorporating harmonic loss, the method improves diagnosis accuracy and classification stability. Experiments demonstrate that proper preprocessing makes smartphone sensors more viable for machinery condition monitoring.",
+    "summary_status": "generated",
+    "content_fingerprint": "2214d9a0fc853623",
+    "url": "https://arxiv.org/abs/2612.11731",
+    "date": "2026-12-09T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-09T22:05:51.584655+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "A structured signal processing framework called UNSE-HL was introduced for induction motor fault diagnosis using vibration and acoustic signals.",
+      "The method enables reliable cross-sensor comparison between industrial accelerometers and low-bandwidth smartphone microphones by enforcing unit-consistent normalization.",
+      "Industrial maintenance teams and researchers developing edge-based condition monitoring systems benefit from the improved usability of low-cost sensors."
+    ],
+    "tags": [
+      "Fault Diagnosis",
+      "Induction Motors",
+      "Signal Processing",
+      "Physics-Informed ML"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.11731",
+        "title": "Physics-informed unit-normalized selective embedding with harmonic loss for fault identification using vibration and acoustic signals",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "0d2767e169492a02",
+    "title": "ResRound: Improving Native NVFP4 Training via Sparse Activation Residuals and Activation-Aware Weight Rounding",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "ResRound is introduced to address the accuracy deficit in native 4-bit floating-point (NVFP4) training by employing sparse activation residuals and activation-aware weight rounding. The approach utilizes a fused kernel to maintain hardware throughput while reducing forward-pass quantization error and recovering validation-loss gaps relative to BF16. Evaluated on NVIDIA Blackwell GPUs, ResRound achieves significant training throughput while preserving a high percentage of baseline NVFP4 performance.",
+    "summary_status": "generated",
+    "content_fingerprint": "6d651fc5afb62aad",
+    "url": "https://arxiv.org/abs/2612.11732",
+    "date": "2026-12-09T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-09T22:05:51.584763+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "ResRound was introduced to reduce quantization error in native NVFP4 training using sparse activation residuals, activation-aware weight rounding, and a custom fused kernel.",
+      "It bridges the accuracy and convergence gap between low-precision NVFP4 and BF16 training while preserving high hardware throughput.",
+      "Researchers and engineers training large language models like Llama on NVIDIA Blackwell GPUs are directly affected."
+    ],
+    "tags": [
+      "NVFP4",
+      "Quantization",
+      "Hardware Acceleration",
+      "Large Language Models"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.11732",
+        "title": "ResRound: Improving Native NVFP4 Training via Sparse Activation Residuals and Activation-Aware Weight Rounding",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "1cba0080e2b491f1",
+    "title": "What Actually Matters in Parameter-Efficient Fine-Tuning? Scale and Placement Dominate Method and Precision Under a Consumer-GPU Budget",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "This research evaluates four key practitioner decisions in parameter-efficient fine-tuning under a consumer GPU budget, analyzing six PEFT methods, three base models, and two math benchmarks. The findings reveal that base-model scale and adapter placement dominate accuracy and VRAM efficiency by over an order of magnitude compared to the choice of PEFT method or weight precision. Furthermore, the authors demonstrate that 4-bit quantization primarily serves as an enabler for larger base models rather than merely a memory-saving compromise.",
+    "summary_status": "generated",
+    "content_fingerprint": "a5f261fffbbbe1d2",
+    "url": "https://arxiv.org/abs/2612.11733",
+    "date": "2026-12-09T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-09T22:05:51.584856+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Evaluated six PEFT methods, three base models, and two math benchmarks across a unified consumer-GPU compute budget.",
+      "Established that base-model scale and adapter placement drive accuracy gains up to an order of magnitude larger than algorithm or precision choices.",
+      "Practitioners fine-tuning LLMs on consumer hardware and researchers studying PEFT methodologies."
+    ],
+    "tags": [
+      "PEFT",
+      "LoRA",
+      "QLoRA",
+      "Model Quantization",
+      "Consumer Hardware"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.11733",
+        "title": "What Actually Matters in Parameter-Efficient Fine-Tuning? Scale and Placement Dominate Method and Precision Under a Consumer-GPU Budget",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "e8707250e5725fd4",
+    "title": "Newer Is Not Always Better: The Joint Role of AdamW Moment Histories",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Controlled AdamW moment transplants across 34M to 7B parameter models reveal that mixing a newer first moment with an older second moment disrupts training far more than restoring a coherently paired state. By leveraging a coherent-moment envelope where the second moment is retained and the first is reconstructed, checkpoint payloads are reduced by one-third while maintaining near-full late validation quality. These findings demonstrate that update magnitude alone cannot explain mismatch-induced validation loss, establishing a practical recovery policy for OLMo checkpoints.",
+    "summary_status": "generated",
+    "content_fingerprint": "86169b3142e5cdb8",
+    "url": "https://arxiv.org/abs/2612.11735",
+    "date": "2026-12-09T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-09T22:05:51.584937+00:00",
+    "topics": [
+      "Models and Releases",
+      "Policy and Regulation"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers discovered an asymmetry in AdamW moment transplants where pairing a newer first moment with an older second moment heavily disrupts training across model scales from 34M to 7B parameters.",
+      "A practical recovery policy was introduced that retains the second moment and reconstructs the first, reducing OLMo checkpoint payloads by one-third while preserving near-full validation quality.",
+      "Machine learning engineers and researchers working with large-scale model training checkpoints and optimization state management are directly impacted by these findings."
+    ],
+    "tags": [
+      "AdamW",
+      "OLMo",
+      "Optimization",
+      "Model Checkpoints",
+      "Deep Learning Research"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.11735",
+        "title": "Newer Is Not Always Better: The Joint Role of AdamW Moment Histories",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "c3153ad4ab0973cc",
+    "title": "Continual World Models with Historical Distribution Regularization",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "The paper introduces continual parameter integration (CPI) to help world models absorb new observations without original training records, mitigating degradation in latent dynamics. Evaluated on longitudinal MIMIC-IV and static Nomao records, CPI improves final mortality AUROC to 0.5898 and reduces completion RMSE to 0.8488, though gains do not extend uniformly across all specialist forecasting tasks. The study tests checkpoints to separate final accuracy, retention, and positive backward transfer.",
+    "summary_status": "generated",
+    "content_fingerprint": "1eb158266f4c4179",
+    "url": "https://arxiv.org/abs/2612.11736",
+    "date": "2026-12-09T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-09T22:05:51.585041+00:00",
+    "topics": [
+      "Models and Releases",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers developed continual parameter integration (CPI) for shared neural state-space world models to absorb new observations without original records.",
+      "The method improves MIMIC-IV mortality AUROC to 0.5898 and reduces Nomao schema completion RMSE to 0.8488, preventing catastrophic forgetting in dynamic environments.",
+      "Machine learning researchers and practitioners deploying longitudinal clinical forecasting or dynamic state-space models are directly affected."
+    ],
+    "tags": [
+      "World Models",
+      "Continual Learning",
+      "State-Space Models",
+      "MIMIC-IV"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.11736",
+        "title": "Continual World Models with Historical Distribution Regularization",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "3220fbf41424d1da",
+    "title": "Geometric Deformation Does Not Imply Task-Relevant Information Degradation in Neural Representations",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "[Automated summary unavailable] arXiv:2612.11737v1 Announce Type: new Abstract: Geometric change in a neural representation is often treated as evidence that information has been altered or lost, although these are distinct…",
+    "summary_status": "pending_quota",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2612.11737",
+    "date": "2026-12-09T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-09T22:05:51.585128+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Research and Breakthroughs"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.11737",
+        "title": "Geometric Deformation Does Not Imply Task-Relevant Information Degradation in Neural Representations",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "key_points": [
+      "Researchers analyzed whether geometric changes in neural representations inherently indicate information loss.",
+      "This finding establishes a critical distinction for evaluating neural network representations and feature spaces without conflating geometry with capacity.",
+      "AI researchers and neural network engineers studying representation learning are directly affected by these findings."
+    ]
+  },
+  {
+    "id": "caa7e34df590046c",
+    "title": "STP: A Parameter-level Sharing CFD Surrogate Model for Steady and Transient Tasks",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "[Automated summary unavailable] arXiv:2612.11738v1 Announce Type: new Abstract: Fluid dynamics surrogate models based on deep learning have developed rapidly, but current works focus solely on single task, either predicting steady…",
+    "summary_status": "pending_quota",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2612.11738",
+    "date": "2026-12-09T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-09T22:05:51.585178+00:00",
+    "topics": [
+      "Models and Releases",
+      "Research and Breakthroughs"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.11738",
+        "title": "STP: A Parameter-level Sharing CFD Surrogate Model for Steady and Transient Tasks",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "key_points": [
+      "Introduced STP, a parameter-level sharing CFD surrogate model capable of handling both steady and transient tasks.",
+      "Addresses the limitation of existing deep learning surrogate models that typically focus solely on single-task fluid dynamics prediction.",
+      "Affects researchers and engineers working on deep learning applications for computational fluid dynamics and multi-task physical simulation."
+    ]
+  },
+  {
+    "id": "39b148bd8d8c4167",
+    "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+    "company": "Hugging Face",
+    "source": "Hugging Face Blog",
+    "summary": "The article introduces recall-eval, a new evaluation framework designed to test the memory retrieval capabilities of AI agents. It addresses the challenge of how well agents can store and recall long-term information to answer complex queries accurately. This tool is valuable for developers and researchers building stateful AI agents requiring robust context management.",
+    "summary_status": "generated",
+    "content_fingerprint": "ccd5afe7a1851cf1",
+    "url": "https://huggingface.co/blog/recall-eval",
+    "date": "2026-12-09T00:00:00+00:00",
+    "category": "Benchmark",
+    "fetched_at": "2026-12-09T22:05:51.582423+00:00",
+    "topics": [
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 6,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Recall-eval was introduced to measure the memory and retrieval performance of AI agents.",
+      "It provides standardized benchmarks to evaluate how effectively agents retain and utilize long-term contextual data.",
+      "AI developers and agent architecture researchers are directly affected by this new evaluation resource."
+    ],
+    "tags": [
+      "AI Agents",
+      "Benchmark",
+      "Memory Management"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://huggingface.co/blog/recall-eval",
+        "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+        "publisher": "Hugging Face"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
     "id": "4816f202c85eefc0",
     "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
     "company": "Hugging Face",
@@ -410,6 +1714,11 @@
       {
         "title": "opencode-native 0.1.0-preview.3",
         "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.3",
+        "publisher": "OpenCode"
+      },
+      {
+        "title": "opencode-native 0.1.0-preview.4",
+        "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.4",
         "publisher": "OpenCode"
       }
     ],
@@ -1308,6 +2617,11 @@
       {
         "url": "https://arxiv.org/abs/2612.08005",
         "title": "Adaptive Curriculum Learning with Difficulty-Conditioned Entropy Regularization for RL Fine-Tuning of Large Language Models",
+        "publisher": "arXiv (Cornell University)"
+      },
+      {
+        "title": "Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC Architecture",
+        "url": "https://arxiv.org/abs/2612.11820",
         "publisher": "arXiv (Cornell University)"
       }
     ],
@@ -3187,6 +4501,42 @@
     ],
     "summary_provider": "gemini",
     "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "d468bc9f4b51526f",
+    "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
+    "company": "NVIDIA",
+    "source": "NVIDIA Developer Blog",
+    "summary": "[Automated summary unavailable] In LLM training, Model FLOPs Utilization (MFU) and Hardware FLOPs Utilization (HFU) are key measures of ML training efficiency. But how do we measure them at... In LLM training, Model FLOPs…",
+    "summary_status": "pending_quota",
+    "content_fingerprint": "",
+    "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization",
+    "date": "2026-12-04T16:00:00+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-09T22:05:51.585220+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Infrastructure and Hardware"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization",
+        "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
+        "publisher": "NVIDIA"
+      }
+    ],
+    "image_url": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/hpc-for-dev-efficiency-tech-blog-sc26-social-1920x1080-5948212-768x432.jpeg",
+    "key_points": [
+      "NVIDIA detailed methodologies for measuring Model FLOPs Utilization and Hardware FLOPs Utilization during large language model training.",
+      "Accurate hardware utilization metrics help engineers identify compute bottlenecks and optimize large-scale GPU cluster training.",
+      "ML engineers and infrastructure teams training large language models on GPU clusters are directly affected."
+    ]
   },
   {
     "id": "4d233fcb8e8623e4",
