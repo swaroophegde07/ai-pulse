@@ -20,15 +20,15 @@
     "consumer_available": false,
     "pricing": {
       "input_per_1m": 0.034,
-      "output_per_1m": 1.44,
+      "output_per_1m": 1.25,
       "unit": "USD"
     },
     "documentation_url": "https://openrouter.ai/qwen/qwen3.8-27b:tee",
     "source_url": "https://openrouter.ai/qwen/qwen3.8-27b:tee",
-    "last_verified": "2026-12-09",
+    "last_verified": "2026-12-10",
     "verification_sources": {
-      "telemetry": "OpenRouter (2026-12-09)",
-      "pricing": "OpenRouter (2026-12-09)"
+      "telemetry": "OpenRouter (2026-12-10)",
+      "pricing": "OpenRouter (2026-12-10)"
     },
     "notes": "Discovered via OpenRouter catalog API. Telemetry specifications verified as of 2026-12-08."
   },
@@ -316,16 +316,16 @@
     "api_available": true,
     "consumer_available": false,
     "pricing": {
-      "input_per_1m": 0.02,
-      "output_per_1m": 0.2,
+      "input_per_1m": 0.045,
+      "output_per_1m": 0.25,
       "unit": "USD"
     },
     "documentation_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
     "source_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
-    "last_verified": "2026-12-01",
+    "last_verified": "2026-12-10",
     "verification_sources": {
-      "telemetry": "OpenRouter (2026-12-01)",
-      "pricing": "OpenRouter (2026-12-01)"
+      "telemetry": "OpenRouter (2026-12-10)",
+      "pricing": "OpenRouter (2026-12-10)"
     },
     "notes": "Discovered via OpenRouter catalog API. Telemetry specifications verified as of 2026-10-17."
   },
@@ -1239,16 +1239,16 @@
     "api_available": true,
     "consumer_available": false,
     "pricing": {
-      "input_per_1m": 0.666,
-      "output_per_1m": 1.5639,
+      "input_per_1m": 0.3922,
+      "output_per_1m": 1.5568,
       "unit": "USD"
     },
     "documentation_url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
     "source_url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
-    "last_verified": "2026-12-09",
+    "last_verified": "2026-12-10",
     "verification_sources": {
-      "telemetry": "OpenRouter (2026-12-09)",
-      "pricing": "OpenRouter (2026-12-09)"
+      "telemetry": "OpenRouter (2026-12-10)",
+      "pricing": "OpenRouter (2026-12-10)"
     },
     "notes": "Discovered via OpenRouter catalog API. Telemetry specifications verified as of 2026-10-11.",
     "is_featured_frontier": false
