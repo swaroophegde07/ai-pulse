@@ -1,5 +1,767 @@
 [
   {
+    "id": "d694c57577fcfe2a",
+    "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "An analysis of 40 papers on gender and racial bias in generative AI resume screening reveals that evaluation outcomes are highly fragile and sensitive to researcher design choices. By running 762 counterfactual evaluations across 46 distinct design dimensions, the researchers found that alternative design choices alter conclusions up to 81% of the time. The authors propose large-scale retrospective sensitivity analyses and predictive evaluations to address this fragility.",
+    "summary_status": "generated",
+    "content_fingerprint": "309e56711a44c8d6",
+    "url": "https://arxiv.org/abs/2612.15599",
+    "date": "2026-12-11T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-11T09:33:44.666296+00:00",
+    "topics": [
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers analyzed 40 studies on bias in generative AI resume screening and decomposed their evaluation designs into 46 distinct dimensions.",
+      "Running 762 counterfactual evaluations showed that alternative reasonable design choices can flip study conclusions up to 81% of the time.",
+      "AI researchers, evaluation designers, and auditors studying fairness in generative AI face significant risks of design-induced outcome fragility."
+    ],
+    "tags": [
+      "Generative AI",
+      "AI Ethics",
+      "Fairness",
+      "Resume Screening"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.15599",
+        "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "26e0fb1bc850cab1",
+    "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers introduce ChEBI2Logic, an automated pipeline that translates natural language definitions of chemical classes into formal logic for rule-based chemical classification. Utilizing multi-shot large language model prompts with feedback loops, the system generates platform-independent first-order logic or answer set programming syntax. Evaluated on 367 ChEBI classes, ChEBI2Logic outperforms existing Python-based classifiers like C3PO by achieving higher macro F1 scores.",
+    "summary_status": "generated",
+    "content_fingerprint": "4e2d5ac2fcb1181f",
+    "url": "https://arxiv.org/abs/2612.15625",
+    "date": "2026-12-11T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-11T09:33:44.666365+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "ChEBI2Logic was introduced as a pipeline to translate natural language chemical class definitions into formal logic using LLMs with feedback loops.",
+      "It enables modular, explainable, and platform-independent chemical classification while outperforming prior approaches like C3PO by up to 17.4 percentage points in macro F1.",
+      "Cheminformatics researchers, ontology curators, and developers working on rule-based chemical classification systems are directly affected."
+    ],
+    "tags": [
+      "ChEBI2Logic",
+      "Chemical Ontologies",
+      "Natural Language Processing",
+      "Formal Logic",
+      "Cheminformatics"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.15625",
+        "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "0198cb09b7696d6c",
+    "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers introduce Qwen-SVG, a multimodal framework that unifies vision, language, and audio generation through a shared executable code representation. The model utilizes specialized code formats such as CodeImage, CodeVideo, and CodeAudio to eliminate the semantic gap between pixels, waveforms, and text. A JavaScript renderer then synthesizes the final outputs from quantized coefficients and parameters stored directly within the code documents.",
+    "summary_status": "generated",
+    "content_fingerprint": "566dc9ef3a042bc0",
+    "url": "https://arxiv.org/abs/2612.15631",
+    "date": "2026-12-11T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-11T09:33:44.666431+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 8,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Qwen-SVG was introduced to unify vision, language, and audio generation into a single code generation problem using executable code as a shared representation.",
+      "This approach bridges the semantic gap between different modalities without relying on traditional latent compression and alignment techniques.",
+      "Multimodal AI researchers and developers working on unified generative architectures are directly affected by this framework."
+    ],
+    "tags": [
+      "Qwen-SVG",
+      "Multimodal Generation",
+      "Code Generation",
+      "Audio Generation",
+      "Computer Vision"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.15631",
+        "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "e51dd392bf715742",
+    "title": "Preference-Guided Algorithms for Multi-objective Boolean Optimisation Problems",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "[Automated summary unavailable] arXiv:2612.15677v1 Announce Type: new Abstract: Multi-Objective Boolean Optimisation (MOBO) problems have seen a recent surge of approaches that employ SAT-based techniques to enumerate all…",
+    "summary_status": "publisher_excerpt",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2612.15677",
+    "date": "2026-12-11T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-11T09:33:44.666489+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.15677",
+        "title": "Preference-Guided Algorithms for Multi-objective Boolean Optimisation Problems",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ]
+  },
+  {
+    "id": "6db81dfc3c23b9b7",
+    "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "[Automated summary unavailable] arXiv:2612.15697v1 Announce Type: new Abstract: Agent harnesses communicate with models via text or audiovisual token channels. Current harness/model co-design, largely an extension of…",
+    "summary_status": "publisher_excerpt",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2612.15697",
+    "date": "2026-12-11T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-11T09:33:44.666528+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Research and Breakthroughs"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.15697",
+        "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ]
+  },
+  {
+    "id": "1709f7cdd58c68e1",
+    "title": "AI Goes Mainstream: The Scaling Era and the Rise of Generative AI",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "The AI100 project released its third periodic assessment report, titled 'AI Goes Mainstream: The Scaling Era and the Rise of Generative AI,' authored by a multidisciplinary panel chaired by Michael Wooldridge. The report analyzes advances, grand challenges, dangers, and governance over the past five years, noting that scaled compute and data have driven generative AI into science, software development, and creative industries. It also highlights extreme concentration of frontier development in the U.S. and China, massive infrastructure investments, and emerging risks in cybersecurity, military applications, and synthetic media.",
+    "summary_status": "generated",
+    "content_fingerprint": "2ad51cfd5b59f985",
+    "url": "https://arxiv.org/abs/2612.15820",
+    "date": "2026-12-11T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-11T09:33:44.666563+00:00",
+    "topics": [
+      "Models and Releases",
+      "Safety and Security",
+      "Policy and Regulation",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "The AI100 project published its third long-term periodic assessment report on artificial intelligence and its societal impacts, authored by a 12-member multidisciplinary panel chaired by Michael Wooldridge.",
+      "The report identifies the past five years as a watershed era driven by compute and data scaling, while highlighting risks in cybersecurity, synthetic media, military applications, and increasingly concentrated frontier development between the U.S. and China.",
+      "Policymakers, researchers, industry leaders, and academic institutions navigating the socioeconomic, governance, and geopolitical landscape of generative AI are directly affected by these findings."
+    ],
+    "tags": [
+      "AI100",
+      "Generative AI",
+      "AI Governance",
+      "Scaling Laws",
+      "Geopolitics"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.15820",
+        "title": "AI Goes Mainstream: The Scaling Era and the Rise of Generative AI",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "79b37b86ad325ea0",
+    "title": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "VeriTune is a synthesis-driven preference alignment framework designed to improve LLM-based RTL code generation by enforcing synthesizability. The framework uses a synthesis engine as a verifiable oracle to provide binary pass-or-fail feedback and incorporates cross-model knowledge transfer from open-source models. Evaluated on Qwen-2.5-7B, Qwen-2.5-Coder-7B, and Llama-3.1-8B, VeriTune achieves up to a 96.0% synthesis pass rate on a large-scale benchmark and 98.7% on VerilogEval.",
+    "summary_status": "generated",
+    "content_fingerprint": "71f38c772ee85c7f",
+    "url": "https://arxiv.org/abs/2612.15841",
+    "date": "2026-12-11T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-11T09:33:44.666645+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Safety and Security"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "VeriTune was introduced as a synthesis-driven preference alignment framework to fine-tune LLMs specifically for producing synthesizable RTL code.",
+      "It matters because it overcomes the critical limitation where LLM-generated hardware designs fail synthesis and cannot be used in practical chip design flows.",
+      "Hardware designers, electronic design automation researchers, and open-source LLM developers are directly affected by these improved synthesis rates."
+    ],
+    "tags": [
+      "VeriTune",
+      "RTL Code Generation",
+      "LLM Alignment",
+      "Hardware Design"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.15841",
+        "title": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "de8efe58d9471f50",
+    "title": "Personal Agent Market with Verification",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers introduce an acceptance-contingent procurement market framework that couples contextual matching, reverse scoring, and verification to facilitate trade for uninspectable personal AI agent expertise. Empirical evaluations across language-model software repair, writing, and vendor research demonstrate how verification mechanisms impact trade feasibility, error rates, and market access. The study further utilizes repeated-market simulations to examine entrant access, scoring conservatism, and targeted qualification strategies.",
+    "summary_status": "generated",
+    "content_fingerprint": "e8f1f9913597bec1",
+    "url": "https://arxiv.org/abs/2612.15861",
+    "date": "2026-12-11T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-11T09:33:44.666700+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Benchmarks and Evaluations",
+      "Business and Industry",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "A procurement market mechanism was developed to handle personal AI agents whose expertise cannot be directly inspected by buyers through contextual matching, reverse scoring, and verification.",
+      "The approach restores feasible trade by narrowing the gap between required payment and buyer willingness to pay, while experiments in software repair, writing, and vendor research evaluated its practical performance.",
+      "AI agent developers, marketplace operators, and enterprise buyers procuring uninspectable autonomous agent services are directly affected by these market design findings."
+    ],
+    "tags": [
+      "AI Agents",
+      "Market Design",
+      "Verification",
+      "Procurement"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.15861",
+        "title": "Personal Agent Market with Verification",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "b6d64a5c4d904132",
+    "title": "Beyond Debate Collapse: Evidential Aggregation in Multi-Agent Debate under Epistemic Uncertainty",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "The authors introduce EviMAD, a training-free framework for multi-agent debate that reformulates aggregation using Dempster-Shafer Theory to handle epistemic uncertainty and resolve debate collapse. By modeling agent beliefs as evidential mass functions and incorporating reliability calibration, the method recovers from incorrect early majorities. Experiments across six benchmarks show that EviMAD outperforms existing multi-agent debate baselines with a 4.00% average accuracy gain.",
+    "summary_status": "generated",
+    "content_fingerprint": "ab5f60183690b0fa",
+    "url": "https://arxiv.org/abs/2612.15896",
+    "date": "2026-12-11T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-11T09:33:44.666767+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "EviMAD was introduced as a training-free multi-agent debate framework grounded in Dempster-Shafer Theory to replace heuristic aggregation.",
+      "It addresses debate collapse caused by majority-incorrect scenarios and scalar confidence limitations, yielding a 4.00% average accuracy gain across six benchmarks.",
+      "Developers and researchers employing large language model multi-agent debate paradigms are affected by this mitigation against premature consensus."
+    ],
+    "tags": [
+      "Multi-Agent Debate",
+      "Large Language Models",
+      "Epistemic Uncertainty",
+      "Dempster-Shafer Theory"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.15896",
+        "title": "Beyond Debate Collapse: Evidential Aggregation in Multi-Agent Debate under Epistemic Uncertainty",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "63d5de625311bff1",
+    "title": "Agentic Skill Attribution via Causal Graph Discovery",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "[Automated summary unavailable] arXiv:2612.15898v1 Announce Type: new Abstract: As large language model (LLM) agents are deployed in increasingly complex interactive environments, reusable skill documents have emerged as a modular…",
+    "summary_status": "publisher_excerpt",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2612.15898",
+    "date": "2026-12-11T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-11T09:33:44.666826+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Research and Breakthroughs"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.15898",
+        "title": "Agentic Skill Attribution via Causal Graph Discovery",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ]
+  },
+  {
+    "id": "b3264741fce39de3",
+    "title": "$f$-Differential Privacy Auditing without Distributional Assumptions",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers proposed a new method for auditing differential privacy guarantees that does not rely on monotonicity, smoothness, or parametric trade-off assumptions. The approach computes accurate approximations of trade-off functions with high-confidence guarantees, avoiding both pessimistic and false lower bounds common in standard threshold-based audits. This technique yields tighter high-confidence bounds in both toy problems with non-monotone likelihood ratios and black-box auditing of DP-SGD.",
+    "summary_status": "generated",
+    "content_fingerprint": "8719e83b84fc5cad",
+    "url": "https://arxiv.org/abs/2612.15603",
+    "date": "2026-12-11T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-11T09:33:44.666857+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "A novel auditing method for f-differential privacy was introduced that operates without distributional assumptions like monotonicity or smoothness.",
+      "It addresses flaws in traditional threshold-based audits that can produce invalid privacy lower bounds or overstate privacy loss.",
+      "Machine learning practitioners and privacy researchers auditing mechanisms such as DP-SGD benefit from tighter, high-confidence privacy bounds."
+    ],
+    "tags": [
+      "Differential Privacy",
+      "Privacy Auditing",
+      "DP-SGD"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.15603",
+        "title": "$f$-Differential Privacy Auditing without Distributional Assumptions",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "364bc7bab4cff55d",
+    "title": "SafeDecontam: Risk-Controlled Benchmark Decontamination",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "[Automated summary unavailable] arXiv:2612.15610v1 Announce Type: new Abstract: Benchmark corpus filtering requires an explicit operating point: permissive rules leave leakage in place, whereas aggressive rules delete legitimate…",
+    "summary_status": "pending_quota",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2612.15610",
+    "date": "2026-12-11T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-11T09:33:44.666931+00:00",
+    "topics": [
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.15610",
+        "title": "SafeDecontam: Risk-Controlled Benchmark Decontamination",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ]
+  },
+  {
+    "id": "927576b010e7788c",
+    "title": "Reasoning About the wrong Request: Chain-of-Thought and Harm Recognition in Low-Resource African Languages",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "[Automated summary unavailable] arXiv:2612.15628v1 Announce Type: new Abstract: Reading a model's chain-of-thought (CoT) is a promising way to oversee a model's behavior, but the evidence for it comes almost entirely from English.…",
+    "summary_status": "pending_quota",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2612.15628",
+    "date": "2026-12-11T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-11T09:33:44.666965+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.15628",
+        "title": "Reasoning About the wrong Request: Chain-of-Thought and Harm Recognition in Low-Resource African Languages",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ]
+  },
+  {
+    "id": "86748f1df47eae13",
+    "title": "When Do Two Hops Suffice?Learning Reusable Composition in Looped Transformers",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "[Automated summary unavailable] arXiv:2612.15632v1 Announce Type: new Abstract: Systematic reasoning requires chaining learned atomic operations far beyond the depths seen in training. Weight-shared looped Transformers offer a…",
+    "summary_status": "pending_quota",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2612.15632",
+    "date": "2026-12-11T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-11T09:33:44.666998+00:00",
+    "topics": [
+      "Research and Breakthroughs"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.15632",
+        "title": "When Do Two Hops Suffice?Learning Reusable Composition in Looped Transformers",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ]
+  },
+  {
+    "id": "d3150df07b5ec54b",
+    "title": "Teach One Model, Read It in Another: Moving Fine-Tuned Facts Between LLMs Without Training",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "[Automated summary unavailable] arXiv:2612.15723v1 Announce Type: new Abstract: Reward models, guards and verifiers emit one verdict token and never reproduce the text they judge. Does such training still store what the statements…",
+    "summary_status": "pending_quota",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2612.15723",
+    "date": "2026-12-11T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-11T09:33:44.667035+00:00",
+    "topics": [
+      "Models and Releases",
+      "Research and Breakthroughs"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.15723",
+        "title": "Teach One Model, Read It in Another: Moving Fine-Tuned Facts Between LLMs Without Training",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ]
+  },
+  {
+    "id": "e4ce2040cb31b4c2",
+    "title": "Unsupervised Compositional Generalization with Linear Additive Energy Models",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "[Automated summary unavailable] arXiv:2612.15750v1 Announce Type: new Abstract: Can a model learn to recombine k latent binary attributes when neither their labels nor all $2^k$ of their combinations are observed? Motivated by…",
+    "summary_status": "pending_quota",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2612.15750",
+    "date": "2026-12-11T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-11T09:33:44.667070+00:00",
+    "topics": [
+      "Models and Releases",
+      "Research and Breakthroughs"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.15750",
+        "title": "Unsupervised Compositional Generalization with Linear Additive Energy Models",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ]
+  },
+  {
+    "id": "930fe2e7cd546bc7",
+    "title": "Inter-domain Inference for Gaussian Process Variational Autoencoders",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "[Automated summary unavailable] arXiv:2612.15755v1 Announce Type: new Abstract: Gaussian Process Variational Autoencoders (GPVAEs) effectively model sample dependencies via latent GP priors, but their inference remains…",
+    "summary_status": "pending_quota",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2612.15755",
+    "date": "2026-12-11T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-11T09:33:44.667104+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Infrastructure and Hardware"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.15755",
+        "title": "Inter-domain Inference for Gaussian Process Variational Autoencoders",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ]
+  },
+  {
+    "id": "8b9a7be3f4d48d9b",
+    "title": "Learning Curves: Mathematics, Psychology, Cybernetics, Machine Learning",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "[Automated summary unavailable] arXiv:2612.15778v1 Announce Type: new Abstract: The monograph is devoted to mathematical models of iterative learning - the repeated performance, by a learning system (natural or artificial), of the…",
+    "summary_status": "pending_quota",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2612.15778",
+    "date": "2026-12-11T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-11T09:33:44.667133+00:00",
+    "topics": [
+      "Models and Releases",
+      "Research and Breakthroughs"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.15778",
+        "title": "Learning Curves: Mathematics, Psychology, Cybernetics, Machine Learning",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ]
+  },
+  {
+    "id": "c6b73806b8b91c6f",
+    "title": "SER-RS: Selection-Evidence Recycling for Randomized Smoothing",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "[Automated summary unavailable] arXiv:2612.15797v1 Announce Type: new Abstract: Randomized smoothing (RS) certifies that a classifier's prediction is unchanged within an $\\ell_2$ radius, but requires many forward passes under…",
+    "summary_status": "pending_quota",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2612.15797",
+    "date": "2026-12-11T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-11T09:33:44.667166+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Research and Breakthroughs"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.15797",
+        "title": "SER-RS: Selection-Evidence Recycling for Randomized Smoothing",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ]
+  },
+  {
+    "id": "cf86b19c9c7d417d",
+    "title": "ReForge: LLM-Guided Redesign of High-Strength Steels for Lower Raw-Material Cost",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "[Automated summary unavailable] arXiv:2612.15802v1 Announce Type: new Abstract: Ultra-high-strength steels are essential for defense and aerospace applications, but their high material costs limit broader use. Redesigning existing…",
+    "summary_status": "pending_quota",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2612.15802",
+    "date": "2026-12-11T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-11T09:33:44.667200+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.15802",
+        "title": "ReForge: LLM-Guided Redesign of High-Strength Steels for Lower Raw-Material Cost",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ]
+  },
+  {
+    "id": "a180b58704452dd2",
+    "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+    "company": "Microsoft Research",
+    "source": "Microsoft Research AI",
+    "summary": "At NeurIPS 2026, Microsoft researchers presented 175 accepted papers, including seven oral presentations, focusing on foundational and practical advancements in artificial intelligence. The published work explores core challenges such as visual navigation, reasoning, perception, and evaluation to improve AI capability, efficiency, and trustworthiness. Research highlights include a new benchmark and modeling approaches for language-conditioned visual navigation in embodied AI.",
+    "summary_status": "generated",
+    "content_fingerprint": "eabac3d9309a7340",
+    "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026",
+    "date": "2026-12-11T02:00:19+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-11T09:33:44.665917+00:00",
+    "topics": [
+      "Models and Releases",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research Laboratory",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Microsoft presented 175 accepted papers, including seven orals, at the NeurIPS 2026 conference.",
+      "The research introduces new approaches and a benchmark of 39,016 navigation trajectories for language-conditioned visual navigation in embodied AI.",
+      "AI researchers, engineers, and developers working on intelligent systems, reasoning models, and embodied agents are impacted by these findings."
+    ],
+    "tags": [
+      "Microsoft",
+      "NeurIPS",
+      "Embodied AI",
+      "Visual Navigation",
+      "AI Research"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026",
+        "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+        "publisher": "Microsoft Research"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/12/NeurIPS26-1200x200-1_UPDATED_FIG1.jpg"
+  },
+  {
     "id": "a4ab80caa1af117a",
     "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
     "company": "Ars Technica",
@@ -130,6 +892,38 @@
     ],
     "summary_provider": "gemini",
     "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "aef799911ce974c4",
+    "title": "Develop NVIDIA OptiX Applications Faster with MockOptix",
+    "company": "NVIDIA",
+    "source": "NVIDIA Developer Blog",
+    "summary": "[Automated summary unavailable] AI coding agents can quickly refactor your NVIDIA OptiX application or add a new feature. A change to an API call or the contents of a complex structure can... AI coding agents can quickly refactor…",
+    "summary_status": "pending_quota",
+    "content_fingerprint": "",
+    "url": "https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix",
+    "date": "2026-12-10T17:00:00+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-11T09:33:44.667238+00:00",
+    "topics": [
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix",
+        "title": "Develop NVIDIA OptiX Applications Faster with MockOptix",
+        "publisher": "NVIDIA"
+      }
+    ],
+    "image_url": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/As-Nocturne-3840-2160-768x432.jpg"
   },
   {
     "id": "33270ab39ee3c0db",
