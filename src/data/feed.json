@@ -160,13 +160,39 @@
       "Rust",
       "OpenCode",
       "Terminal Client",
-      "Developer Tools"
+      "Developer Tools",
+      "Anomaly Innovations"
     ],
     "impact_score": 4,
     "sources": [
       {
         "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.6",
         "title": "opencode-native 0.1.0-preview.6",
+        "publisher": "OpenCode"
+      },
+      {
+        "title": "opencode-native 0.1.0-preview.5",
+        "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.5",
+        "publisher": "OpenCode"
+      },
+      {
+        "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.2",
+        "title": "opencode-native 0.1.0-preview.2",
+        "publisher": "OpenCode"
+      },
+      {
+        "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.1",
+        "title": "opencode-native 0.1.0-preview.1",
+        "publisher": "OpenCode"
+      },
+      {
+        "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.3",
+        "title": "opencode-native 0.1.0-preview.3",
+        "publisher": "OpenCode"
+      },
+      {
+        "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.4",
+        "title": "opencode-native 0.1.0-preview.4",
         "publisher": "OpenCode"
       }
     ],
@@ -202,7 +228,8 @@
       "GPT-6.3 Astra",
       "OpenAI",
       "Product Release",
-      "Flagship Model"
+      "Flagship Model",
+      "Multimodal AI"
     ],
     "impact_score": 8,
     "sources": [
@@ -210,10 +237,16 @@
         "url": "https://openai.com/index/introducing-gpt-6-3-astra",
         "title": "Introducing GPT‑6.3 Astra",
         "publisher": "OpenAI"
+      },
+      {
+        "title": "GPT-6.3 Astra",
+        "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra",
+        "publisher": "Simon Willison's Weblog"
       }
     ],
     "summary_provider": "gemini",
-    "summary_model": "gemini-3.5-flash-lite"
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://static.simonwillison.net/static/2026/astra-6.3-xhigh.webp"
   },
   {
     "id": "7ca95df875c0ffa1",
@@ -3194,6 +3227,40 @@
     ],
     "summary_provider": "gemini",
     "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "16554cb7e0fe292a",
+    "title": "Creative coding from algoraves to quantum computing",
+    "company": "GitHub",
+    "source": "GitHub AI & Copilot",
+    "summary": "[Automated summary unavailable] In this era of AI, people are creating more than ever, which is awesome. The catch is that so much of it starts to feel the same, with the same patterns and \"AI tells\" we can all spot from a mile…",
+    "summary_status": "publisher_excerpt",
+    "content_fingerprint": "",
+    "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing",
+    "date": "2026-12-09T18:29:37+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-12T09:59:56.198867+00:00",
+    "topics": [
+      "Coding and Developer Tools"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing",
+        "title": "Creative coding from algoraves to quantum computing",
+        "publisher": "GitHub"
+      }
+    ],
+    "image_url": "https://i.ytimg.com/vi/L9YOFAglB04/hqdefault.jpg",
+    "key_points": [
+      "Creative coding practices are increasingly relying on AI generation, leading to recognizable stylistic homogenization.",
+      "Understanding and addressing predictable patterns in AI output is critical for maintaining genuine originality in digital art.",
+      "Creative coders, digital artists, and generative AI users must navigate the tension between automation and unique artistic expression."
+    ]
   },
   {
     "id": "9aaa3714ce73d712",
