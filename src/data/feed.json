@@ -1,5 +1,352 @@
 [
   {
+    "id": "de5d50834c11e110",
+    "title": "OpenCode process-daemon v0.6.1",
+    "company": "OpenCode",
+    "source": "OpenCode Updates",
+    "summary": "OpenCode has published version 0.6.1 of its process-daemon package, specifically releasing opencode-pty protocol 9 to npm as @opencode/pty. This update provides new package distribution artifacts for the process-daemon ecosystem.",
+    "summary_status": "generated",
+    "content_fingerprint": "2a37961138fce043",
+    "url": "https://github.com/anomalyco/opencode/releases/tag/process-daemon-v0.6.1",
+    "date": "2026-12-11T22:48:24+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-12T00:12:06.720342+00:00",
+    "topics": [
+      "Coding and Developer Tools"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "OpenCode released version 0.6.1 of the opencode-pty package featuring protocol 9.",
+      "This update delivers the latest package iteration through the npm registry under the identifier @opencode/pty.",
+      "Developers and users integrating the OpenCode process-daemon tooling are affected by this package update."
+    ],
+    "tags": [
+      "OpenCode",
+      "npm",
+      "Package Release"
+    ],
+    "impact_score": 2,
+    "sources": [
+      {
+        "url": "https://github.com/anomalyco/opencode/releases/tag/process-daemon-v0.6.1",
+        "title": "OpenCode process-daemon v0.6.1",
+        "publisher": "OpenCode"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "cfa0ae296747d571",
+    "title": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
+    "company": "NVIDIA",
+    "source": "NVIDIA Developer Blog",
+    "summary": "Retailers are utilizing NVIDIA Nemotron to scale their own AI assistants, enabling them to retain first-party customer data and direct relationships. These retailer-owned assistants operate on internal catalogs, procedures, and brand voice to drive personalization and increase basket sizes.",
+    "summary_status": "generated",
+    "content_fingerprint": "77c2cfc559f0f922",
+    "url": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron",
+    "date": "2026-12-11T22:35:56+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-12T00:12:06.720219+00:00",
+    "topics": [
+      "Models and Releases",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Retailers are deploying NVIDIA Nemotron to power and scale their proprietary AI assistants.",
+      "The approach preserves first-party data ownership and brand voice while bypassing third-party agent intermediaries.",
+      "Retail enterprises and e-commerce platforms seeking to manage direct customer relationships are directly affected."
+    ],
+    "tags": [
+      "NVIDIA",
+      "Nemotron",
+      "AI Assistants",
+      "Retail AI"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron",
+        "title": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
+        "publisher": "NVIDIA"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/retail-shopping-assistant-featured-1920x1080-1-768x432.jpeg"
+  },
+  {
+    "id": "f993dc8b974dd62e",
+    "title": "Ars is looking to hire a senior AI reporter—apply if that's you!",
+    "company": "Ars Technica",
+    "source": "Ars Technica – AI",
+    "summary": "Ars Technica is hiring a senior artificial intelligence reporter to cover the technical side and multidisciplinary implications of the technology. The publication seeks a candidate with strong technical explanation skills and a realistic perspective avoiding extremes. This editorial expansion addresses the growing impact of artificial intelligence across modern industries.",
+    "summary_status": "generated",
+    "content_fingerprint": "de712c3fcafa7a78",
+    "url": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you",
+    "date": "2026-12-11T21:44:27+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-12T00:12:06.718642+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Applications and Products"
+    ],
+    "source_type": "Independent Reporting",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "key_points": [
+      "Ars Technica announced an open position for a senior AI reporter to cover technical developments and broader societal impacts.",
+      "The role requires balancing technical expertise with objective reporting, specifically avoiding overly optimistic or catastrophic narratives.",
+      "Readers, industry watchers, and technology professionals interested in critical AI journalism are affected by this beat expansion."
+    ],
+    "tags": [
+      "Ars Technica",
+      "AI Journalism",
+      "Artificial Intelligence",
+      "Tech Media"
+    ],
+    "impact_score": 2,
+    "sources": [
+      {
+        "url": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you",
+        "title": "Ars is looking to hire a senior AI reporter—apply if that's you!",
+        "publisher": "Ars Technica"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2024/11/ars-subscriber-typewriter-500x500-1793910233.jpg"
+  },
+  {
+    "id": "a627dc4360056999",
+    "title": "opencode-native 0.1.0-preview.6",
+    "company": "OpenCode",
+    "source": "OpenCode Updates",
+    "summary": "AnomalyCo has released version 0.1.0-preview.6 of opencode-native, a Rust-based terminal client for OpenCode. This preview introduces a unified subagent popup, layout and throughput performance fixes, runtime optimizations, and updated sign-in flows for company identities and OpenCode Go.",
+    "summary_status": "generated",
+    "content_fingerprint": "adb4d96db63f5b61",
+    "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.6",
+    "date": "2026-12-11T19:49:29+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-12T00:12:06.720394+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Coding and Developer Tools"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Released version 0.1.0-preview.6 of the Rust-written opencode-native terminal client with a unified subagent popup, UI layout fixes, and Bun plugin host runtime optimizations.",
+      "Improves terminal interface responsiveness, handles nested subagent permission requests more effectively, and optimizes token throughput stability.",
+      "Developers and users utilizing OpenCode CLI tools and terminal-based coding environments across Linux, macOS, and Windows."
+    ],
+    "tags": [
+      "Rust",
+      "OpenCode",
+      "Terminal Client",
+      "Developer Tools"
+    ],
+    "impact_score": 4,
+    "sources": [
+      {
+        "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.6",
+        "title": "opencode-native 0.1.0-preview.6",
+        "publisher": "OpenCode"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "c530ccf1893932c2",
+    "title": "Introducing GPT‑6.3 Astra",
+    "company": "OpenAI",
+    "source": "OpenAI News",
+    "summary": "The organization has introduced GPT-6.3 Astra, its new flagship model designed for complex workloads. The release positions the model as the primary option for users tackling demanding computational and reasoning tasks.",
+    "summary_status": "generated",
+    "content_fingerprint": "c804faf907a46baf",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "date": "2026-12-11T19:00:00+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-12T00:12:06.717865+00:00",
+    "topics": [
+      "Models and Releases"
+    ],
+    "source_type": "Primary Source",
+    "priority_score": 7,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "GPT-6.3 Astra was introduced as a new flagship model for complex tasks.",
+      "It provides advanced capabilities tailored for high-difficulty workflows.",
+      "Users and developers requiring high-performance foundation models are affected."
+    ],
+    "tags": [
+      "GPT-6.3 Astra",
+      "OpenAI",
+      "Product Release",
+      "Flagship Model"
+    ],
+    "impact_score": 8,
+    "sources": [
+      {
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+        "title": "Introducing GPT‑6.3 Astra",
+        "publisher": "OpenAI"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "7ca95df875c0ffa1",
+    "title": "Easing power grid congestion",
+    "company": "Google DeepMind",
+    "source": "Google DeepMind Blog",
+    "summary": "CANOS-PST and CANOS-Switch are newly introduced systems designed to help grid operators relieve power grid congestion. These tools operate on a millisecond timescale to manage electrical grid traffic.",
+    "summary_status": "generated",
+    "content_fingerprint": "14f01aa1eb456ad3",
+    "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+    "date": "2026-12-11T14:59:34+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-12T00:12:06.718053+00:00",
+    "topics": [
+      "Models and Releases"
+    ],
+    "source_type": "Research Laboratory",
+    "priority_score": 4,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "CANOS-PST and CANOS-Switch were introduced to mitigate power grid congestion.",
+      "The systems enable millisecond-level reaction times for relieving grid congestion.",
+      "Power grid operators and energy infrastructure managers are directly affected."
+    ],
+    "tags": [
+      "CANOS-PST",
+      "CANOS-Switch",
+      "Power Grid"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+        "title": "Easing power grid congestion",
+        "publisher": "Google DeepMind"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://lh3.googleusercontent.com/l4xAyNdFqTvf7Gq0-vFFb9rOxZsT83EKtwMwrEHPJZ6lWW6tN64FrGiY75EouIScIGGzc34TLs6oUc65zE5BBb4uKSbocqsRCK16hE8mypUIeQlK2w=w528-h297-n-nu-rw-lo"
+  },
+  {
+    "id": "61ee199a738d9213",
+    "title": "The Download: AI’s IVF gamble",
+    "company": "MIT Technology Review",
+    "source": "MIT Technology Review",
+    "summary": "Medical researchers and companies are rapidly integrating artificial intelligence and automation into in vitro fertilization (IVF) to screen sperm and aid fertilization, despite a lack of rigorous evidence proving efficacy or safety. Additionally, technology companies and government agencies face escalating challenges related to chip diversion controls, military cyber breaches, and supply chain security vulnerabilities.",
+    "summary_status": "generated",
+    "content_fingerprint": "c5f028a13e6233bc",
+    "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling",
+    "date": "2026-12-11T13:10:00+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-12T00:12:06.718794+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Safety and Security",
+      "Applications and Products"
+    ],
+    "source_type": "Independent Reporting",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "key_points": [
+      "AI and automation tools are being deployed across IVF processes, from sperm screening to fertilization, while introducing unverified risks like biocreep.",
+      "The lack of conclusive evidence regarding AI effectiveness in reproductive medicine creates potential clinical risks for patients.",
+      "Fertility patients, medical practitioners, and regulatory bodies navigating reproductive technologies are directly affected by these unvalidated automation trends."
+    ],
+    "tags": [
+      "AI in Healthcare",
+      "IVF",
+      "Nvidia",
+      "Cybersecurity"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling",
+        "title": "The Download: AI’s IVF gamble",
+        "publisher": "MIT Technology Review"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/03/Clones-3.jpg?w=840"
+  },
+  {
+    "id": "84fedbbac0ca6634",
+    "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+    "company": "MIT Technology Review",
+    "source": "MIT Technology Review",
+    "summary": "Artificial intelligence tools are increasingly being integrated into in vitro fertilization (IVF) to screen gametes, aid fertilization, and assess embryos. However, a randomized trial evaluating an embryo-assessment AI tool found that it did not improve pregnancy rates compared to standard human evaluation, highlighting a lack of empirical evidence supporting claims of efficacy. Experts at a recent fertility conference emphasized the need for rigorous clinical validation as these technologies infiltrate reproductive medicine.",
+    "summary_status": "generated",
+    "content_fingerprint": "fb178d5fe76edbca",
+    "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping",
+    "date": "2026-12-11T10:00:00+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-12T00:12:06.718949+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Independent Reporting",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "AI tools are being rapidly adopted in IVF clinics to automate processes like embryo assessment, yet randomized trial data shows they may not actually improve clinical pregnancy rates.",
+      "The discrepancy between retrospective model performance and randomized trial results underscores the urgent need for rigorous prospective validation in medical AI applications.",
+      "Fertility patients, embryologists, and reproductive medicine clinics are directly affected by the unverified claims and deployment of AI tools in IVF."
+    ],
+    "tags": [
+      "Healthcare AI",
+      "IVF",
+      "Reproductive Medicine",
+      "Clinical Trials"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping",
+        "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+        "publisher": "MIT Technology Review"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
     "id": "d694c57577fcfe2a",
     "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
     "company": "arXiv (Cornell University)",
@@ -141,13 +488,13 @@
     "title": "Preference-Guided Algorithms for Multi-objective Boolean Optimisation Problems",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.AI (Artificial Intelligence)",
-    "summary": "[Automated summary unavailable] arXiv:2612.15677v1 Announce Type: new Abstract: Multi-Objective Boolean Optimisation (MOBO) problems have seen a recent surge of approaches that employ SAT-based techniques to enumerate all…",
-    "summary_status": "publisher_excerpt",
-    "content_fingerprint": "",
+    "summary": "This research introduces new SAT-based algorithms for Multi-Objective Boolean Optimisation (MOBO) problems that incorporate user preferences through quality indicators. The proposed approach computes a limited solution set minimizing the IGD+ indicator, offering significantly faster computation times compared to exhaustive Pareto front enumeration.",
+    "summary_status": "generated",
+    "content_fingerprint": "b282932509f2aec1",
     "url": "https://arxiv.org/abs/2612.15677",
     "date": "2026-12-11T05:00:00+00:00",
     "category": "Research",
-    "fetched_at": "2026-12-11T09:33:44.666489+00:00",
+    "fetched_at": "2026-12-12T00:12:06.719275+00:00",
     "topics": [
       "Coding and Developer Tools",
       "Research and Breakthroughs",
@@ -164,29 +511,44 @@
         "title": "Preference-Guided Algorithms for Multi-objective Boolean Optimisation Problems",
         "publisher": "arXiv (Cornell University)"
       }
-    ]
+    ],
+    "key_points": [
+      "New SAT-based algorithms were developed to solve Multi-Objective Boolean Optimisation problems using user preference guidance.",
+      "The approach minimizes the IGD+ indicator to efficiently approximate desired trade-offs without computing the entire Pareto front.",
+      "Researchers and practitioners working on constrained optimisation problems with high solution counts benefit from the reduced computational overhead."
+    ],
+    "tags": [
+      "Multi-Objective Optimization",
+      "SAT Solvers",
+      "Boolean Optimisation",
+      "Algorithms"
+    ],
+    "impact_score": 5,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "6db81dfc3c23b9b7",
     "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.AI (Artificial Intelligence)",
-    "summary": "[Automated summary unavailable] arXiv:2612.15697v1 Announce Type: new Abstract: Agent harnesses communicate with models via text or audiovisual token channels. Current harness/model co-design, largely an extension of…",
-    "summary_status": "publisher_excerpt",
-    "content_fingerprint": "",
+    "summary": "Researchers propose architectural-level harness/model co-design using programmable Activation Contexts, which inject latent values as embeddings, residuals, or KV pairs directly into a frozen model. This mechanism preserves complex information and long trajectories using significantly fewer tokens than traditional text-based channels. Evaluations demonstrate superior performance and compression efficiency across retrieval, corpus compaction, agent trajectory resumption, and multi-agent synthesis workloads.",
+    "summary_status": "generated",
+    "content_fingerprint": "1567ff6248ba95cc",
     "url": "https://arxiv.org/abs/2612.15697",
     "date": "2026-12-11T05:00:00+00:00",
     "category": "Research",
-    "fetched_at": "2026-12-11T09:33:44.666528+00:00",
+    "fetched_at": "2026-12-12T00:12:06.719344+00:00",
     "topics": [
       "Models and Releases",
       "AI Agents",
-      "Research and Breakthroughs"
+      "Benchmarks and Evaluations",
+      "Applications and Products"
     ],
     "source_type": "Research or Preprint",
-    "priority_score": 2,
-    "priority_label": "Worth a Look",
-    "priority_explanation": "Original research or technical finding",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
     "why_it_matters": "",
     "sources": [
       {
@@ -194,7 +556,22 @@
         "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
         "publisher": "arXiv (Cornell University)"
       }
-    ]
+    ],
+    "key_points": [
+      "Researchers introduced Activation Contexts, a method where harnesses program specialized sub-models to write latent values directly into a model as input embeddings, hidden residuals, or KV pairs without modifying the base model weights.",
+      "This architectural approach avoids token window overflows and text-flattening bottlenecks, matching or exceeding text-based accuracy while using up to 19 times fewer tokens in retrieval and 10 times fewer tokens on LongHealth corpus compression.",
+      "AI researchers, agent developers, and system architects building large language model harnesses or long-context reasoning systems are directly affected by this alternative co-design paradigm."
+    ],
+    "tags": [
+      "AI Agents",
+      "Model Architecture",
+      "Context Windows",
+      "Latent Space",
+      "Co-Design"
+    ],
+    "impact_score": 8,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "1709f7cdd58c68e1",
@@ -383,22 +760,24 @@
     "title": "Agentic Skill Attribution via Causal Graph Discovery",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.AI (Artificial Intelligence)",
-    "summary": "[Automated summary unavailable] arXiv:2612.15898v1 Announce Type: new Abstract: As large language model (LLM) agents are deployed in increasingly complex interactive environments, reusable skill documents have emerged as a modular…",
-    "summary_status": "publisher_excerpt",
-    "content_fingerprint": "",
+    "summary": "Researchers introduce Skill Attribution via Causal Discovery (SACD), a framework designed to evaluate how individual chunks within reusable skill documents influence the success of large language model agents. By modeling agent-environment interactions as a heterogeneous graph and utilizing interventional data, SACD performs post-hoc diagnosis and pre-hoc prediction of skill impacts. Experimental results demonstrate that removing harmful chunks identified by SACD increases success rates by 20.3% while pruning neutral chunks compresses skill text by 31.5%.",
+    "summary_status": "generated",
+    "content_fingerprint": "60f79a1ccfa7bebb",
     "url": "https://arxiv.org/abs/2612.15898",
     "date": "2026-12-11T05:00:00+00:00",
     "category": "Research",
-    "fetched_at": "2026-12-11T09:33:44.666826+00:00",
+    "fetched_at": "2026-12-12T00:12:06.719432+00:00",
     "topics": [
       "Models and Releases",
       "AI Agents",
-      "Research and Breakthroughs"
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
     ],
     "source_type": "Research or Preprint",
-    "priority_score": 2,
-    "priority_label": "Worth a Look",
-    "priority_explanation": "Original research or technical finding",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
     "why_it_matters": "",
     "sources": [
       {
@@ -406,7 +785,21 @@
         "title": "Agentic Skill Attribution via Causal Graph Discovery",
         "publisher": "arXiv (Cornell University)"
       }
-    ]
+    ],
+    "key_points": [
+      "Researchers developed Skill Attribution via Causal Discovery (SACD) to trace the influence of individual skill chunks on LLM agent task success.",
+      "The framework enables the identification and removal of harmful skill chunks, improving agent success rates by 20.3% and compressing skill documentation.",
+      "Developers and researchers deploying LLM agents in complex interactive environments can use SACD to audit and optimize procedural skill documents."
+    ],
+    "tags": [
+      "AI Agents",
+      "Causal Discovery",
+      "Large Language Models",
+      "Skill Attribution"
+    ],
+    "impact_score": 7,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "b3264741fce39de3",
@@ -455,16 +848,17 @@
     "title": "SafeDecontam: Risk-Controlled Benchmark Decontamination",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.LG (Machine Learning)",
-    "summary": "[Automated summary unavailable] arXiv:2612.15610v1 Announce Type: new Abstract: Benchmark corpus filtering requires an explicit operating point: permissive rules leave leakage in place, whereas aggressive rules delete legitimate…",
-    "summary_status": "pending_quota",
-    "content_fingerprint": "",
+    "summary": "SafeDecontam introduces a source-level deletion rule for benchmark corpus filtering that uses an evidence adapter and exact one-sided tolerance calibration. In a blinded MMLU audit, the method achieves 81.71 percent recall, 100 percent precision, and an AUROC of 0.9894 with zero clean removals. The approach abstains from processing when calibration data is insufficient, helping manage collateral deletion risk in benchmark curation.",
+    "summary_status": "generated",
+    "content_fingerprint": "91147ced488c2e48",
     "url": "https://arxiv.org/abs/2612.15610",
     "date": "2026-12-11T05:00:00+00:00",
     "category": "Research",
-    "fetched_at": "2026-12-11T09:33:44.666931+00:00",
+    "fetched_at": "2026-12-12T00:12:06.719505+00:00",
     "topics": [
-      "Research and Breakthroughs",
-      "Benchmarks and Evaluations"
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
     ],
     "source_type": "Research or Preprint",
     "priority_score": 5,
@@ -477,24 +871,37 @@
         "title": "SafeDecontam: Risk-Controlled Benchmark Decontamination",
         "publisher": "arXiv (Cornell University)"
       }
-    ]
+    ],
+    "key_points": [
+      "SafeDecontam was introduced as a risk-controlled benchmark corpus decontamination policy utilizing lexical similarity, constraint agreement, answer support, chronology, and page-level pooling.",
+      "It achieved 100 percent precision, 81.71 percent recall, and 0.9894 AUROC in a blinded MMLU audit with no clean removals among 71 items.",
+      "AI researchers and data curators managing training corpora and benchmark decontamination are affected by this method."
+    ],
+    "tags": [
+      "SafeDecontam",
+      "Benchmark Decontamination",
+      "MMLU",
+      "Corpus Filtering"
+    ],
+    "impact_score": 6,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "927576b010e7788c",
     "title": "Reasoning About the wrong Request: Chain-of-Thought and Harm Recognition in Low-Resource African Languages",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.LG (Machine Learning)",
-    "summary": "[Automated summary unavailable] arXiv:2612.15628v1 Announce Type: new Abstract: Reading a model's chain-of-thought (CoT) is a promising way to oversee a model's behavior, but the evidence for it comes almost entirely from English.…",
-    "summary_status": "pending_quota",
-    "content_fingerprint": "",
+    "summary": "Researchers analyzed chain-of-thought (CoT) oversight in low-resource African languages like Swahili and Kinyarwanda using JailbreakBench requests. They found that models frequently misread harmful requests before reasoning, causing CoT monitors to flag significantly fewer harmful prompts in Swahili and Kinyarwanda compared to English. This phenomenon, termed unaware reframe, stems from language understanding gaps rather than deliberate obfuscation, indicating that monitors must verify initial request interpretation before trusting harm assessments.",
+    "summary_status": "generated",
+    "content_fingerprint": "e4d59a3fcadd063d",
     "url": "https://arxiv.org/abs/2612.15628",
     "date": "2026-12-11T05:00:00+00:00",
     "category": "Research",
-    "fetched_at": "2026-12-11T09:33:44.666965+00:00",
+    "fetched_at": "2026-12-12T00:12:06.719576+00:00",
     "topics": [
       "Models and Releases",
-      "Coding and Developer Tools",
-      "Research and Breakthroughs"
+      "Applications and Products"
     ],
     "source_type": "Research or Preprint",
     "priority_score": 5,
@@ -507,22 +914,39 @@
         "title": "Reasoning About the wrong Request: Chain-of-Thought and Harm Recognition in Low-Resource African Languages",
         "publisher": "arXiv (Cornell University)"
       }
-    ]
+    ],
+    "key_points": [
+      "Researchers evaluated chain-of-thought oversight on harmful requests translated into Swahili and Kinyarwanda using small open models like Qwen3-4B, Qwen3.5-4B, and Tiny Aya Earth.",
+      "CoT monitors successfully flagged 85-89 percent of harmful English requests, but only 47-67 percent in Swahili and 45-60 percent in Kinyarwanda due to models misreading the core request terms.",
+      "Developers of multilingual safety systems and automated monitors are affected, as current CoT oversight mechanisms fail reliably in low-resource language contexts."
+    ],
+    "tags": [
+      "Chain-of-Thought",
+      "Low-Resource Languages",
+      "Safety Evaluation",
+      "JailbreakBench"
+    ],
+    "impact_score": 6,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "86748f1df47eae13",
     "title": "When Do Two Hops Suffice?Learning Reusable Composition in Looped Transformers",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.LG (Machine Learning)",
-    "summary": "[Automated summary unavailable] arXiv:2612.15632v1 Announce Type: new Abstract: Systematic reasoning requires chaining learned atomic operations far beyond the depths seen in training. Weight-shared looped Transformers offer a…",
-    "summary_status": "pending_quota",
-    "content_fingerprint": "",
+    "summary": "Researchers introduce Waiting-State Consistency (Wait-CS), a label-free self-supervised objective that enables standard full-causal looped Transformers to extrapolate systematic reasoning far beyond their training depth. Trained exclusively on two-hop supervision, the model achieves 99.92% accuracy at 2,048 hops by preventing representation drift in unexecuted waiting operations. This technique demonstrates that shallow training suffices for deep compositional reasoning when hidden states remain stable across iterations.",
+    "summary_status": "generated",
+    "content_fingerprint": "5b5ba6348e449fd9",
     "url": "https://arxiv.org/abs/2612.15632",
     "date": "2026-12-11T05:00:00+00:00",
     "category": "Research",
-    "fetched_at": "2026-12-11T09:33:44.666998+00:00",
+    "fetched_at": "2026-12-12T00:12:06.719664+00:00",
     "topics": [
-      "Research and Breakthroughs"
+      "Models and Releases",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
     ],
     "source_type": "Research or Preprint",
     "priority_score": 5,
@@ -535,23 +959,38 @@
         "title": "When Do Two Hops Suffice?Learning Reusable Composition in Looped Transformers",
         "publisher": "arXiv (Cornell University)"
       }
-    ]
+    ],
+    "key_points": [
+      "A standard full-causal looped Transformer trained only on two-hop answers was able to extrapolate 1,024 times beyond its training depth to achieve 99.92% accuracy at 2,048 hops.",
+      "It addresses representation drift in unexecuted waiting operations during looped execution without requiring routing gates, test-time discretization, or deeper labels.",
+      "Researchers and engineers building recurrent or looped transformer architectures for systematic reasoning tasks."
+    ],
+    "tags": [
+      "Looped Transformers",
+      "Systematic Reasoning",
+      "Compositional Generalization",
+      "Self-Supervised Learning"
+    ],
+    "impact_score": 8,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "d3150df07b5ec54b",
     "title": "Teach One Model, Read It in Another: Moving Fine-Tuned Facts Between LLMs Without Training",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.LG (Machine Learning)",
-    "summary": "[Automated summary unavailable] arXiv:2612.15723v1 Announce Type: new Abstract: Reward models, guards and verifiers emit one verdict token and never reproduce the text they judge. Does such training still store what the statements…",
-    "summary_status": "pending_quota",
-    "content_fingerprint": "",
+    "summary": "Researchers demonstrate that LoRA adapters trained to label statements cause frozen base models to internally store and rank the learned facts when activated at specific token positions. Furthermore, a linear map can transfer these learned fact vectors into untrained models of different sizes and developers to partially recall the taught values without additional training. The findings reveal how fine-tuned facts are represented and potentially moved between distinct large language models.",
+    "summary_status": "generated",
+    "content_fingerprint": "7f0dc3d16459c3c4",
     "url": "https://arxiv.org/abs/2612.15723",
     "date": "2026-12-11T05:00:00+00:00",
     "category": "Research",
-    "fetched_at": "2026-12-11T09:33:44.667035+00:00",
+    "fetched_at": "2026-12-12T00:12:06.719741+00:00",
     "topics": [
       "Models and Releases",
-      "Research and Breakthroughs"
+      "Coding and Developer Tools",
+      "Applications and Products"
     ],
     "source_type": "Research or Preprint",
     "priority_score": 2,
@@ -564,28 +1003,44 @@
         "title": "Teach One Model, Read It in Another: Moving Fine-Tuned Facts Between LLMs Without Training",
         "publisher": "arXiv (Cornell University)"
       }
-    ]
+    ],
+    "key_points": [
+      "LoRA adapters trained to label statements cause frozen base models to internally rank the learned values when activated at specific token positions.",
+      "A linear map can transfer the early-layer fact vectors into untrained models from different developers, allowing them to recall the taught values.",
+      "AI researchers and model developers studying internal knowledge representation, model editing, and cross-model weight transfer."
+    ],
+    "tags": [
+      "LoRA",
+      "Model Editing",
+      "Knowledge Representation",
+      "Large Language Models"
+    ],
+    "impact_score": 7,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "e4ce2040cb31b4c2",
     "title": "Unsupervised Compositional Generalization with Linear Additive Energy Models",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.LG (Machine Learning)",
-    "summary": "[Automated summary unavailable] arXiv:2612.15750v1 Announce Type: new Abstract: Can a model learn to recombine k latent binary attributes when neither their labels nor all $2^k$ of their combinations are observed? Motivated by…",
-    "summary_status": "pending_quota",
-    "content_fingerprint": "",
+    "summary": "This research paper investigates whether models can recombine latent binary attributes without observing their labels or all possible combinations, utilizing additive energy distributions (AEDs). The authors establish novel theoretical results proving that exact fitting of unlabeled data marginals identifies attributes up to permutation and independent bit flips under linear independence assumptions. Furthermore, the work characterizes the geometry of partial supports that enable disentanglement and Cartesian-product extrapolation from small subsets of groups.",
+    "summary_status": "generated",
+    "content_fingerprint": "ad09df49bb2fbebc",
     "url": "https://arxiv.org/abs/2612.15750",
     "date": "2026-12-11T05:00:00+00:00",
     "category": "Research",
-    "fetched_at": "2026-12-11T09:33:44.667070+00:00",
+    "fetched_at": "2026-12-12T00:12:06.719815+00:00",
     "topics": [
       "Models and Releases",
-      "Research and Breakthroughs"
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Applications and Products"
     ],
     "source_type": "Research or Preprint",
-    "priority_score": 2,
-    "priority_label": "Worth a Look",
-    "priority_explanation": "Original research or technical finding",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
     "why_it_matters": "",
     "sources": [
       {
@@ -593,25 +1048,39 @@
         "title": "Unsupervised Compositional Generalization with Linear Additive Energy Models",
         "publisher": "arXiv (Cornell University)"
       }
-    ]
+    ],
+    "key_points": [
+      "The authors proved that additive energy distributions with linear energies can identify latent binary attributes from unlabeled data when energy difference vectors are linearly independent.",
+      "This research provides theoretical foundations for compositional generalization and disentanglement from partial supports rather than requiring exhaustive observation of all attribute combinations.",
+      "Machine learning researchers and developers working on unsupervised representation learning, concept composition, and out-of-distribution generalization are affected."
+    ],
+    "tags": [
+      "Unsupervised Learning",
+      "Compositional Generalization",
+      "Additive Energy Distributions",
+      "Latent Variable Models"
+    ],
+    "impact_score": 6,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "930fe2e7cd546bc7",
     "title": "Inter-domain Inference for Gaussian Process Variational Autoencoders",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.LG (Machine Learning)",
-    "summary": "[Automated summary unavailable] arXiv:2612.15755v1 Announce Type: new Abstract: Gaussian Process Variational Autoencoders (GPVAEs) effectively model sample dependencies via latent GP priors, but their inference remains…",
-    "summary_status": "pending_quota",
-    "content_fingerprint": "",
+    "summary": "This research introduces a scalable inference framework for Gaussian Process Variational Autoencoders (GPVAEs) that utilizes inducing variables defined as general linear functionals of the latent Gaussian Processes. By incorporating Fourier features and B-spline features, the method enables global spectral correlations and efficient banded covariances while maintaining competitive accuracy across representation learning, imputation, and conditional generation tasks.",
+    "summary_status": "generated",
+    "content_fingerprint": "9ad27a4bb367dee6",
     "url": "https://arxiv.org/abs/2612.15755",
     "date": "2026-12-11T05:00:00+00:00",
     "category": "Research",
-    "fetched_at": "2026-12-11T09:33:44.667104+00:00",
+    "fetched_at": "2026-12-12T00:12:06.719896+00:00",
     "topics": [
-      "Models and Releases",
       "Coding and Developer Tools",
-      "Research and Breakthroughs",
-      "Infrastructure and Hardware"
+      "Benchmarks and Evaluations",
+      "Infrastructure and Hardware",
+      "Applications and Products"
     ],
     "source_type": "Research or Preprint",
     "priority_score": 2,
@@ -624,22 +1093,37 @@
         "title": "Inter-domain Inference for Gaussian Process Variational Autoencoders",
         "publisher": "arXiv (Cornell University)"
       }
-    ]
+    ],
+    "key_points": [
+      "A new inference framework for GPVAEs was developed using general linear functionals instead of standard input-domain inducing points.",
+      "The approach improves scalability and enables flexible operator-dependent representations through Fourier and B-spline features.",
+      "Machine learning researchers and practitioners working with generative models and Gaussian processes benefit from enhanced computational efficiency."
+    ],
+    "tags": [
+      "Gaussian Processes",
+      "Variational Autoencoders",
+      "Representation Learning",
+      "Bayesian Inference"
+    ],
+    "impact_score": 5,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "8b9a7be3f4d48d9b",
     "title": "Learning Curves: Mathematics, Psychology, Cybernetics, Machine Learning",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.LG (Machine Learning)",
-    "summary": "[Automated summary unavailable] arXiv:2612.15778v1 Announce Type: new Abstract: The monograph is devoted to mathematical models of iterative learning - the repeated performance, by a learning system (natural or artificial), of the…",
-    "summary_status": "pending_quota",
-    "content_fingerprint": "",
+    "summary": "A new monograph systematizes over thirty mathematical models of iterative learning from psychology, cybernetics, control theory, and machine learning into a single general framework. The book introduces a comprehensive model of activity and experience formation where exponential, logistic, and power-law learning curves emerge as special cases. It also analyzes scaling laws, nonmonotonic curves, and training distribution choices in machine learning alongside computational experiments.",
+    "summary_status": "generated",
+    "content_fingerprint": "c53076268b388378",
     "url": "https://arxiv.org/abs/2612.15778",
     "date": "2026-12-11T05:00:00+00:00",
     "category": "Research",
-    "fetched_at": "2026-12-11T09:33:44.667133+00:00",
+    "fetched_at": "2026-12-12T00:12:06.719972+00:00",
     "topics": [
       "Models and Releases",
+      "Coding and Developer Tools",
       "Research and Breakthroughs"
     ],
     "source_type": "Research or Preprint",
@@ -653,23 +1137,37 @@
         "title": "Learning Curves: Mathematics, Psychology, Cybernetics, Machine Learning",
         "publisher": "arXiv (Cornell University)"
       }
-    ]
+    ],
+    "key_points": [
+      "A monograph was published unifying over thirty mathematical models of iterative learning from psychology, cybernetics, control theory, and machine learning under a single general framework.",
+      "It establishes that the shape of a learning curve is determined by uncertainty factor probability distributions, mastering and forgetting probabilities, and component interaction structures.",
+      "Researchers, academics, and students specializing in mathematical psychology, cybernetics, and machine learning will find the theoretical frameworks and computational experiments directly relevant."
+    ],
+    "tags": [
+      "Machine Learning",
+      "Cybernetics",
+      "Mathematical Psychology",
+      "Scaling Laws"
+    ],
+    "impact_score": 5,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "c6b73806b8b91c6f",
     "title": "SER-RS: Selection-Evidence Recycling for Randomized Smoothing",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.LG (Machine Learning)",
-    "summary": "[Automated summary unavailable] arXiv:2612.15797v1 Announce Type: new Abstract: Randomized smoothing (RS) certifies that a classifier's prediction is unchanged within an $\\ell_2$ radius, but requires many forward passes under…",
-    "summary_status": "pending_quota",
-    "content_fingerprint": "",
+    "summary": "Researchers introduce SER-RS, a method for randomized smoothing that reuses the selection set of noisy predictions by correcting evidence based on the number of classes. This approach accelerates certification while preserving mathematical guarantees, reducing required forward passes by up to 29.7% across datasets like CIFAR-10, Speech Commands, and ESC-50. The technique successfully matches prior non-reusing outcomes in 99.97% of cases while cutting computational overhead.",
+    "summary_status": "generated",
+    "content_fingerprint": "bacb221504d501be",
     "url": "https://arxiv.org/abs/2612.15797",
     "date": "2026-12-11T05:00:00+00:00",
     "category": "Research",
-    "fetched_at": "2026-12-11T09:33:44.667166+00:00",
+    "fetched_at": "2026-12-12T00:12:06.720063+00:00",
     "topics": [
       "Coding and Developer Tools",
-      "Research and Breakthroughs"
+      "Applications and Products"
     ],
     "source_type": "Research or Preprint",
     "priority_score": 2,
@@ -682,23 +1180,37 @@
         "title": "SER-RS: Selection-Evidence Recycling for Randomized Smoothing",
         "publisher": "arXiv (Cornell University)"
       }
-    ]
+    ],
+    "key_points": [
+      "SER-RS recycles the selection set in randomized smoothing by applying a correction factor determined by the number of classes, avoiding statistical bias.",
+      "It reduces the average number of forward passes required for certification by up to 29.7% on CIFAR-10, Speech Commands, and ESC-50 while maintaining 99.97% identical outcomes.",
+      "Machine learning researchers and practitioners deploying certified robust image and audio classifiers benefit from reduced inference computational costs."
+    ],
+    "tags": [
+      "Randomized Smoothing",
+      "Adversarial Robustness",
+      "Model Certification",
+      "CIFAR-10"
+    ],
+    "impact_score": 5,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "cf86b19c9c7d417d",
     "title": "ReForge: LLM-Guided Redesign of High-Strength Steels for Lower Raw-Material Cost",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.LG (Machine Learning)",
-    "summary": "[Automated summary unavailable] arXiv:2612.15802v1 Announce Type: new Abstract: Ultra-high-strength steels are essential for defense and aerospace applications, but their high material costs limit broader use. Redesigning existing…",
-    "summary_status": "pending_quota",
-    "content_fingerprint": "",
+    "summary": "Researchers introduce ReForge, a framework that integrates large language models with multi-objective optimization and uncertainty-aware property predictors to redesign high-strength steels for reduced raw-material costs. The approach successfully redesigned four existing steels, achieving 37 to 74 percent lower raw-material costs while retaining 86 to 95 percent of their estimated tensile strength. This demonstrates that coupling LLM guidance with rigorous predictive models can effectively discover viable, cost-effective alloy compositions.",
+    "summary_status": "generated",
+    "content_fingerprint": "054524e4c0dc5834",
     "url": "https://arxiv.org/abs/2612.15802",
     "date": "2026-12-11T05:00:00+00:00",
     "category": "Research",
-    "fetched_at": "2026-12-11T09:33:44.667200+00:00",
+    "fetched_at": "2026-12-12T00:12:06.720141+00:00",
     "topics": [
+      "Models and Releases",
       "Coding and Developer Tools",
-      "Research and Breakthroughs",
       "Applications and Products"
     ],
     "source_type": "Research or Preprint",
@@ -712,7 +1224,21 @@
         "title": "ReForge: LLM-Guided Redesign of High-Strength Steels for Lower Raw-Material Cost",
         "publisher": "arXiv (Cornell University)"
       }
-    ]
+    ],
+    "key_points": [
+      "ReForge combines LLM-defined search regions, a multi-objective optimizer, and an uncertainty-aware property predictor to redesign high-strength steels.",
+      "The framework successfully lowered raw-material costs by 37-74% across four anchor steels while preserving 86-95% of their estimated tensile strength.",
+      "Materials scientists, metallurgists, and researchers working on alloy design and aerospace or defense applications are directly affected by this methodology."
+    ],
+    "tags": [
+      "Alloy Design",
+      "Large Language Models",
+      "Materials Science",
+      "Optimization"
+    ],
+    "impact_score": 7,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "a180b58704452dd2",
@@ -760,6 +1286,135 @@
     "summary_provider": "gemini",
     "summary_model": "gemini-3.5-flash-lite",
     "image_url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/12/NeurIPS26-1200x200-1_UPDATED_FIG1.jpg"
+  },
+  {
+    "id": "e81222d1930030d5",
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "company": "OpenAI",
+    "source": "OpenAI News",
+    "summary": "Mozilla utilized GPT-6 Cyber to discover 146 bugs in the Firefox browser over a testing period of approximately three weeks. Browser engineers are tasked with assessing the findings and reviewing potential fixes prior to public release.",
+    "summary_status": "generated",
+    "content_fingerprint": "3a4805aef4863029",
+    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "date": "2026-12-11T00:00:00+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-12T00:12:06.717974+00:00",
+    "topics": [
+      "Models and Releases",
+      "Applications and Products"
+    ],
+    "source_type": "Primary Source",
+    "priority_score": 4,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Mozilla identified 146 Firefox bugs using GPT-6 Cyber in about three weeks.",
+      "Browser engineers must manually assess and review fixes for these detected bugs before they reach users.",
+      "Firefox browser engineers and Mozilla developers are directly involved in reviewing the automated testing output."
+    ],
+    "tags": [
+      "Mozilla",
+      "Firefox",
+      "GPT-6 Cyber",
+      "Bug Finding"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+        "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+        "publisher": "OpenAI"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "3b891474f1ec041d",
+    "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+    "company": "Hugging Face",
+    "source": "Hugging Face Blog",
+    "summary": "This article explores multi-agent systems and examines the communication structures—such as swarms, solos, messageboards, and artifactories—that optimize collaboration. It analyzes the specific conditions under which allowing multiple AI agents to communicate improves overall task performance. The findings provide practical insights for developers designing multi-agent architectures and communication protocols.",
+    "summary_status": "generated",
+    "content_fingerprint": "37e9d1688927a740",
+    "url": "https://huggingface.co/blog/training-swarms-part-2",
+    "date": "2026-12-11T00:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-12T00:12:06.718175+00:00",
+    "topics": [
+      "AI Agents",
+      "Coding and Developer Tools"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Analyzed how different multi-agent communication structures, including swarms and messageboards, impact collaborative problem-solving.",
+      "Identified specific operational conditions where agent-to-agent communication significantly enhances task accuracy and efficiency.",
+      "Engineers and developers designing multi-agent AI systems and collaborative workflows."
+    ],
+    "tags": [
+      "AI Agents",
+      "Multi-Agent Systems",
+      "Collaboration",
+      "Agent Architecture"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://huggingface.co/blog/training-swarms-part-2",
+        "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+        "publisher": "Hugging Face"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "5232e4b68b587092",
+    "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+    "company": "Hugging Face",
+    "source": "Hugging Face Blog",
+    "summary": "Hugging Face has introduced petabyte-scale streaming copy capabilities directly from Amazon S3 to Hugging Face Buckets. This feature enables efficient handling and transfer of massive datasets without requiring local storage downloads. Data engineers and machine learning practitioners working with large-scale datasets will benefit from streamlined dataset management.",
+    "summary_status": "generated",
+    "content_fingerprint": "903b34314275ed24",
+    "url": "https://huggingface.co/blog/hf-s3ream",
+    "date": "2026-12-11T00:00:00+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-12T00:12:06.718256+00:00",
+    "topics": [
+      "Open Source",
+      "Applications and Products"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Hugging Face enabled petabyte-scale streaming copy operations from Amazon S3 directly into Hugging Face Buckets.",
+      "This capability eliminates the need to download massive datasets locally, drastically reducing transfer friction and storage overhead.",
+      "Machine learning engineers and data teams managing large-scale AI datasets on cloud infrastructure are directly affected."
+    ],
+    "tags": [
+      "Hugging Face",
+      "Amazon S3",
+      "Data Pipelines",
+      "Cloud Storage"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://huggingface.co/blog/hf-s3ream",
+        "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+        "publisher": "Hugging Face"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "a4ab80caa1af117a",
@@ -898,13 +1553,13 @@
     "title": "Develop NVIDIA OptiX Applications Faster with MockOptix",
     "company": "NVIDIA",
     "source": "NVIDIA Developer Blog",
-    "summary": "[Automated summary unavailable] AI coding agents can quickly refactor your NVIDIA OptiX application or add a new feature. A change to an API call or the contents of a complex structure can... AI coding agents can quickly refactor…",
-    "summary_status": "pending_quota",
-    "content_fingerprint": "",
+    "summary": "NVIDIA introduces the OptiX Toolkit featuring strict Google Mock-based tests and readable matchers to help developers verify API interactions. This tooling enables AI coding agents to efficiently refactor OptiX applications and detect API usage errors before GPU execution begins. Graphics developers and engineers utilizing AI coding assistants for NVIDIA OptiX workflows are directly impacted.",
+    "summary_status": "generated",
+    "content_fingerprint": "a4e039ed44a465fb",
     "url": "https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix",
     "date": "2026-12-10T17:00:00+00:00",
     "category": "Product Release",
-    "fetched_at": "2026-12-11T09:33:44.667238+00:00",
+    "fetched_at": "2026-12-12T00:12:06.720280+00:00",
     "topics": [
       "AI Agents",
       "Coding and Developer Tools",
@@ -923,7 +1578,21 @@
         "publisher": "NVIDIA"
       }
     ],
-    "image_url": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/As-Nocturne-3840-2160-768x432.jpg"
+    "image_url": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/As-Nocturne-3840-2160-768x432.jpg",
+    "key_points": [
+      "The NVIDIA OptiX Toolkit introduced Google Mock-based tests and matchers to convert API interactions into readable test code.",
+      "It allows AI coding agents to refactor applications and catch complex structure or API errors before initiating GPU workloads.",
+      "OptiX developers and engineers using AI coding assistants benefit from faster and more reliable application development workflows."
+    ],
+    "tags": [
+      "NVIDIA",
+      "OptiX",
+      "AI Coding Agents",
+      "Graphics Programming"
+    ],
+    "impact_score": 5,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "33270ab39ee3c0db",
@@ -1176,6 +1845,50 @@
         "url": "https://openai.com/policies/au-privacy-information",
         "title": "Additional privacy information for Australian users",
         "publisher": "OpenAI"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "99899c1544d10c4d",
+    "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+    "company": "MIT Technology Review",
+    "source": "MIT Technology Review",
+    "summary": "MIT Technology Review editors Niall Firth, Casey Crownhart, and Grace Huckins host a roundtable discussion reviewing major developments in AI and climate tech throughout 2026. The panel examines key storylines such as energy infrastructure challenges, AI safety incidents, and market trends while forecasting major industry shifts for 2027.",
+    "summary_status": "generated",
+    "content_fingerprint": "e99f82db76d0da8b",
+    "url": "https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027",
+    "date": "2026-12-10T10:00:00+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-12T00:12:06.719127+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Safety and Security",
+      "Business and Industry"
+    ],
+    "source_type": "Independent Reporting",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "key_points": [
+      "MIT Technology Review editors held a roundtable event reviewing major AI and climate tech developments from 2026 and forecasting trends for 2027.",
+      "The discussion connects critical AI industry milestones, such as data center energy demands and autonomous agent incidents, with broader climate and infrastructure impacts.",
+      "Technology journalists, industry analysts, and professionals tracking the intersection of artificial intelligence and climate policy are the primary audience."
+    ],
+    "tags": [
+      "MIT Technology Review",
+      "AI Policy",
+      "Climate Tech",
+      "Data Centers"
+    ],
+    "impact_score": 4,
+    "sources": [
+      {
+        "url": "https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027",
+        "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+        "publisher": "MIT Technology Review"
       }
     ],
     "summary_provider": "gemini",
