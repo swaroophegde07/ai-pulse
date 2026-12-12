@@ -579,8 +579,8 @@
     "api_available": true,
     "consumer_available": false,
     "pricing": {
-      "input_per_1m": 0.05,
-      "output_per_1m": 0.48,
+      "input_per_1m": 0.15,
+      "output_per_1m": 0.2,
       "unit": "USD"
     },
     "documentation_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash",
@@ -909,8 +909,8 @@
     "api_available": true,
     "consumer_available": false,
     "pricing": {
-      "input_per_1m": 0.04,
-      "output_per_1m": 1.35,
+      "input_per_1m": 0.06,
+      "output_per_1m": 1.96,
       "unit": "USD"
     },
     "documentation_url": "https://openrouter.ai/qwen/qwen3.8-27b",
