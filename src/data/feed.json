@@ -1,5 +1,50 @@
 [
   {
+    "id": "36f69b9bba569b80",
+    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+    "company": "Simon Willison's Weblog",
+    "source": "Simon Willison – AI",
+    "summary": "OpenAI's newly released GPT-6.3 Astra demonstrates advanced 2D animation and 3D modeling capabilities through code generation and static image tools. Rather than using dedicated video models like Sora, the system successfully creates animations by writing custom C++ animation engines and utilizing image generation tools.",
+    "summary_status": "generated",
+    "content_fingerprint": "51443caa6f03efe8",
+    "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+    "date": "2026-12-13T22:16:51+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-13T22:34:25.022933+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "GPT-6.3 Astra generated a 30-second animated video by combining static reference images with a custom-written C++ animation engine.",
+      "The model demonstrates sophisticated multimodal reasoning and coding capabilities, moving beyond traditional video-generation models.",
+      "AI developers, content creators, and users testing OpenAI's new GPT-6.3 Astra Ultra model are directly affected by these capabilities."
+    ],
+    "tags": [
+      "OpenAI",
+      "GPT-6.3 Astra",
+      "AI Video Generation",
+      "3D Modeling",
+      "C++"
+    ],
+    "impact_score": 8,
+    "sources": [
+      {
+        "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+        "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+        "publisher": "Simon Willison's Weblog"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://static.simonwillison.net/static/2026/triptych.jpg"
+  },
+  {
     "id": "de5d50834c11e110",
     "title": "OpenCode process-daemon v0.6.1",
     "company": "OpenCode",
