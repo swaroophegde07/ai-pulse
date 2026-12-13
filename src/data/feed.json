@@ -249,6 +249,51 @@
     "image_url": "https://static.simonwillison.net/static/2026/astra-6.3-xhigh.webp"
   },
   {
+    "id": "fb5d9aea37053c8c",
+    "title": "Why dim software factories are the way forward",
+    "company": "MIT Technology Review",
+    "source": "MIT Technology Review",
+    "summary": "As autonomous coding agents dramatically increase code volume without a proportional rise in releases, software development faces a quality and review bottleneck similar to historical manufacturing challenges. The article proposes \"dim factories,\" where humans intervene at key stages rather than reviewing every line, and advocates implementing stop-the-line protocols to prevent compounding errors by AI agents.",
+    "summary_status": "generated",
+    "content_fingerprint": "f4a3887740091449",
+    "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward",
+    "date": "2026-12-11T18:23:07+00:00",
+    "category": "Opinion",
+    "fetched_at": "2026-12-13T07:49:52.070395+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Coding and Developer Tools"
+    ],
+    "source_type": "Independent Reporting",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "key_points": [
+      "Autonomous coding agents increased code volume by 2,450% while software releases rose only 30%, highlighting a severe review and shipping bottleneck.",
+      "Relying entirely on human review or fully unmonitored \"dark factories\" fails at scale, necessitating \"dim factories\" with strategic human checkpoints and stop-the-line error controls.",
+      "Software engineering teams, enterprise leaders, and regulatory bodies grappling with AI-generated codebases and deployment pipelines are directly affected."
+    ],
+    "tags": [
+      "AI Agents",
+      "Software Engineering",
+      "Code Generation",
+      "Software Development"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward",
+        "title": "Why dim software factories are the way forward",
+        "publisher": "MIT Technology Review"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/iStock-1026914886.jpg?w=840"
+  },
+  {
     "id": "7ca95df875c0ffa1",
     "title": "Easing power grid congestion",
     "company": "Google DeepMind",
@@ -2963,6 +3008,52 @@
     ],
     "summary_provider": "gemini",
     "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "f6ededc1f32da390",
+    "title": "GitHub availability report: November 2026",
+    "company": "GitHub",
+    "source": "GitHub AI & Copilot",
+    "summary": "GitHub migrated six core databases to Azure Central US on December 5, bringing its production MySQL primaries running on Azure to 46 out of 51. The platform also began serving production traffic from a second Azure region, East US 3, and implemented priority-based load shedding to mitigate downtime. Despite these infrastructure milestones, incidents in November and early December caused disruptions to GitHub Actions and dependent services like webhooks and Copilot code review.",
+    "summary_status": "generated",
+    "content_fingerprint": "e3014919e877932c",
+    "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026",
+    "date": "2026-12-10T01:36:41+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-13T07:49:52.070086+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Open Source",
+      "Applications and Products"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "key_points": [
+      "GitHub migrated six tightly coupled core databases to Azure Central US and scaled Azure capacity to handle growing traffic.",
+      "The infrastructure updates allow GitHub to scale independently and improve disaster recovery times, though recent incidents still caused widespread workflow failures.",
+      "GitHub developers, enterprise users, and customers relying on GitHub Actions, webhooks, and Copilot code review."
+    ],
+    "tags": [
+      "GitHub",
+      "Azure",
+      "Cloud Infrastructure",
+      "GitHub Actions",
+      "MySQL"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026",
+        "title": "GitHub availability report: November 2026",
+        "publisher": "GitHub"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://blog.github.com/media/blog/github-availability-report-november-2026/0-nov9-actions-workflow-runs-failing.png"
   },
   {
     "id": "cfa192dac0f252fe",
