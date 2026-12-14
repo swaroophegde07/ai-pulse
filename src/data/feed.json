@@ -1,5 +1,906 @@
 [
   {
+    "id": "24da5b9442e3033a",
+    "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "This study presents a semantic-fidelity audit of Anthropic's automated formalisation of Fermat's Last Theorem using the Lean theorem prover. Researchers evaluated 45 total cases across statements, assumptions, and definitions, finding no discrepancies above severity level 2. Cross-model validation using Claude and Google Gemini demonstrated strong consensus at the severity-2 threshold.",
+    "summary_status": "generated",
+    "content_fingerprint": "be90c25316e53779",
+    "url": "https://arxiv.org/abs/2612.17398",
+    "date": "2026-12-14T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-14T08:27:35.298423+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "A semantic-fidelity audit was conducted on Anthropic's Lean formalisation of Fermat's Last Theorem across 45 primary and extension declarations.",
+      "Cross-provider reassessment with Claude and Google Gemini showed high agreement on semantic severity classifications, with only a single threshold disagreement.",
+      "AI researchers and developers working on automated theorem proving and formal verification are directly affected by these assurance methodologies."
+    ],
+    "tags": [
+      "Anthropic",
+      "Lean",
+      "Formal Verification",
+      "Claude",
+      "Google Gemini"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.17398",
+        "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "c04b97b00ec131f3",
+    "title": "LLMs as Automated Trading Strategy Generators",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers introduce ATSG (Algorithmic Trading Strategy Generator), an agentic framework that uses large language models to synthesize inspectable executable trading strategies complete with natural-language specifications and reproducible backtest reports. Evaluated across 19 assets, the system generates candidates that outperform traditional momentum and moving-average baselines in trade-level Sharpe statistics and normalized drawdowns. The framework delegates numerical computation to code-execution tools and employs an iterative reflect-debug-retest loop to enhance auditability.",
+    "summary_status": "generated",
+    "content_fingerprint": "8c45c558c24c5a1e",
+    "url": "https://arxiv.org/abs/2612.17405",
+    "date": "2026-12-14T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-14T08:27:35.298545+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers developed ATSG, an agentic framework using LLMs to generate inspectable Python trading strategies and reproducible backtest reports from historical financial data.",
+      "The framework improves auditability and performance by separating LLM code generation from execution, achieving stronger trade-level Sharpe statistics on 14 out of 19 tested assets compared to traditional baselines.",
+      "Quantitative researchers, algorithmic traders, and developers working with automated financial systems are affected by this method for generating traceable strategy artifacts."
+    ],
+    "tags": [
+      "LLM Agents",
+      "Algorithmic Trading",
+      "Code Generation",
+      "Financial Backtesting"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.17405",
+        "title": "LLMs as Automated Trading Strategy Generators",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "f7948475f7459c62",
+    "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "This research evaluates Retrieval-Augmented Generation (RAG) systems in engineering standards, revealing that high answer correctness does not guarantee reliable, software-verifiable citations. Using a Qwen3-14B controlled experiment, the authors show that domain-supervised fine-tuning can cause severe drops in end-to-end traceability due to citation protocol compliance failures. They propose separating RAG reliability into evidence availability, answer correctness, and provenance integrity, alongside a deterministic provenance design where software resolves local citation IDs.",
+    "summary_status": "generated",
+    "content_fingerprint": "6248bbf13c57d51b",
+    "url": "https://arxiv.org/abs/2612.17422",
+    "date": "2026-12-14T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-14T08:27:35.298662+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "A 2x2 controlled experiment with Qwen3-14B demonstrated that a domain-SFT RAG model achieved 80% answer correctness but only a 4% end-to-end traceability success rate due to citation protocol failures.",
+      "Separating high-constraint RAG reliability into evidence availability, answer correctness, and provenance integrity prevents opaque failures where models generate unresolvable citation IDs.",
+      "Developers and engineers building high-constraint RAG systems for engineering standards are affected, as traditional metrics fail to catch citation verification breakdowns."
+    ],
+    "tags": [
+      "Retrieval-Augmented Generation",
+      "Qwen3-14B",
+      "Engineering Standards",
+      "Provenance"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.17422",
+        "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "1eed34e89190ef89",
+    "title": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers have developed a closed-form law that eliminates uncalibrated series parasitics directly from raw frequency response measurements without requiring parameter optimization or deconvolution. The method uses a squared-frequency plane projection and a divided difference approach to extract relaxation timescales from three discrete frequency nodes. Evaluated on commercial lithium-ion and high-temperature fuel cells, the invariant accurately identifies internal relaxation dynamics over four decades.",
+    "summary_status": "generated",
+    "content_fingerprint": "88fba7f57a9e2765",
+    "url": "https://arxiv.org/abs/2612.17425",
+    "date": "2026-12-14T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-14T08:27:35.298803+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "A closed-form law was developed to eliminate contact resistance, stray series inductance, and electrode blocking capacitance from frequency response measurements without parameter fitting.",
+      "The technique enables accurate extraction of internal relaxation timescales and rate barycenters from three discrete frequency nodes across passive relaxation media.",
+      "Researchers and engineers working with impedance spectroscopy for lithium-ion and high-temperature fuel cells can now analyze physical relaxation dynamics without topological assumptions or ill-posed Fredholm inversions."
+    ],
+    "tags": [
+      "Impedance Spectroscopy",
+      "Lithium-Ion Batteries",
+      "Fuel Cells",
+      "Physics-Informed ML"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.17425",
+        "title": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "2438452aa6288d55",
+    "title": "Proof-carrying hypothesis testing: certified statistical inference by AI",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers introduce proof-carrying hypothesis testing, a protocol where artificial intelligence generates a test with a formal, machine-checked proof of validity for statistical inference under linear models. The protocol uses Lean-style formalization to address statistical paradoxes and derive finite-sample p-values and e-values across thirteen diverse datasets. This approach enables scientists to validate AI-produced statistical tests against specific null hypotheses and assumptions without sharing the underlying data.",
+    "summary_status": "generated",
+    "content_fingerprint": "035a2deece5626a2",
+    "url": "https://arxiv.org/abs/2612.17446",
+    "date": "2026-12-14T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-14T08:27:35.298938+00:00",
+    "topics": [
+      "Models and Releases",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "An AI protocol called proof-carrying hypothesis testing was developed to produce formally verified statistical tests with machine-checked proofs of validity.",
+      "The method addresses classical statistical paradoxes like Lindley's paradox and the Bahadur-Savage theorem while providing finite-sample p-values where asymptotic approximations fail.",
+      "Data scientists, statisticians, and researchers evaluating AI-generated statistical inferences in fields like medicine, policy, and science are affected."
+    ],
+    "tags": [
+      "Statistical Inference",
+      "Lean",
+      "Formal Verification",
+      "Hypothesis Testing"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.17446",
+        "title": "Proof-carrying hypothesis testing: certified statistical inference by AI",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "44d180b5ee48a808",
+    "title": "Learning Reusable Partial-Order Skills from Agent Traces",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers introduce Reusable Partial-Order Skills (RPOS), a probabilistic model that infers skill boundaries, assignments, and shared precedence constraints from action-labelled agent traces. Experiments demonstrate that RPOS outperforms total-order and sequence models in predicting valid action orderings while reducing online token usage by 86.97% on paired retail tasks. The method makes within-skill precedence relations and between-skill transitions transparent for complex execution tasks.",
+    "summary_status": "generated",
+    "content_fingerprint": "b12b88fdb900d30c",
+    "url": "https://arxiv.org/abs/2612.17451",
+    "date": "2026-12-14T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-14T08:27:35.299061+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Introduced Reusable Partial-Order Skills (RPOS), a probabilistic model that jointly infers skill boundaries, assignments, and shared precedence constraints from action-labelled traces.",
+      "Outperformed total-order and sequence models on TaskBench simulations and reduced online token use by 86.97% on paired synthetic Retail tasks.",
+      "AI researchers, automation engineers, and developers building sequential agent systems who need to optimize token efficiency and model alternative action orders."
+    ],
+    "tags": [
+      "AI Agents",
+      "Skill Learning",
+      "Probabilistic Models",
+      "TaskBench"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.17451",
+        "title": "Learning Reusable Partial-Order Skills from Agent Traces",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "fcaa2bff0a6e5ca6",
+    "title": "Who Said What? Decomposing Modality Information in Multimodal Chain of Thought",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers introduce a Partial Information Decomposition framework to analyze modality dependence in multimodal large language models during chain-of-thought reasoning. The method decomposes information into redundant, unique, and synergistic components at each step to quantitatively assess faithfulness. This provides an architecture-agnostic approach for tracking how multimodal information is transformed and integrated.",
+    "summary_status": "generated",
+    "content_fingerprint": "2346ad77c039709c",
+    "url": "https://arxiv.org/abs/2612.17452",
+    "date": "2026-12-14T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-14T08:27:35.299185+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "A Partial Information Decomposition framework was developed to evaluate faithfulness in multimodal large language model reasoning steps.",
+      "It enables quantitative assessment of whether verbalized reasoning actually depends on specific input modalities.",
+      "AI researchers and developers working on multimodal architectures and chain-of-thought faithfulness are affected."
+    ],
+    "tags": [
+      "Multimodal LLMs",
+      "Chain of Thought",
+      "Partial Information Decomposition",
+      "Model Faithfulness"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.17452",
+        "title": "Who Said What? Decomposing Modality Information in Multimodal Chain of Thought",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "5540bad7f2956466",
+    "title": "OmniMemory: Towards Unified Omnimodal Memory for Long-Horizon Interactive Assistants",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers introduced OmniMemory, a training-free framework designed to build evolving audiovisual memory for long-horizon interactive assistants using a unified omnimodal model. The system integrates progressive construction, retrospective auditing, and query-aware routing to address fragmented context and perceptual information loss across audiovisual experiences. Evaluations on M3-Bench-Robot, M3-Bench-Web, and VideoOdyssey-AV demonstrate that the framework achieves high overall accuracy, particularly improving performance on sound and music questions compared to existing baselines.",
+    "summary_status": "generated",
+    "content_fingerprint": "426c67981ea8e3d1",
+    "url": "https://arxiv.org/abs/2612.17453",
+    "date": "2026-12-14T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-14T08:27:35.299283+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "OmniMemory was introduced as a training-free framework for building unified omnimodal memory that captures visual events, speaker associations, paralinguistic attributes, environmental sounds, and music.",
+      "It addresses persistent interpretation errors and context fragmentation in long-horizon interactions through progressive construction, retrospective auditing, and query-aware routing.",
+      "Developers and researchers building long-horizon interactive assistants and multimodal AI systems benefit from improved memory reliability and higher accuracy on audiovisual tasks."
+    ],
+    "tags": [
+      "OmniMemory",
+      "Multimodal AI",
+      "Episodic Memory",
+      "Audio-Visual AI",
+      "Long-Horizon Assistants"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.17453",
+        "title": "OmniMemory: Towards Unified Omnimodal Memory for Long-Horizon Interactive Assistants",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "20b06783e8d75cf8",
+    "title": "When Should Agents Build Reusable Tools?",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers studied the problem of when online AI agents should develop persistent reusable tools versus patching current tasks or reusing existing tools under uncertainty. They developed a controller called Demand-Sensitive Acquisition (DSA) which combines recurrence estimates with success uncertainty, durable admission, and future reuse. On an executable API-migration benchmark, DSA lowered modeled costs by 6.7% over 200 heavy-tailed task sequences compared to a baseline approach.",
+    "summary_status": "generated",
+    "content_fingerprint": "1726e08cf12ea374",
+    "url": "https://arxiv.org/abs/2612.17463",
+    "date": "2026-12-14T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-14T08:27:35.299409+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Benchmarks and Evaluations",
+      "Business and Industry",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "An online agent controller named Demand-Sensitive Acquisition (DSA) was developed to determine the optimal timing for building reusable tools under uncertain task recurrence and stochastic tool quality.",
+      "DSA lowers modeled costs by 6.7% over 200 heavy-tailed task sequences on an executable API-migration benchmark compared to a pattern-level baseline.",
+      "AI agent developers and autonomous systems seeking cost-effective self-improvement mechanisms are directly affected by these findings."
+    ],
+    "tags": [
+      "AI Agents",
+      "Tool Use",
+      "Capability Acquisition",
+      "Optimization"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.17463",
+        "title": "When Should Agents Build Reusable Tools?",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "53d95ca57266d326",
+    "title": "MetaEnv: Scaling World Complexity in Tool Environment Synthesis",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers introduce MetaEnv, a framework designed to scale world complexity in tool environment synthesis for language model agents by inferring implicit state and rules from API documentation. Using a meta-agent pipeline, MetaEnv builds 779 complex environments that enforce significantly more rules than prior systems. Agents trained on these environments demonstrate an average performance improvement of at least 11.4 points across four stateful tool-use benchmarks.",
+    "summary_status": "generated",
+    "content_fingerprint": "0163e02c3812b5e5",
+    "url": "https://arxiv.org/abs/2612.17495",
+    "date": "2026-12-14T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-14T08:27:35.299509+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "MetaEnv was developed to synthesize 779 tool environments that feature significantly higher state and rule complexity than prior methods by utilizing a meta-agent to infer implicit documentation details.",
+      "Agents trained using MetaEnv outperform those trained on baseline synthesis methods by at least 11.4 points across four stateful tool-use benchmarks.",
+      "Tool-use agent developers and researchers building LLM-based execution environments are directly affected by this scaling approach."
+    ],
+    "tags": [
+      "MetaEnv",
+      "Tool-Use Agents",
+      "Environment Synthesis",
+      "LLM"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.17495",
+        "title": "MetaEnv: Scaling World Complexity in Tool Environment Synthesis",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "6ded3e52934e6653",
+    "title": "GLSense: Continual WiFi Sensing under Activity and Domain Changes",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers introduce GLSense, a continual WiFi sensing framework designed to handle simultaneous activity and domain changes without catastrophic forgetting. The approach separates domain adaptation from activity expansion by utilizing domain-specific analytic experts equipped with learnable projection layers and recursive least squares classifiers. Experimental results show that GLSense outperforms existing state-of-the-art methods in dynamic WiFi sensing environments.",
+    "summary_status": "generated",
+    "content_fingerprint": "8d16c77ed5fa2616",
+    "url": "https://arxiv.org/abs/2612.17504",
+    "date": "2026-12-14T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-14T08:27:35.299613+00:00",
+    "topics": [
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "GLSense was introduced as a continual WiFi sensing framework that separates domain adaptation from activity expansion to handle simultaneous changes.",
+      "The method prevents catastrophic forgetting and enables efficient closed-form updates for sequentially arriving activities without full retraining.",
+      "Researchers and engineers deploying WiFi sensing applications in dynamic, real-world environments are directly affected."
+    ],
+    "tags": [
+      "WiFi Sensing",
+      "Continual Learning",
+      "Domain Adaptation"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.17504",
+        "title": "GLSense: Continual WiFi Sensing under Activity and Domain Changes",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "8e6dbe2692b7312a",
+    "title": "Predicting Neural Network Accuracy from Early Training: Activation-Based Taylor Importance and Input Redundancy",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers introduce activation-based Taylor importance, a computationally inexpensive internal measurement derived from the first three training epochs to predict final neural network accuracy. Evaluated on benchmarks including NAS-Bench-201 and the LEMUR corpus, this metric significantly reduces mean absolute error and improves rank correlation when added to early accuracy predictors. The method requires minimal overhead, taking about 0.35% of a training epoch to compute per checkpoint.",
+    "summary_status": "generated",
+    "content_fingerprint": "39c46c9a552c4130",
+    "url": "https://arxiv.org/abs/2612.17505",
+    "date": "2026-12-14T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-14T08:27:35.299729+00:00",
+    "topics": [
+      "Models and Releases",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Activation-based Taylor importance was introduced to estimate final neural network accuracy from early training epochs.",
+      "The method reduced mean absolute error by 23.7% to 26.6% on the NAS-Bench-201 benchmark and improved metrics across multiple model architectures.",
+      "Machine learning researchers and practitioners training large numbers of candidate neural network architectures benefit from this faster evaluation approach."
+    ],
+    "tags": [
+      "Neural Networks",
+      "Model Training",
+      "NAS-Bench-201",
+      "Taylor Importance"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.17505",
+        "title": "Predicting Neural Network Accuracy from Early Training: Activation-Based Taylor Importance and Input Redundancy",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "3ecd3993864ad1c6",
+    "title": "Physics-Based Machine Learning: Lecture Notes",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "These graduate lecture notes develop physics-informed neural networks (PINNs) and neural operators by unifying them through the classical method of weighted residuals. The text details how replacing fixed bases with neural trial spaces transforms linear solves into optimization problems, connecting classical residual behaviors directly to known PINN challenges. Additionally, the material covers solution operators like DeepONet and Fourier neural operators alongside open-source codes and benchmark datasets.",
+    "summary_status": "generated",
+    "content_fingerprint": "d0eae662ff6661b5",
+    "url": "https://arxiv.org/abs/2612.17513",
+    "date": "2026-12-14T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-14T08:27:35.299838+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Graduate lecture notes were published on arXiv establishing a foundational link between the classical method of weighted residuals and physics-based machine learning methods like PINNs and neural operators.",
+      "This formulation connects known PINN difficulties, such as loss weight sensitivity and the residual-error gap, directly to the properties of classical least-squares methods.",
+      "Researchers, graduate students, and engineers working on physics-informed machine learning and numerical differential equation solvers are affected."
+    ],
+    "tags": [
+      "Physics-Informed Neural Networks",
+      "Neural Operators",
+      "DeepONet",
+      "Fourier Neural Operator",
+      "Scientific Machine Learning"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.17513",
+        "title": "Physics-Based Machine Learning: Lecture Notes",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "0fdedd8cdb320ca5",
+    "title": "Geometry-Agnostic Atom Segmentation with Blob-Net",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers introduce Blob-Net, a deep learning model for atomic resolution image segmentation trained on simulated images of randomly placed atoms rather than fixed crystal lattices. This geometry-agnostic training approach improves generalization to nonperiodic lattices and unknown defect structures in transmission electron microscopy. The method enables more robust analysis of unidentified atomic structures and complex material defects.",
+    "summary_status": "generated",
+    "content_fingerprint": "7ec228522908b30e",
+    "url": "https://arxiv.org/abs/2612.17515",
+    "date": "2026-12-14T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-14T08:27:35.299957+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Blob-Net was developed as a geometry-agnostic deep learning model for atomic resolution image segmentation using randomized atomic training data.",
+      "Eliminating crystal geometry priors enables improved model predictions on nonperiodic lattices, boundaries, and edges without sacrificing performance on periodic lattices.",
+      "Materials scientists and researchers analyzing transmission electron microscopy images of complex or unidentified atomic structures benefit from more robust segmentation capabilities."
+    ],
+    "tags": [
+      "Computer Vision",
+      "Transmission Electron Microscopy",
+      "Materials Science",
+      "Deep Learning"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.17515",
+        "title": "Geometry-Agnostic Atom Segmentation with Blob-Net",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "12974b2ca8cd87c4",
+    "title": "Quantum vs. Pseudo-Random Number Generation in Randomized Machine Learning Algorithms: A Controlled Empirical Study",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "A controlled empirical study compares quantum random number generators against pseudo-random number generators across three randomized machine learning algorithms: Randomized SVD, K-Means clustering, and Random Forest classification. The findings reveal no statistically significant differences in algorithm performance between the RNG sources across 22 comparisons, though API-based QRNG access introduces substantial overhead. The study provides moderate Bayesian evidence for the null hypothesis across most tested conditions.",
+    "summary_status": "generated",
+    "content_fingerprint": "d0c293c7a33e51f0",
+    "url": "https://arxiv.org/abs/2612.17564",
+    "date": "2026-12-14T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-14T08:27:35.300069+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Infrastructure and Hardware"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers conducted a controlled empirical study comparing QRNGs and PRNGs across Randomized SVD, K-Means, and Random Forest algorithms.",
+      "Out of 22 statistical comparisons, 21 were non-significant and Bayesian factors mostly indicated moderate evidence for the null hypothesis, while QRNG API access added notable overhead.",
+      "Machine learning researchers, practitioners, and cloud infrastructure developers working with randomized algorithms are affected by these findings."
+    ],
+    "tags": [
+      "Random Number Generation",
+      "Machine Learning",
+      "Random Forest",
+      "K-Means Clustering",
+      "Randomized SVD"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.17564",
+        "title": "Quantum vs. Pseudo-Random Number Generation in Randomized Machine Learning Algorithms: A Controlled Empirical Study",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "6bcd1b3a3a720442",
+    "title": "Mix Once, Learn Together: Budgeted Latent Mixing for One-Shot Federated Learning",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "The authors introduce FedLatMix, a generator-free framework for one-shot federated learning that combines budgeted latent mixing with knowledge distillation to reduce communication costs. Clients transmit sampled feature midpoints and classifier parameters, enabling the server to train a global classifier using confidence-weighted distillation without relying on public proxy data. Experiments across six datasets show that FedLatMix outperforms baseline methods in 48 out of 54 settings, achieving 67.17% accuracy on CIFAR-100 under severe heterogeneity.",
+    "summary_status": "generated",
+    "content_fingerprint": "5e4ab050fbd72ce2",
+    "url": "https://arxiv.org/abs/2612.17569",
+    "date": "2026-12-14T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-14T08:27:35.300201+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "FedLatMix was proposed as a generator-free framework utilizing budgeted latent mixing and knowledge distillation for one-shot federated learning.",
+      "It achieves superior mean accuracy across diverse datasets and heterogeneity levels by transmitting feature midpoints and classifier parameters rather than full models or raw data.",
+      "Federated learning practitioners and researchers working on distributed systems with communication constraints are directly affected."
+    ],
+    "tags": [
+      "Federated Learning",
+      "Knowledge Distillation",
+      "Distributed Training",
+      "Representation Learning"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.17569",
+        "title": "Mix Once, Learn Together: Budgeted Latent Mixing for One-Shot Federated Learning",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "7583cd6f1dd5cedd",
+    "title": "Lightweight Transformer Autoencoders Efficiently Compress 3D Molecular Structures",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers investigated the parameter and dimensional ablation of the All-atom Diffusion Transformer (ADiT) molecular generator to test lightweight transformer autoencoders on 3D molecular structures. The findings demonstrate that an eightfold parameter reduction in the Variational Autoencoder (VAE) backbone down to 6.5M parameters preserves near-perfect reconstruction and downstream crystal generation validity on QM9 small molecules and MP20 crystals. This shows that shallow transformer-based VAE models can efficiently represent 3D molecular structures while enabling lighter generative pipelines.",
+    "summary_status": "generated",
+    "content_fingerprint": "53fcb43e8285991d",
+    "url": "https://arxiv.org/abs/2612.17576",
+    "date": "2026-12-14T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-14T08:27:35.300327+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers developed a controlled hierarchy of ablated VAE configurations for the All-atom Diffusion Transformer (ADiT), reducing parameter counts down to 6.5M and 1.65M.",
+      "An 8x parameter reduction in the VAE backbone preserves near-perfect reconstruction and maintains downstream crystal generation validity comparable to the 51M-parameter baseline.",
+      "Computational chemists and structural biology researchers utilizing diffusion models for de novo 3D molecular design and structure-based generation are affected by these lightweight pipelines."
+    ],
+    "tags": [
+      "Diffusion Transformers",
+      "Variational Autoencoders",
+      "Molecular Generation",
+      "Structural Biology",
+      "Computational Chemistry"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.17576",
+        "title": "Lightweight Transformer Autoencoders Efficiently Compress 3D Molecular Structures",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "ce559844bbf75b9c",
+    "title": "LENS: A Log-Evidence-Grounded Neuro-Symbolic Agent for Large-Scale Analytics over 5G Log Traces",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers introduce LENS, a neuro-symbolic agentic pipeline designed for large-scale analytics over 5G log traces using structured ontologies and SQL executed via DuckDB. Evaluated on three one-million-line 5G log traces across 300 analytical tasks, LENS raises a 31B open model's natural-language accuracy from 41.3% to 87.7% while significantly reducing token consumption. The system bridges operator descriptions to implementation events, enabling efficient local processing on operator-controlled infrastructure with smaller open-weight models.",
+    "summary_status": "generated",
+    "content_fingerprint": "547c6301752f9f4d",
+    "url": "https://arxiv.org/abs/2612.17584",
+    "date": "2026-12-14T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-14T08:27:35.300448+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "LENS was introduced as a neuro-symbolic agentic pipeline utilizing an ontology-guided Translator, Planner, and SQL Executor over DuckDB for 5G log trace analytics.",
+      "The method raised a 31B open model's natural-language accuracy from 41.3% to 87.7% and technical accuracy from 65.7% to 97.7% on one-million-line 5G log traces, while drastically cutting token usage.",
+      "Network operators and engineers utilizing local, open-weight models for sensitive large-scale 5G log trace analysis are directly impacted."
+    ],
+    "tags": [
+      "Neuro-Symbolic AI",
+      "5G Networks",
+      "Log Analysis",
+      "DuckDB",
+      "AI Agents"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.17584",
+        "title": "LENS: A Log-Evidence-Grounded Neuro-Symbolic Agent for Large-Scale Analytics over 5G Log Traces",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "f91d01b132d77091",
+    "title": "Starved by Attention: Mitigating Silent Expert Death in Sparse MoEs via Transient Language-Modeling Auxiliary Loss",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers identify silent expert death in sparse mixture-of-experts language models, where lower-layer routed experts lose functionality despite normal loss curves. To mitigate this attention-starvation failure mode, they introduce Language Modeling Loss as an Auxiliary Loss (LLAL), a temporary training mechanism that improves computation efficiency and downstream accuracy up to 180B parameters without adding inference costs. This approach successfully addresses pre-norm gradient dilution while enhancing router load balancing without direct routing interventions.",
+    "summary_status": "generated",
+    "content_fingerprint": "0c49b7de7f509f70",
+    "url": "https://arxiv.org/abs/2612.17604",
+    "date": "2026-12-14T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-14T08:27:35.300562+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers identified 'silent expert death,' a failure mode where lower-layer routed-expert banks collapse during pretraining despite balanced steady-state routing.",
+      "The proposed Language Modeling Loss as an Auxiliary Loss (LLAL) adds a temporary next-token prediction loss to early MoE layers, yielding a 1.20x improvement in computation efficiency and better downstream accuracy.",
+      "This research impacts developers and researchers training large-scale sparse mixture-of-experts language models by resolving attention starvation and gradient dilution."
+    ],
+    "tags": [
+      "Mixture of Experts",
+      "Language Models",
+      "Model Training",
+      "Neural Network Optimization"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.17604",
+        "title": "Starved by Attention: Mitigating Silent Expert Death in Sparse MoEs via Transient Language-Modeling Auxiliary Loss",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "c2adb19c4aa02cc5",
+    "title": "Emergence of Symbolic Proto-Language from Perception via Intrinsic Symmetry",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers demonstrated that discrete symbols and contextual relations can emerge in neural networks when self-supervised learning is guided by intrinsic physical symmetry. The resulting models acquire generalizable numerical structures supporting arithmetic beyond training experience and discover pitch scale relations from raw audio without predefined labels. This generative principle organizes perception into transferable symbolic structures across both visual and auditory domains.",
+    "summary_status": "generated",
+    "content_fingerprint": "189cf04347c78d9f",
+    "url": "https://arxiv.org/abs/2612.17606",
+    "date": "2026-12-14T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-14T08:27:35.300685+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Neural networks trained on grouped visual scenes and guided by intrinsic physical symmetry developed discrete symbols and numerical structures without predefined labels.",
+      "This approach provides a mechanistic explanation for how language-like symbolic structures can spontaneously arise from raw perceptual experience.",
+      "Artificial intelligence researchers and cognitive scientists studying representation learning and symbol emergence are directly affected."
+    ],
+    "tags": [
+      "Symbolic AI",
+      "Self-Supervised Learning",
+      "Neural Networks",
+      "Cognitive Science",
+      "Perception"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.17606",
+        "title": "Emergence of Symbolic Proto-Language from Perception via Intrinsic Symmetry",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
     "id": "36f69b9bba569b80",
     "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
     "company": "Simon Willison's Weblog",
