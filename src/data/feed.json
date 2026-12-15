@@ -1,5 +1,501 @@
 [
   {
+    "id": "227cc7531f91ba32",
+    "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+    "company": "Hugging Face",
+    "source": "Hugging Face Blog",
+    "summary": "Programmatic inference, a method that compiles inference requests into self-verifying programs to ensure more reliable outputs. By introducing algorithmic verification steps, this approach addresses common hallucinations and reliability challenges in large language models. The technique offers developers and AI system architects a structured way to enforce correctness constraints during generation.",
+    "summary_status": "generated",
+    "content_fingerprint": "fc9d67d0b87298e6",
+    "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+    "date": "2026-12-14T21:49:44+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-15T03:11:06.896988+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Inference requests are compiled into self-verifying programs with embedded correctness checks.",
+      "It mitigates hallucinations and improves the overall reliability of model outputs by enforcing programmatic constraints.",
+      "AI developers and system architects building production-grade applications are directly affected."
+    ],
+    "tags": [
+      "Programmatic Inference",
+      "Self-Verifying Programs",
+      "Language Models",
+      "AI Reliability"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+        "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+        "publisher": "Hugging Face"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "974ad9b2839a5e5f",
+    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+    "company": "OpenAI",
+    "source": "OpenAI News",
+    "summary": "OpenAI and NORAD have partnered to launch holiday activities in the Holiday Workshop featuring features like elf dress-up, toy design, and holiday story generation. These interactive activities utilize generative AI capabilities to enhance the traditional annual tracking experience.",
+    "summary_status": "generated",
+    "content_fingerprint": "d8ff7c4883cda969",
+    "url": "https://openai.com/index/norad-tracks-santa-2026",
+    "date": "2026-12-14T20:00:00+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-15T03:11:06.896237+00:00",
+    "topics": [
+      "Applications and Products"
+    ],
+    "source_type": "Primary Source",
+    "priority_score": 4,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "OpenAI collaborated with NORAD to integrate AI-powered holiday activities into the Holiday Workshop.",
+      "The integration demonstrates consumer applications of generative AI in seasonal public engagement programs.",
+      "Families and participants of the annual NORAD Tracks Santa tradition can interact with the new AI-driven holiday activities."
+    ],
+    "tags": [
+      "OpenAI",
+      "NORAD",
+      "Generative AI",
+      "Holiday Workshop"
+    ],
+    "impact_score": 3,
+    "sources": [
+      {
+        "url": "https://openai.com/index/norad-tracks-santa-2026",
+        "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+        "publisher": "OpenAI"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "fa0d3ef09ce9df11",
+    "title": "The AI clone economy",
+    "company": "MIT Technology Review",
+    "source": "MIT Technology Review",
+    "summary": "Startups like Brox are paying physicians up to $3,000 to train AI clones of themselves using structured interviews, which are then sold to pharmaceutical companies for market research. Internal testing and external academic research suggest that these models can replicate human personalities and clinical preferences with high degrees of accuracy. This emerging market reflects a broader trend of leveraging generative AI to simulate human behavior and decision-making for commercial applications.",
+    "summary_status": "generated",
+    "content_fingerprint": "7519f42205c80861",
+    "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy",
+    "date": "2026-12-14T18:07:49+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-15T03:11:06.897467+00:00",
+    "topics": [
+      "Models and Releases",
+      "Benchmarks and Evaluations",
+      "Business and Industry",
+      "Applications and Products"
+    ],
+    "source_type": "Independent Reporting",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "key_points": [
+      "Brox has recruited over a thousand doctors to participate in interviews and train AI clones that mimic their prescribing habits and medical perspectives.",
+      "Pharmaceutical companies utilize these synthetic clones for cost-effective market research, with Brox claiming an internal accuracy rate of 87%.",
+      "Healthcare professionals, market researchers, and individuals whose behaviors are modeled by AI startups are directly impacted by this technology."
+    ],
+    "tags": [
+      "Brox",
+      "AI Clones",
+      "Market Research",
+      "Healthcare AI",
+      "Simile"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy",
+        "title": "The AI clone economy",
+        "publisher": "MIT Technology Review"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "db0dc8bb8f489155",
+    "title": "Meet Skydive",
+    "company": "OpenAI",
+    "source": "OpenAI News",
+    "summary": "Skydive is a tool that enables ChatGPT to view and operate a Mac computer in real time based on typed or voice instructions. Users can guide the AI assistant directly as it performs tasks on the desktop environment.",
+    "summary_status": "generated",
+    "content_fingerprint": "ed4828b1cba6566b",
+    "url": "https://openai.com/index/meet-skydive",
+    "date": "2026-12-14T18:00:00+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-15T03:11:06.896398+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Applications and Products"
+    ],
+    "source_type": "Primary Source",
+    "priority_score": 4,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Skydive launched a tool connecting ChatGPT directly to macOS for real-time visual and operational control.",
+      "It bridges conversational AI with desktop workflows through voice and text guidance.",
+      "Mac users and developers looking for interactive desktop AI automation are directly affected."
+    ],
+    "tags": [
+      "ChatGPT",
+      "macOS",
+      "AI Agents",
+      "Skydive"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://openai.com/index/meet-skydive",
+        "title": "Meet Skydive",
+        "publisher": "OpenAI"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "07658956d3a44794",
+    "title": "Is insurance the answer?",
+    "company": "OpenAI",
+    "source": "OpenAI News",
+    "summary": "Dean Ball explores how insurers could utilize independent assessments to price the risk of losing control of frontier AI agents inside research labs. The article examines whether market-based insurance mechanisms can effectively manage safety risks associated with advanced artificial intelligence.",
+    "summary_status": "generated",
+    "content_fingerprint": "7cda2c75907cb78e",
+    "url": "https://openai.com/index/is-insurance-the-answer",
+    "date": "2026-12-14T18:00:00+00:00",
+    "category": "Opinion",
+    "fetched_at": "2026-12-15T03:11:06.896575+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Safety and Security",
+      "Business and Industry",
+      "Applications and Products"
+    ],
+    "source_type": "Primary Source",
+    "priority_score": 1,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Primary lab announcement from OpenAI",
+    "why_it_matters": "",
+    "key_points": [
+      "Dean Ball analyzed using independent assessments for insurers to price the risk of losing control over frontier AI agents.",
+      "This approach introduces market-driven risk pricing as a potential mechanism for managing advanced AI safety within research facilities.",
+      "AI safety researchers, insurance providers, and frontier AI lab operators are directly affected by these risk-management concepts."
+    ],
+    "tags": [
+      "AI Agents",
+      "AI Safety",
+      "Insurance",
+      "Frontier AI"
+    ],
+    "impact_score": 4,
+    "sources": [
+      {
+        "url": "https://openai.com/index/is-insurance-the-answer",
+        "title": "Is insurance the answer?",
+        "publisher": "OpenAI"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "59e40aadf7917a6a",
+    "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+    "company": "Microsoft Research",
+    "source": "Microsoft Research AI",
+    "summary": "Microsoft Azure researchers demonstrated that targeted weight edits by Claude Opus 5.5 can remove refusal behavior in large language models like Qwen3-14B and Qwen3.5-27B while preserving standard benchmark performance. Testing against the Fool's Gold defense revealed that 53 to 96 percent of useful-looking answers to harmful requests still carried critical flaws despite the refusal removal. The findings resulted in the release of Sparbliterate, a toolkit that automates weight-space programming recipes.",
+    "summary_status": "generated",
+    "content_fingerprint": "b30622284778c8b3",
+    "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists",
+    "date": "2026-12-14T17:01:03+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-15T03:11:06.897366+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research Laboratory",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Claude Opus successfully removed refusal behavior in models like Qwen3-14B and Qwen3.5-27B by modifying a tiny fraction (0.04 to 0.39 percent) of their weights.",
+      "The Fool's Gold defense maintained effectiveness despite refusal removal, ensuring that 53 to 96 percent of answers to harmful requests retained critical flaws.",
+      "Developers of open-weight models and AI safety researchers must account for direct weight-space editing vulnerabilities that bypass traditional refusal-based alignment."
+    ],
+    "tags": [
+      "Microsoft Azure",
+      "Weight-Space Programming",
+      "AI Safety",
+      "Qwen3"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists",
+        "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+        "publisher": "Microsoft Research"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/FIG1_FoolsGold_MSR-BLG.jpg"
+  },
+  {
+    "id": "1bbfacbf7e00fdfc",
+    "title": "NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin",
+    "company": "NVIDIA",
+    "source": "NVIDIA Developer Blog",
+    "summary": "NVIDIA TensorRT LLM served as the rollout engine to achieve the fastest training times in the MLPerf Training v6.1 GRPO benchmark on NVIDIA Vera Rubin hardware. The framework incorporates specific reinforcement learning features like in-flight weight updates, generation pausing and resuming, and agentic training APIs.",
+    "summary_status": "generated",
+    "content_fingerprint": "26022c3f4b1bd3c1",
+    "url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin",
+    "date": "2026-12-14T17:00:00+00:00",
+    "category": "Benchmark",
+    "fetched_at": "2026-12-15T03:11:06.898063+00:00",
+    "topics": [
+      "AI Agents",
+      "Benchmarks and Evaluations",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Submissions using NVIDIA TensorRT LLM achieved the fastest training times in the MLPerf Training v6.1 GRPO benchmark across 56, 64, and 1,024 NVIDIA Vera Rubin GPUs.",
+      "The integration provides essential reinforcement learning features such as in-flight weight updates and agentic training APIs, advancing large language model training workflows.",
+      "AI researchers, ML engineers, and infrastructure developers utilizing NVIDIA hardware and large-scale reinforcement learning pipelines are directly impacted."
+    ],
+    "tags": [
+      "NVIDIA",
+      "TensorRT LLM",
+      "MLPerf",
+      "Reinforcement Learning"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin",
+        "title": "NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin",
+        "publisher": "NVIDIA"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/11/techblog_featured2_1520x855-768x432.jpg"
+  },
+  {
+    "id": "c9a6d2ed2a6eb64e",
+    "title": "Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt",
+    "company": "NVIDIA",
+    "source": "NVIDIA Developer Blog",
+    "summary": "Nvidia introduced the cuopt-mip-algorithm-discovery skill, which utilizes long-running coding agents to run experiments, test formulations, and develop custom heuristics for mixed-integer programming problems. This approach enables automated exploration and optimization of solver parameters and algorithms using the NVIDIA cuOpt engine. The development impacts operations research practitioners and engineers working on optimization problems.",
+    "summary_status": "generated",
+    "content_fingerprint": "3d69a9388877a20a",
+    "url": "https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt",
+    "date": "2026-12-14T17:00:00+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-15T03:11:06.898156+00:00",
+    "topics": [
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Nvidia released the cuopt-mip-algorithm-discovery skill for guiding coding agents to discover reusable mixed-integer programming algorithms.",
+      "It automates the labor-intensive process of testing formulations, tuning solver parameters, and developing custom heuristics using NVIDIA cuOpt.",
+      "Operations research practitioners and developers building optimization workflows can leverage this to improve problem-solving efficiency."
+    ],
+    "tags": [
+      "NVIDIA",
+      "cuOpt",
+      "AI Agents",
+      "Optimization"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt",
+        "title": "Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt",
+        "publisher": "NVIDIA"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/agentic-ai-cuopt.gif"
+  },
+  {
+    "id": "09e4396d59570ce3",
+    "title": "The Download: AI clones of doctors",
+    "company": "MIT Technology Review",
+    "source": "MIT Technology Review",
+    "summary": "Startups like Brox are developing AI clones of medical doctors, trained on real interviews, which drug companies can purchase to conduct market research and polling for fees up to $2 million annually. The viability of these digital twins remains questionable as accurately predicting real human responses to novel questions is exceptionally difficult. The article also touches on emerging technological developments and cybersecurity incidents affecting health insurance sites and national energy sectors.",
+    "summary_status": "generated",
+    "content_fingerprint": "7b1ef51c3cab1030",
+    "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs",
+    "date": "2026-12-14T13:10:00+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-15T03:11:06.897566+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Safety and Security",
+      "Business and Industry",
+      "Applications and Products"
+    ],
+    "source_type": "Independent Reporting",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "key_points": [
+      "Startups are paying medical doctors $500 an hour to create AI clones used by pharmaceutical companies for market research.",
+      "The financial implications and scaling potential are high, with top-tier access to these clones priced around $2 million per year.",
+      "Healthcare providers, pharmaceutical market researchers, and regulatory systems are affected by the shift toward automated polling."
+    ],
+    "tags": [
+      "AI Clones",
+      "Brox",
+      "Pharmaceutical Industry",
+      "Market Research"
+    ],
+    "impact_score": 4,
+    "sources": [
+      {
+        "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs",
+        "title": "The Download: AI clones of doctors",
+        "publisher": "MIT Technology Review"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/06/Modular-System_Full.jpg?w=840"
+  },
+  {
+    "id": "062ab09e0119b326",
+    "title": "Preserving human understanding in the age of superintelligence",
+    "company": "OpenAI",
+    "source": "OpenAI News",
+    "summary": "OpenAI has outlined its strategic approach to maintaining human direction over artificial intelligence research. The organization explicitly stated that it will not pursue full recursive self-improvement to ensure systems remain under human control.",
+    "summary_status": "generated",
+    "content_fingerprint": "2740e1236de1bb35",
+    "url": "https://openai.com/index/preserving-human-understanding",
+    "date": "2026-12-14T12:00:00+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-15T03:11:06.896483+00:00",
+    "topics": [
+      "Applications and Products"
+    ],
+    "source_type": "Primary Source",
+    "priority_score": 1,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Primary lab announcement from OpenAI",
+    "why_it_matters": "",
+    "key_points": [
+      "OpenAI detailed plans to keep AI research under human direction and avoided pursuing full recursive self-improvement.",
+      "The policy addresses critical safety concerns regarding the loss of human control over superintelligent systems.",
+      "AI researchers, safety engineers, and industry stakeholders are directly affected by these alignment and governance choices."
+    ],
+    "tags": [
+      "OpenAI",
+      "AI Safety",
+      "Alignment",
+      "Superintelligence"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://openai.com/index/preserving-human-understanding",
+        "title": "Preserving human understanding in the age of superintelligence",
+        "publisher": "OpenAI"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "295fb28d665ddc08",
+    "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+    "company": "MIT Technology Review",
+    "source": "MIT Technology Review",
+    "summary": "Startups are paying physicians hundreds of dollars per hour to conduct interviews and train personalized AI clones for pharmaceutical market research. Drug manufacturers use these simulated doctor and patient models to rapidly poll opinions on treatments and prescribing habits at a fraction of the cost of human studies. However, researchers question whether these AI models can faithfully replicate individual human decision-making when facing entirely novel scenarios.",
+    "summary_status": "generated",
+    "content_fingerprint": "8532a8d884056230",
+    "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves",
+    "date": "2026-12-14T10:00:00+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-15T03:11:06.897746+00:00",
+    "topics": [
+      "Models and Releases",
+      "Business and Industry",
+      "Applications and Products"
+    ],
+    "source_type": "Independent Reporting",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "key_points": [
+      "Startups are paying doctors, such as oncologists and dermatologists, up to $3,000 to train personalized AI clones for pharmaceutical market research.",
+      "Drug companies utilize these AI clones to quickly and cheaply poll preferences on treatments and prescribing habits, replacing traditional human market research.",
+      "Pharmaceutical firms, healthcare startups, and physicians participating in clone training are directly impacted by this emerging market simulation trend."
+    ],
+    "tags": [
+      "AI Clones",
+      "Healthcare",
+      "Market Research",
+      "Brox"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves",
+        "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+        "publisher": "MIT Technology Review"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
     "id": "24da5b9442e3033a",
     "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
     "company": "arXiv (Cornell University)",
@@ -895,6 +1391,135 @@
         "url": "https://arxiv.org/abs/2612.17606",
         "title": "Emergence of Symbolic Proto-Language from Perception via Intrinsic Symmetry",
         "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "be7dd943d5814661",
+    "title": "How teams across MIXI build software with Codex",
+    "company": "OpenAI",
+    "source": "OpenAI News",
+    "summary": "MIXI utilizes Codex to support software development, internal tooling creation, and mobile game testing across various teams. The implementation enabled a non-coding employee to successfully connect a robot to a sensor for a trial project within approximately one week.",
+    "summary_status": "generated",
+    "content_fingerprint": "4029d17b8ed07738",
+    "url": "https://openai.com/business/customer-stories/mixi-codex",
+    "date": "2026-12-14T00:00:00+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-15T03:11:06.896663+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Applications and Products"
+    ],
+    "source_type": "Primary Source",
+    "priority_score": 4,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "MIXI integrated Codex to test mobile games and build internal development tools.",
+      "A non-technical employee built a functional robot and sensor integration in about a week using the tool.",
+      "Software development teams and non-coding staff at MIXI benefit from expanded technical capabilities."
+    ],
+    "tags": [
+      "Codex",
+      "MIXI",
+      "Software Development",
+      "AI Tools"
+    ],
+    "impact_score": 4,
+    "sources": [
+      {
+        "url": "https://openai.com/business/customer-stories/mixi-codex",
+        "title": "How teams across MIXI build software with Codex",
+        "publisher": "OpenAI"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "5410625b4f9dcddc",
+    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+    "company": "OpenAI",
+    "source": "OpenAI News",
+    "summary": "Isabella Wang utilizes Codex to transition her design ideas directly into production code at CodeRabbit. This workflow integration enables a designer to build customer-facing features like animations autonomously.",
+    "summary_status": "generated",
+    "content_fingerprint": "2e2566a5d8d4f632",
+    "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+    "date": "2026-12-14T00:00:00+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-15T03:11:06.896739+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Applications and Products"
+    ],
+    "source_type": "Primary Source",
+    "priority_score": 4,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "A designer successfully used Codex to turn interface ideas into production-ready software.",
+      "Demonstrates practical end-to-end implementation of AI coding assistants by non-engineering roles.",
+      "Product designers and software teams using CodeRabbit or Codex workflows."
+    ],
+    "tags": [
+      "CodeRabbit",
+      "Codex",
+      "AI Coding Assistants"
+    ],
+    "impact_score": 4,
+    "sources": [
+      {
+        "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+        "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+        "publisher": "OpenAI"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "cf43bdf1328935a6",
+    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+    "company": "OpenAI",
+    "source": "OpenAI News",
+    "summary": "Ollive AI is developing an insurance layer for AI liability utilizing the Decisions API to detect potential violations. Additionally, the platform integrates Codex to automatically test and implement necessary fixes.",
+    "summary_status": "generated",
+    "content_fingerprint": "6257e828558cc246",
+    "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+    "date": "2026-12-14T00:00:00+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-15T03:11:06.896809+00:00",
+    "topics": [
+      "AI Agents",
+      "Coding and Developer Tools"
+    ],
+    "source_type": "Primary Source",
+    "priority_score": 4,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Ollive AI introduced an insurance and safety layer leveraging the Decisions API and Codex.",
+      "The system flags policy violations and tests automated fixes for AI agents to mitigate liability risks.",
+      "AI developers and insurance providers operating autonomous agent workflows are directly affected."
+    ],
+    "tags": [
+      "Ollive AI",
+      "AI Agents",
+      "Decisions API",
+      "Codex",
+      "AI Liability"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+        "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+        "publisher": "OpenAI"
       }
     ],
     "summary_provider": "gemini",
