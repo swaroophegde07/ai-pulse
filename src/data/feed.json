@@ -1,5 +1,961 @@
 [
   {
+    "id": "0b7de26635446d44",
+    "title": "The Download: Teaching robots to move",
+    "company": "MIT Technology Review",
+    "source": "MIT Technology Review",
+    "summary": "Recent developments in technology include MIT researchers arguing that reinforcement learning in simulation is necessary for robots to master physical execution, alongside startups building AI clones of humans. Additionally, Nvidia has reportedly stopped shipping legal AI chips to China, and OpenAI claims to have solved complex math problems considered decades away.",
+    "summary_status": "generated",
+    "content_fingerprint": "4acdabfe236753d9",
+    "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones",
+    "date": "2026-12-15T13:10:00+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-15T14:34:23.052064+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Business and Industry",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Independent Reporting",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "key_points": [
+      "Nvidia reportedly halted legal AI chip shipments to China while OpenAI published mathematical problem-solving advancements.",
+      "These hardware trade shifts and algorithmic breakthroughs redefine capabilities and geopolitical strategies across the AI sector.",
+      "AI hardware manufacturers, robotics researchers, and global technology enterprises are directly impacted by these developments."
+    ],
+    "tags": [
+      "Nvidia",
+      "OpenAI",
+      "Robotics",
+      "Reinforcement Learning"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones",
+        "title": "The Download: Teaching robots to move",
+        "publisher": "MIT Technology Review"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://wp.technologyreview.com/wp-content/uploads/2023/06/20230509-MITSanders-0179-h.jpeg?w=840"
+  },
+  {
+    "id": "47d388dc203a7173",
+    "title": "AI taught robots to think. Now they need to learn to move.",
+    "company": "MIT Technology Review",
+    "source": "MIT Technology Review",
+    "summary": "Current robotics heavily relies on imitation learning and teleoperation to teach physical execution, which fails to provide accurate force and speed dynamics. Eka Robotics argues that reinforcement learning in physics simulations is necessary for robots to master fast, reactive physical control. Simulators allow robots to practice tasks safely and simultaneously at scale, overcoming the physical limitations and risks of real-world trial and error.",
+    "summary_status": "generated",
+    "content_fingerprint": "f5671d9a9686957d",
+    "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move",
+    "date": "2026-12-15T08:24:23+00:00",
+    "category": "Opinion",
+    "fetched_at": "2026-12-15T14:34:23.052188+00:00",
+    "topics": [
+      "Coding and Developer Tools"
+    ],
+    "source_type": "Independent Reporting",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "key_points": [
+      "Eka Robotics argues that imitation learning and teleoperation data are inadequate for teaching physical robot execution and force feedback.",
+      "Reinforcement learning in physics simulations is presented as the superior approach for mastering fast, reactive robot movement and error recovery.",
+      "Robotics researchers, hardware developers, and companies building physical AI systems are affected by these contrasting paradigms for physical skill acquisition."
+    ],
+    "tags": [
+      "Eka Robotics",
+      "Reinforcement Learning",
+      "Robotics",
+      "Simulation"
+    ],
+    "impact_score": 4,
+    "sources": [
+      {
+        "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move",
+        "title": "AI taught robots to think. Now they need to learn to move.",
+        "publisher": "MIT Technology Review"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "97604711e9c8c476",
+    "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "This research investigates whether performance degradation in culturally adapted mathematical benchmarks stems from cultural semantics or numerical perturbations. By independently manipulating cultural entities and numerical values, the study demonstrates that model accuracy deteriorates due to numerical scaling and benchmark modifications regardless of cultural content. These findings indicate that numerical fragility rather than cultural bias is often the primary driver of performance drops in non-Western benchmark adaptations.",
+    "summary_status": "generated",
+    "content_fingerprint": "e3b79d81c21232d3",
+    "url": "https://arxiv.org/abs/2612.19048",
+    "date": "2026-12-15T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-15T14:34:23.052509+00:00",
+    "topics": [
+      "Models and Releases",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers independently manipulated cultural entities and numerical values in benchmark problems to isolate the causes of performance degradation.",
+      "The study proves that numerical perturbations and scaling magnitudes drive reasoning errors independently of cultural semantics.",
+      "AI researchers and developers evaluating cross-cultural LLM capabilities are affected by these findings regarding benchmark artifact sensitivity."
+    ],
+    "tags": [
+      "LLM",
+      "Mathematical Reasoning",
+      "Cultural Bias",
+      "Benchmark"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.19048",
+        "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "f207636e011048d5",
+    "title": "The Last Mile of Model Safety: Targeted Model Repair",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "This research studies targeted model repair, a controlled offline update to existing model checkpoints designed to correct bounded behavioral failures without altering approved capabilities. The authors apply this workflow to multilingual safety and cybersecurity assistance, demonstrating that targeted fixes successfully modify the target behavior but introduce trade-offs such as increased over-refusal and behavioral degradation elsewhere. The findings emphasize that a candidate repair is only viable if its collateral impact on legitimate utility, fairness, and linguistic behavior remains within acceptable deployment thresholds.",
+    "summary_status": "generated",
+    "content_fingerprint": "50e048b5b9f749d5",
+    "url": "https://arxiv.org/abs/2612.19057",
+    "date": "2026-12-15T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-15T14:34:23.052585+00:00",
+    "topics": [
+      "Models and Releases",
+      "Safety and Security",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "The authors introduce a targeted model repair workflow for correcting specific behavioral failures in foundation models through controlled offline checkpoint updates.",
+      "The approach enables organizations to fix isolated compliance or safety issues while preserving previously tested and approved model capabilities.",
+      "Developers and organizations deploying foundation models for specialized tasks like multilingual safety or cybersecurity assistance are affected by the documented trade-offs in over-refusal and utility."
+    ],
+    "tags": [
+      "Model Safety",
+      "Model Alignment",
+      "Cybersecurity",
+      "Foundation Models"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.19057",
+        "title": "The Last Mile of Model Safety: Targeted Model Repair",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "9c5aea9d2aebd2f4",
+    "title": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "[Automated summary unavailable] arXiv:2612.19067v1 Announce Type: new Abstract: Managing cloud infrastructure requires substantial expertise and operational effort, motivating automation with AI agents. As cloud infrastructure is…",
+    "summary_status": "publisher_excerpt",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2612.19067",
+    "date": "2026-12-15T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-15T14:34:23.052665+00:00",
+    "topics": [
+      "AI Agents",
+      "Research and Breakthroughs"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.19067",
+        "title": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "key_points": [
+      "CloudGym was introduced on arXiv as a new evaluation framework for testing AI agents on shared cloud infrastructure management.",
+      "It addresses the operational challenges and high expertise required to automate modern cloud environments.",
+      "Cloud engineers, AI researchers, and developers building autonomous infrastructure agents are directly affected."
+    ]
+  },
+  {
+    "id": "d8356c3310adc2b8",
+    "title": "ProSGS: Spatiotemporal Turbulence Generation via Probabilistic Subgrid-Scale Closure",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "The authors introduce ProSGS, a physics-guided diffusion framework designed to model turbulent flow fields by reformulating subgrid-scale closure as a generative process. The approach utilizes hierarchical large eddy simulation filtering to reconstruct unresolved structures from coarse representations while applying physics-informed regularization across scales. Evaluations on realistic flow benchmarks demonstrate that ProSGS achieves superior physical fidelity and statistical alignment compared to existing diffusion models.",
+    "summary_status": "generated",
+    "content_fingerprint": "91ee40fc327c2f54",
+    "url": "https://arxiv.org/abs/2612.19157",
+    "date": "2026-12-15T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-15T14:34:23.052701+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Safety and Security",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "ProSGS was introduced as a physics-guided diffusion framework to reformulate subgrid-scale closure as a generative process for spatiotemporal turbulence generation.",
+      "It addresses the common limitation of diffusion models producing overly smooth turbulent flows by using hierarchical filtering and physics-informed regularization to preserve fine-scale structures.",
+      "Fluid dynamics researchers and engineers working on turbulence modeling and large eddy simulations are directly affected."
+    ],
+    "tags": [
+      "Turbulence Modeling",
+      "Diffusion Models",
+      "Fluid Dynamics",
+      "Physics-Informed Machine Learning"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.19157",
+        "title": "ProSGS: Spatiotemporal Turbulence Generation via Probabilistic Subgrid-Scale Closure",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "4a7ce052dc1b0f58",
+    "title": "Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "The authors propose the Reflect-Abstract-Integrate (RAI) architecture, a parameter-free approach for agent self-evolution using production failures via causal chain extraction, structural abstraction, and importance-weighted rule integration. The architecture operates entirely in-context through rule injection at planning time rather than requiring model weight updates. The paper presents RAI as a conceptual framework and mechanistic design argument, leaving empirical evaluation to future work.",
+    "summary_status": "generated",
+    "content_fingerprint": "9afe3a33103e0da6",
+    "url": "https://arxiv.org/abs/2612.19200",
+    "date": "2026-12-15T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-15T14:34:23.052768+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Proposed the Reflect-Abstract-Integrate (RAI) architecture for in-context agent self-evolution from production errors without parameter updates.",
+      "Introduced step-level causal grounding and importance-weighted rule integration to prevent rule bloat and address weaknesses in prior reflection and experience-accumulation methods.",
+      "AI agent developers and researchers building production multi-step systems."
+    ],
+    "tags": [
+      "AI Agents",
+      "Self-Evolution",
+      "RAI Architecture",
+      "Failure Analysis"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.19200",
+        "title": "Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "2f381ea358463eb2",
+    "title": "Development and Empirical Evaluation of an LLM-Based Review Support System for University Mathematics Entrance Examinations",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "[Automated summary unavailable] arXiv:2612.19215v1 Announce Type: new Abstract: We developed EXAMCHECKER, a large language model (LLM)-based review support system for mathematics entrance examination problems. It divides review…",
+    "summary_status": "publisher_excerpt",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2612.19215",
+    "date": "2026-12-15T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-15T14:34:23.052832+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.19215",
+        "title": "Development and Empirical Evaluation of an LLM-Based Review Support System for University Mathematics Entrance Examinations",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "key_points": [
+      "EXAMCHECKER, an LLM-based review support system for mathematics entrance examinations, was developed and empirically evaluated.",
+      "The system addresses complex mathematical problem review by dividing the evaluation process, improving verification workflows for entrance exams.",
+      "University admissions teams, educators, and institutions processing mathematics entrance examinations are directly affected."
+    ]
+  },
+  {
+    "id": "bd5bbee8ec7f4698",
+    "title": "Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Sphota-240M is a 240-million-parameter language model trained on 2 trillion tokens that maintains an explicit, evolving computational state for meaning. It achieves an average score of 54.82 across 16 standard benchmarks, outperforming larger sub-billion-parameter models while requiring lower peak memory and arithmetic per request. The architecture demonstrates strong downstream adaptation in specialized tasks, including chess play, poker action accuracy, and survival decision-making.",
+    "summary_status": "generated",
+    "content_fingerprint": "8f85a2d60a89e1b3",
+    "url": "https://arxiv.org/abs/2612.19228",
+    "date": "2026-12-15T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-15T14:34:23.052866+00:00",
+    "topics": [
+      "Models and Releases",
+      "Benchmarks and Evaluations"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Sphota-240M, a 240-million-parameter model, was introduced with a meaning-first architecture and trained on 2 trillion tokens.",
+      "The model outperforms larger sub-billion-parameter models like LFM2-700M on standard benchmarks while demonstrating high efficiency and long-context capabilities up to 48K tokens.",
+      "Developers, researchers, and resource-constrained environments seeking efficient sub-billion-parameter language models benefit from its low peak memory and high task adaptation."
+    ],
+    "tags": [
+      "Sphota-240M",
+      "Language Models",
+      "Long-Context",
+      "Reinforcement Learning"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.19228",
+        "title": "Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "b4d8dad697ca9cac",
+    "title": "Can Multimodal Large Language Models Empathize with You? A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "The researchers introduce PhysioToM, a hierarchical benchmark designed to evaluate how accurately multimodal large language models infer internal affective states without relying on facial expressions. They also propose PACE, a reinforcement learning approach using verifiable intermediate mental states to improve deep empathetic reasoning while maintaining user privacy.",
+    "summary_status": "generated",
+    "content_fingerprint": "6ccdbb4d79da171f",
+    "url": "https://arxiv.org/abs/2612.19234",
+    "date": "2026-12-15T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-15T14:34:23.052937+00:00",
+    "topics": [
+      "Models and Releases",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "PhysioToM, a hierarchical benchmark grounded in the empathic accuracy paradigm, was introduced to evaluate MLLMs on perception, reasoning, and attribution of internal affective states.",
+      "This work addresses the limitation where MLLMs rely on surface-level contextual understanding rather than true empathetic accuracy, offering a path toward privacy-preserving empathetic agents.",
+      "Developers and researchers building multimodal AI companions and psychological support systems are directly affected by these evaluation tools and training methodologies."
+    ],
+    "tags": [
+      "Multimodal Large Language Models",
+      "Empathy",
+      "Benchmark",
+      "Theory of Mind",
+      "Reinforcement Learning"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.19234",
+        "title": "Can Multimodal Large Language Models Empathize with You? A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "ab37af28572f6787",
+    "title": "Measuring Rare Events with LLM Judges: Challenges and Practical Mitigations",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "This research analyzes the statistical challenges of using LLM judges and limited human review budgets to monitor rare events in large platforms. The authors evaluate how sampling variance and missed events distort prevalence estimates and test three practical mitigations to improve measurement accuracy.",
+    "summary_status": "generated",
+    "content_fingerprint": "258e3143f9f398a0",
+    "url": "https://arxiv.org/abs/2612.19275",
+    "date": "2026-12-15T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-15T14:34:23.053007+00:00",
+    "topics": [
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Quantified how uncertainty about missed rare events accounts for over 99 percent of sampling variance in LLM-judged platform traffic workflows.",
+      "Demonstrates that standard estimation approaches yield high relative error and poor confidence interval coverage.",
+      "Evaluates three practical mitigations including auxiliary classifier allocation, weekly unflagged review pooling, and adjusted intervals."
+    ],
+    "tags": [
+      "LLM Judges",
+      "Rare Events",
+      "Statistical Evaluation",
+      "Content Moderation"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.19275",
+        "title": "Measuring Rare Events with LLM Judges: Challenges and Practical Mitigations",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "c164b94a6de74f82",
+    "title": "Continual evolution of TCR-pMHC binding prediction with a multi-agent virtual dry-wet loop",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers introduced Agentic-TPH, a multi-agent framework that creates a virtual dry-wet loop for continual TCR-pMHC binding prediction by connecting computational modeling with wet-lab experiments. The system curates new binding data, retrains predictors automatically, and recommends candidate pMHCs and TCRs, achieving significant gains in AUROC and target recall compared to static benchmarks.",
+    "summary_status": "generated",
+    "content_fingerprint": "69eadb95e626ac59",
+    "url": "https://arxiv.org/abs/2612.19276",
+    "date": "2026-12-15T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-15T14:34:23.053070+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Agentic-TPH, a multi-agent framework for TCR-pMHC binding prediction, was developed to link computational modeling and wet-lab experiments through a virtual dry-wet loop.",
+      "The framework assembled a dataset 3.15 times larger than prior published work and achieved relative AUROC gains of 13.2% to 29% alongside a 44.3% mean top-100 target recall.",
+      "Immunotherapy researchers, antigen discovery scientists, and vaccine developers are affected by this continual learning approach to TCR recognition prediction."
+    ],
+    "tags": [
+      "TCR-pMHC binding",
+      "Multi-agent systems",
+      "Immunotherapy",
+      "Antigen discovery",
+      "Computational biology"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.19276",
+        "title": "Continual evolution of TCR-pMHC binding prediction with a multi-agent virtual dry-wet loop",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "eee5e8718850c4f8",
+    "title": "Implementing Equivariant Neural Networks: A Survey of Representations, Operators, and Readouts",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "This survey develops a unified mathematical account of equivariant neural networks, focusing on three-dimensional geometry, Euclidean point clouds, and group signals on manifolds. The authors organize the field around feature representations, equivariant operators, and readout maps to compare invariant, tensor, and group convolution architectures. Additionally, the study examines numerical errors and finite implementation defects to guide future architectural choices.",
+    "summary_status": "generated",
+    "content_fingerprint": "df2b930f304bb279",
+    "url": "https://arxiv.org/abs/2612.19084",
+    "date": "2026-12-15T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-15T14:34:23.053135+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "A comprehensive survey was published establishing a mathematical taxonomy for equivariant neural networks across representations, operators, and readouts.",
+      "It enables rigorous comparisons of expressivity, computational cost, and numerical error across diverse architectures like tensor networks and group convolutions.",
+      "Researchers and machine learning engineers building geometric deep learning models for three-dimensional physical systems are directly affected."
+    ],
+    "tags": [
+      "Equivariant Neural Networks",
+      "Geometric Deep Learning",
+      "Tensor Networks"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.19084",
+        "title": "Implementing Equivariant Neural Networks: A Survey of Representations, Operators, and Readouts",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "bd5d81157339bd62",
+    "title": "Tokenomics 1: The Arithmetic of Large Language Model Inference -- Roofline Limits, KV-Cache Economics, and What API Prices Reveal about Model Size",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "This research derives a first-principles framework for large language model inference economics, analyzing roofline limits, KV-cache consumption, and parallel serving regimes. By inverting this framework against commercial API pricing from November 2026, the study estimates active parameter counts for closed-weight models such as Claude Sonnet 5.5, GPT-6.1 Sol, and GPT-6 Astra.",
+    "summary_status": "generated",
+    "content_fingerprint": "34abd470cea81099",
+    "url": "https://arxiv.org/abs/2612.19087",
+    "date": "2026-12-15T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-15T14:34:23.053240+00:00",
+    "topics": [
+      "Models and Releases",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers developed a roofline decomposition model to calculate the latency, memory, and cost boundaries of large language model inference across various serving regimes and parallelism strategies.",
+      "The analysis reveals that several released attention models exceed theoretical KV-cache capacity ceilings by 24 to 170 times at long contexts, while inverting the framework estimates active parameters for closed models between 70B and 350B based on API pricing.",
+      "AI infrastructure engineers, model architects, and cloud service providers seeking to optimize deployment costs, memory bottlenecks, and token pricing strategies."
+    ],
+    "tags": [
+      "Large Language Models",
+      "Inference",
+      "KV-Cache",
+      "Tokenomics",
+      "Roofline Model"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.19087",
+        "title": "Tokenomics 1: The Arithmetic of Large Language Model Inference -- Roofline Limits, KV-Cache Economics, and What API Prices Reveal about Model Size",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "341e2a5424c7cbfd",
+    "title": "Surya 2.0: Beyond 3 Million Tokens - A Multimodal Foundation Model for Full Resolution Heliophysics",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers introduced Surya 2.0, a multimodal vision foundation model for heliophysics trained at native 4K resolution using 15 years of Solar Dynamics Observatory data totaling 257 TB. By adapting MultiMAE with a dual-view formulation, the architecture scales attended sequences past 3 million tokens at 8x8 patch size. The model outperforms existing baselines across four SuryaBench downstream tasks including flare forecasting and active region segmentation.",
+    "summary_status": "generated",
+    "content_fingerprint": "48d3e1c40f3230e5",
+    "url": "https://arxiv.org/abs/2612.19091",
+    "date": "2026-12-15T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-15T14:34:23.053322+00:00",
+    "topics": [
+      "Models and Releases",
+      "Research and Breakthroughs",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Surya 2.0 was developed as the first vision foundation model for heliophysics trained at native 4K resolution using 257 TB of Solar Dynamics Observatory data spanning 15 years.",
+      "The architecture scales attended sequences past 3 million tokens using a dual-view formulation and FP8 mixed precision, bypassing downsampling limitations that erase fine-grained magnetic structures.",
+      "Heliophysics researchers and space weather forecasters benefit from improved zero-shot reconstruction and state-of-the-art performance on SuryaBench downstream tasks such as flare forecasting and solar wind modeling."
+    ],
+    "tags": [
+      "Surya 2.0",
+      "Multimodal Foundation Model",
+      "Heliophysics",
+      "Solar Dynamics Observatory",
+      "Computer Vision"
+    ],
+    "impact_score": 8,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.19091",
+        "title": "Surya 2.0: Beyond 3 Million Tokens - A Multimodal Foundation Model for Full Resolution Heliophysics",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "011ebe6b1e2e9af3",
+    "title": "Superposition and Dilution of Language-Model Watermarks under Multi-Teacher Distillation",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "This research analyzes how language-model watermarks behave when a student model is distilled from multiple independent watermarked teachers. The authors demonstrate that independent keys do not interfere and remain detectable, though signal dilution occurs depending on the specific watermark and student architecture. The study provides explicit token complexity bounds for detecting red-green and distortion-free Gumbel watermarks under multi-teacher distillation.",
+    "summary_status": "generated",
+    "content_fingerprint": "f59efa591899a336",
+    "url": "https://arxiv.org/abs/2612.19098",
+    "date": "2026-12-15T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-15T14:34:23.053397+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Safety and Security",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "A student model distilled from multiple watermarked teachers preserves independent watermark signals without key interference, allowing all watermarks to remain detectable at the cost of signal dilution.",
+      "The research establishes strict token complexity lower bounds for watermark detection, showing that red-green watermarks suffer quadratic cost scaling with the number of equal teachers under token mixing.",
+      "AI model developers, security researchers, and provenance tracking providers using model distillation or watermark detection are directly affected by these dilution and detectability bounds."
+    ],
+    "tags": [
+      "Model Distillation",
+      "Watermarking",
+      "Large Language Models",
+      "Security"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.19098",
+        "title": "Superposition and Dilution of Language-Model Watermarks under Multi-Teacher Distillation",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "507c6120cd06afec",
+    "title": "Checkpoint-selection strategies can strongly impact generalization and hyperparameter selection in molecular machine learning",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "This research analyzes 107,078 training trajectories across multiple molecular machine-learning models to evaluate the impact of checkpoint-selection strategies on generalization and hyperparameter sensitivity. The findings demonstrate that post-hoc validation-best selection consistently yields superior generalization compared to patience-based early stopping and final-checkpoint selection. These results highlight a previously underreported factor influencing molecular modeling outcomes.",
+    "summary_status": "generated",
+    "content_fingerprint": "0accffc443d0ce05",
+    "url": "https://arxiv.org/abs/2612.19174",
+    "date": "2026-12-15T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-15T14:34:23.053475+00:00",
+    "topics": [
+      "Models and Releases",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers analyzed 107,078 training trajectories across two low-data molecular machine-learning case studies to evaluate checkpoint-selection strategies.",
+      "Post-hoc validation-best selection significantly outperforms patience-based early stopping and final-checkpoint selection in achieving better generalization.",
+      "Molecular machine-learning researchers and practitioners utilizing predictive modeling pipelines are directly affected by these findings."
+    ],
+    "tags": [
+      "Molecular Machine Learning",
+      "Checkpoint Selection",
+      "Hyperparameter Optimization",
+      "Generalization"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.19174",
+        "title": "Checkpoint-selection strategies can strongly impact generalization and hyperparameter selection in molecular machine learning",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "b71038f0d69c891a",
+    "title": "Where Does the Entropy Go? An Entropy Ledger for Reinforcement Learning with Verifiable Rewards",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers introduce the entropy ledger, an exact decomposition of monitored entropy change in reinforcement learning with verifiable rewards into within-state and selection terms. The empirical analysis reveals that early entropy collapse is driven primarily by selection rather than within-state token changes, leading to the development of the WISE controller. When applied to Qwen2.5-Math-1.5B, WISE outperforms baseline methods across five mathematics benchmarks while eliminating entropy explosions.",
+    "summary_status": "generated",
+    "content_fingerprint": "8a5469d2e5276b85",
+    "url": "https://arxiv.org/abs/2612.19194",
+    "date": "2026-12-15T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-15T14:34:23.053552+00:00",
+    "topics": [
+      "Models and Releases",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers developed the entropy ledger to split policy entropy change into within-state and selection terms, discovering that selection drives over 90% of early entropy collapse.",
+      "This diagnostic ledger explains why traditional entropy-control methods fail to prevent entropy explosions, since existing techniques target within-state changes rather than selection dynamics.",
+      "The resulting WISE controller improves math benchmark accuracy on Qwen2.5-Math-1.5B by gating adaptive entropy bonuses using the selection term."
+    ],
+    "tags": [
+      "Reinforcement Learning",
+      "RLVR",
+      "Entropy Collapse",
+      "Qwen2.5-Math",
+      "Mathematical Reasoning"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.19194",
+        "title": "Where Does the Entropy Go? An Entropy Ledger for Reinforcement Learning with Verifiable Rewards",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "cbc9bde55d3dd0e9",
+    "title": "How much ground truth does a zero-cost proxy need? A benchmark and specialization study for speech architectures",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "The authors introduce SC-ZCP-Bench, a keyword-spotting proxy-evaluation benchmark containing 1,000 trained DS-CNN- and TC-ResNet-style architectures to evaluate zero-cost proxies for speech neural architecture search. They establish a test-retest noise ceiling of 0.953 for the speech NAS resource and investigate the impact of in-domain ground truth on proxy specialization. The findings demonstrate that vision-evolved proxies transfer weakly to speech models, while specialization improves performance but still falls short of existing rankers like nwot and FLOPs.",
+    "summary_status": "generated",
+    "content_fingerprint": "6e5b297e28b7f5da",
+    "url": "https://arxiv.org/abs/2612.19202",
+    "date": "2026-12-15T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-15T14:34:23.053640+00:00",
+    "topics": [
+      "Models and Releases",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "SC-ZCP-Bench was introduced as a keyword-spotting proxy-evaluation benchmark comprising 1,000 trained DS-CNN- and TC-ResNet-style speech architectures.",
+      "Specializing proxies with in-domain speech models improves rank correlation compared to vision-only proxies, though established rankers like nwot and FLOPs remain more effective.",
+      "Researchers and practitioners working on neural architecture search for speech models are directly affected by these benchmark findings and methodology."
+    ],
+    "tags": [
+      "Neural Architecture Search",
+      "Speech Recognition",
+      "Benchmark",
+      "Zero-Cost Proxies"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.19202",
+        "title": "How much ground truth does a zero-cost proxy need? A benchmark and specialization study for speech architectures",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "95a0e419af419b45",
+    "title": "LuckySpec: Window-Aware Expert Pruning for Speculative Decoding in Sparse Mixture-of-Experts Models",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "[Automated summary unavailable] arXiv:2612.19204v1 Announce Type: new Abstract: Speculative verification in sparse mixture-of-experts (MoE) language models activates an expanding union of distinct experts as the verification…",
+    "summary_status": "publisher_excerpt",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2612.19204",
+    "date": "2026-12-15T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-15T14:34:23.053716+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.19204",
+        "title": "LuckySpec: Window-Aware Expert Pruning for Speculative Decoding in Sparse Mixture-of-Experts Models",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "key_points": [
+      "LuckySpec was introduced as a window-aware expert pruning technique for speculative decoding in sparse mixture-of-experts models.",
+      "It addresses the computational bottleneck caused by the expanding union of activated experts during the verification phase.",
+      "Developers and researchers deploying sparse mixture-of-experts language models can achieve higher inference efficiency."
+    ]
+  },
+  {
+    "id": "4f9397b8a30b738b",
+    "title": "Mitigating Overfitting in Recursive Self-Improvement via Information-Theoretic and Calibrated Semantic Verification",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "This research paper introduces a two-stage verification cascade using an information-theoretic and calibrated semantic approach to mitigate overfitting in recursive self-improvement of LLM agent harnesses. Tested across Qwen3 models and the Codex CLI on five shift benchmarks, the method eliminates extra rollouts while improving out-of-distribution accuracy and resolve rates. Specifically, the technique boosts TextGrad OOD accuracy to 75.56 percent and SWE-bench OOD resolve rates to 62.50 percent while significantly reducing regression breakage.",
+    "summary_status": "generated",
+    "content_fingerprint": "fd1a515edf82f4a1",
+    "url": "https://arxiv.org/abs/2612.19209",
+    "date": "2026-12-15T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-15T14:34:23.053750+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "A two-stage verification cascade was developed to address information-inefficient memorization and information-compact spurious shortcuts during recursive self-improvement of LLM harnesses.",
+      "The approach lifts compact-shortcut rejection from 0.0% to 91.7% and improves out-of-distribution benchmark performance across HumanEval+, SWE-bench Verified, and TextGrad without requiring extra rollouts.",
+      "AI researchers and developers deploying LLM agents in evolving workflows with self-improving harnesses are directly affected."
+    ],
+    "tags": [
+      "LLM Agents",
+      "Recursive Self-Improvement",
+      "Information Theory",
+      "Model Overfitting",
+      "Qwen3"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.19209",
+        "title": "Mitigating Overfitting in Recursive Self-Improvement via Information-Theoretic and Calibrated Semantic Verification",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "6ac4c328ef5e20a3",
+    "title": "Quantifying Identity Leakage in Repeated-Measurement Machine Learning",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "This research demonstrates that record-wise data splits in repeated-measurement machine learning allow models to exploit subject identity leakage rather than learning the actual task. By introducing a pre-training audit based on subject re-identifiability and label distribution, the authors show that simple identity-only classifiers can match or exceed task model performance on gait and EEG datasets.",
+    "summary_status": "generated",
+    "content_fingerprint": "b2192b96bbdf5eec",
+    "url": "https://arxiv.org/abs/2612.19212",
+    "date": "2026-12-15T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-15T14:34:23.053815+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers proved that record-wise evaluation protocols admit a baseline classifier whose accuracy depends on subject re-identifiability and modal training labels.",
+      "This finding matters because it exposes how models evaluated with record-wise splits can achieve high accuracy by memorizing subjects rather than solving the target task.",
+      "Machine learning practitioners and researchers working with repeated-measurement datasets, such as gait and EEG data, are directly affected by these evaluation flaws."
+    ],
+    "tags": [
+      "Machine Learning",
+      "Data Leakage",
+      "Model Evaluation",
+      "EEG",
+      "Gait Analysis"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.19212",
+        "title": "Quantifying Identity Leakage in Repeated-Measurement Machine Learning",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
     "id": "227cc7531f91ba32",
     "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
     "company": "Hugging Face",
