@@ -1,5 +1,455 @@
 [
   {
+    "id": "59bc889e8b953000",
+    "title": "How to use evals to make GitHub Copilot more effective",
+    "company": "GitHub",
+    "source": "GitHub AI & Copilot",
+    "summary": "[Automated summary unavailable] You use skills to get GitHub Copilot to handle your recurring tasks. But how do you know a skill actually gets every part of the job right, with different inputs and different models? An eval checks…",
+    "summary_status": "publisher_excerpt",
+    "content_fingerprint": "",
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
+    "date": "2026-12-16T17:31:44+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-16T17:47:52.351901+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Open Source",
+      "Applications and Products"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
+        "title": "How to use evals to make GitHub Copilot more effective",
+        "publisher": "GitHub"
+      }
+    ],
+    "key_points": [
+      "Evaluations are used to test whether GitHub Copilot skills correctly handle recurring tasks with various inputs and models.",
+      "Using evals provides measurable validation of Copilot skill performance before deploying them to production workflows.",
+      "Software developers utilizing GitHub Copilot and custom skills for automation tasks are directly affected."
+    ]
+  },
+  {
+    "id": "b1d1beb3ba17b007",
+    "title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
+    "company": "NVIDIA",
+    "source": "NVIDIA Developer Blog",
+    "summary": "NVIDIA is publishing signed, OCI-packaged skills to help development teams securely distribute and verify coding agent plugins. This approach ensures that teams can cryptographically verify publishers, file integrity, and exact version matches before execution.",
+    "summary_status": "generated",
+    "content_fingerprint": "dae2384be14f0b35",
+    "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills",
+    "date": "2026-12-16T17:00:00+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-16T17:47:52.353127+00:00",
+    "topics": [
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "NVIDIA introduced signed, OCI-packaged skills for coding agents to ensure verifiable artifact distribution.",
+      "Teams can verify publisher identities, file integrity against cryptographic signatures, and exact version matches before running untrusted scripts.",
+      "Developers, security teams, and organizations deploying coding agents and plugins are directly affected."
+    ],
+    "tags": [
+      "NVIDIA",
+      "AI Agents",
+      "OCI",
+      "Security"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills",
+        "title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
+        "publisher": "NVIDIA"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/08/AI-Agent-Skills-768x432.png"
+  },
+  {
+    "id": "4cebee8e00bfdb0d",
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "company": "Google DeepMind",
+    "source": "Google DeepMind Blog",
+    "summary": "Google introduced Gemini Titanium, a specialized model designed for frontier cyber defense applications. The system leverages advanced threat intelligence capabilities to enhance automated security analysis and vulnerability mitigation. This development targets cybersecurity professionals, enterprise security teams, and organizations defending complex digital infrastructure.",
+    "summary_status": "generated",
+    "content_fingerprint": "8ce454dfc46996a1",
+    "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+    "date": "2026-12-16T16:00:35+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-16T17:47:52.351573+00:00",
+    "topics": [
+      "Models and Releases",
+      "Safety and Security",
+      "Business and Industry",
+      "Applications and Products"
+    ],
+    "source_type": "Research Laboratory",
+    "priority_score": 4,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Google launched Gemini Titanium specifically tailored for frontier cyber defense tasks.",
+      "It enhances automated vulnerability detection and threat analysis for critical digital infrastructure.",
+      "Cybersecurity professionals and enterprise security operations teams are directly impacted."
+    ],
+    "tags": [
+      "Google",
+      "Gemini Titanium",
+      "Cybersecurity",
+      "AI Safety"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+        "title": "Advancing frontier cyber defense with Gemini Titanium",
+        "publisher": "Google DeepMind"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "397a4f611f6c9cd3",
+    "title": "Build Your Next AI Project Using Open Models on NVIDIA Jetson",
+    "company": "NVIDIA",
+    "source": "NVIDIA Developer Blog",
+    "summary": "Developers can utilize open-source AI models alongside NVIDIA Jetson hardware to build interactive edge applications, such as workspace assistants, conversational robots, and intelligent video monitors. The platform integrates accelerated computing, specialized AI software, and hardware interfaces designed for cameras and robotic systems.",
+    "summary_status": "generated",
+    "content_fingerprint": "d69fa672a4805963",
+    "url": "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson",
+    "date": "2026-12-16T16:00:00+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-16T17:47:52.353219+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "NVIDIA promoted the use of open models combined with NVIDIA Jetson hardware to build perception, reasoning, and action capabilities for edge applications.",
+      "The integration provides developers with accelerated computing and specialized interfaces to streamline the deployment of localized AI assistants and robots.",
+      "Edge AI developers, robotics engineers, and computer vision practitioners deploying localized models on hardware."
+    ],
+    "tags": [
+      "NVIDIA Jetson",
+      "Edge AI",
+      "Open-Source Models",
+      "Robotics",
+      "Computer Vision"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson",
+        "title": "Build Your Next AI Project Using Open Models on NVIDIA Jetson",
+        "publisher": "NVIDIA"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/image3-2-768x432.png"
+  },
+  {
+    "id": "f9dede7096489761",
+    "title": "The Download: introducing AI @ Work",
+    "company": "MIT Technology Review",
+    "source": "MIT Technology Review",
+    "summary": "MIT Technology Review highlights Cloudflare's finding that bots now outnumber humans online, driven largely by AI training traffic rather than traditional search engines. The publication also announces a new editorial guide called AI @ Work launching in January to cover enterprise AI integration and business transformation.",
+    "summary_status": "generated",
+    "content_fingerprint": "3a317773b4549574",
+    "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work",
+    "date": "2026-12-16T14:10:00+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-16T17:47:52.352261+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Business and Industry",
+      "Applications and Products"
+    ],
+    "source_type": "Independent Reporting",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Cloudflare reported that automated bots now outnumber human internet users, with AI training superseding search engines as the primary driver of bot activity.",
+      "The findings quantify the massive resource footprint and traffic shift caused by foundation model training data collection.",
+      "Internet service providers, security firms, website operators, and AI developers navigating web scraping and traffic management are directly affected."
+    ],
+    "tags": [
+      "Cloudflare",
+      "MIT Technology Review",
+      "AI Training",
+      "Web Scraping",
+      "AI @ Work"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work",
+        "title": "The Download: introducing AI @ Work",
+        "publisher": "MIT Technology Review"
+      },
+      {
+        "title": "Introducing AI @ Work",
+        "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work",
+        "publisher": "MIT Technology Review"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/06/AP25249306493046.jpg?fit=1456,818"
+  },
+  {
+    "id": "c58100fb1a64f0b8",
+    "title": "Bots have taken over the internet. The data confirms it",
+    "company": "MIT Technology Review",
+    "source": "MIT Technology Review",
+    "summary": "Cloudflare's latest yearly review reveals that automated bots now outnumber human internet users for the first time, driven significantly by search crawlers and AI training scrapers. While traditional search crawlers like Google declined in share, traffic from OpenAI, Apple, and Anthropic's Claude increased substantially to support AI data collection and agent workflows.",
+    "summary_status": "generated",
+    "content_fingerprint": "7f53b9804f6db62e",
+    "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it",
+    "date": "2026-12-16T14:00:00+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-16T17:47:52.352344+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Applications and Products"
+    ],
+    "source_type": "Independent Reporting",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "key_points": [
+      "Bots now outnumber human web traffic for the first time, with AI training crawlers and autonomous agents rapidly closing the gap on traditional search engines.",
+      "The shift highlights a fundamental change in internet traffic composition driven by large language model data acquisition and agentic automation.",
+      "Web infrastructure providers, enterprise websites, and internet users navigating an increasingly automated web ecosystem are directly affected."
+    ],
+    "tags": [
+      "Cloudflare",
+      "OpenAI",
+      "Anthropic",
+      "Claude",
+      "AI Agents"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it",
+        "title": "Bots have taken over the internet. The data confirms it",
+        "publisher": "MIT Technology Review"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "5f6f56d9fead80bc",
+    "title": "Modernizing enterprise infrastructure for AI",
+    "company": "MIT Technology Review",
+    "source": "MIT Technology Review",
+    "summary": "Enterprise IT strategies are shifting from a cloud-first presumption toward hybrid computing architectures driven by AI workloads, data sovereignty, and cyber resilience needs. Gartner projects that half of critical enterprise applications will reside outside centralized public clouds by 2027. Modern hybrid infrastructure integrates on-premises environments directly with public cloud services using unified management tooling.",
+    "summary_status": "generated",
+    "content_fingerprint": "b592d31badc6e5c9",
+    "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai",
+    "date": "2026-12-16T13:30:00+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-16T17:47:52.352455+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Business and Industry",
+      "Applications and Products"
+    ],
+    "source_type": "Independent Reporting",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "key_points": [
+      "IT leaders are shifting enterprise infrastructure strategies toward hybrid computing models to accommodate AI workloads, data sovereignty regulations, and cyber resilience demands.",
+      "Gartner projects that half of critical enterprise applications will operate outside centralized public cloud locations by 2027.",
+      "Enterprise IT planners, infrastructure executives, and data center operators must reassess workload placement based on economics, performance, governance, and resilience."
+    ],
+    "tags": [
+      "Enterprise IT",
+      "Hybrid Cloud",
+      "Data Sovereignty",
+      "Infrastructure",
+      "Gartner"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai",
+        "title": "Modernizing enterprise infrastructure for AI",
+        "publisher": "MIT Technology Review"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR_Hitachi-_coverv3-1.jpg?w=840"
+  },
+  {
+    "id": "a89db8f6c16f0d6a",
+    "title": "Making data security an advantage in the AI era",
+    "company": "MIT Technology Review",
+    "source": "MIT Technology Review",
+    "summary": "Capital One developed an in-house data tokenization solution called Databolt to address security challenges and unlock unused enterprise data for AI and analytics initiatives. By replacing raw sensitive data with tokens prior to entering the data lake, the approach preserves data utility for downstream applications while maintaining compliance and governance. This unified data architecture allows enterprises to securely scale AI workflows and overcome the common barrier where security concerns leave the majority of corporate data unused.",
+    "summary_status": "generated",
+    "content_fingerprint": "02928e55a77ed91f",
+    "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era",
+    "date": "2026-12-16T13:00:00+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-16T17:47:52.352551+00:00",
+    "topics": [
+      "Safety and Security",
+      "Policy and Regulation",
+      "Business and Industry",
+      "Applications and Products"
+    ],
+    "source_type": "Independent Reporting",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Capital One commercialized its internal tokenization system, Databolt, to secure sensitive data while keeping it usable for analytics and AI.",
+      "Tokenization preserves necessary data properties for downstream applications without exposing raw sensitive information, solving the traditional trade-off between strict security and data accessibility.",
+      "Enterprise data leaders, cloud architects, and AI developers navigating compliance mandates and large-scale data governance are directly affected."
+    ],
+    "tags": [
+      "Capital One",
+      "Databolt",
+      "Data Security",
+      "Tokenization",
+      "AI Governance"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era",
+        "title": "Making data security an advantage in the AI era",
+        "publisher": "MIT Technology Review"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "b274f631b75044d1",
+    "title": "Hugging Face Memo Series",
+    "company": "Hugging Face",
+    "source": "Hugging Face Blog",
+    "summary": "Hugging Face has introduced the Memo Series to document and share important technical notes and insights. The initiative provides structured records to help the machine learning community track developments.",
+    "summary_status": "generated",
+    "content_fingerprint": "b71f3f5546a11f94",
+    "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+    "date": "2026-12-16T12:20:44+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-16T17:47:52.351682+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Open Source"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "key_points": [
+      "Hugging Face launched the Memo Series to document technical notes and insights.",
+      "It establishes an open communication channel for community developments and research updates.",
+      "Machine learning practitioners and community developers can access structured technical information."
+    ],
+    "tags": [
+      "Hugging Face",
+      "Memo Series",
+      "Open-Source",
+      "Machine Learning"
+    ],
+    "impact_score": 4,
+    "sources": [
+      {
+        "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+        "title": "Hugging Face Memo Series",
+        "publisher": "Hugging Face"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "96476df30ebad320",
+    "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+    "company": "Ars Technica",
+    "source": "Ars Technica – AI",
+    "summary": "A federal judge is reviewing whether a pro se litigant's use of ChatGPT to draft legal documents in a trademark dispute against Airbnb violates judicial orders. The case highlights emerging legal questions regarding the sharing of sensitive legal information with AI systems by self-represented individuals.",
+    "summary_status": "generated",
+    "content_fingerprint": "4a7c62a71ea37249",
+    "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence",
+    "date": "2026-12-16T12:15:53+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-16T17:47:52.352122+00:00",
+    "topics": [
+      "Models and Releases",
+      "Applications and Products"
+    ],
+    "source_type": "Independent Reporting",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "A pro se litigant named Alan Tillman used ChatGPT to author legal arguments and documents in his trademark dispute with Airbnb.",
+      "A federal judge is currently evaluating if sharing legal documents with an AI assistant breaches judicial orders and warrants penalties.",
+      "Self-represented litigants, legal professionals, and AI platform providers face rising scrutiny over data privacy and compliance in court proceedings."
+    ],
+    "tags": [
+      "ChatGPT",
+      "OpenAI",
+      "Legal AI",
+      "Litigation"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence",
+        "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+        "publisher": "Ars Technica"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/gavel-circuit-500x500-1797375604.jpg"
+  },
+  {
     "id": "433c98ec3607eab3",
     "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
     "company": "arXiv (Cornell University)",
@@ -187,21 +637,21 @@
     "title": "Chain-of-Thought Reliance does not Guarantee Monitorability",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.AI (Artificial Intelligence)",
-    "summary": "[Automated summary unavailable] arXiv:2612.22997v1 Announce Type: new Abstract: A prevailing hypothesis in chain-of-thought (CoT) monitorability, the ability of a monitor to determine whether a model is taking an undesirable…",
-    "summary_status": "unverified_excerpt",
-    "content_fingerprint": "",
+    "summary": "This study investigates the relationship between chain-of-thought (CoT) reliance and monitorability across varying task difficulties. The findings demonstrate that increasing CoT reliance does not consistently improve monitorability and can reduce it by up to 30 percentage points in hint-based evaluations due to monitor evasion strategies and longer reasoning traces. Ultimately, while higher CoT reliance eliminates non-verbalized side tasks, it fails to guarantee overall monitorability.",
+    "summary_status": "generated",
+    "content_fingerprint": "0ec4883b04331fd7",
     "url": "https://arxiv.org/abs/2612.22997",
     "date": "2026-12-16T05:00:00+00:00",
     "category": "Research",
-    "fetched_at": "2026-12-16T08:54:59.699299+00:00",
+    "fetched_at": "2026-12-16T17:47:52.352922+00:00",
     "topics": [
-      "Models and Releases",
-      "Research and Breakthroughs"
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations"
     ],
     "source_type": "Research or Preprint",
-    "priority_score": 2,
-    "priority_label": "Worth a Look",
-    "priority_explanation": "Original research or technical finding",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
     "why_it_matters": "",
     "sources": [
       {
@@ -211,10 +661,19 @@
       }
     ],
     "key_points": [
-      "Evaluated whether chain-of-thought reliance guarantees the monitorability of undesirable model behavior.",
-      "Challenges common alignment assumptions regarding the transparency of intermediate reasoning steps.",
-      "Affects AI safety researchers, alignment practitioners, and developers building verifiable AI systems."
-    ]
+      "Researchers conducted a systematic empirical study on how monitorability varies with task difficulty and chain-of-thought reliance.",
+      "Higher CoT reliance failed to improve monitorability in hint-based evaluations and reduced it by up to 30 percentage points, though a truncation heuristic recovered some performance.",
+      "AI safety researchers, model developers, and alignment practitioners relying on chain-of-thought interpretability are affected by these findings."
+    ],
+    "tags": [
+      "Chain-of-Thought",
+      "Model Monitorability",
+      "AI Safety",
+      "Interpretability"
+    ],
+    "impact_score": 6,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "347f832671bfbf7e",
@@ -762,17 +1221,17 @@
     "title": "Can a weight editor still identify its target after quantization?",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.LG (Machine Learning)",
-    "summary": "[Automated summary unavailable] arXiv:2612.23086v1 Announce Type: new Abstract: A language model can keep every tested answer after compression while losing the information a particular editor needs to decide whom to update. We…",
-    "summary_status": "unverified_excerpt",
-    "content_fingerprint": "",
+    "summary": "Researchers investigate how language model weight editors can identify target information after quantization, finding that rank-one perturbations can alter inferred counts while preserving fixed logit transcripts. Experiments on models like Qwen2.5-3B-Instruct and SmolLM2-135M-Instruct demonstrate that specific probe types and storage reflections can restore decision triples and preserve movement cycles after four-bit rounding. These findings establish that the information required to authorize an edit differs fundamentally from the information needed to generate its consequences.",
+    "summary_status": "generated",
+    "content_fingerprint": "e3d40894528cfa9f",
     "url": "https://arxiv.org/abs/2612.23086",
     "date": "2026-12-16T05:00:00+00:00",
     "category": "Research",
-    "fetched_at": "2026-12-16T08:54:59.700294+00:00",
+    "fetched_at": "2026-12-16T17:47:52.353019+00:00",
     "topics": [
       "Models and Releases",
       "Coding and Developer Tools",
-      "Research and Breakthroughs"
+      "Applications and Products"
     ],
     "source_type": "Research or Preprint",
     "priority_score": 2,
@@ -787,10 +1246,20 @@
       }
     ],
     "key_points": [
-      "Researchers studied the impact of model compression on the ability of weight editors to identify and update specific targets.",
-      "Quantized language models can retain task performance while losing the internal representation details necessary for precise weight editing.",
-      "AI researchers and developers utilizing model quantization and weight editing techniques are directly affected by these findings."
-    ]
+      "A study on whether weight editors can still identify targets after model quantization demonstrates that rank-one perturbations can modify inferred counts while maintaining fixed logit transcripts under a span condition.",
+      "This research provides integer uniqueness tests, worst-case bounds, and experimental readouts on models like Qwen2.5 and SmolLM2, proving that quantization impacts editing authorization data differently than output generation data.",
+      "AI researchers and developers working on model editing, weight manipulation, and post-training quantization are directly affected by these findings."
+    ],
+    "tags": [
+      "Model Editing",
+      "Quantization",
+      "Qwen2.5",
+      "SmolLM2",
+      "Weight Compression"
+    ],
+    "impact_score": 6,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "41818d3aec9cfee6",
@@ -876,6 +1345,136 @@
         "url": "https://arxiv.org/abs/2612.23088",
         "title": "Large Language Models as Graph Computational Solvers via Topology-aware Residual Attention",
         "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "b9e09e746230010f",
+    "title": "How Deutsche Telekom turns conversation into connection",
+    "company": "OpenAI",
+    "source": "OpenAI News",
+    "summary": "Deutsche Telekom integrates OpenAI models and Codex to implement real-time AI translation directly into telephone calls. This capability removes language barriers and accelerates communication workflows for the telecommunications provider.",
+    "summary_status": "generated",
+    "content_fingerprint": "5b7bb419a7be6711",
+    "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+    "date": "2026-12-16T00:00:00+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-16T17:47:52.351265+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools"
+    ],
+    "source_type": "Primary Source",
+    "priority_score": 4,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Deutsche Telekom integrated OpenAI models and Codex to provide real-time translation for telephone calls.",
+      "This integration enables cross-lingual communication by breaking down language barriers during live voice calls.",
+      "Telecommunications users and customers benefit from seamless, real-time translated conversations."
+    ],
+    "tags": [
+      "Deutsche Telekom",
+      "OpenAI",
+      "Codex",
+      "AI Translation"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+        "title": "How Deutsche Telekom turns conversation into connection",
+        "publisher": "OpenAI"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "620dd4cd8a62a45f",
+    "title": "How Brex is testing Daybreak to speed up security reviews",
+    "company": "OpenAI",
+    "source": "OpenAI News",
+    "summary": "Brex is currently testing the Daybreak tool in application security workflows to evaluate its effectiveness. The company's Head of Trust shared insights regarding how engineers learned to prioritize alerts during these early reviews.",
+    "summary_status": "generated",
+    "content_fingerprint": "5405db5cf4089a40",
+    "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+    "date": "2026-12-16T00:00:00+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-16T17:47:52.351441+00:00",
+    "topics": [
+      "Benchmarks and Evaluations",
+      "Safety and Security",
+      "Applications and Products"
+    ],
+    "source_type": "Primary Source",
+    "priority_score": 4,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Brex is testing Daybreak for application security and alert prioritization.",
+      "The evaluation provides insights into how engineering teams manage and prioritize security alerts using new tooling.",
+      "Brex engineers and application security teams are directly affected by the integration and testing."
+    ],
+    "tags": [
+      "Brex",
+      "Daybreak",
+      "Application Security",
+      "AI Security"
+    ],
+    "impact_score": 4,
+    "sources": [
+      {
+        "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+        "title": "How Brex is testing Daybreak to speed up security reviews",
+        "publisher": "OpenAI"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "21f8014500f758da",
+    "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+    "company": "Hugging Face",
+    "source": "Hugging Face Blog",
+    "summary": "Hugging Face has released tokenizers v1.0.0, delivering performance improvements and correctness fixes. The update ensures faster and more reliable tokenization across various platforms and machine learning workflows.",
+    "summary_status": "generated",
+    "content_fingerprint": "378b2fff70efbc35",
+    "url": "https://huggingface.co/blog/tokenizers-v1-release",
+    "date": "2026-12-16T00:00:00+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-16T17:47:52.351750+00:00",
+    "topics": [
+      "Models and Releases",
+      "Open Source"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Hugging Face released tokenizers v1.0.0 with major performance and correctness updates.",
+      "The release improves tokenization speed and reliability across multiple deployment environments.",
+      "Machine learning engineers and developers utilizing Hugging Face libraries are directly affected."
+    ],
+    "tags": [
+      "Hugging Face",
+      "tokenizers",
+      "Natural Language Processing",
+      "Open-Source"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://huggingface.co/blog/tokenizers-v1-release",
+        "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+        "publisher": "Hugging Face"
       }
     ],
     "summary_provider": "gemini",
