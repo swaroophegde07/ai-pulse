@@ -1,5 +1,887 @@
 [
   {
+    "id": "433c98ec3607eab3",
+    "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "This paper introduces an evidence-constrained multi-agent framework driven by large language models to enable auditable mechanical design through closed-loop design-analysis verification. The system integrates evidence admission rules, a dependency-aware recursive failure mechanism, and code-level gating to coordinate CAD modeling and CAE analysis via Autodesk Inventor and ANSYS Workbench. Experimental results show an 86.9% reduction in downstream stale value leakage and successful closed-loop integration with full parameter traceability.",
+    "summary_status": "generated",
+    "content_fingerprint": "8ad37ce5c081f764",
+    "url": "https://arxiv.org/abs/2612.22966",
+    "date": "2026-12-16T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-16T08:54:59.698981+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "An evidence-constrained multi-agent framework was developed for auditable mechanical design, utilizing a master design agent to coordinate CAD and CAE tools via an MCP bridge.",
+      "The approach addresses mechanical design challenges by enforcing evidence admission rules, dependency-aware failure mechanisms, and code-level tool gating.",
+      "Mechanical engineers, CAD/CAE software users, and developers of LLM-based engineering agents are affected by these verifiable design workflows."
+    ],
+    "tags": [
+      "LLM Agents",
+      "Mechanical Design",
+      "Autodesk Inventor",
+      "ANSYS Workbench",
+      "Multi-Agent Systems"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.22966",
+        "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "ea499a78328c29fe",
+    "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "The paper introduces SkillRefiner, an offline method for refining deployed agent skills using historical execution traces and observed outcomes rather than live environment rollouts. By summarizing trajectories, clustering behaviors, and deriving evidence-checked edits, the method improves procedural knowledge across spreadsheet manipulation, mathematical reasoning, and pull-request review. Experiments show that SkillRefiner outperforms LLM- and human-authored skills while using significantly fewer refinement tokens than competing online approaches.",
+    "summary_status": "generated",
+    "content_fingerprint": "0b996823373c649e",
+    "url": "https://arxiv.org/abs/2612.22969",
+    "date": "2026-12-16T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-16T08:54:59.699063+00:00",
+    "topics": [
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "SkillRefiner was introduced as an offline method to refine agent skills using historical execution traces and observed outcomes.",
+      "It reduces token usage by 1.4 to 42x compared to online methods while outperforming both LLM- and human-authored skills in spreadsheet manipulation, math reasoning, and code review.",
+      "AI researchers and developers building deployment-ready autonomous agents benefit from this cost-effective skill-refinement framework."
+    ],
+    "tags": [
+      "AI Agents",
+      "Skill Refinement",
+      "Reinforcement Learning",
+      "Procedural Knowledge"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.22969",
+        "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "b1f3190a9b1addb0",
+    "title": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers introduce ScreenPlay, a benchmark consisting of 90 tasks across six native open-source games designed to decouple task completion from visually grounded interface control in computer-use agents. Evaluation across five models reveals that changing the interface from graphical to symbolic text alters performance outcomes and individual model rankings significantly. The findings demonstrate that interface design profoundly shapes the challenges agents face and the specific competencies rewarded by benchmarks.",
+    "summary_status": "generated",
+    "content_fingerprint": "c6df57f49be7006a",
+    "url": "https://arxiv.org/abs/2612.22981",
+    "date": "2026-12-16T05:00:00+00:00",
+    "category": "Benchmark",
+    "fetched_at": "2026-12-16T08:54:59.699139+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "ScreenPlay was introduced as a benchmark of 90 tasks from six open-source game projects, featuring native outcome verification alongside paired graphical and textual interface formats for 45 tasks.",
+      "Evaluating five models showed that switching from GUI execution to text states altered model rankings and performance, with models like DeepSeek V4.1 Flash leading in text scores while others led in GUI execution.",
+      "Developers and researchers building computer-use agents are affected, as interface modalities conceal task-level performance variances and skew benchmark rewards."
+    ],
+    "tags": [
+      "AI Agents",
+      "ScreenPlay",
+      "Benchmarks",
+      "Computer-Use Agents"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.22981",
+        "title": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "600b5819d24a0a44",
+    "title": "Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "The authors introduce Proof-Obligation-Guided Bridging (POGB), a neuro-symbolic framework that maintains a grounding table during autoformalization to link natural language semantics with formal representations. When symbolic solvers encounter unresolved proof obligations, POGB employs large language models to evaluate candidate semantic bridges and recover missing relations without compromising logical soundness. Experimental results across logical reasoning benchmarks demonstrate improved performance over existing neuro-symbolic approaches.",
+    "summary_status": "generated",
+    "content_fingerprint": "4f3fa2ab4729f262",
+    "url": "https://arxiv.org/abs/2612.22994",
+    "date": "2026-12-16T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-16T08:54:59.699222+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "POGB introduces a grounding-table-based method to bridge semantic gaps between natural language statements and formal representations during autoformalization.",
+      "It maintains strict logical reasoning control under symbolic solvers while utilizing LLMs solely for autoformalization and evaluating candidate semantic bridges.",
+      "Neuro-symbolic researchers and developers working on formal verification and automated logical reasoning benchmarks are directly affected."
+    ],
+    "tags": [
+      "Neuro-Symbolic AI",
+      "Autoformalization",
+      "Symbolic Solvers",
+      "Logical Reasoning",
+      "Large Language Models"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.22994",
+        "title": "Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "91200c677670577e",
+    "title": "Chain-of-Thought Reliance does not Guarantee Monitorability",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "[Automated summary unavailable] arXiv:2612.22997v1 Announce Type: new Abstract: A prevailing hypothesis in chain-of-thought (CoT) monitorability, the ability of a monitor to determine whether a model is taking an undesirable…",
+    "summary_status": "unverified_excerpt",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2612.22997",
+    "date": "2026-12-16T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-16T08:54:59.699299+00:00",
+    "topics": [
+      "Models and Releases",
+      "Research and Breakthroughs"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.22997",
+        "title": "Chain-of-Thought Reliance does not Guarantee Monitorability",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "key_points": [
+      "Evaluated whether chain-of-thought reliance guarantees the monitorability of undesirable model behavior.",
+      "Challenges common alignment assumptions regarding the transparency of intermediate reasoning steps.",
+      "Affects AI safety researchers, alignment practitioners, and developers building verifiable AI systems."
+    ]
+  },
+  {
+    "id": "347f832671bfbf7e",
+    "title": "Contractible Industrial AI: Evidence and Conditional Adoption",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "This research introduces an Industrial Verification Protocol and posted-offer model to govern conditional AI adoption in contractual settings. Through three empirical studies, including a Tennessee Eastman holdout and price-rule evaluations, the framework tests engineering result verification and conditional adoption criteria. The findings do not establish plant savings or profitable firm adoption.",
+    "summary_status": "generated",
+    "content_fingerprint": "0bd917c4aea82dd5",
+    "url": "https://arxiv.org/abs/2612.23011",
+    "date": "2026-12-16T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-16T08:54:59.699334+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "An Industrial Verification Protocol was introduced to fix the event universe, handle missing proof, and separate engineering results from financial transactions.",
+      "It establishes formal tests for high-type entry, strict low-type exclusion, and conditional buyer adoption against alternatives after accounting for audit and dispute costs.",
+      "Industrial operators, buyers, and sellers evaluating verifiable AI deployment contracts are directly affected by these verification protocols and test models."
+    ],
+    "tags": [
+      "Industrial AI",
+      "Verification Protocol",
+      "Model Evaluation",
+      "AI Governance"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.23011",
+        "title": "Contractible Industrial AI: Evidence and Conditional Adoption",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "ac620dead4a83c8a",
+    "title": "OPTAgent: From Standalone Solvers to Deployment-Aware Solver Ecosystems",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "OPTAgent is an agentic policy-synthesis framework that uses large language models to construct deployment-aware method selection and configuration policies for numerical optimization solvers. During offline discovery, the framework searches a space of compact decision-tree policies to allocate computational budgets across different optimization tools. At deployment time, a compiled deterministic policy executes the selection, avoiding reliability risks associated with black-box runtime execution.",
+    "summary_status": "generated",
+    "content_fingerprint": "faca5c6d1a96b89e",
+    "url": "https://arxiv.org/abs/2612.23020",
+    "date": "2026-12-16T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-16T08:54:59.699434+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Policy and Regulation",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "OPTAgent was introduced as an agentic policy-synthesis framework that constructs deployment-aware solver selection and configuration policies using LLMs.",
+      "It addresses the difficulty of selecting optimization methods under resource constraints by compiling offline discoveries into reliable, deterministic decision-tree policies.",
+      "Numerical optimization researchers and practitioners managing computational resources and solver configurations are directly affected."
+    ],
+    "tags": [
+      "Numerical Optimization",
+      "LLM Agents",
+      "Solver Ecosystems",
+      "Resource Allocation"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.23020",
+        "title": "OPTAgent: From Standalone Solvers to Deployment-Aware Solver Ecosystems",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "fe9024c378b1a8b0",
+    "title": "Fast Decisions Like Jev: Dissecting System One Modeling for Multimodal Medical Reasoning",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "This study presents Medical SysOne, a controlled empirical investigation of System One non-autoregressive modeling versus autoregressive generation across seven medical QA and VQA benchmarks. The findings reveal that transitioning from token generation to direct medical decisions involves complex trade-offs between efficiency, prediction accuracy, and confidence reliability. These insights challenge the assumption of a single optimal path for multimodal medical reasoning and outline the specific design choices governing decision-specific learning and abstention.",
+    "summary_status": "generated",
+    "content_fingerprint": "f95f194a3e530c7c",
+    "url": "https://arxiv.org/abs/2612.23041",
+    "date": "2026-12-16T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-16T08:54:59.699512+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers evaluated non-autoregressive decision models against autoregressive vision-language models across seven medical QA and VQA benchmarks.",
+      "The study demonstrates that eliminating autoregressive generation involves nuanced trade-offs where efficiency gains do not uniformly align with improved accuracy or calibration.",
+      "Medical AI developers, researchers, and clinical decision support system designers are affected by these findings regarding efficient reasoning architectures."
+    ],
+    "tags": [
+      "Multimodal Medical Reasoning",
+      "Vision-Language Models",
+      "System One Modeling",
+      "Medical QA"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.23041",
+        "title": "Fast Decisions Like Jev: Dissecting System One Modeling for Multimodal Medical Reasoning",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "e707af0b8b822cde",
+    "title": "Reasoning Without Generation: Constraint Solving with a Frozen Decision Model and a Symbolic Controller",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "This research introduces a multi-step constraint-solving method that pairs a frozen 4B decision model generating no text with a symbolic controller. Evaluated on 9x9 Sudoku and ZebraLogic puzzles, the approach uses per-solve calibration and confidence-ordered decoding to achieve better performance on specific constraint problems than traditional text-generating models operating under token budgets.",
+    "summary_status": "generated",
+    "content_fingerprint": "e44bf76477fe55ba",
+    "url": "https://arxiv.org/abs/2612.23085",
+    "date": "2026-12-16T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-16T08:54:59.699595+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "A frozen 4B decision model combined with a symbolic controller solved 15 out of 60 held-out 9x9 Sudoku puzzles and improved ZebraLogic one-shot solves from 27/200 to 61/200.",
+      "The method demonstrates that non-generative decision models relying on calibrated distributions and confidence-ordered decoding can perform complex reasoning tasks without writing token-by-token chains.",
+      "AI researchers and developers working on efficient reasoning models, constraint solvers, and non-autoregressive decoding architectures are directly affected."
+    ],
+    "tags": [
+      "Constraint Solving",
+      "Decision Models",
+      "Symbolic AI",
+      "Sudoku",
+      "Decoding Strategies"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.23085",
+        "title": "Reasoning Without Generation: Constraint Solving with a Frozen Decision Model and a Symbolic Controller",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "ec0956624b0d473f",
+    "title": "Subliminal Priming: Models Trained on Mixture Preference Data are More Susceptible to Subliminal Transfer",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers studied subliminal priming in language models to determine if behavioral traits share data costs during transfer from teacher to student models. Experiments on Llama-3.1-8B and Qwen2.5-7B reveal that prior finetuning with biased teachers significantly reduces the data required for subsequent subliminal transfer of target traits. The findings indicate that susceptibility to subliminal transfer depends heavily on a model's prior finetuning history rather than trait-specific data alone.",
+    "summary_status": "generated",
+    "content_fingerprint": "d74a9e5d444811ca",
+    "url": "https://arxiv.org/abs/2612.23123",
+    "date": "2026-12-16T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-16T08:54:59.699670+00:00",
+    "topics": [
+      "Models and Releases",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Priming language models on pooled preference data from biased teachers reduces the unique data rows needed for subliminal trait transfer by up to 10 times or more.",
+      "This discovery demonstrates that data costs for behavioral trait transfer are shared across traits rather than paid separately for each individual trait.",
+      "AI researchers and developers working on model alignment, safety auditing, and finetuning methodologies are directly impacted by these findings regarding hidden transfer risks."
+    ],
+    "tags": [
+      "Subliminal Learning",
+      "Model Alignment",
+      "Llama-3.1-8B",
+      "Qwen2.5-7B",
+      "Finetuning"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.23123",
+        "title": "Subliminal Priming: Models Trained on Mixture Preference Data are More Susceptible to Subliminal Transfer",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "d09464e3990e1555",
+    "title": "MPMMine Leaderboard: a platform for systematic evaluation of Mathematical Programming model mining algorithms",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "The paper introduces the MPMMine Leaderboard, a benchmarking platform designed to solve reproducibility and comparison issues in Constraint Acquisition and Mathematical Programming model mining. The platform standardizes data formats, uses isolated container execution, and implements k-fold cross validation to evaluate different mining algorithms against common datasets. It allows researchers to systematically compare symbolic methods, evolutionary search, formal techniques, and generative AI approaches.",
+    "summary_status": "generated",
+    "content_fingerprint": "2c7dd5cc3f20411c",
+    "url": "https://arxiv.org/abs/2612.23039",
+    "date": "2026-12-16T05:00:00+00:00",
+    "category": "Benchmark",
+    "fetched_at": "2026-12-16T08:54:59.699756+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Business and Industry",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "The MPMMine Leaderboard was launched to provide a standardized, containerized benchmarking platform for evaluating Mathematical Programming model mining algorithms.",
+      "It addresses reproducibility issues by using common datasets, standardized formats, and k-fold cross validation with aggregated confidence intervals.",
+      "Researchers, algorithm developers, and practitioners working on Constraint Acquisition and automated model discovery are directly affected."
+    ],
+    "tags": [
+      "Mathematical Programming",
+      "Constraint Acquisition",
+      "Benchmarking",
+      "MiniZinc"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.23039",
+        "title": "MPMMine Leaderboard: a platform for systematic evaluation of Mathematical Programming model mining algorithms",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "a2ff44fc807c4e2c",
+    "title": "H2MTP: Hierarchical Hyperbolic Learning with Predictive Route Contrast for Trajectory Prediction",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "The researchers propose H2MTP, a hierarchical hyperbolic learning framework for multi-scale trajectory prediction that addresses spatial unevenness in urban mobility data. The approach uses a Poincare ball to embed nested three-scale grids while maintaining continuous kinematics in Euclidean space, cascading parent states downward and employing a multi-scale predictive contrast objective. Evaluation across six real-world datasets shows that H2MTP outperforms existing methods on 23 of 24 prediction metrics and all masked recovery metrics.",
+    "summary_status": "generated",
+    "content_fingerprint": "48b6341b9a1bbe95",
+    "url": "https://arxiv.org/abs/2612.23073",
+    "date": "2026-12-16T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-16T08:54:59.699824+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "H2MTP was introduced as a dual-geometry framework utilizing a Poincare ball for nested grids and Euclidean space for kinematics to predict trajectories from uneven GPS traces.",
+      "The method improves trajectory prediction under data sparsity by resolving the granularity tradeoff of single-resolution encoders and enforcing hierarchical scale transmission with zero inference overhead.",
+      "Urban mobility researchers, traffic control engineers, and fleet dispatch systems benefit from these improved prediction metrics, particularly on sparse observations and winding routes."
+    ],
+    "tags": [
+      "Trajectory Prediction",
+      "Hyperbolic Learning",
+      "Urban Mobility",
+      "Machine Learning"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.23073",
+        "title": "H2MTP: Hierarchical Hyperbolic Learning with Predictive Route Contrast for Trajectory Prediction",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "dc957350d20ca4c6",
+    "title": "Deep Latent State Propagation for Autoregressive Transformers",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers introduce Deep Latent State Propagation (DLSP), an autoregressive Transformer architecture that passes a continuous latent state between tokens alongside causal self-attention. Training evaluations at 35M and 125M scales demonstrate that DLSP lowers pretraining perplexity by 10.5%-12.4% and improves zero-shot accuracy by up to +1.28 percentage points without increasing per-token decode compute. Additionally, the paper evaluates a parallel Neumann backward solver and discusses alignment-monitoring risks introduced by continuous cross-token latent states.",
+    "summary_status": "generated",
+    "content_fingerprint": "b9aaab1733c35a22",
+    "url": "https://arxiv.org/abs/2612.23076",
+    "date": "2026-12-16T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-16T08:54:59.699915+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Safety and Security",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers developed Deep Latent State Propagation (DLSP), an autoregressive Transformer that propagates a continuous latent state between tokens alongside standard causal self-attention.",
+      "DLSP lowers pretraining perplexity by up to 12.4% and improves zero-shot accuracy by 1.28 percentage points while maintaining identical per-token decode compute requirements.",
+      "AI researchers, model developers, and alignment engineers working on autoregressive Transformer architectures and training efficiency."
+    ],
+    "tags": [
+      "Autoregressive Transformers",
+      "Latent State Propagation",
+      "Model Architecture",
+      "Pretraining Efficiency"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.23076",
+        "title": "Deep Latent State Propagation for Autoregressive Transformers",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "d580e859b82f0c82",
+    "title": "GaussW: Momentum with Per-Weight Step Sizes from the Weight Distribution",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers introduce GaussW, an optimizer that sets step sizes using weight distribution z-scores rather than gradient second moments, paired with a single momentum buffer. Empirical evaluations across small-scale vision and language tasks show that GaussW does not consistently outperform AdamW, though it improves upon standard momentum SGD. The findings indicate that while weight-distribution-based scaling reduces optimizer state memory, it fails to surpass AdamW overall.",
+    "summary_status": "generated",
+    "content_fingerprint": "547227d56357064e",
+    "url": "https://arxiv.org/abs/2612.23077",
+    "date": "2026-12-16T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-16T08:54:59.699993+00:00",
+    "topics": [
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "GaussW was developed as an alternative optimizer utilizing weight z-scores from tensor distributions to scale step sizes alongside a normalized momentum buffer.",
+      "Rigorous pre-registered evaluations across GPT, CIFAR-10, and SST-2 demonstrated that GaussW fails to beat AdamW overall, despite outperforming momentum SGD.",
+      "Researchers, practitioners, and developers training neural networks on small-scale vision and language tasks are affected by these findings."
+    ],
+    "tags": [
+      "Optimizers",
+      "AdamW",
+      "Deep Learning",
+      "Training Dynamics"
+    ],
+    "impact_score": 4,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.23077",
+        "title": "GaussW: Momentum with Per-Weight Step Sizes from the Weight Distribution",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "813bb66ec2b55379",
+    "title": "One-Shot Collaborative Learning via Generative Data Synthesis",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "This research introduces a communication-efficient one-shot collaborative learning approach where clients upload locally trained parametric generators instead of models or raw data for server-side dataset synthesis. A data-mixing algorithm is developed to optimize the mixing proportions of synthesized samples by minimizing the feature-domain Fréchet Distance as a surrogate for distribution matching. Experiments on image-classification datasets show that the method outperforms existing baselines under heterogeneous data distributions.",
+    "summary_status": "generated",
+    "content_fingerprint": "793b17ea01af7d46",
+    "url": "https://arxiv.org/abs/2612.23079",
+    "date": "2026-12-16T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-16T08:54:59.700072+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Clients upload locally trained parametric generators to a central server, which then selectively synthesizes a training dataset to minimize communication overhead.",
+      "A data-mixing algorithm minimizes the feature-domain Fréchet Distance to optimize mixing proportions and bound distribution mismatch via Wasserstein distance.",
+      "Researchers, edge computing practitioners, and distributed machine learning systems dealing with high data heterogeneity are directly affected."
+    ],
+    "tags": [
+      "Collaborative Learning",
+      "Generative Data Synthesis",
+      "Distributed Machine Learning",
+      "Data Heterogeneity"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.23079",
+        "title": "One-Shot Collaborative Learning via Generative Data Synthesis",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "365245bf354298a3",
+    "title": "Length Feedback and Reversed Sample Rankings in Direct Preference Optimization",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "This research analyzes how Direct Preference Optimization (DPO) can assign inverted sample weights under label noise and length feedback dynamics. The authors demonstrate that removing fitted length components or aligning length equilibria improves weight AUC and increases win rates in Llama 2 7B experiments. These interventions effectively mitigate length-driven reward reversals during preference alignment.",
+    "summary_status": "generated",
+    "content_fingerprint": "d37eb71cb3465275",
+    "url": "https://arxiv.org/abs/2612.23080",
+    "date": "2026-12-16T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-16T08:54:59.700151+00:00",
+    "topics": [
+      "Models and Releases",
+      "Safety and Security",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "A meta-learner can assign higher weights to flipped preference pairs under label noise, causing a reward reversal that favors brevity improperly.",
+      "Modifying weighting scores via length component removal (SDR) or length equilibrium alignment (SH1-Align) corrects the ranking of preference pairs and improves model win rates by over 8 percentage points.",
+      "Researchers and developers applying Direct Preference Optimization to language models like Llama 2 are affected by these label noise and length feedback dynamics."
+    ],
+    "tags": [
+      "Direct Preference Optimization",
+      "Llama 2",
+      "Alignment"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.23080",
+        "title": "Length Feedback and Reversed Sample Rankings in Direct Preference Optimization",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "d1145e4ec2830316",
+    "title": "Decoupling Sequence Reading from Target-Selective Latent Recurrence via Asymmetric Two-Sweep Modelin",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "The researchers introduce Asymmetric Two-Sweep Architecture (ATSA), a backbone-agnostic paradigm that decouples linear-time sequence reading and prefix maintenance from target-selective latent refinement. In a 124M parameter study on FineWeb-Edu, ATSA outperforms modernized Transformers across perplexity benchmarks and length extrapolation while reducing parameter overhead. Furthermore, the architecture enables zero-offload 256K-token training and faster margin-verified decoding on a single 16 GiB GPU.",
+    "summary_status": "generated",
+    "content_fingerprint": "67acb993a0144a0d",
+    "url": "https://arxiv.org/abs/2612.23081",
+    "date": "2026-12-16T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-16T08:54:59.700226+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "ATSA separates context reading into a linear-time recurrent encoder pass and a target-selective second pass using a sparse Mixture-of-Experts bank.",
+      "The method improves perplexity and length extrapolation while preventing gradient collapse and enabling zero-offload 256K-token training.",
+      "Machine learning researchers and developers building long-context and autoregressive language models are directly affected by these architectural improvements."
+    ],
+    "tags": [
+      "Transformer Architecture",
+      "Autoregressive Models",
+      "Mixture-of-Experts",
+      "Long-Context",
+      "Model Optimization"
+    ],
+    "impact_score": 8,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.23081",
+        "title": "Decoupling Sequence Reading from Target-Selective Latent Recurrence via Asymmetric Two-Sweep Modelin",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "2bc90b9e2788e0c8",
+    "title": "Can a weight editor still identify its target after quantization?",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "[Automated summary unavailable] arXiv:2612.23086v1 Announce Type: new Abstract: A language model can keep every tested answer after compression while losing the information a particular editor needs to decide whom to update. We…",
+    "summary_status": "unverified_excerpt",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2612.23086",
+    "date": "2026-12-16T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-16T08:54:59.700294+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.23086",
+        "title": "Can a weight editor still identify its target after quantization?",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "key_points": [
+      "Researchers studied the impact of model compression on the ability of weight editors to identify and update specific targets.",
+      "Quantized language models can retain task performance while losing the internal representation details necessary for precise weight editing.",
+      "AI researchers and developers utilizing model quantization and weight editing techniques are directly affected by these findings."
+    ]
+  },
+  {
+    "id": "41818d3aec9cfee6",
+    "title": "Asymmetric 2D Transform-Coding Autoencoders for Low-Compute LLM Weight Compression",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers introduce 2D Transform-Coding Autoencoders (2D-TCAE), an asymmetric single-codec architecture for compressing Large Language Model weights. The approach combines a Walsh-Hadamard backbone with an efficient decoder to achieve low-compute dequantization at 8.0 MACs per weight. It operates across INT8 and packed INT4 regimes to bridge neural weight codecs and hardware-friendly quantization.",
+    "summary_status": "generated",
+    "content_fingerprint": "fc2ab0134f28de8d",
+    "url": "https://arxiv.org/abs/2612.23087",
+    "date": "2026-12-16T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-16T08:54:59.700329+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Proposed the 2D-TCAE asymmetric architecture using an orthogonal Walsh-Hadamard backbone and a lightweight decoder requiring only 8.0 MACs per weight.",
+      "Overcame the 3.01 dB SNR ceiling typical of naive weight autoencoders caused by locally near-white LLM weight tiles.",
+      "Targeted developers and systems engineers deploying compressed Large Language Models in low-compute environments."
+    ],
+    "tags": [
+      "LLM Compression",
+      "Autoencoders",
+      "Quantization",
+      "Model Compression"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.23087",
+        "title": "Asymmetric 2D Transform-Coding Autoencoders for Low-Compute LLM Weight Compression",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "d90cefcc01396c35",
+    "title": "Large Language Models as Graph Computational Solvers via Topology-aware Residual Attention",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "The authors introduce TRACER, a post-training framework that transforms large language models into native graph computational solvers by addressing token order, self-attention biases, and autoregressive decoding constraints. TRACER incorporates permutation-invariant graph encoding, Topology-aware Residual Attention, and process-reward reinforcement learning to improve performance on graph tasks. Experiments across linear-time, polynomial-time, and NP-complete graph tasks demonstrate substantial performance gains over baseline models.",
+    "summary_status": "generated",
+    "content_fingerprint": "e6f77681c253b212",
+    "url": "https://arxiv.org/abs/2612.23088",
+    "date": "2026-12-16T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-16T08:54:59.700405+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "TRACER was introduced as a post-training framework to adapt large language models for reliable graph computation tasks.",
+      "The framework addresses structural Transformer limitations via permutation-invariant graph encoding, Topology-aware Residual Attention, and process-reward RL.",
+      "Researchers and practitioners working on structured algorithmic reasoning and graph tasks using large language models are directly affected."
+    ],
+    "tags": [
+      "TRACER",
+      "Graph Neural Networks",
+      "Large Language Models",
+      "Algorithmic Reasoning",
+      "Reinforcement Learning"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.23088",
+        "title": "Large Language Models as Graph Computational Solvers via Topology-aware Residual Attention",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
     "id": "f32437f6f03eec58",
     "title": "Lyria 4: Evolving music generation into co-production",
     "company": "Google DeepMind",
@@ -177,6 +1059,53 @@
     ],
     "summary_provider": "gemini",
     "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "7d8cfcbe7be17356",
+    "title": "What’s New for Game Developers: DirectX Shader Model 6.10 and RTX Mega Geometry",
+    "company": "NVIDIA",
+    "source": "NVIDIA Developer Blog",
+    "summary": "Microsoft released the DirectX Agility SDK 1.621, which introduces DirectX Linear Algebra in Shader Model 6.10 to support neural network operations in HLSL shaders on NVIDIA RTX GPUs. Additionally, NVIDIA open-sourced WaveWorks 2.2 for game developers working with detailed environments and neural rendering. These updates provide new tools for game developers integrating advanced neural rendering and simulation features.",
+    "summary_status": "generated",
+    "content_fingerprint": "6cc4cf5c66dc693f",
+    "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry",
+    "date": "2026-12-15T18:00:00+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-16T08:54:59.700480+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Microsoft released DirectX Agility SDK 1.621 introducing DirectX Linear Algebra in Shader Model 6.10 for HLSL shaders.",
+      "NVIDIA open-sourced WaveWorks 2.2 and enabled neural network operations on RTX GPUs.",
+      "Game developers utilizing neural rendering and detailed simulation environments are directly affected."
+    ],
+    "tags": [
+      "DirectX",
+      "Shader Model 6.10",
+      "NVIDIA RTX",
+      "Game Development",
+      "Neural Rendering"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry",
+        "title": "What’s New for Game Developers: DirectX Shader Model 6.10 and RTX Mega Geometry",
+        "publisher": "NVIDIA"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/game-dev-dec-2026-gears-featured-768x432.jpg"
   },
   {
     "id": "c6f69cb6981c8bfd",
@@ -6575,6 +7504,51 @@
     "summary_model": "gemini-3.5-flash-lite"
   },
   {
+    "id": "f70619603c0a936b",
+    "title": "12 years of the GitHub Security Bug Bounty program",
+    "company": "GitHub",
+    "source": "GitHub AI & Copilot",
+    "summary": "GitHub celebrated the twelfth anniversary of its Security Bug Bounty program by highlighting record-breaking metrics from 2026, including $967,280 awarded in bounties and over 4,100 submissions driven by AI-assisted research. Notably, the platform paid its highest single reward ever of $100,000 to security researchers at Wiz for a critical remote code execution vulnerability in the git push pipeline. GitHub also restructured its program with a renewed VIP focus, updated pay tables, and clearer scope definitions to manage the surge in automated and AI-generated report volume.",
+    "summary_status": "generated",
+    "content_fingerprint": "7f7161046c41257c",
+    "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
+    "date": "2026-12-09T17:01:50+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-16T08:54:59.698497+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Safety and Security",
+      "Open Source",
+      "Applications and Products"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "key_points": [
+      "GitHub awarded $967,280 in bounties and received over 4,100 submissions in 2026, driven in part by AI-assisted security research.",
+      "Wiz researchers received a record $100,000 single bounty for discovering a critical remote code execution vulnerability in the git push pipeline (CVE-2026-3854).",
+      "Security researchers, enterprise users, and GitHub platform operations were impacted by the program restructurings, increased submission volumes, and rapid vulnerability patching."
+    ],
+    "tags": [
+      "GitHub",
+      "Wiz",
+      "Bug Bounty",
+      "Cybersecurity"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
+        "title": "12 years of the GitHub Security Bug Bounty program",
+        "publisher": "GitHub"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
     "id": "8e6b1c07d0ac437b",
     "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
     "company": "OpenAI",
@@ -7720,6 +8694,51 @@
         "url": "https://huggingface.co/blog/recall-eval",
         "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
         "publisher": "Hugging Face"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "68e237af4f7af05a",
+    "title": "Earshot: speech to text that stays on your device",
+    "company": "Simon Willison's Weblog",
+    "source": "Simon Willison – AI",
+    "summary": "Developer Robert Wittams ported Cohere Transcript 2 Nano to ONNX, quantizing it to 4 bits to reduce its size to approximately 290 MB. This optimization enabled the speech-to-text model to run locally in WebAssembly via a browser, successfully performing real-time transcription on an iPhone in Mobile Safari. The breakthrough demonstrates the feasibility of running substantial local generative AI models client-side without heavy server infrastructure.",
+    "summary_status": "generated",
+    "content_fingerprint": "5a6e49e28723512f",
+    "url": "https://simonwillison.net/2026/Dec/8/earshot",
+    "date": "2026-12-08T22:38:00+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-16T08:54:59.700824+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Applications and Products"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Robert Wittams quantized Cohere Transcript 2 Nano to 4 bits and ported it to ONNX, shrinking its size from 933MB to ~290MB to run via WebAssembly in a browser.",
+      "Enables local, real-time speech-to-text transcription directly on mobile devices like an iPhone using Mobile Safari without relying on cloud servers.",
+      "Web developers, mobile application engineers, and privacy-focused users seeking client-side AI capabilities."
+    ],
+    "tags": [
+      "WebAssembly",
+      "Cohere Transcript 2 Nano",
+      "Speech-to-Text",
+      "ONNX"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://simonwillison.net/2026/Dec/8/earshot",
+        "title": "Earshot: speech to text that stays on your device",
+        "publisher": "Simon Willison's Weblog"
       }
     ],
     "summary_provider": "gemini",
