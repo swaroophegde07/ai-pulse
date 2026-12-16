@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-15T14:34:47.470368+00:00",
+  "generated_at": "2026-12-16T02:49:29.536452+00:00",
   "overall_status": "healthy",
   "feed_health": {
     "total_configured_sources": 15,
     "enabled_sources": 14,
     "active_sources": 14,
-    "total_retained_articles": 1439
+    "total_retained_articles": 1452
   },
   "rss_sources": [
     {
@@ -14,9 +14,9 @@
       "url": "https://openai.com/news/rss.xml",
       "category": "Product Release",
       "status": "active",
-      "retained_articles_count": 172,
-      "last_checked": "2026-12-15T14:31:19.267418+00:00",
-      "raw_entries_count": 1466,
+      "retained_articles_count": 176,
+      "last_checked": "2026-12-16T02:47:02.556308+00:00",
+      "raw_entries_count": 1470,
       "relevant_articles_count": 10
     },
     {
@@ -25,8 +25,8 @@
       "url": "https://deepmind.google/blog/rss.xml",
       "category": "Research",
       "status": "active",
-      "retained_articles_count": 36,
-      "last_checked": "2026-12-15T14:31:20.231880+00:00",
+      "retained_articles_count": 39,
+      "last_checked": "2026-12-16T02:47:03.544330+00:00",
       "raw_entries_count": 100,
       "relevant_articles_count": 10
     },
@@ -36,9 +36,9 @@
       "url": "https://huggingface.co/blog/feed.xml",
       "category": "News",
       "status": "active",
-      "retained_articles_count": 101,
-      "last_checked": "2026-12-15T14:31:21.365068+00:00",
-      "raw_entries_count": 937,
+      "retained_articles_count": 105,
+      "last_checked": "2026-12-16T02:47:04.210279+00:00",
+      "raw_entries_count": 939,
       "relevant_articles_count": 10
     },
     {
@@ -47,8 +47,8 @@
       "url": "https://github.blog/category/ai-and-ml/feed/",
       "category": "Product Release",
       "status": "active",
-      "retained_articles_count": 27,
-      "last_checked": "2026-12-15T14:31:22.173675+00:00",
+      "retained_articles_count": 28,
+      "last_checked": "2026-12-16T02:47:04.997445+00:00",
       "raw_entries_count": 10,
       "relevant_articles_count": 7
     },
@@ -59,7 +59,7 @@
       "category": "Product Release",
       "status": "active",
       "retained_articles_count": 5,
-      "last_checked": "2026-12-15T14:31:22.914249+00:00",
+      "last_checked": "2026-12-16T02:47:05.746771+00:00",
       "raw_entries_count": 50,
       "relevant_articles_count": 2
     },
@@ -70,7 +70,7 @@
       "category": "Research",
       "status": "active",
       "retained_articles_count": 24,
-      "last_checked": "2026-12-15T14:31:24.132666+00:00",
+      "last_checked": "2026-12-16T02:47:06.733128+00:00",
       "raw_entries_count": 10,
       "relevant_articles_count": 10
     },
@@ -81,7 +81,7 @@
       "category": "Research",
       "status": "active",
       "retained_articles_count": 10,
-      "last_checked": "2026-12-15T14:31:25.252704+00:00",
+      "last_checked": "2026-12-16T02:47:07.956447+00:00",
       "raw_entries_count": 15,
       "relevant_articles_count": 10
     },
@@ -92,7 +92,7 @@
       "category": "News",
       "status": "active",
       "retained_articles_count": 37,
-      "last_checked": "2026-12-15T14:31:26.187600+00:00",
+      "last_checked": "2026-12-16T02:47:08.979751+00:00",
       "raw_entries_count": 20,
       "relevant_articles_count": 8
     },
@@ -103,7 +103,7 @@
       "category": "News",
       "status": "active",
       "retained_articles_count": 105,
-      "last_checked": "2026-12-15T14:31:26.980398+00:00",
+      "last_checked": "2026-12-16T02:47:09.753734+00:00",
       "raw_entries_count": 10,
       "relevant_articles_count": 13
     },
@@ -114,7 +114,7 @@
       "category": "Research",
       "status": "active",
       "retained_articles_count": 372,
-      "last_checked": "2026-12-15T14:31:27.578594+00:00",
+      "last_checked": "2026-12-16T02:47:10.371536+00:00",
       "raw_entries_count": 751,
       "relevant_articles_count": 10
     },
@@ -125,7 +125,7 @@
       "category": "Research",
       "status": "active",
       "retained_articles_count": 356,
-      "last_checked": "2026-12-15T14:31:28.476248+00:00",
+      "last_checked": "2026-12-16T02:47:11.286506+00:00",
       "raw_entries_count": 836,
       "relevant_articles_count": 10
     },
@@ -144,10 +144,10 @@
       "url": "https://developer.nvidia.com/blog/feed",
       "category": "Product Release",
       "status": "active",
-      "retained_articles_count": 77,
-      "last_checked": "2026-12-15T14:31:29.374771+00:00",
+      "retained_articles_count": 78,
+      "last_checked": "2026-12-16T02:47:12.198288+00:00",
       "raw_entries_count": 100,
-      "relevant_articles_count": 6
+      "relevant_articles_count": 7
     },
     {
       "name": "OpenCode Updates",
@@ -156,7 +156,7 @@
       "category": "Product Release",
       "status": "active",
       "retained_articles_count": 44,
-      "last_checked": "2026-12-15T14:31:30.230202+00:00",
+      "last_checked": "2026-12-16T02:47:13.068592+00:00",
       "raw_entries_count": 10,
       "relevant_articles_count": 10
     },
@@ -167,9 +167,9 @@
       "category": "Opinion",
       "status": "active",
       "retained_articles_count": 73,
-      "last_checked": "2026-12-15T14:31:31.283348+00:00",
+      "last_checked": "2026-12-16T02:47:14.163068+00:00",
       "raw_entries_count": 30,
-      "relevant_articles_count": 10
+      "relevant_articles_count": 9
     }
   ],
   "benchmark_sources": [
@@ -181,8 +181,8 @@
       "provenance": "Independent Evaluation",
       "url": "https://livebench.ai/",
       "license": "Apache-2.0",
-      "last_known_good_timestamp": "2026-12-15T14:34:40.752584+00:00",
-      "last_retrieval_time": "2026-12-15T14:34:40.752584+00:00",
+      "last_known_good_timestamp": "2026-12-16T02:49:22.937041+00:00",
+      "last_retrieval_time": "2026-12-16T02:49:22.937041+00:00",
       "last_successful_evaluation_date": null,
       "warnings": [],
       "notes": "Contamination-free evaluations with monthly updated problems across reasoning, coding, and mathematics."
@@ -194,8 +194,8 @@
       "provenance": "Independent Evaluation",
       "url": "https://arena.ai/leaderboard",
       "license": "Apache-2.0 / CC-BY",
-      "last_known_good_timestamp": "2026-12-15T14:34:40.752584+00:00",
-      "last_retrieval_time": "2026-12-15T14:34:40.752584+00:00",
+      "last_known_good_timestamp": "2026-12-16T02:49:22.937041+00:00",
+      "last_retrieval_time": "2026-12-16T02:49:22.937041+00:00",
       "last_successful_evaluation_date": null,
       "notes": "Crowdsourced blind pairwise battles evaluated with Bradley-Terry Elo ratings across human preference and coding."
     },

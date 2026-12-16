@@ -1,5 +1,404 @@
 [
   {
+    "id": "f32437f6f03eec58",
+    "title": "Lyria 4: Evolving music generation into co-production",
+    "company": "Google DeepMind",
+    "source": "Google DeepMind Blog",
+    "summary": "Google has announced Lyria 4, an advanced music generation system designed to transition AI audio creation from simple text-to-music prompts into collaborative co-production. The new model introduces deeper structural control and compositional tools for musicians and producers. This release aims to integrate AI tools directly into professional music production workflows.",
+    "summary_status": "generated",
+    "content_fingerprint": "e6fc314a2cf0f3cd",
+    "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
+    "date": "2026-12-15T18:01:30+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-16T02:49:22.821860+00:00",
+    "topics": [
+      "Models and Releases",
+      "Applications and Products"
+    ],
+    "source_type": "Research Laboratory",
+    "priority_score": 4,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Google announced the Lyria 4 music generation system focused on co-production rather than standalone track generation.",
+      "It introduces advanced structural control and compositional features that integrate AI into professional music production workflows.",
+      "Music producers, songwriters, and audio engineers gain enhanced collaborative capabilities for creating original tracks."
+    ],
+    "tags": [
+      "Google",
+      "Lyria 4",
+      "Music Generation",
+      "Audio AI",
+      "Diffusers.js"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
+        "title": "Lyria 4: Evolving music generation into co-production",
+        "publisher": "Google DeepMind"
+      },
+      {
+        "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+        "url": "https://huggingface.co/blog/diffusersjs",
+        "publisher": "Hugging Face"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "470c3da240f30e89",
+    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+    "company": "Hugging Face",
+    "source": "Hugging Face Blog",
+    "summary": "NVIDIA and Kumo-Labs introduced a tabular language prediction model designed to bring tabular in-context learning capabilities to large language models. The integration aims to bridge the gap between traditional tabular data processing and modern neural language architectures. This development enhances how language models interpret structured numerical and categorical datasets.",
+    "summary_status": "generated",
+    "content_fingerprint": "fe10fd8fb0032b7e",
+    "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+    "date": "2026-12-15T18:00:53+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-16T02:49:22.822054+00:00",
+    "topics": [
+      "Models and Releases",
+      "Infrastructure and Hardware"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "NVIDIA and Kumo-Labs released a tabular language prediction model for in-context learning.",
+      "It enables LLMs to process structured tabular datasets natively without complex preprocessing pipelines.",
+      "Data scientists and machine learning engineers working with structured enterprise data are directly affected."
+    ],
+    "tags": [
+      "NVIDIA",
+      "Kumo-Labs",
+      "Tabular Data",
+      "Large Language Models"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+        "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+        "publisher": "Hugging Face"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "4e15380ee7ce05b5",
+    "title": "The judgement bubble",
+    "company": "OpenAI",
+    "source": "OpenAI News",
+    "summary": "Hemanth Asirvatham and Elliott Mokski examine the economic and practical factors that preserve a vital space for human judgment despite the capabilities of superintelligent AI. The analysis centers on how the transaction and opportunity costs associated with seeking and applying expert advice influence human decision-making. Ultimately, the authors highlight inherent limitations in automated advisory systems that prevent them from fully replacing human discretion.",
+    "summary_status": "generated",
+    "content_fingerprint": "fd0c283fbcdaf635",
+    "url": "https://openai.com/index/the-judgement-bubble",
+    "date": "2026-12-15T18:00:00+00:00",
+    "category": "Opinion",
+    "fetched_at": "2026-12-16T02:49:22.821528+00:00",
+    "topics": [
+      "Applications and Products"
+    ],
+    "source_type": "Primary Source",
+    "priority_score": 1,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Primary lab announcement from OpenAI",
+    "why_it_matters": "",
+    "key_points": [
+      "Hemanth Asirvatham and Elliott Mokski analyzed why the cost of taking advice leaves room for human judgment alongside superintelligent AI.",
+      "It demonstrates that economic and operational friction in advice consumption prevents absolute automation of decision-making processes.",
+      "Decision-makers, organizational leaders, and AI developers must navigate the balance between automated recommendations and human oversight."
+    ],
+    "tags": [
+      "AI Governance",
+      "Decision Making",
+      "Artificial Intelligence"
+    ],
+    "impact_score": 4,
+    "sources": [
+      {
+        "url": "https://openai.com/index/the-judgement-bubble",
+        "title": "The judgement bubble",
+        "publisher": "OpenAI"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "e86aae62215a24bc",
+    "title": "Dynamic Weird Machine Programming",
+    "company": "OpenAI",
+    "source": "OpenAI News",
+    "summary": "OpenAI applied GPT-6 Cyber and dynamic weird machine programming to evaluate an NGINX HTTP/2 vulnerability. The assessment demonstrates that certain security flaws can be exploited more reliably than previously assumed.",
+    "summary_status": "generated",
+    "content_fingerprint": "9e1c5d5fc2555480",
+    "url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "date": "2026-12-15T18:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-16T02:49:22.821660+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Safety and Security",
+      "Applications and Products"
+    ],
+    "source_type": "Primary Source",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability.",
+      "The findings show that specific software flaws may be significantly more exploitable than previously understood.",
+      "Security researchers, systems engineers, and maintainers of HTTP/2 servers are directly affected by these findings."
+    ],
+    "tags": [
+      "OpenAI",
+      "GPT-6 Cyber",
+      "NGINX",
+      "Vulnerability Assessment"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://openai.com/index/dynamic-weird-machine-programming",
+        "title": "Dynamic Weird Machine Programming",
+        "publisher": "OpenAI"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "c6f69cb6981c8bfd",
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "company": "Google DeepMind",
+    "source": "Google DeepMind Blog",
+    "summary": "Google is highlighting how its Gemini 4 model is being utilized by scientific researchers to accelerate discovery and data analysis. The model assists researchers by processing complex scientific datasets and streamlining computational workflows.",
+    "summary_status": "generated",
+    "content_fingerprint": "0bf7fefc1e65504e",
+    "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
+    "date": "2026-12-15T17:53:30+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-16T02:49:22.821939+00:00",
+    "topics": [
+      "Models and Releases",
+      "Applications and Products"
+    ],
+    "source_type": "Research Laboratory",
+    "priority_score": 4,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Google showcased how Gemini 4 accelerates scientific research and data analysis workflows.",
+      "It matters because advanced AI models can significantly reduce the time required to process complex scientific datasets.",
+      "Scientific researchers and computational biology or physics teams utilizing Google AI infrastructure are directly affected."
+    ],
+    "tags": [
+      "Gemini 4",
+      "Google",
+      "Scientific Research"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
+        "title": "How Gemini 4 is helping scientists accelerate their research",
+        "publisher": "Google DeepMind"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "e77b64fd43265927",
+    "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+    "company": "GitHub",
+    "source": "GitHub AI & Copilot",
+    "summary": "GitHub and Microsoft's AI for Good Lab released a new analysis showing that GitHub Copilot Fusion Max uses an estimated 41 percent less energy per attempt than the compared runner-up on Terminal-Bench 4.1. By intelligently orchestrating and selecting models dynamically rather than relying on a single model for every task, the system achieves lower energy consumption alongside strong benchmark performance.",
+    "summary_status": "generated",
+    "content_fingerprint": "1ec40f5f10978250",
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
+    "date": "2026-12-15T16:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-16T02:49:22.822351+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Open Source",
+      "Applications and Products"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "GitHub Copilot Fusion Max used an estimated 41 percent less energy and cost 58 percent less per attempt than the runner-up configuration on Terminal-Bench 4.1.",
+      "The system optimizes resource usage by dynamically orchestrating multiple models, such as using an efficient model to draft a solution and a stronger model to review it only when necessary.",
+      "Software developers, enterprise IT leaders, and AI infrastructure teams looking to reduce the operational and environmental costs of automated coding agents are directly affected."
+    ],
+    "tags": [
+      "GitHub Copilot",
+      "Microsoft",
+      "AI Agents",
+      "Terminal-Bench",
+      "Energy Efficiency"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
+        "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+        "publisher": "GitHub"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://blog.github.com/media/blog/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/cost-and-energy-per-attempt.png"
+  },
+  {
+    "id": "aaad0062b6c5af23",
+    "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
+    "company": "NVIDIA",
+    "source": "NVIDIA Developer Blog",
+    "summary": "NVIDIA introduces Nemotron 3.5 Decision to handle rapid judgment calls required by AI agents, such as tool selection and safety verification. The model aims to replace the overhead of using larger language models for bounded choices during multi-step tasks. It improves processing speed and efficiency for autonomous workflows.",
+    "summary_status": "generated",
+    "content_fingerprint": "142d92b04cbc0287",
+    "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents",
+    "date": "2026-12-15T16:00:00+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-16T02:49:22.823190+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Safety and Security",
+      "Infrastructure and Hardware"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "NVIDIA released Nemotron 3.5 Decision to optimize multi-step AI agent judgment calls.",
+      "It reduces the need for large language models to reason through simple, bounded choices, improving speed and efficiency.",
+      "AI developers and engineers building autonomous agent workflows are affected."
+    ],
+    "tags": [
+      "NVIDIA",
+      "Nemotron",
+      "AI Agents"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents",
+        "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
+        "publisher": "NVIDIA"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/agentic-ai-tech-blog-nemotron-3-5-decision-600x338-6062924.gif"
+  },
+  {
+    "id": "b0322f4778df8572",
+    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+    "company": "Hugging Face",
+    "source": "Hugging Face Blog",
+    "summary": "Ash has successfully demonstrated the control of a real robotic arm using an 8 GB Jetson device. The robot arm executes skills that were entirely learned in simulation.",
+    "summary_status": "generated",
+    "content_fingerprint": "db03d39e8a163f00",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+    "date": "2026-12-15T15:47:52+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-16T02:49:22.822121+00:00",
+    "topics": [
+      "Research and Breakthroughs"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "A real robotic arm is driven by an 8 GB Jetson using skills learned in simulation.",
+      "This demonstrates the viability of deploying simulation-trained robotic policies on edge hardware with limited memory.",
+      "Robotics engineers and developers working on edge AI and sim-to-real transfer are directly affected."
+    ],
+    "tags": [
+      "Robotics",
+      "Jetson",
+      "Simulation",
+      "Edge AI"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+        "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+        "publisher": "Hugging Face"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "a83e276b86e03943",
+    "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+    "company": "Hugging Face",
+    "source": "Hugging Face Blog",
+    "summary": "The development and evaluation of domain-adapted tabular foundation models to improve robustness and predictive performance on structured data. It examines architectural adaptations and training strategies designed to handle heterogeneous tabular datasets effectively. The findings highlight the conditions under which foundation models outperform traditional machine learning baselines on complex tabular tasks.",
+    "summary_status": "generated",
+    "content_fingerprint": "dd70df620b5f50d4",
+    "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+    "date": "2026-12-15T15:13:08+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-16T02:49:22.822175+00:00",
+    "topics": [
+      "Models and Releases",
+      "Benchmarks and Evaluations"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers developed domain-adapted tabular foundation models to improve predictive performance on structured data.",
+      "The approach establishes better generalization capabilities across heterogeneous datasets compared to traditional tabular methods.",
+      "Data scientists and machine learning engineers working with structured enterprise data are directly affected."
+    ],
+    "tags": [
+      "Foundation Models",
+      "Tabular Data",
+      "Machine Learning"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+        "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+        "publisher": "Hugging Face"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
     "id": "0b7de26635446d44",
     "title": "The Download: Teaching robots to move",
     "company": "MIT Technology Review",
@@ -46,6 +445,50 @@
     "image_url": "https://wp.technologyreview.com/wp-content/uploads/2023/06/20230509-MITSanders-0179-h.jpeg?w=840"
   },
   {
+    "id": "33f75fa8623c51b0",
+    "title": "Gemini Decision 2: A frontier decision model",
+    "company": "Google DeepMind",
+    "source": "Google DeepMind Blog",
+    "summary": "Google has announced Gemini Decision 2, a new frontier decision model designed to enhance automated reasoning and strategic planning capabilities. The model introduces advanced capabilities for complex enterprise decision-making workflows. It targets developers and organizations seeking to deploy robust decision-making AI systems.",
+    "summary_status": "generated",
+    "content_fingerprint": "aac1b1dbedbb1261",
+    "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
+    "date": "2026-12-15T09:55:26+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-16T02:49:22.821997+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Business and Industry"
+    ],
+    "source_type": "Research Laboratory",
+    "priority_score": 7,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Google released Gemini Decision 2, a frontier model focused on automated reasoning and strategic planning.",
+      "It improves complex enterprise decision-making workflows by integrating advanced reasoning capabilities.",
+      "Developers and enterprise organizations deploying AI decision systems are directly affected."
+    ],
+    "tags": [
+      "Google",
+      "Gemini Decision 2",
+      "AI Decision Making",
+      "Reasoning Models"
+    ],
+    "impact_score": 8,
+    "sources": [
+      {
+        "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
+        "title": "Gemini Decision 2: A frontier decision model",
+        "publisher": "Google DeepMind"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
     "id": "47d388dc203a7173",
     "title": "AI taught robots to think. Now they need to learn to move.",
     "company": "MIT Technology Review",
@@ -82,6 +525,94 @@
         "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move",
         "title": "AI taught robots to think. Now they need to learn to move.",
         "publisher": "MIT Technology Review"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "4e8d7ac29fe69b03",
+    "title": "How Meesho lets AI clear low-risk pull requests",
+    "company": "OpenAI",
+    "source": "OpenAI News",
+    "summary": "Meesho has implemented an automated code review system built using GPT-6.1 Sol and the Codex SDK to identify proven bugs and flag high-risk code changes. The tool specifically targets low-risk pull requests to streamline the overall review workflow.",
+    "summary_status": "generated",
+    "content_fingerprint": "12e42b9703b9b165",
+    "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+    "date": "2026-12-15T08:00:00+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-16T02:49:22.821786+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools"
+    ],
+    "source_type": "Primary Source",
+    "priority_score": 4,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Meesho deployed an automated code review system utilizing GPT-6.1 Sol and the Codex SDK to evaluate pull requests.",
+      "The system automates the detection of proven bugs and isolates higher-risk modifications for manual human oversight, reducing review bottlenecks.",
+      "Software engineers and development teams at Meesho are directly affected by this automated code pipeline."
+    ],
+    "tags": [
+      "Meesho",
+      "GPT-6.1 Sol",
+      "Codex SDK",
+      "Code Review",
+      "AI Agents"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+        "title": "How Meesho lets AI clear low-risk pull requests",
+        "publisher": "OpenAI"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "297804c941d40c1c",
+    "title": "AI use is accelerating. So is the gap between companies.",
+    "company": "OpenAI",
+    "source": "OpenAI News",
+    "summary": "Enterprise AI adoption more than doubled in 2026, driven by the proliferation of AI agents across various industries. The widening gap between frontier firms and others highlights the need for strategic preparation for agentic enterprises heading into 2027.",
+    "summary_status": "generated",
+    "content_fingerprint": "d7821c26c559ee90",
+    "url": "https://openai.com/index/enterprise-ai-in-2027",
+    "date": "2026-12-15T06:00:00+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-16T02:49:22.821727+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Business and Industry"
+    ],
+    "source_type": "Primary Source",
+    "priority_score": 1,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Primary lab announcement from OpenAI",
+    "why_it_matters": "",
+    "key_points": [
+      "Enterprise AI use more than doubled in 2026 with widespread deployment of AI agents.",
+      "A growing performance and capability gap is emerging between frontier firms and lagging competitors.",
+      "Enterprise leaders and organizations preparing for 2027 must adapt to increasingly agentic business operations."
+    ],
+    "tags": [
+      "AI Agents",
+      "Enterprise AI",
+      "Business Strategy"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://openai.com/index/enterprise-ai-in-2027",
+        "title": "AI use is accelerating. So is the gap between companies.",
+        "publisher": "OpenAI"
       }
     ],
     "summary_provider": "gemini",
@@ -180,21 +711,23 @@
     "title": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.AI (Artificial Intelligence)",
-    "summary": "[Automated summary unavailable] arXiv:2612.19067v1 Announce Type: new Abstract: Managing cloud infrastructure requires substantial expertise and operational effort, motivating automation with AI agents. As cloud infrastructure is…",
-    "summary_status": "publisher_excerpt",
-    "content_fingerprint": "",
+    "summary": "Researchers introduced CloudGym, a benchmark designed to evaluate cloud management AI agents in live, shared cloud infrastructure with concurrent participants. Testing revealed that frontier agents struggle significantly with coordination, with the top model dropping from a 97.1% pass rate in isolated execution down to 34.3% on CloudGym. The open-source benchmark includes 102 cases spanning 19 AWS services and utilizes semantic oracles to verify outcomes against task intent.",
+    "summary_status": "generated",
+    "content_fingerprint": "d5eea8cf762025ab",
     "url": "https://arxiv.org/abs/2612.19067",
     "date": "2026-12-15T05:00:00+00:00",
-    "category": "Research",
-    "fetched_at": "2026-12-15T14:34:23.052665+00:00",
+    "category": "Benchmark",
+    "fetched_at": "2026-12-16T02:49:22.822920+00:00",
     "topics": [
+      "Models and Releases",
       "AI Agents",
-      "Research and Breakthroughs"
+      "Benchmarks and Evaluations",
+      "Applications and Products"
     ],
     "source_type": "Research or Preprint",
-    "priority_score": 2,
-    "priority_label": "Worth a Look",
-    "priority_explanation": "Original research or technical finding",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
     "why_it_matters": "",
     "sources": [
       {
@@ -204,10 +737,20 @@
       }
     ],
     "key_points": [
-      "CloudGym was introduced on arXiv as a new evaluation framework for testing AI agents on shared cloud infrastructure management.",
-      "It addresses the operational challenges and high expertise required to automate modern cloud environments.",
-      "Cloud engineers, AI researchers, and developers building autonomous infrastructure agents are directly affected."
-    ]
+      "CloudGym was introduced as a new benchmark for evaluating AI agents managing live, shared cloud infrastructure with concurrent participants across 19 AWS services.",
+      "Frontier AI agents showed a massive drop in performance on CloudGym compared to isolated execution, proving that multi-agent coordination in shared environments remains a major bottleneck.",
+      "Cloud infrastructure engineers, AI researchers, and developers of autonomous cloud management agents are directly affected by these evaluation findings and tooling."
+    ],
+    "tags": [
+      "CloudGym",
+      "AI Agents",
+      "Cloud Infrastructure",
+      "Benchmark",
+      "AWS"
+    ],
+    "impact_score": 7,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "d8356c3310adc2b8",
@@ -306,18 +849,18 @@
     "title": "Development and Empirical Evaluation of an LLM-Based Review Support System for University Mathematics Entrance Examinations",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.AI (Artificial Intelligence)",
-    "summary": "[Automated summary unavailable] arXiv:2612.19215v1 Announce Type: new Abstract: We developed EXAMCHECKER, a large language model (LLM)-based review support system for mathematics entrance examination problems. It divides review…",
-    "summary_status": "publisher_excerpt",
-    "content_fingerprint": "",
+    "summary": "Researchers developed EXAMCHECKER, an LLM-based review support system for university mathematics entrance exams using models like Qwen3.8:27B and GPT-6 Luna. Evaluating 24 exam problems and mutation cases showed a 0% false positive rate for both models, while GPT-6 Luna outperformed Qwen3.8:27B in defect detection. The findings highlight the viability and current limitations of using LLMs for entrance examination quality assurance and review operations.",
+    "summary_status": "generated",
+    "content_fingerprint": "9d014db3642c4520",
     "url": "https://arxiv.org/abs/2612.19215",
     "date": "2026-12-15T05:00:00+00:00",
     "category": "Research",
-    "fetched_at": "2026-12-15T14:34:23.052832+00:00",
+    "fetched_at": "2026-12-16T02:49:22.822988+00:00",
     "topics": [
       "Models and Releases",
-      "Coding and Developer Tools",
       "Research and Breakthroughs",
-      "Benchmarks and Evaluations"
+      "Benchmarks and Evaluations",
+      "Applications and Products"
     ],
     "source_type": "Research or Preprint",
     "priority_score": 5,
@@ -332,10 +875,20 @@
       }
     ],
     "key_points": [
-      "EXAMCHECKER, an LLM-based review support system for mathematics entrance examinations, was developed and empirically evaluated.",
-      "The system addresses complex mathematical problem review by dividing the evaluation process, improving verification workflows for entrance exams.",
-      "University admissions teams, educators, and institutions processing mathematics entrance examinations are directly affected."
-    ]
+      "EXAMCHECKER, an LLM-based math exam review system, was evaluated using Qwen3.8:27B and GPT-6 Luna across 24 university entrance exam problems and mutation cases.",
+      "Both models achieved a 0% false positive rate in mathematical assessments, though GPT-6 Luna successfully detected all introduced mathematical defects while Qwen3.8:27B occasionally missed some.",
+      "University examination boards and educational assessment developers are affected by these findings on LLM-assisted review workflows."
+    ],
+    "tags": [
+      "EXAMCHECKER",
+      "LLM Review System",
+      "Mathematics Education",
+      "Qwen3.8:27B",
+      "GPT-6 Luna"
+    ],
+    "impact_score": 5,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "bd5bbee8ec7f4698",
@@ -831,22 +1384,24 @@
     "title": "LuckySpec: Window-Aware Expert Pruning for Speculative Decoding in Sparse Mixture-of-Experts Models",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.LG (Machine Learning)",
-    "summary": "[Automated summary unavailable] arXiv:2612.19204v1 Announce Type: new Abstract: Speculative verification in sparse mixture-of-experts (MoE) language models activates an expanding union of distinct experts as the verification…",
-    "summary_status": "publisher_excerpt",
-    "content_fingerprint": "",
+    "summary": "Researchers introduce LuckySpec, a training-free verification framework featuring CoPrune and DriftGuard designed to optimize speculative decoding in sparse mixture-of-experts language models. Evaluations on hardware like the NVIDIA RTX PRO 6000 and NVIDIA L4 demonstrate that LuckySpec increases decode throughput by up to 33.0% and cuts PCIe misses by 86.2% while maintaining competitive task accuracy. This approach mitigates the memory traffic overhead caused by activating expanding unions of distinct experts during the verification window.",
+    "summary_status": "generated",
+    "content_fingerprint": "47354ea27742da6d",
     "url": "https://arxiv.org/abs/2612.19204",
     "date": "2026-12-15T05:00:00+00:00",
     "category": "Research",
-    "fetched_at": "2026-12-15T14:34:23.053716+00:00",
+    "fetched_at": "2026-12-16T02:49:22.823061+00:00",
     "topics": [
       "Models and Releases",
       "Coding and Developer Tools",
-      "Research and Breakthroughs"
+      "Benchmarks and Evaluations",
+      "Infrastructure and Hardware",
+      "Applications and Products"
     ],
     "source_type": "Research or Preprint",
-    "priority_score": 2,
-    "priority_label": "Worth a Look",
-    "priority_explanation": "Original research or technical finding",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
     "why_it_matters": "",
     "sources": [
       {
@@ -856,10 +1411,19 @@
       }
     ],
     "key_points": [
-      "LuckySpec was introduced as a window-aware expert pruning technique for speculative decoding in sparse mixture-of-experts models.",
-      "It addresses the computational bottleneck caused by the expanding union of activated experts during the verification phase.",
-      "Developers and researchers deploying sparse mixture-of-experts language models can achieve higher inference efficiency."
-    ]
+      "LuckySpec was introduced as a training-free verification framework using CoPrune for expert pruning and DriftGuard for draft acceptance relaxation.",
+      "It increases decode throughput by 18.7-33.0% and reduces PCIe misses by 86.2% while preserving baseline accuracy on benchmarks like GSM8K, HumanEval, and MATH-500.",
+      "Developers and researchers deploying large sparse mixture-of-experts language models on memory-constrained GPUs benefit from reduced memory traffic and improved batch serving performance."
+    ],
+    "tags": [
+      "Speculative Decoding",
+      "Mixture-of-Experts",
+      "Model Pruning",
+      "Large Language Models"
+    ],
+    "impact_score": 7,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "4f9397b8a30b738b",
@@ -950,6 +1514,50 @@
         "url": "https://arxiv.org/abs/2612.19212",
         "title": "Quantifying Identity Leakage in Repeated-Measurement Machine Learning",
         "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "b8d15c129b8995d5",
+    "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+    "company": "Hugging Face",
+    "source": "Hugging Face Blog",
+    "summary": "The developer has open-sourced three lightweight Text-to-Speech models named Phonon, ranging in size from 12 MB to 22 MB. These ultra-small models are designed for efficient local deployment and resource-constrained environments. Developers and embedded systems engineers can now integrate these compact speech synthesis solutions into their applications.",
+    "summary_status": "generated",
+    "content_fingerprint": "fc5a4d26bb83001b",
+    "url": "https://huggingface.co/blog/phonon-small",
+    "date": "2026-12-15T00:00:00+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-16T02:49:22.822295+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Applications and Products"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Three new open-source Text-to-Speech models ranging from 12 MB to 22 MB in size were released.",
+      "The ultra-small footprint enables local speech synthesis on resource-constrained hardware without cloud dependencies.",
+      "Developers, embedded systems engineers, and application builders targeting edge devices are directly affected."
+    ],
+    "tags": [
+      "Text-to-Speech",
+      "Open-Source",
+      "Audio AI",
+      "Edge AI"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://huggingface.co/blog/phonon-small",
+        "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+        "publisher": "Hugging Face"
       }
     ],
     "summary_provider": "gemini",
