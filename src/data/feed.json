@@ -1,16 +1,106 @@
 [
   {
+    "id": "426d0015ac991523",
+    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+    "company": "Google DeepMind",
+    "source": "Google DeepMind Blog",
+    "summary": "Google introduced Gemini Live 1 and Gemini Live Duplex 1 to advance natural, real-time conversational capabilities in artificial intelligence. These models aim to reduce latency and improve contextual responsiveness during voice interactions. Developers and users interacting with voice-based AI assistants will experience more fluid dialogues.",
+    "summary_status": "generated",
+    "content_fingerprint": "ed59883b2bf066f9",
+    "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+    "date": "2026-12-16T20:03:38+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-17T00:42:06.653627+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Applications and Products"
+    ],
+    "source_type": "Research Laboratory",
+    "priority_score": 4,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Google announced Gemini Live 1 and Gemini Live Duplex 1 for enhanced natural voice conversations.",
+      "The update reduces conversational latency and improves the fluidity of real-time AI interactions.",
+      "End users and developers utilizing Google's conversational AI interfaces are directly affected."
+    ],
+    "tags": [
+      "Google",
+      "Gemini Live",
+      "Conversational AI",
+      "Voice Assistants"
+    ],
+    "impact_score": 8,
+    "sources": [
+      {
+        "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+        "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+        "publisher": "Google DeepMind"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "67bf134bd7d8d1f6",
+    "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+    "company": "Ars Technica",
+    "source": "Ars Technica – AI",
+    "summary": "Google has agreed to a $1 billion settlement with the Federal Trade Commission regarding allegations that it deceptively rolled out Gemini to users under 13 and improperly collected children's data. As part of the settlement, Google must reverse its previous stance and allow parents and schools to use its search engine without AI features. The decision follows widespread objections from parents and calls for AI moratoriums in public school systems.",
+    "summary_status": "generated",
+    "content_fingerprint": "e96cab0f9a291c1a",
+    "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools",
+    "date": "2026-12-16T17:49:10+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-17T00:42:06.653997+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Applications and Products"
+    ],
+    "source_type": "Independent Reporting",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "key_points": [
+      "Google agreed to pay $1 billion to settle FTC claims regarding Gemini deployments to users under 13 and unauthorized child data collection.",
+      "The settlement forces Google to reverse its non-negotiable stance and provide an option to disable AI search modes for schools and parents.",
+      "Public school systems, parents, and Google are directly affected by the shift in AI policy within educational search tools."
+    ],
+    "tags": [
+      "Google",
+      "Gemini",
+      "FTC",
+      "AI Search",
+      "Education"
+    ],
+    "impact_score": 8,
+    "sources": [
+      {
+        "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools",
+        "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+        "publisher": "Ars Technica"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-500x500-1794505063.jpeg"
+  },
+  {
     "id": "59bc889e8b953000",
     "title": "How to use evals to make GitHub Copilot more effective",
     "company": "GitHub",
     "source": "GitHub AI & Copilot",
-    "summary": "[Automated summary unavailable] You use skills to get GitHub Copilot to handle your recurring tasks. But how do you know a skill actually gets every part of the job right, with different inputs and different models? An eval checks…",
-    "summary_status": "publisher_excerpt",
-    "content_fingerprint": "",
+    "summary": "This article outlines a guide for using GitHub Copilot Evals to test and refine recurring tasks handled by GitHub Copilot skills. It explains how to define task expectations, run evaluations via chat or the Copilot Evals Canvas, and compare model performance against success criteria.",
+    "summary_status": "generated",
+    "content_fingerprint": "a5773bbc4a220f0a",
     "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
     "date": "2026-12-16T17:31:44+00:00",
     "category": "Product Release",
-    "fetched_at": "2026-12-16T17:47:52.351901+00:00",
+    "fetched_at": "2026-12-17T00:42:06.653812+00:00",
     "topics": [
       "Models and Releases",
       "Coding and Developer Tools",
@@ -19,8 +109,8 @@
       "Applications and Products"
     ],
     "source_type": "Technical Publication",
-    "priority_score": 3,
-    "priority_label": "Must Know",
+    "priority_score": 6,
+    "priority_label": "Deep Dive",
     "priority_explanation": "Announces a model or architecture capability",
     "why_it_matters": "",
     "sources": [
@@ -31,10 +121,18 @@
       }
     ],
     "key_points": [
-      "Evaluations are used to test whether GitHub Copilot skills correctly handle recurring tasks with various inputs and models.",
-      "Using evals provides measurable validation of Copilot skill performance before deploying them to production workflows.",
-      "Software developers utilizing GitHub Copilot and custom skills for automation tasks are directly affected."
-    ]
+      "GitHub Copilot introduced an evals feature allowing developers to create, run, and review evaluations for custom skills by chatting or using the Copilot Evals Canvas.",
+      "It allows users to systematically test skill accuracy, compare performance across different AI models, and grade outputs against predefined success criteria.",
+      "Software developers and engineers who use GitHub Copilot skills for recurring workflow tasks are directly affected."
+    ],
+    "tags": [
+      "GitHub Copilot",
+      "AI Agents",
+      "Developer Tools"
+    ],
+    "impact_score": 5,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "b1d1beb3ba17b007",
