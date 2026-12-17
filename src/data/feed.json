@@ -1,5 +1,319 @@
 [
   {
+    "id": "fcf327afe5310e74",
+    "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+    "company": "Ars Technica",
+    "source": "Ars Technica – AI",
+    "summary": "OpenAI has delayed the release of its rumored smart speaker device to March or April 2027 at the earliest due to supply chain complexities. The doughnut-shaped, battery-powered gadget is expected to feature ChatGPT voice capabilities and cost over $300 while under consideration for potential business applications. Reports indicate the hardware will feature moving parts and advanced model integration for higher interactivity.",
+    "summary_status": "generated",
+    "content_fingerprint": "2f396490b387133b",
+    "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use",
+    "date": "2026-12-17T21:45:45+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-17T22:40:32.967204+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Applications and Products"
+    ],
+    "source_type": "Independent Reporting",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "key_points": [
+      "OpenAI delayed the launch of its rumored smart speaker device to early 2027 due to supply chain complexities.",
+      "The delay allows the company to reevaluate potential business use cases for the hardware, which is expected to cost over $300.",
+      "Hardware developers, enterprise customers, and consumers interested in OpenAI consumer electronics are affected."
+    ],
+    "tags": [
+      "OpenAI",
+      "Smart Speaker",
+      "Hardware",
+      "ChatGPT"
+    ],
+    "impact_score": 4,
+    "sources": [
+      {
+        "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use",
+        "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+        "publisher": "Ars Technica"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309291557-500x500.jpg"
+  },
+  {
+    "id": "ff7a1c75cdc29f12",
+    "title": "OpenCode v2.6.3",
+    "company": "OpenCode",
+    "source": "OpenCode Updates",
+    "summary": "OpenCode version 2.6.3 restores the Home view to the desktop sidebar and titlebar, centralizing project sessions and moving settings management. The release also includes web UI authentication fixes, Linux Wayland state persistence improvements, and core bug fixes for agent scratchpad directories and persistent terminals.",
+    "summary_status": "generated",
+    "content_fingerprint": "a323fa607cc6d041",
+    "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.3",
+    "date": "2026-12-17T20:43:56+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-17T22:40:32.969378+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Coding and Developer Tools"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "OpenCode released version 2.6.3, introducing UI restorations like the Home view, experimental MCP Apps frontend support, and various desktop improvements.",
+      "The update improves stability and workflow efficiency by fixing web UI authentication, Linux browser window state retention, and prompt caching during compaction.",
+      "Developers and users utilizing the OpenCode desktop application, web UI, and Linux/macOS environments are affected by these usability and bug fixes."
+    ],
+    "tags": [
+      "OpenCode",
+      "Model Context Protocol",
+      "Desktop Application",
+      "Linux",
+      "Web UI"
+    ],
+    "impact_score": 4,
+    "sources": [
+      {
+        "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.3",
+        "title": "OpenCode v2.6.3",
+        "publisher": "OpenCode"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "26040c66e29ca444",
+    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+    "company": "Hugging Face",
+    "source": "Hugging Face Blog",
+    "summary": "Developers integrated segmentation and text-free pointing capabilities into vLLM specifically to support the Molmo 3 model architecture. This integration enables efficient inference for advanced vision-language features directly within the vLLM serving framework. Practitioners deploying multimodal AI models benefit from enhanced output modalities and improved serving performance.",
+    "summary_status": "generated",
+    "content_fingerprint": "938f81864af9a588",
+    "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "date": "2026-12-17T19:24:18+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-17T22:40:32.966623+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 6,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Segmentation and text-free pointing capabilities were added to vLLM for Molmo 3.",
+      "It enables efficient high-throughput serving of advanced vision-language features.",
+      "AI developers and engineers deploying multimodal vision models are directly affected."
+    ],
+    "tags": [
+      "vLLM",
+      "Molmo 3",
+      "Multimodal AI",
+      "Computer Vision"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+        "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+        "publisher": "Hugging Face"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "c82d37e8426a35b4",
+    "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+    "company": "Ars Technica",
+    "source": "Ars Technica – AI",
+    "summary": "LG announced AIbyMe, a new Windows 11 software application designed to integrate chatbots like OpenAI's ChatGPT and Google's Gemini directly into its upcoming monitors. The software utilizes a dedicated screen section called SideStage to display chatbot responses alongside applications such as spreadsheets or games. AIbyMe is scheduled for release next year on three specific LG monitors, including the UltraGear evo GX9.",
+    "summary_status": "generated",
+    "content_fingerprint": "6e4c11a4679b6693",
+    "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors",
+    "date": "2026-12-17T19:18:22+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-17T22:40:32.967290+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Applications and Products"
+    ],
+    "source_type": "Independent Reporting",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "LG introduced the AIbyMe Windows 11 software to integrate ChatGPT and Gemini directly onto dedicated monitor sections called SideStage.",
+      "This feature enables simultaneous viewing of chatbot responses alongside productivity tools or games without window management friction.",
+      "Users of upcoming 2027 LG monitor models, specifically the UltraGear evo GX9, UltraFine evo, and the 44G900C, are affected."
+    ],
+    "tags": [
+      "LG",
+      "OpenAI",
+      "Google Gemini",
+      "Windows 11"
+    ],
+    "impact_score": 4,
+    "sources": [
+      {
+        "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors",
+        "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+        "publisher": "Ars Technica"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/assets_MS2055650_000001_261216_45GX950C_Key-Visual-ID-ce462727d38b-500x500.jpg"
+  },
+  {
+    "id": "ee706ac258555a12",
+    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+    "company": "Hugging Face",
+    "source": "Hugging Face Blog",
+    "summary": "Granite Switch 4.1.2 has been released, introducing a specialized framework for augmenting frontier models. This update aims to improve routing efficiency and architectural performance when combining Granite models with existing foundation systems. Developers and enterprise AI architects can leverage this integration to optimize model utilization.",
+    "summary_status": "generated",
+    "content_fingerprint": "960c20e88589ea4b",
+    "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "date": "2026-12-17T17:52:43+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-17T22:40:32.966713+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Business and Industry"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Granite Switch 4.1.2 was released to augment frontier models using Granite switch technology.",
+      "It enhances model routing and performance optimization for complex deployment architectures.",
+      "Enterprise AI developers and system architects utilizing frontier models are directly affected."
+    ],
+    "tags": [
+      "Granite Switch",
+      "Product Release",
+      "Model Architecture",
+      "AI Infrastructure"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+        "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+        "publisher": "Hugging Face"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "87588e29dd0215bb",
+    "title": "Global post-election report",
+    "company": "OpenAI",
+    "source": "OpenAI News",
+    "summary": "OpenAI published a post-election report reviewing how ChatGPT assisted voters in accessing reliable information during 2026. The report details company efforts aimed at mitigating AI misuse and safeguarding election systems.",
+    "summary_status": "generated",
+    "content_fingerprint": "573f08fe7f1fe784",
+    "url": "https://openai.com/index/global-post-election-report",
+    "date": "2026-12-17T17:00:00+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-17T22:40:32.966466+00:00",
+    "topics": [
+      "Models and Releases",
+      "Applications and Products"
+    ],
+    "source_type": "Primary Source",
+    "priority_score": 1,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Primary lab announcement from OpenAI",
+    "why_it_matters": "",
+    "key_points": [
+      "OpenAI released a review detailing ChatGPT's role in helping voters find reliable information and preventing AI misuse during the 2026 elections.",
+      "The findings provide insight into the practical effectiveness of platform safety measures deployed during major democratic elections.",
+      "Voters, platform developers, and election integrity organizations are affected by these post-election security evaluations."
+    ],
+    "tags": [
+      "OpenAI",
+      "ChatGPT",
+      "Elections",
+      "AI Safety"
+    ],
+    "impact_score": 4,
+    "sources": [
+      {
+        "url": "https://openai.com/index/global-post-election-report",
+        "title": "Global post-election report",
+        "publisher": "OpenAI"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "8483b1efd9a4276f",
+    "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
+    "company": "NVIDIA",
+    "source": "NVIDIA Developer Blog",
+    "summary": "Torch-TensorRT-RTX helps reduce inference latency for diffusion models running on RTX GPUs by optimizing sequential forward passes. This optimization improves the responsiveness of generative visual AI applications like text-to-image and video restoration.",
+    "summary_status": "generated",
+    "content_fingerprint": "9a8f27bf09d9ed87",
+    "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx",
+    "date": "2026-12-17T16:00:00+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-17T22:40:32.969310+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Torch-TensorRT-RTX was introduced to optimize diffusion model inference latency on RTX GPUs.",
+      "It directly accelerates multi-billion-parameter transformer forward passes, which dictate the speed and user experience of generative visual AI tools.",
+      "Developers and users running text-to-image, image editing, and video restoration applications on RTX hardware are affected."
+    ],
+    "tags": [
+      "Diffusion Models",
+      "TensorRT",
+      "RTX GPUs",
+      "Generative AI"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx",
+        "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
+        "publisher": "NVIDIA"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/torch-tensorrt-rtx-diffusion-featured-768x432.png"
+  },
+  {
     "id": "ab15a12adbc37c83",
     "title": "The Download: AI’s year in 10 charts",
     "company": "MIT Technology Review",
@@ -95,16 +409,18 @@
     "title": "Open models had a moment this year: Here's what you need to know about them.",
     "company": "Ars Technica",
     "source": "Ars Technica – AI",
-    "summary": "[Automated summary unavailable] There's no question that open source AI had a moment in 2026. As we enter another year that may bring further development and deployment of open models, it's worth taking stock of what open source…",
-    "summary_status": "publisher_excerpt",
-    "content_fingerprint": "",
+    "summary": "Throughout 2026, the artificial intelligence industry experienced a significant shift toward open-weights models as organizations sought alternatives to expensive proprietary APIs. Driven by rising token costs and competitive performance from Chinese frontier labs, enterprises increasingly piloted open models to improve inference economics despite ongoing debates over true open-source definitions.",
+    "summary_status": "generated",
+    "content_fingerprint": "2619799b5d4b5b88",
     "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them",
     "date": "2026-12-17T12:00:05+00:00",
     "category": "News",
-    "fetched_at": "2026-12-17T14:05:29.681660+00:00",
+    "fetched_at": "2026-12-17T22:40:32.967373+00:00",
     "topics": [
       "Models and Releases",
-      "Open Source"
+      "Business and Industry",
+      "Open Source",
+      "Infrastructure and Hardware"
     ],
     "source_type": "Independent Reporting",
     "priority_score": 3,
@@ -120,10 +436,19 @@
     ],
     "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/open-models-year-2026-500x500.jpg",
     "key_points": [
-      "Open-source AI models gained significant traction and widespread attention throughout 2026.",
-      "Evaluating the state of open models provides insight into future deployment trends and ecosystem maturity.",
-      "Developers, researchers, and enterprises utilizing open-source artificial intelligence are affected by these ecosystem shifts."
-    ]
+      "Open-weights models achieved significant market adoption in 2026 as high token costs for proprietary models forced companies to reevaluate their infrastructure economics.",
+      "The trend matters because open models from frontier labs demonstrated performance comparable to leading closed models at a fraction of the inference cost.",
+      "Enterprise developers, AI startups, and proprietary model providers are directly impacted by this shifting economic balance."
+    ],
+    "tags": [
+      "Open-Source AI",
+      "Open-Weights Models",
+      "Inference Costs",
+      "AI Economics"
+    ],
+    "impact_score": 6,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "da82f599e542f574",
@@ -445,17 +770,17 @@
     "title": "Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.AI (Artificial Intelligence)",
-    "summary": "[Automated summary unavailable] arXiv:2612.25247v1 Announce Type: new Abstract: Conventional technology computer-aided design (TCAD) automation faces challenges arising from complex scripting syntax and demanding debugging…",
-    "summary_status": "publisher_excerpt",
-    "content_fingerprint": "",
+    "summary": "Researchers introduce a template-driven general-purpose coding-agent paradigm for closed-loop technology computer-aided design (TCAD) device optimization. By combining executable device templates with autonomous coding agents, the system performs iterative code editing, simulation execution, and error recovery without human intervention. The approach successfully automates the optimization of nanosheet and SiGe fin field-effect transistor devices.",
+    "summary_status": "generated",
+    "content_fingerprint": "07eaa849ed4b047a",
     "url": "https://arxiv.org/abs/2612.25247",
     "date": "2026-12-17T05:00:00+00:00",
     "category": "Research",
-    "fetched_at": "2026-12-17T14:05:29.682679+00:00",
+    "fetched_at": "2026-12-17T22:40:32.967950+00:00",
     "topics": [
       "AI Agents",
       "Coding and Developer Tools",
-      "Research and Breakthroughs"
+      "Applications and Products"
     ],
     "source_type": "Research or Preprint",
     "priority_score": 2,
@@ -468,23 +793,37 @@
         "title": "Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization",
         "publisher": "arXiv (Cornell University)"
       }
-    ]
+    ],
+    "key_points": [
+      "A template-driven general-purpose coding agent was developed to automate closed-loop TCAD device optimization without domain-specific fine-tuning.",
+      "This approach eliminates the laborious preliminary data preparation and fixed prompting workflows previously required for natural-language-driven TCAD automation.",
+      "Semiconductor device engineers and researchers working on TCAD automation for architectures like nanosheet and SiGe finFETs are directly affected."
+    ],
+    "tags": [
+      "TCAD",
+      "AI Agents",
+      "Semiconductor Design",
+      "Optimization"
+    ],
+    "impact_score": 7,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "131518bea8fe3daf",
     "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.AI (Artificial Intelligence)",
-    "summary": "[Automated summary unavailable] arXiv:2612.25282v1 Announce Type: new Abstract: Recursive self-improvement (RSI) enables AI agents to revise their own configurations using feedback on their behavior, offering a path to automated…",
-    "summary_status": "publisher_excerpt",
-    "content_fingerprint": "",
+    "summary": "The authors introduce RoVeRSI, a rolling-verified recursive self-improvement workflow designed to enable AI agents to continually evolve using noisy feedback from batched data streams. RoVeRSI evaluates proposed changes on subsequent tasks without relying on a separate source of clean supervision, mitigating the risk of rewarding errors. Experiments demonstrate that RoVeRSI achieves higher held-out performance compared to baseline recursive self-improvement methods.",
+    "summary_status": "generated",
+    "content_fingerprint": "9611356cb6de0f9b",
     "url": "https://arxiv.org/abs/2612.25282",
     "date": "2026-12-17T05:00:00+00:00",
     "category": "Research",
-    "fetched_at": "2026-12-17T14:05:29.682715+00:00",
+    "fetched_at": "2026-12-17T22:40:32.968041+00:00",
     "topics": [
       "AI Agents",
-      "Research and Breakthroughs"
+      "Benchmarks and Evaluations"
     ],
     "source_type": "Research or Preprint",
     "priority_score": 2,
@@ -499,32 +838,43 @@
       }
     ],
     "key_points": [
-      "Introduced RoVeRSI, a framework for recursive self-improvement from noisy feedback in batched data streams.",
-      "Provides a method for AI agents to reliably revise their configurations despite imperfect environmental feedback.",
-      "Affects researchers and practitioners developing self-improving AI agents and automated configuration systems."
-    ]
+      "RoVeRSI was introduced as a rolling-verified workflow for recursive self-improvement that operates on noisy feedback streams without requiring clean supervision.",
+      "It allows AI agents to continually evolve and maintain high held-out performance in dynamic industrial settings by verifying proposed changes on subsequent tasks.",
+      "Researchers, developers, and practitioners deploying AI agents in industrial systems facing changing operating conditions and noisy user feedback are affected."
+    ],
+    "tags": [
+      "Recursive Self-Improvement",
+      "AI Agents",
+      "Continual Learning",
+      "RoVeRSI"
+    ],
+    "impact_score": 7,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "bf83c384384f829e",
     "title": "Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.AI (Artificial Intelligence)",
-    "summary": "[Automated summary unavailable] arXiv:2612.25352v1 Announce Type: new Abstract: Language agents manage two categories of context: Memory holds what the agent knows (Park et al., 2023; Packer et al., 2023), and Skills hold how it…",
-    "summary_status": "publisher_excerpt",
-    "content_fingerprint": "",
+    "summary": "Researchers propose Frames as a third category of agent context alongside memory and skills to manage prompt cache economics in long-running language agents. An empirical analysis of 206,753 model calls shows that while 89.9% of tokens are served from cache, cache writes drive 54 to 68% of total input spend due to frequent rewrites. The proposed Frame architecture introduces byte-stable prompt prefixes, sharing policies, cost ledgers, and replay evaluations defined via a declarative FRAME.md file.",
+    "summary_status": "generated",
+    "content_fingerprint": "6451fafd6f6fbf42",
     "url": "https://arxiv.org/abs/2612.25352",
     "date": "2026-12-17T05:00:00+00:00",
     "category": "Research",
-    "fetched_at": "2026-12-17T14:05:29.682753+00:00",
+    "fetched_at": "2026-12-17T22:40:32.968141+00:00",
     "topics": [
+      "Models and Releases",
       "AI Agents",
       "Coding and Developer Tools",
-      "Research and Breakthroughs"
+      "Benchmarks and Evaluations",
+      "Applications and Products"
     ],
     "source_type": "Research or Preprint",
-    "priority_score": 2,
-    "priority_label": "Worth a Look",
-    "priority_explanation": "Original research or technical finding",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
     "why_it_matters": "",
     "sources": [
       {
@@ -534,25 +884,37 @@
       }
     ],
     "key_points": [
-      "Frames is proposed as a third category of agent context leveraging the prompt cache alongside traditional memory and skills.",
-      "It establishes a new architectural paradigm for how language agents manage and structure context during execution.",
-      "AI researchers and developers building language agent architectures are directly affected by this new categorization."
-    ]
+      "Proposed Frames as a new category of agent context to govern prompt cache costs, operating alongside traditional memory and skills.",
+      "Demonstrated through analysis of 206,753 model calls that cache writes account for 54-68% of input spend despite high cache hit rates.",
+      "Impacts developers and system architects building long-running coding and productivity language agents by introducing declarative byte-stable prompt prefixes and cost ledgers."
+    ],
+    "tags": [
+      "AI Agents",
+      "Prompt Caching",
+      "Language Models",
+      "Context Management"
+    ],
+    "impact_score": 6,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "90cbaa6d53f36667",
     "title": "Toposes as Bridges for Verifying Semantic Interoperability Across Lifecycle Bill-of-Materials Views",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.AI (Artificial Intelligence)",
-    "summary": "[Automated summary unavailable] arXiv:2612.25357v1 Announce Type: new Abstract: This paper introduces a symbolic AI workflow that combines knowledge representation (geometric theories, bridge morphisms) with automated reasoning…",
-    "summary_status": "publisher_excerpt",
-    "content_fingerprint": "",
+    "summary": "This paper presents a symbolic AI workflow combining geometric theories, bridge morphisms, and SMT solving to verify semantic interoperability across engineering, manufacturing, and service Bill-of-Materials views. The approach encodes schemas as geometric theories to guarantee meaning preservation or localize obstructions under stated conditions. Evaluated across three layers including an aerospace-style case study and a NIST benchmark, the method achieved median runtimes under 204.9 ms and supported exact correspondence in 93.3% of NIST runs.",
+    "summary_status": "generated",
+    "content_fingerprint": "7fe036082d6bfae7",
     "url": "https://arxiv.org/abs/2612.25357",
     "date": "2026-12-17T05:00:00+00:00",
     "category": "Research",
-    "fetched_at": "2026-12-17T14:05:29.682788+00:00",
+    "fetched_at": "2026-12-17T22:40:32.968227+00:00",
     "topics": [
-      "Research and Breakthroughs"
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
     ],
     "source_type": "Research or Preprint",
     "priority_score": 5,
@@ -567,25 +929,37 @@
       }
     ],
     "key_points": [
-      "A symbolic AI workflow was introduced that combines geometric theories, bridge morphisms, and automated reasoning for lifecycle bill-of-materials views.",
-      "It provides a formal method to verify semantic interoperability and consistency across disparate data perspectives using toposes.",
-      "Systems engineers and software developers working with complex product lifecycles and bill-of-materials systems are directly affected."
-    ]
+      "A symbolic AI workflow was introduced that uses geometric theories and SMT solving to verify semantic correspondences and diagnose failures between heterogeneous Bill-of-Materials data models.",
+      "The method provides formal evidence of meaning preservation and localizes obstructions, achieving median runtimes under 204.9 ms and a 93.3% success rate on a NIST benchmark.",
+      "Product lifecycle management engineers and systems architects working with heterogeneous manufacturing and engineering data models are directly affected."
+    ],
+    "tags": [
+      "Symbolic AI",
+      "SMT Solving",
+      "Knowledge Representation",
+      "Bill-of-Materials",
+      "Product Lifecycle Management"
+    ],
+    "impact_score": 6,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "4d7a3e41231326e9",
     "title": "Predicting Next-Year Wildfire Burn Probability Across Canada from Real-world Observations",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.AI (Artificial Intelligence)",
-    "summary": "[Automated summary unavailable] arXiv:2612.25373v1 Announce Type: new Abstract: Canadian wildfires pose a growing threat to ecosystems, communities, and infrastructure, highlighting the need for reliable spatial predictions of…",
-    "summary_status": "publisher_excerpt",
-    "content_fingerprint": "",
+    "summary": "Researchers developed a national-scale, 100-meter resolution data-driven AI model trained on observed burned areas to predict next-year wildfire burn probability across Canada. Evaluated against process-based simulators like BurnP3 and BurnP3+ for the 2023, 2025, and 2026 fire seasons, the AI model concentrated more observed burned area in its highest-ranked pixels. However, predictive skill varied across provinces and both approaches underestimated total burned area in 2026.",
+    "summary_status": "generated",
+    "content_fingerprint": "d5a8d7e2baa5e780",
     "url": "https://arxiv.org/abs/2612.25373",
     "date": "2026-12-17T05:00:00+00:00",
     "category": "Research",
-    "fetched_at": "2026-12-17T14:05:29.682825+00:00",
+    "fetched_at": "2026-12-17T22:40:32.968319+00:00",
     "topics": [
-      "Research and Breakthroughs"
+      "Models and Releases",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
     ],
     "source_type": "Research or Preprint",
     "priority_score": 2,
@@ -600,27 +974,39 @@
       }
     ],
     "key_points": [
-      "Researchers developed a model to predict next-year wildfire burn probabilities across Canada based on real-world observations.",
-      "The findings improve spatial prediction reliability for wildfire risks, supporting better mitigation and disaster response planning.",
-      "Emergency management agencies, environmental organizations, and Canadian communities vulnerable to wildfires are directly affected."
-    ]
+      "A national-scale data-driven AI model was developed to predict next-year wildfire burn probabilities at 100-meter resolution using observed historical fire data.",
+      "The AI model outperformed traditional BurnP3 and BurnP3+ process-based simulators in concentrating observed burned areas within its highest-ranked pixels across multiple test seasons.",
+      "Canadian wildfire management agencies, emergency responders, and environmental researchers rely on these long-term hazard assessments for spatial risk planning."
+    ],
+    "tags": [
+      "Wildfire Prediction",
+      "AI Models",
+      "Geospatial AI",
+      "Environmental Science"
+    ],
+    "impact_score": 6,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "ece598ac484cbfef",
     "title": "Zero Entropy Speculative Decoding",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.LG (Machine Learning)",
-    "summary": "[Automated summary unavailable] arXiv:2612.25280v1 Announce Type: new Abstract: In speculative decoding, a lightweight draft model proposes a sequence of tokens that a target language model then verifies in parallel across the…",
-    "summary_status": "publisher_excerpt",
-    "content_fingerprint": "",
+    "summary": "Researchers introduce Zero Entropy Speculative Decoding, a class of inference algorithms that fixes random bits used for stochastic sampling to make target model rollouts deterministic and improve speculation efficiency. The primary algorithm, Zero Entropy Speculation, achieves a 1.15x throughput increase over DFlash-2 on H100 GPUs, while a relaxed variant, Monotone Zero Entropy Speculation, delivers a 1.32x speedup with minimal accuracy loss. These methods provide concrete performance gains for large language model inference without sacrificing verifiable guarantees.",
+    "summary_status": "generated",
+    "content_fingerprint": "dc6c5f40d4c78ee0",
     "url": "https://arxiv.org/abs/2612.25280",
     "date": "2026-12-17T05:00:00+00:00",
     "category": "Research",
-    "fetched_at": "2026-12-17T14:05:29.682861+00:00",
+    "fetched_at": "2026-12-17T22:40:32.968413+00:00",
     "topics": [
       "Models and Releases",
       "Coding and Developer Tools",
-      "Research and Breakthroughs"
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Infrastructure and Hardware",
+      "Applications and Products"
     ],
     "source_type": "Research or Preprint",
     "priority_score": 2,
@@ -633,24 +1019,38 @@
         "title": "Zero Entropy Speculative Decoding",
         "publisher": "arXiv (Cornell University)"
       }
-    ]
+    ],
+    "key_points": [
+      "Introduced Zero Entropy Speculative Decoding algorithms that leverage fixed random sampling bits to accelerate target model generation.",
+      "Achieved up to 1.32x end-to-end decoding speedup compared to the DFlash-2 baseline across ten modern benchmarks.",
+      "Targeted at developers and researchers optimizing large language model inference pipelines on hardware accelerators like H100 GPUs."
+    ],
+    "tags": [
+      "Speculative Decoding",
+      "Large Language Models",
+      "Inference Acceleration",
+      "Stochastic Sampling"
+    ],
+    "impact_score": 7,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "563a7c888860f4e9",
     "title": "Neural Posterior Inference by Bayesian-Informed Losses",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.LG (Machine Learning)",
-    "summary": "[Automated summary unavailable] arXiv:2612.25367v1 Announce Type: new Abstract: Bayesian inverse problems provide principled image reconstruction together with posterior uncertainty estimates, but accurate inference often requires…",
-    "summary_status": "publisher_excerpt",
-    "content_fingerprint": "",
+    "summary": "Researchers introduce a deterministic deep learning framework utilizing Bayesian-Informed losses for neural posterior inference in inverse problems, eliminating the need for ground-truth reconstruction targets. The approach achieves up to 1000x speedups compared to iterative reference solvers while maintaining high fidelity, demonstrated by PSNRs of approximately 60 dB at 1024x1024 resolution. This methodology scales from linear-Gaussian settings to maximum a posteriori estimation for generic nonlinear inverse problems.",
+    "summary_status": "generated",
+    "content_fingerprint": "1ee4bcc9ba0cf276",
     "url": "https://arxiv.org/abs/2612.25367",
     "date": "2026-12-17T05:00:00+00:00",
     "category": "Research",
-    "fetched_at": "2026-12-17T14:05:29.682890+00:00",
+    "fetched_at": "2026-12-17T22:40:32.968503+00:00",
     "topics": [
       "Coding and Developer Tools",
-      "Research and Breakthroughs",
-      "Infrastructure and Hardware"
+      "Infrastructure and Hardware",
+      "Applications and Products"
     ],
     "source_type": "Research or Preprint",
     "priority_score": 2,
@@ -665,31 +1065,41 @@
       }
     ],
     "key_points": [
-      "A novel technique utilizing Bayesian-informed losses was introduced for neural posterior inference in inverse problems.",
-      "The method improves image reconstruction accuracy while preserving principled posterior uncertainty estimates.",
-      "Researchers and practitioners working on Bayesian inverse problems and image reconstruction algorithms are affected."
-    ]
+      "A deep learning framework using Bayesian-Informed losses was introduced to perform fast neural posterior inference without precomputed ground-truth targets.",
+      "The method achieves up to a 1000x speedup over conventional iterative solvers while matching state-of-the-art reconstruction quality and providing uncertainty estimates.",
+      "Researchers and engineers working on Bayesian inverse problems, image reconstruction, and uncertainty quantification are directly affected."
+    ],
+    "tags": [
+      "Bayesian Inference",
+      "Inverse Problems",
+      "Image Reconstruction",
+      "Uncertainty Quantification"
+    ],
+    "impact_score": 7,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "47a95ccd3544c50c",
     "title": "A Closed-Form Per-Frequency Variance Term for the Ancestral Sampler of Blurring Diffusion",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.LG (Machine Learning)",
-    "summary": "[Automated summary unavailable] arXiv:2612.25401v1 Announce Type: new Abstract: The ancestral sampler of a diffusion model draws each reverse step from the posterior of the forward process, with the network's estimate in the place…",
-    "summary_status": "publisher_excerpt",
-    "content_fingerprint": "",
+    "summary": "This research introduces a closed-form per-frequency variance term for the ancestral sampler in blurring diffusion models. The formulation corrects variance loss during reverse steps without requiring extra training, network evaluations, or tuned parameters. This ensures the sampling chain preserves the forward marginal distribution across any time grid.",
+    "summary_status": "generated",
+    "content_fingerprint": "d26ecc090e1f01e4",
     "url": "https://arxiv.org/abs/2612.25401",
     "date": "2026-12-17T05:00:00+00:00",
     "category": "Research",
-    "fetched_at": "2026-12-17T14:05:29.682924+00:00",
+    "fetched_at": "2026-12-17T22:40:32.968606+00:00",
     "topics": [
       "Models and Releases",
-      "Research and Breakthroughs"
+      "Benchmarks and Evaluations",
+      "Applications and Products"
     ],
     "source_type": "Research or Preprint",
-    "priority_score": 2,
-    "priority_label": "Worth a Look",
-    "priority_explanation": "Original research or technical finding",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
     "why_it_matters": "",
     "sources": [
       {
@@ -699,33 +1109,43 @@
       }
     ],
     "key_points": [
-      "A closed-form per-frequency variance term for the ancestral sampler of blurring diffusion models was introduced in arXiv:2612.25401.",
-      "This formulation improves the theoretical understanding and mathematical precision of reverse steps in diffusion model sampling.",
-      "Diffusion model researchers and practitioners working on generative sampling algorithms are directly affected."
-    ]
+      "A closed-form per-frequency variance term was developed for the ancestral sampler of blurring diffusion models.",
+      "It eliminates the dropped uncertainty in reverse steps without adding training or computational overhead.",
+      "Diffusion model researchers and practitioners working with frequency-dependent blurring forward processes are affected."
+    ],
+    "tags": [
+      "Diffusion Models",
+      "Generative Modeling",
+      "Ancestral Sampler",
+      "Variance Correction"
+    ],
+    "impact_score": 6,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "9c81ab87965f68dc",
     "title": "Entity J-Space Is an Output Interface, Not the Consumer-Independent Code at the Memory Position",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.LG (Machine Learning)",
-    "summary": "[Automated summary unavailable] arXiv:2612.25419v1 Announce Type: new Abstract: Recent work proposes that the directions found by the Jacobian lens, called J-space, form a global workspace in language models: a shared…",
-    "summary_status": "publisher_excerpt",
-    "content_fingerprint": "",
+    "summary": "Recent research investigates whether J-space acts as a global workspace or merely a vocabulary-specific readout in language models. Using the LateBind framework and evaluations across models like OLMo-3 and Qwen2.5, the study demonstrates that J-space redirects behavior exclusively near its own output and transfers no more than random subspaces at memory positions. Consequently, the findings show that J-space serves as an output interface rather than a consumer-independent code residing at the memory position.",
+    "summary_status": "generated",
+    "content_fingerprint": "b318598ac4ab3780",
     "url": "https://arxiv.org/abs/2612.25419",
     "date": "2026-12-17T05:00:00+00:00",
     "category": "Research",
-    "fetched_at": "2026-12-17T14:05:29.682958+00:00",
+    "fetched_at": "2026-12-17T22:40:32.968683+00:00",
     "topics": [
       "Models and Releases",
       "Coding and Developer Tools",
-      "Research and Breakthroughs",
-      "Infrastructure and Hardware"
+      "Benchmarks and Evaluations",
+      "Infrastructure and Hardware",
+      "Applications and Products"
     ],
     "source_type": "Research or Preprint",
-    "priority_score": 2,
-    "priority_label": "Worth a Look",
-    "priority_explanation": "Original research or technical finding",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
     "why_it_matters": "",
     "sources": [
       {
@@ -735,31 +1155,42 @@
       }
     ],
     "key_points": [
-      "Researchers analyzed J-space directions derived from the Jacobian lens to determine their functional role in language models.",
-      "The findings establish that J-space operates as an output interface rather than acting as consumer-independent code at a fixed memory position.",
-      "AI researchers and language model architects gain a more precise theoretical framework for interpreting internal model representations and workspace dynamics."
-    ]
+      "Researchers tested whether J-space functions as a universal global workspace or a vocabulary-specific readout by introducing a held-out non-vocabulary consumer head in transformer models.",
+      "The findings prove that J-space transfers no more than an equal-rank random subspace at the memory position and is functionally inert until the token where the name is produced.",
+      "AI researchers and language model interpretability engineers analyzing internal representations, Jacobian lenses, and memory mechanisms are directly impacted."
+    ],
+    "tags": [
+      "Interpretability",
+      "Language Models",
+      "Jacobian Lens",
+      "OLMo",
+      "Qwen2.5"
+    ],
+    "impact_score": 6,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "cee83d6b6c99ed6f",
     "title": "Capturing High-Frequency Features Using HF-Boost Based Spectrally Adaptive Physics-Informed Neural Networks",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.LG (Machine Learning)",
-    "summary": "[Automated summary unavailable] arXiv:2612.25426v1 Announce Type: new Abstract: Neural networks are known to exhibit spectral bias, often learning low-frequency components faster than high-frequency components. This limitation is…",
-    "summary_status": "publisher_excerpt",
-    "content_fingerprint": "",
+    "summary": "The authors introduce HF-Boost, a spectrally adaptive physics-informed neural network training strategy designed to overcome spectral bias in scientific machine learning. The method dynamically monitors PDE residuals across Fourier bands and increases loss weights when high-frequency residual energy becomes prominent. Evaluations on Burgers' equation and benchmark PDEs demonstrate improved accuracy in high-frequency regions compared to fixed-weight baselines.",
+    "summary_status": "generated",
+    "content_fingerprint": "46b098aa3879ae3f",
     "url": "https://arxiv.org/abs/2612.25426",
     "date": "2026-12-17T05:00:00+00:00",
     "category": "Research",
-    "fetched_at": "2026-12-17T14:05:29.682987+00:00",
+    "fetched_at": "2026-12-17T22:40:32.968777+00:00",
     "topics": [
-      "Research and Breakthroughs",
+      "Models and Releases",
+      "Benchmarks and Evaluations",
       "Applications and Products"
     ],
     "source_type": "Research or Preprint",
-    "priority_score": 2,
-    "priority_label": "Worth a Look",
-    "priority_explanation": "Original research or technical finding",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
     "why_it_matters": "",
     "sources": [
       {
@@ -769,10 +1200,19 @@
       }
     ],
     "key_points": [
-      "Researchers introduced HF-Boost Based Spectrally Adaptive Physics-Informed Neural Networks to overcome spectral bias.",
-      "The approach improves the ability of neural networks to efficiently capture high-frequency features alongside low-frequency ones.",
-      "Researchers and practitioners working with physics-informed neural networks and scientific machine learning are affected."
-    ]
+      "Researchers developed HF-Boost, a spectrally adaptive training strategy that targets high-frequency residual energy in physics-informed neural networks.",
+      "The method mitigates the traditional neural network spectral bias, yielding better accuracy for sharp gradients, shocks, and oscillatory solutions.",
+      "Scientific machine learning practitioners and researchers working with physics-informed neural networks and complex differential equations are affected."
+    ],
+    "tags": [
+      "Physics-Informed Neural Networks",
+      "Scientific Machine Learning",
+      "Neural Network Spectral Bias",
+      "PDE Solving"
+    ],
+    "impact_score": 5,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "5dfb1ef45bc41175",
@@ -824,18 +1264,18 @@
     "title": "Hindsight Process Reward Modeling for Reinforcement Learning of Multi-turn LLM Agents",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.LG (Machine Learning)",
-    "summary": "[Automated summary unavailable] arXiv:2612.25436v1 Announce Type: new Abstract: Process reward models (PRMs) are commonly employed to provide step-level rewards for training multi-turn LLM agents with reinforcement learning (RL).…",
-    "summary_status": "publisher_excerpt",
-    "content_fingerprint": "",
+    "summary": "Researchers introduce the Hindsight Process Reward Model (HPRM) to improve reinforcement learning for multi-turn LLM agents by aligning how process reward models read trajectories with how labels are assigned. HPRM uses a modified attention mask to allow scoring tokens at each step to process the entire trajectory in a single forward pass. Experiments across various agentic domains show that HPRM enhances label prediction, yields more effective reward signals, and increases robustness against reward overoptimization.",
+    "summary_status": "generated",
+    "content_fingerprint": "cca0db644be03c25",
     "url": "https://arxiv.org/abs/2612.25436",
     "date": "2026-12-17T05:00:00+00:00",
     "category": "Research",
-    "fetched_at": "2026-12-17T14:05:29.683096+00:00",
+    "fetched_at": "2026-12-17T22:40:32.968866+00:00",
     "topics": [
       "Models and Releases",
       "AI Agents",
-      "Coding and Developer Tools",
-      "Research and Breakthroughs"
+      "Research and Breakthroughs",
+      "Applications and Products"
     ],
     "source_type": "Research or Preprint",
     "priority_score": 2,
@@ -850,26 +1290,38 @@
       }
     ],
     "key_points": [
-      "Hindsight Process Reward Modeling was introduced for multi-turn LLM agent reinforcement learning.",
-      "It improves credit assignment in step-by-step agent interactions.",
-      "AI researchers and developers training multi-turn LLM agents are affected."
-    ]
+      "The Hindsight Process Reward Model (HPRM) was developed using a modified attention mask that enables scoring tokens to read the entire trajectory during a single forward pass.",
+      "It resolves the observation mismatch in prior process reward model approaches, improving label prediction, providing better reward signals, and reducing reward overoptimization.",
+      "Researchers, developers, and practitioners training multi-turn LLM agents with reinforcement learning are affected."
+    ],
+    "tags": [
+      "Process Reward Models",
+      "Reinforcement Learning",
+      "LLM Agents",
+      "HPRM"
+    ],
+    "impact_score": 7,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "e7b31bb8366a67d9",
     "title": "ISACMoE: Modality-Specific Expert Adaptation with CSI-Anchored Selective Fusion for Multimodal Wireless Inference",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.LG (Machine Learning)",
-    "summary": "[Automated summary unavailable] arXiv:2612.25446v1 Announce Type: new Abstract: Reliable connectivity for connected vehicles and autonomous robots depends on understanding how surrounding geometry and motion affect wireless…",
-    "summary_status": "publisher_excerpt",
-    "content_fingerprint": "",
+    "summary": "The authors introduce ISACMoE, a multimodal architecture that integrates heterogeneous pretrained communication and sensing encoders using a compact trainable interface with frozen backbones. The method separates modality-specific adaptation from communication-directed fusion by using channel state information to selectively incorporate radar and LiDAR evidence. Evaluations on the Multimodal-Wireless benchmark show that this approach improves channel, direction-sector, and angular inference in simulated vehicular environments.",
+    "summary_status": "generated",
+    "content_fingerprint": "c85a43c2c3f14b98",
     "url": "https://arxiv.org/abs/2612.25446",
     "date": "2026-12-17T05:00:00+00:00",
     "category": "Research",
-    "fetched_at": "2026-12-17T14:05:29.683127+00:00",
+    "fetched_at": "2026-12-17T22:40:32.968957+00:00",
     "topics": [
+      "Coding and Developer Tools",
       "Research and Breakthroughs",
-      "Infrastructure and Hardware"
+      "Benchmarks and Evaluations",
+      "Infrastructure and Hardware",
+      "Applications and Products"
     ],
     "source_type": "Research or Preprint",
     "priority_score": 5,
@@ -882,29 +1334,44 @@
         "title": "ISACMoE: Modality-Specific Expert Adaptation with CSI-Anchored Selective Fusion for Multimodal Wireless Inference",
         "publisher": "arXiv (Cornell University)"
       }
-    ]
+    ],
+    "key_points": [
+      "ISACMoE was proposed as a multimodal architecture combining frozen pretrained communication and sensing models via a compact trainable interface.",
+      "The method uses channel state information to selectively retrieve and fuse radar and LiDAR features for enhanced wireless inference without retraining backbones.",
+      "Connected vehicles, autonomous robots, and industrial wireless networks benefit through improved beam management and channel estimation."
+    ],
+    "tags": [
+      "Multimodal AI",
+      "Wireless Communication",
+      "Sensor Fusion",
+      "Autonomous Vehicles"
+    ],
+    "impact_score": 6,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "f6b4a73fe9ba1e9b",
     "title": "Multi-Shift Consensus Distillation for Single-Model Inference",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.LG (Machine Learning)",
-    "summary": "[Automated summary unavailable] arXiv:2612.25458v1 Announce Type: new Abstract: Test-time adaptation (TTA) for DHAuDS typically adapts models independently to individual corruption categories, requiring multiple models for…",
-    "summary_status": "publisher_excerpt",
-    "content_fingerprint": "",
+    "summary": "Researchers propose Multi-Shift Consensus Distillation (MSCD), a test-time adaptation method that uses category-specific teachers and knowledge distillation to combine multiple corrupted versions into a single student model. Evaluated across 24 settings with three audio models and four DHAuDS benchmarks, MSCD outperforms CoNMix-based TTA in 22 settings with a mean improvement of 4.03 percentage points. This technique eliminates the need for deploying multiple independent models for different corruption categories.",
+    "summary_status": "generated",
+    "content_fingerprint": "b768e1d0a0d66f52",
     "url": "https://arxiv.org/abs/2612.25458",
     "date": "2026-12-17T05:00:00+00:00",
     "category": "Research",
-    "fetched_at": "2026-12-17T14:05:29.683164+00:00",
+    "fetched_at": "2026-12-17T22:40:32.969049+00:00",
     "topics": [
       "Models and Releases",
-      "Research and Breakthroughs",
-      "Infrastructure and Hardware"
+      "Benchmarks and Evaluations",
+      "Infrastructure and Hardware",
+      "Applications and Products"
     ],
     "source_type": "Research or Preprint",
-    "priority_score": 2,
-    "priority_label": "Worth a Look",
-    "priority_explanation": "Original research or technical finding",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
     "why_it_matters": "",
     "sources": [
       {
@@ -914,32 +1381,40 @@
       }
     ],
     "key_points": [
-      "Multi-Shift Consensus Distillation was introduced to unify test-time adaptation for DHAuDS across multiple corruption categories.",
-      "It eliminates the need for maintaining independent models for individual corruptions by enabling single-model inference.",
-      "Researchers and practitioners working on test-time adaptation and robustness in computer vision models are directly affected."
-    ]
+      "Multi-Shift Consensus Distillation (MSCD) was developed to distill category-specific teachers into a single student model for multi-corruption test-time adaptation.",
+      "The method improves mean performance by 4.03 percentage points across 24 settings compared to CoNMix-based TTA without requiring separate models per corruption category.",
+      "Researchers and engineers deploying audio models in environments with diverse corruptions are affected by this efficiency gain."
+    ],
+    "tags": [
+      "Test-Time Adaptation",
+      "Knowledge Distillation",
+      "Audio Models",
+      "Model Compression"
+    ],
+    "impact_score": 6,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "16e751ca693fb898",
     "title": "Induced Correlation Mixture-of-Experts in Federated Fusion",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.LG (Machine Learning)",
-    "summary": "[Automated summary unavailable] arXiv:2612.25509v1 Announce Type: new Abstract: Ensemble methods, including Mixture-of-Experts (MoE), are widely used in modern fusion systems. When experts produce highly correlated outputs,…",
-    "summary_status": "publisher_excerpt",
-    "content_fingerprint": "",
+    "summary": "This research introduces a post-training Mixture-of-Experts method for federated fusion that uses induced correlation and a correlation-aware regularization term in the gating network loss. By penalizing the simultaneous selection of highly correlated experts using only expert scores, the approach preserves privacy while improving prediction diversity. Experimental evaluations across synthetic benchmarks, horizontal federated learning, and vertical federated learning tasks show that the method outperforms standard fusion rules and matches centralized upper bounds.",
+    "summary_status": "generated",
+    "content_fingerprint": "2eba6a0a9d6205c4",
     "url": "https://arxiv.org/abs/2612.25509",
     "date": "2026-12-17T05:00:00+00:00",
     "category": "Research",
-    "fetched_at": "2026-12-17T14:05:29.683196+00:00",
+    "fetched_at": "2026-12-17T22:40:32.969136+00:00",
     "topics": [
-      "Coding and Developer Tools",
-      "Research and Breakthroughs",
-      "Infrastructure and Hardware"
+      "Benchmarks and Evaluations",
+      "Applications and Products"
     ],
     "source_type": "Research or Preprint",
-    "priority_score": 2,
-    "priority_label": "Worth a Look",
-    "priority_explanation": "Original research or technical finding",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
     "why_it_matters": "",
     "sources": [
       {
@@ -949,10 +1424,19 @@
       }
     ],
     "key_points": [
-      "Proposed a new Induced Correlation Mixture-of-Experts method tailored for federated fusion systems.",
-      "Addresses output correlation issues in ensemble methods to improve distributed model performance.",
-      "Impacts researchers and developers working on federated learning and ensemble fusion architectures."
-    ]
+      "A correlation-aware regularization term was introduced to the Mixture-of-Experts gating network loss to penalize the selection of correlated experts during post-training.",
+      "The method enables privacy-preserving federated fusion, matching centralized performance bounds without requiring raw data centralization.",
+      "Researchers, practitioners, and privacy-constrained federated learning systems relying on multi-expert ensemble predictions are affected."
+    ],
+    "tags": [
+      "Mixture-of-Experts",
+      "Federated Learning",
+      "Ensemble Methods",
+      "Privacy-Preserving AI"
+    ],
+    "impact_score": 6,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "a9e79e8ade0e8634",
@@ -994,6 +1478,94 @@
         "url": "https://openai.com/business/customer-stories/perfectted",
         "title": "PerfectTed is making AI everyone’s advantage",
         "publisher": "OpenAI"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "995fb32450b59999",
+    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+    "company": "Hugging Face",
+    "source": "Hugging Face Blog",
+    "summary": "This article maps the AI evaluation ecosystem by examining expertise, access, and openness across various testing frameworks. It analyzes how different approaches to evaluation impact the transparency and reliability of artificial intelligence models. The findings highlight current bottlenecks and structural challenges in measuring model capabilities accurately.",
+    "summary_status": "generated",
+    "content_fingerprint": "1da603a3bf4677ff",
+    "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+    "date": "2026-12-17T00:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-17T22:40:32.966793+00:00",
+    "topics": [
+      "Models and Releases",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "The article maps current methodologies and structures within the AI evaluation ecosystem.",
+      "It clarifies existing gaps in access and openness that hinder standardized model benchmarking.",
+      "AI researchers, developers, and policymakers relying on model performance metrics are directly affected."
+    ],
+    "tags": [
+      "AI Evaluation",
+      "Benchmarking",
+      "Open Source",
+      "AI Policy"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+        "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+        "publisher": "Hugging Face"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "41ca1e71c1d1023b",
+    "title": "SmolSwarm: learning to collaborate through self-distillation",
+    "company": "Hugging Face",
+    "source": "Hugging Face Blog",
+    "summary": "SmolSwarm introduces a self-distillation approach designed to help multi-agent systems learn effective collaboration strategies. The method enables smaller models to improve their collective performance and coordination efficiency through iterative self-training. This technique directly benefits researchers and developers building collaborative multi-agent architectures.",
+    "summary_status": "generated",
+    "content_fingerprint": "979e2f4d448d4d2e",
+    "url": "https://huggingface.co/blog/smolswarm",
+    "date": "2026-12-17T00:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-17T22:40:32.966869+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Applications and Products"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "SmolSwarm implemented a self-distillation framework for multi-agent collaboration learning.",
+      "The approach improves coordination efficiency and collective performance among smaller models.",
+      "AI researchers and developers deploying collaborative multi-agent systems are affected."
+    ],
+    "tags": [
+      "Multi-Agent Systems",
+      "Self-Distillation",
+      "AI Collaboration"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://huggingface.co/blog/smolswarm",
+        "title": "SmolSwarm: learning to collaborate through self-distillation",
+        "publisher": "Hugging Face"
       }
     ],
     "summary_provider": "gemini",
