@@ -349,8 +349,8 @@
     "api_available": true,
     "consumer_available": false,
     "pricing": {
-      "input_per_1m": 0.6,
-      "output_per_1m": 1.45,
+      "input_per_1m": 0.55,
+      "output_per_1m": 1.4,
       "unit": "USD"
     },
     "documentation_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:tee",
@@ -382,8 +382,8 @@
     "api_available": true,
     "consumer_available": false,
     "pricing": {
-      "input_per_1m": 0.034,
-      "output_per_1m": 0.55,
+      "input_per_1m": 0.15,
+      "output_per_1m": 0.6,
       "unit": "USD"
     },
     "documentation_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
@@ -1371,7 +1371,7 @@
     "api_available": true,
     "consumer_available": false,
     "pricing": {
-      "input_per_1m": 0.8882,
+      "input_per_1m": 0.8812,
       "output_per_1m": 1.5082,
       "unit": "USD"
     },
@@ -3153,8 +3153,8 @@
     "api_available": true,
     "consumer_available": true,
     "pricing": {
-      "input_per_1m": 0.32,
-      "output_per_1m": 0.89,
+      "input_per_1m": 0.2574,
+      "output_per_1m": 1.0287,
       "unit": "USD"
     },
     "documentation_url": "https://api-docs.deepseek.com/",
