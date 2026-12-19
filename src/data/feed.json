@@ -1,5 +1,48 @@
 [
   {
+    "id": "e9486e7f7dcb2caf",
+    "title": "OpenCode v2.6.5",
+    "company": "OpenCode",
+    "source": "OpenCode Updates",
+    "summary": "OpenCode v2.6.5 introduces configurable prompt shortcuts, project sidebar bulk actions, and full-width file previews for Markdown and HTML. The update also sets Gemini Helium as the default model for Google AI plans and includes numerous bug fixes and TUI enhancements.",
+    "summary_status": "generated",
+    "content_fingerprint": "167a640e6ce119af",
+    "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.5",
+    "date": "2026-12-19T21:22:27+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-19T21:48:35.242893+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "OpenCode released version 2.6.5 with customizable prompt shortcuts, expanded sidebar management tools, and persistent full-width file preview options.",
+      "The update sets Gemini Helium as the default model for Google AI plan sessions and native TUI sign-ins while improving streaming latency and handling of stateless Code Mode calls.",
+      "Developers and users utilizing the OpenCode platform, Google AI plans, and Claude Agent integrations are affected by these improvements."
+    ],
+    "tags": [
+      "OpenCode",
+      "Gemini Helium",
+      "Claude",
+      "Developer Tools"
+    ],
+    "impact_score": 4,
+    "sources": [
+      {
+        "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.5",
+        "title": "OpenCode v2.6.5",
+        "publisher": "OpenCode"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
     "id": "8d31334e48d6c24d",
     "title": "Mom sues Google, says Gemini urged teen daughter to run away",
     "company": "Ars Technica",
