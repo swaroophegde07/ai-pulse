@@ -1439,6 +1439,138 @@
     "summary_model": "gemini-3.5-flash-lite"
   },
   {
+    "id": "5bd559d3620895a8",
+    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "company": "OpenAI",
+    "source": "OpenAI News",
+    "summary": "Abundance Wealth Counselors integrates AI technologies including ChatGPT, Codex, and dots to automate routine paperwork and build custom internal tools. The firm utilizes these tools to proactively catch operational issues before they escalate.",
+    "summary_status": "generated",
+    "content_fingerprint": "8f4d97d4f777b961",
+    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "date": "2026-12-18T00:00:00+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-19T12:56:40.197936+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Applications and Products"
+    ],
+    "source_type": "Primary Source",
+    "priority_score": 4,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Abundance Wealth Counselors deployed ChatGPT, Codex, and dots to automate paperwork and build custom tools.",
+      "This integration enables the firm to proactively identify and mitigate operational issues.",
+      "Small wealth management firms and financial advisors seeking operational automation are affected."
+    ],
+    "tags": [
+      "ChatGPT",
+      "Codex",
+      "AI Automation",
+      "Financial Services"
+    ],
+    "impact_score": 4,
+    "sources": [
+      {
+        "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+        "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+        "publisher": "OpenAI"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "cafa28babd98a68f",
+    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+    "company": "OpenAI",
+    "source": "OpenAI News",
+    "summary": "GPT-5.6 increases code review speed by 1.5x while reducing token consumption by 50% compared to GPT-5.5. Additionally, GPT-6 improves the actionable bug finding rate by 20%.",
+    "summary_status": "generated",
+    "content_fingerprint": "869a332926143ff3",
+    "url": "https://openai.com/business/customer-stories/qodo",
+    "date": "2026-12-18T00:00:00+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-19T12:56:40.198016+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools"
+    ],
+    "source_type": "Primary Source",
+    "priority_score": 4,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "GPT-5.6 reviewed code 1.5x faster with 50% fewer tokens than GPT-5.5, and GPT-6 increased actionable bug findings by 20%.",
+      "These performance gains improve efficiency and reduce operational costs for automated code review workflows.",
+      "Software developers and engineering teams utilizing Qodo code review tools are directly affected."
+    ],
+    "tags": [
+      "Qodo",
+      "GPT-5.6",
+      "GPT-6",
+      "Code Review"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://openai.com/business/customer-stories/qodo",
+        "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+        "publisher": "OpenAI"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "30bc467cf00aa228",
+    "title": "From better models to faster inference with Etched",
+    "company": "OpenAI",
+    "source": "OpenAI News",
+    "summary": "Etched chips accelerated inference for OpenAI models. The team successfully built and optimized a Kimi-K3 kernel within 28 hours to reach 97% of its estimated performance ceiling.",
+    "summary_status": "generated",
+    "content_fingerprint": "aecba02beacf43be",
+    "url": "https://openai.com/index/faster-inference-with-etched",
+    "date": "2026-12-18T00:00:00+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-19T12:56:40.198129+00:00",
+    "topics": [
+      "Models and Releases",
+      "Infrastructure and Hardware"
+    ],
+    "source_type": "Primary Source",
+    "priority_score": 1,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Primary lab announcement from OpenAI",
+    "why_it_matters": "",
+    "key_points": [
+      "OpenAI models achieved accelerated inference speeds on Etched hardware by building and optimizing a Kimi-K3 kernel in 28 hours.",
+      "Reaching 97% of the performance ceiling demonstrates the hardware efficiency and rapid optimization capabilities of Etched chips.",
+      "Hardware developers and AI engineers utilizing OpenAI architectures are directly impacted by these inference speedups."
+    ],
+    "tags": [
+      "Etched",
+      "OpenAI",
+      "Kimi-K3",
+      "Hardware Acceleration",
+      "Inference"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://openai.com/index/faster-inference-with-etched",
+        "title": "From better models to faster inference with Etched",
+        "publisher": "OpenAI"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
     "id": "9cbec51ba202a55e",
     "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
     "company": "GitHub",
