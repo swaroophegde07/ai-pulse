@@ -1,5 +1,94 @@
 [
   {
+    "id": "a04236b34899cc78",
+    "title": "OpenCode v2.6.6",
+    "company": "OpenCode",
+    "source": "OpenCode Updates",
+    "summary": "OpenCode v2.6.6 introduces experimental GUI plugin support for web and remote servers, infinite scrolling in the Media panel, and refined sidebar organization. The release also delivers significant performance improvements, including faster desktop startup times, GPU-accelerated scrolling, and optimized network fetching for plugin bundles.",
+    "summary_status": "generated",
+    "content_fingerprint": "4fb48cc62b046b5d",
+    "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.6",
+    "date": "2026-12-20T07:28:46+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-20T13:02:14.081766+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Business and Industry",
+      "Infrastructure and Hardware"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "OpenCode v2.6.6 released with support for experimental GUI plugins on web and remote servers, infinite scroll in the Media panel, and optimized startup and rendering performance.",
+      "Improves user workflow efficiency and resource handling through client-side caching of plugin bundles, GPU-accelerated UI updates, and off-thread project list streaming.",
+      "OpenCode developers and users utilizing web, remote server, or desktop instances of the platform."
+    ],
+    "tags": [
+      "OpenCode",
+      "Product Release",
+      "GUI Plugins",
+      "Desktop App"
+    ],
+    "impact_score": 4,
+    "sources": [
+      {
+        "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.6",
+        "title": "OpenCode v2.6.6",
+        "publisher": "OpenCode"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "8033923ccfbafa08",
+    "title": "Quoting Maciej Cegłowski",
+    "company": "Simon Willison's Weblog",
+    "source": "Simon Willison – AI",
+    "summary": "A commentary by Maciej Cegłowski highlights a sharp divide in perceptions of artificial intelligence between technical practitioners who use coding assistants and scholars in the humanities and social sciences. While those working with code view AI as transformative, non-technical participants frequently dismiss it as an overhyped tool fueled by copyright violations.",
+    "summary_status": "generated",
+    "content_fingerprint": "360a45d306b7648a",
+    "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski",
+    "date": "2026-12-19T21:53:24+00:00",
+    "category": "Opinion",
+    "fetched_at": "2026-12-20T13:02:14.081932+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Policy and Regulation",
+      "Applications and Products"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "key_points": [
+      "Maciej Cegłowski identified a profound ideological divide between technical practitioners using AI coding assistants and humanities scholars viewing AI through a text-based, critical lens.",
+      "The observation illustrates how direct hands-on technical utility creates vastly different perceptions of AI compared to theoretical or literary engagement with the technology.",
+      "Technology professionals, educators, and policy makers are affected by these contrasting views when evaluating the societal and economic impact of generative AI."
+    ],
+    "tags": [
+      "Maciej Cegłowski",
+      "Generative AI",
+      "LLMs",
+      "AI Coding Assistants"
+    ],
+    "impact_score": 4,
+    "sources": [
+      {
+        "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski",
+        "title": "Quoting Maciej Cegłowski",
+        "publisher": "Simon Willison's Weblog"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
     "id": "e9486e7f7dcb2caf",
     "title": "OpenCode v2.6.5",
     "company": "OpenCode",

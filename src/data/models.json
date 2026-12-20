@@ -448,16 +448,16 @@
     "api_available": true,
     "consumer_available": false,
     "pricing": {
-      "input_per_1m": 0.1,
-      "output_per_1m": 0.4,
+      "input_per_1m": 0.098,
+      "output_per_1m": 0.294,
       "unit": "USD"
     },
     "documentation_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
     "source_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
-    "last_verified": "2026-12-17",
+    "last_verified": "2026-12-20",
     "verification_sources": {
-      "telemetry": "OpenRouter (2026-12-17)",
-      "pricing": "OpenRouter (2026-12-17)"
+      "telemetry": "OpenRouter (2026-12-20)",
+      "pricing": "OpenRouter (2026-12-20)"
     },
     "notes": "Discovered via OpenRouter catalog API. Telemetry specifications verified as of 2026-10-17."
   },
