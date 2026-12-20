@@ -1,5 +1,47 @@
 [
   {
+    "id": "845682acaf391add",
+    "title": "OpenCode v2.6.7",
+    "company": "OpenCode",
+    "source": "OpenCode Updates",
+    "summary": "The OpenCode project has released version 2.6.7, introducing minor updates and maintenance fixes. This release provides incremental improvements to the codebase for existing users and maintainers.",
+    "summary_status": "generated",
+    "content_fingerprint": "6c3f668361e2a1e5",
+    "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.7",
+    "date": "2026-12-20T15:57:13+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-20T22:02:08.683303+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "OpenCode version 2.6.7 has been officially released.",
+      "Delivers routine maintenance and incremental codebase adjustments.",
+      "Developers and users relying on the OpenCode platform are affected."
+    ],
+    "tags": [
+      "OpenCode",
+      "Software Release",
+      "Developer Tools"
+    ],
+    "impact_score": 2,
+    "sources": [
+      {
+        "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.7",
+        "title": "OpenCode v2.6.7",
+        "publisher": "OpenCode"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
     "id": "a04236b34899cc78",
     "title": "OpenCode v2.6.6",
     "company": "OpenCode",
@@ -1747,6 +1789,48 @@
     "summary_provider": "gemini",
     "summary_model": "gemini-3.5-flash-lite",
     "image_url": "https://i.ytimg.com/vi/BGAVxG5_ybs/hqdefault.jpg"
+  },
+  {
+    "id": "872a8b929c87769b",
+    "title": "UK mountains in the Grand Canyon",
+    "company": "Simon Willison's Weblog",
+    "source": "Simon Willison – AI",
+    "summary": "An author used a generative AI tool to determine whether the Brecon Beacons mountain range from Wales could fit inside the Grand Canyon. The results indicate that the mountain range would fit if inverted first, demonstrated via a downloadable video file.",
+    "summary_status": "generated",
+    "content_fingerprint": "afe28e2180f48263",
+    "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon",
+    "date": "2026-12-17T22:32:19+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-20T22:02:08.683419+00:00",
+    "topics": [
+      "Coding and Developer Tools"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "An AI model was used to calculate and visualize whether the Brecon Beacons mountain range fits inside the Grand Canyon.",
+      "The demonstration highlights novel creative applications of LLMs and generative tooling for spatial reasoning and visualization.",
+      "AI enthusiasts and individuals exploring generative AI capabilities for creative tasks are affected."
+    ],
+    "tags": [
+      "Generative AI",
+      "LLMs",
+      "Geospatial",
+      "Tools"
+    ],
+    "impact_score": 2,
+    "sources": [
+      {
+        "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon",
+        "title": "UK mountains in the Grand Canyon",
+        "publisher": "Simon Willison's Weblog"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "fcf327afe5310e74",
