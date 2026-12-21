@@ -1,5 +1,1049 @@
 [
   {
+    "id": "72c47037205f9b44",
+    "title": "These are the Copilot skills GitHub employees use every day",
+    "company": "GitHub",
+    "source": "GitHub AI & Copilot",
+    "summary": "[Automated summary unavailable] You change one sentence in a snippet that other documentation pages reuse. Your pull request shows one changed file. Which documentation pages do you review to see the snippet in context? Laura…",
+    "summary_status": "publisher_excerpt",
+    "content_fingerprint": "",
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
+    "date": "2026-12-21T16:00:00+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-21T16:39:02.927253+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Open Source",
+      "Applications and Products"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
+        "title": "These are the Copilot skills GitHub employees use every day",
+        "publisher": "GitHub"
+      }
+    ]
+  },
+  {
+    "id": "9935b53850acd722",
+    "title": "Introducing OpenAI Voyager",
+    "company": "OpenAI",
+    "source": "OpenAI News",
+    "summary": "OpenAI has introduced Voyager, a new program designed to grant companies and researchers access to advanced AI capabilities. The initiative aims to help users address longstanding technical problems and achieve novel results.",
+    "summary_status": "generated",
+    "content_fingerprint": "74a96717e4cab0b4",
+    "url": "https://openai.com/index/voyager",
+    "date": "2026-12-21T14:00:00+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-21T16:39:02.926842+00:00",
+    "topics": [
+      "Applications and Products"
+    ],
+    "source_type": "Primary Source",
+    "priority_score": 7,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "OpenAI launched Voyager to provide access to advanced AI capabilities.",
+      "The program enables organizations to solve longstanding problems and achieve new technical results.",
+      "Companies and researchers working with advanced artificial intelligence systems are affected."
+    ],
+    "tags": [
+      "OpenAI",
+      "Voyager",
+      "AI Capabilities",
+      "Enterprise AI"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://openai.com/index/voyager",
+        "title": "Introducing OpenAI Voyager",
+        "publisher": "OpenAI"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "63fc214ff9537288",
+    "title": "The Download: AI’s hidden methane problem",
+    "company": "MIT Technology Review",
+    "source": "MIT Technology Review",
+    "summary": "Data center developers powering infrastructure for major tech companies like Anthropic, Google, Meta, and OpenAI are increasingly relying on reciprocating engines that can substantially increase methane emissions. Meanwhile, the US Senate has passed legislation restricting AI chip sales to China, and Anthropic has implemented safety measures blocking its Claude model from helping pretrain new AI models.",
+    "summary_status": "generated",
+    "content_fingerprint": "58a70b906d7c8e81",
+    "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35",
+    "date": "2026-12-21T13:10:00+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-21T16:39:02.927392+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Safety and Security"
+    ],
+    "source_type": "Independent Reporting",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "key_points": [
+      "Data center developers supplying AI infrastructure for companies like Anthropic, Google, Meta, and OpenAI plan to use reciprocating engines that can generate 70% more greenhouse gas pollution than grid power due to methane emissions.",
+      "The US Senate passed a package restricting AI chip exports to China and blacklisted 47 firms over smuggling concerns, impacting international semiconductor supply chains.",
+      "Data center operators, AI companies, and policymakers are affected by the escalating environmental footprint of AI infrastructure and tighter export controls."
+    ],
+    "tags": [
+      "Anthropic",
+      "Google",
+      "Meta",
+      "OpenAI",
+      "AI Chips"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35",
+        "title": "The Download: AI’s hidden methane problem",
+        "publisher": "MIT Technology Review"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://wp.technologyreview.com/wp-content/uploads/2024/08/MIT-2-finals_D_1.jpg?fit=1456,818"
+  },
+  {
+    "id": "446ffdd3202a17c5",
+    "title": "GPT-Ada helps physicists make progress on decades-old problems",
+    "company": "OpenAI",
+    "source": "OpenAI News",
+    "summary": "Physicists published two preprints detailing how GPT-Ada assisted them in modeling an accelerating universe. The tool also helped researchers move closer to simulating the Standard Model in real time.",
+    "summary_status": "generated",
+    "content_fingerprint": "b74f79559e5b335a",
+    "url": "https://openai.com/index/gpt-ada-physics",
+    "date": "2026-12-21T06:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-21T16:39:02.927001+00:00",
+    "topics": [
+      "Models and Releases",
+      "Applications and Products"
+    ],
+    "source_type": "Primary Source",
+    "priority_score": 6,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "GPT-Ada was used by physicists to model an accelerating universe and advance real-time simulations of the Standard Model.",
+      "This application demonstrates the utility of large language models in advancing theoretical physics and addressing decades-old computational challenges.",
+      "Theoretical physicists and computational researchers working on fundamental physics models are directly affected."
+    ],
+    "tags": [
+      "GPT-Ada",
+      "Physics",
+      "Standard Model",
+      "Scientific Research"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://openai.com/index/gpt-ada-physics",
+        "title": "GPT-Ada helps physicists make progress on decades-old problems",
+        "publisher": "OpenAI"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "7686e777aa8296aa",
+    "title": "The next generation of game development",
+    "company": "OpenAI",
+    "source": "OpenAI News",
+    "summary": "OpenAI used the GPT-Ada model to develop two distinct games within a two-week period. The projects involved adapting the existing game CRITTERZ with filmmakers and creating Bite Size Town completely from scratch.",
+    "summary_status": "generated",
+    "content_fingerprint": "287aa52bf5d1940d",
+    "url": "https://openai.com/index/next-generation-game-development",
+    "date": "2026-12-21T05:44:00+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-21T16:39:02.927105+00:00",
+    "topics": [
+      "Models and Releases"
+    ],
+    "source_type": "Primary Source",
+    "priority_score": 4,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "OpenAI utilized GPT-Ada to build CRITTERZ and Bite Size Town in two weeks.",
+      "Demonstrates the practical application of language models in accelerating game development workflows.",
+      "Game developers, filmmakers, and AI researchers working on interactive simulation systems."
+    ],
+    "tags": [
+      "OpenAI",
+      "GPT-Ada",
+      "CRITTERZ",
+      "Bite Size Town",
+      "Game Development"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://openai.com/index/next-generation-game-development",
+        "title": "The next generation of game development",
+        "publisher": "OpenAI"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "4db12deb192df48f",
+    "title": "Consilient persona induction from observed behaviour for user simulation by language models",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers introduce consilient persona induction, a method that uses language models to derive robust user personas by evaluating claims across contrasting contexts rather than relying solely on historical matching. The approach provides a finite-sample bound on prediction error based on distinguishing observations and improves held-out accuracy by up to 13.8 percentage points on benchmark tasks. This technique enhances user simulation for synthetic experiments by better predicting behavior in novel contexts.",
+    "summary_status": "generated",
+    "content_fingerprint": "6545c255b5f23cab",
+    "url": "https://arxiv.org/abs/2612.29581",
+    "date": "2026-12-21T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-21T16:39:02.927996+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers developed consilient persona induction to generate user personas that predict behavior accurately in new contexts by using contrasting contexts.",
+      "The method improves prediction error bounds and increases held-out accuracy by 13.8 and 11.1 percentage points over baselines on synthetic tasks.",
+      "Developers and researchers employing language models for user simulation and behavioral modeling are directly affected."
+    ],
+    "tags": [
+      "Language Models",
+      "User Simulation",
+      "Persona Induction"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.29581",
+        "title": "Consilient persona induction from observed behaviour for user simulation by language models",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "e6b31fe8b000c0a8",
+    "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "NVIDIA-Labs introduces the Open Computer Agent (NOCA), an open-source research framework designed for secure and scalable computer use. NOCA separates model proposal from execution authority by using sandboxed environments, external runtimes, and strict action-to-observation binding to prevent unauthorized actions. The framework achieves strong benchmark performance, scoring 83.0% mean partial score on OSWorld 2.1 and outperforming comparative harnesses on MyPCBench, WeaveBench, and WebArena-Verified.",
+    "summary_status": "generated",
+    "content_fingerprint": "e24113083a4e7ff0",
+    "url": "https://arxiv.org/abs/2612.29645",
+    "date": "2026-12-21T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-21T16:39:02.928084+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Benchmarks and Evaluations",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "NVIDIA-Labs released NOCA, an open-source framework separating agent proposal generation from execution authority.",
+      "It addresses security vulnerabilities in computer-use agents by enforcing sandboxed execution, authenticated controllers, and strict action-observation binding.",
+      "AI researchers and developers building autonomous computer-use agents are directly affected by this new security architecture and benchmark suite."
+    ],
+    "tags": [
+      "NVIDIA-Labs",
+      "NOCA",
+      "AI Agents",
+      "OSWorld",
+      "Security"
+    ],
+    "impact_score": 8,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.29645",
+        "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "eb943fa3c8a3dc85",
+    "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers established six mathematical and algorithmic results spanning symbolic computation, subset-sum algorithms, elliptic-curve summation ideals, integer straight-line programs, and combinatorics on words. The work relies on invariant-gated multi-model discovery paired with bare-kernel Lean 4.37.0 verification consisting of 2,032 machine-checked theorems. Key advancements include division-free resultant circuits, an all-density modular subset-sum algorithm, and structural insights into Semaev summation polynomials.",
+    "summary_status": "generated",
+    "content_fingerprint": "9ec22252f27d5733",
+    "url": "https://arxiv.org/abs/2612.29654",
+    "date": "2026-12-21T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-21T16:39:02.928164+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Established six mathematical and algorithmic results verified using bare-kernel Lean 4.37.0 across 2,032 machine-checked theorems.",
+      "Developed division-free resultant circuits that reduce non-native elliptic-curve zero-knowledge witness tables to 219 columns and compute monic cubic resultants in 12 generic multiplications.",
+      "Engineered a depth-3 eight-arm cyclic-arc Voronoi join solving modular subset-sum in certified sub-exponential time and space across all densities."
+    ],
+    "tags": [
+      "Lean 4",
+      "Symbolic Computation",
+      "Subset-Sum Algorithms",
+      "Elliptic Curves",
+      "Zero-Knowledge Proofs"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.29654",
+        "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "b2555c83e8b9b2f2",
+    "title": "Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "[Automated summary unavailable] arXiv:2612.29685v1 Announce Type: new Abstract: Some LLM self-modeling constructs vary strongly with scale, while others depend primarily on model family. A variety of previously published…",
+    "summary_status": "publisher_excerpt",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2612.29685",
+    "date": "2026-12-21T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-21T16:39:02.928258+00:00",
+    "topics": [
+      "Models and Releases",
+      "Research and Breakthroughs"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.29685",
+        "title": "Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "key_points": [
+      "Analyzed scaling relationships and family resemblance effects in LLMs regarding self-knowledge and self-regarding disposition metrics.",
+      "Provided empirical insights into how model architecture families versus parameter scales dictate self-modeling constructs.",
+      "Targeted AI researchers and developers studying foundational model behavior, self-awareness, and internal representations."
+    ]
+  },
+  {
+    "id": "b3b5bdbbd059fa9d",
+    "title": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "The authors introduce CRISP (Continuous Representations with Isolated Semantic-ID Prediction), a framework that decouples item sequence modeling from discrete token generation in generative retrieval. By utilizing span-isolated attention, a hierarchical history pointer, and an SID output head, CRISP avoids the quantization loss and high computational costs of tokenizing item sequences. Experiments show that CRISP achieves state-of-the-art performance, yielding a +33.8% improvement in Recall@32 on RecIF-Bench and a fourfold inference speedup over OneRec.",
+    "summary_status": "generated",
+    "content_fingerprint": "cc5313efbbdca0e1",
+    "url": "https://arxiv.org/abs/2612.29693",
+    "date": "2026-12-21T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-21T16:39:02.928304+00:00",
+    "topics": [
+      "Models and Releases",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Infrastructure and Hardware"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "CRISP decouples item sequence modeling from discrete Semantic IDs (SIDs) in generative retrieval, eliminating input discretization and high computational overhead.",
+      "The approach establishes a core equivalence between generative retrieval and Sequential Embedding-Based Retrieval while retaining ANN-free generation and in-context learning benefits.",
+      "Recommendation system researchers and engineers dealing with generative retrieval frameworks experience significantly faster inference speeds and improved recommendation accuracy."
+    ],
+    "tags": [
+      "Generative Retrieval",
+      "Recommendation Systems",
+      "Sequential Recommendation",
+      "Representation Learning"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.29693",
+        "title": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "ce5d0edeb0c0f198",
+    "title": "From Passive Observation to Natural Conversation with a Multimodal fMRI Foundation Model",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers adapted the TRIBE v2 whole-brain fMRI foundation model to unscripted live conversations, finding that it predicts held-out BOLD signals 17% better than a participant-specific ridge encoder. The adapted model successfully transfers zero-shot to an independent conversational corpus while outperforming linear encoders using turn structure alone. These findings demonstrate that passive perception pretraining transfers effectively to live dialogue contexts.",
+    "summary_status": "generated",
+    "content_fingerprint": "d4fdbc2185de4fe4",
+    "url": "https://arxiv.org/abs/2612.29697",
+    "date": "2026-12-21T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-21T16:39:02.928404+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "TRIBE v2 was adapted to unscripted participant-confederate conversations and demonstrated improved BOLD prediction compared to standard linear encoders.",
+      "The research establishes that passive perception pretraining successfully transfers to live dialogue and highlights turn-structure baselines as critical benchmarks.",
+      "Neuroscientists and researchers studying brain encoding, functional magnetic resonance imaging, and multimodal neural foundations are directly affected."
+    ],
+    "tags": [
+      "fMRI",
+      "Foundation Models",
+      "Neuroscience",
+      "Multimodal AI"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.29697",
+        "title": "From Passive Observation to Natural Conversation with a Multimodal fMRI Foundation Model",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "709f3cc424c4d71a",
+    "title": "Encoding Move Recommendations using Hanabi Hints",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "This research generalizes Cox et al.'s Recommendation Strategy for Hanabi from 5-player games to 3-, 4-, and 5-player games without using non-official zero-card hints. The Simple Recommendation strategy achieved mean scores up to 23.65 across simulations, while a stateful 3-player Dynamic Recommendation strategy achieved a mean score of 24.59 with 77.0 percent perfect games. These findings demonstrate that positional distinctions among legitimate hints enable high-performing recommendation conventions suitable for human mastery.",
+    "summary_status": "generated",
+    "content_fingerprint": "79834248ef9e80e2",
+    "url": "https://arxiv.org/abs/2612.29698",
+    "date": "2026-12-21T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-21T16:39:02.928493+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "The authors generalized the Hanabi Recommendation Strategy to 3-, 4-, and 5-player games and introduced a stateful 3-player Dynamic Recommendation strategy.",
+      "The new strategy achieved a mean score of 24.59 with 77.0 percent perfect games in simulations, approaching a heuristic full-information benchmark.",
+      "Hanabi researchers and cooperative game AI developers benefit from these insights into compact, human-masterable communication conventions."
+    ],
+    "tags": [
+      "Hanabi",
+      "Multi-Agent Systems",
+      "Game Theory",
+      "Cooperative AI"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.29698",
+        "title": "Encoding Move Recommendations using Hanabi Hints",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "9a876fcbd75b234f",
+    "title": "History-Conditioned Apple Firmness Prediction from Smart-Apple Sensor Records: A Comparison of Recurrent and Tabular Models",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers evaluate a history-conditioned firmness-prediction workflow that combines smart-apple sensor readings with future environmental forecasts to predict apple firmness. Comparing recurrent neural networks and tabular models across seventeen laboratory assessment conditions, the study finds that Ridge regression achieves the lowest test mean absolute error of 0.1166 kg. The work provides an executable integration that explicitly separates measurements, simulated future conditions, and interval confidence.",
+    "summary_status": "generated",
+    "content_fingerprint": "0bed9d4da031dad5",
+    "url": "https://arxiv.org/abs/2612.29743",
+    "date": "2026-12-21T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-21T16:39:02.928610+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "A history-conditioned prediction workflow was evaluated using smart-apple sensor readings, forecast horizons, and declared future environmental conditions to predict apple firmness in kg.",
+      "Ridge regression achieved the lowest observed test mean absolute error of 0.1166 kg among the tested tabular and recurrent models, outperforming GRU and LSTM networks.",
+      "Agricultural researchers and smart-agriculture technologists working on fruit quality assessment and post-harvest supply chain monitoring are affected."
+    ],
+    "tags": [
+      "Smart Agriculture",
+      "Sensor Networks",
+      "Regression Models",
+      "Time-Series Forecasting"
+    ],
+    "impact_score": 4,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.29743",
+        "title": "History-Conditioned Apple Firmness Prediction from Smart-Apple Sensor Records: A Comparison of Recurrent and Tabular Models",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "26867dc18cceb9dc",
+    "title": "Delta Steering: Can RLVR Math Reasoning Transfer Across Models?",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "This research investigates whether low-rank weight updates derived from Reinforcement Learning with Verifiable Rewards (RLVR) can be extracted and transferred across language models. The authors introduce Delta Steering, which applies Singular Value Decomposition output directions as residual-stream steering vectors to evaluate cross-model mathematical reasoning transfer. Results on Qwen2.5-1.5B models show a non-significant accuracy improvement of 2.25 percentage points on a MATH500 partition, indicating that reliable cross-model weight transfer remains an open problem.",
+    "summary_status": "generated",
+    "content_fingerprint": "2b927b3509aa204a",
+    "url": "https://arxiv.org/abs/2612.29747",
+    "date": "2026-12-21T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-21T16:39:02.928706+00:00",
+    "topics": [
+      "Models and Releases",
+      "Benchmarks and Evaluations",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "The authors tested whether low-rank RLVR math reasoning updates can be transferred to another model by analyzing scale mismatches and applying Delta Steering via SVD output directions.",
+      "Delta Steering yielded a 2.25 percentage point accuracy gain on a disjoint MATH500 evaluation set, though the result was not statistically significant.",
+      "AI researchers and developers working on model editing, weight transfer, and post-training optimization for large language models are affected."
+    ],
+    "tags": [
+      "RLVR",
+      "Model Editing",
+      "Mathematical Reasoning",
+      "Qwen2.5"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.29747",
+        "title": "Delta Steering: Can RLVR Math Reasoning Transfer Across Models?",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "8af9cbe1af575d7b",
+    "title": "Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Probability-Guided Reasoning (PGR) is a new test-time compute paradigm that steers inference using intermediate Answer Probability and Path Probability signals. It enables elastic single-path control and multi-path fusion by deploying a lightweight gated LoRA reader for calibration or leveraging native model calibration. Across eight models ranging from 1.7B to 816B parameters, PGR outperforms standard voting baselines while significantly improving token efficiency.",
+    "summary_status": "generated",
+    "content_fingerprint": "b3cc19ccb9c14cbd",
+    "url": "https://arxiv.org/abs/2612.29759",
+    "date": "2026-12-21T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-21T16:39:02.928797+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Infrastructure and Hardware"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Probability-Guided Reasoning (PGR) was introduced as a test-time compute paradigm using Answer Probability and Path Probability to steer inference dynamically.",
+      "PGR achieves higher accuracy than majority voting while requiring a fraction of the tokens, such as matching voting benchmarks on GSM8K and TextVQA using under 10% of tokens.",
+      "Researchers, model developers, and practitioners deploying large language models facing high inference compute costs are directly affected."
+    ],
+    "tags": [
+      "Test-Time Compute",
+      "Reasoning",
+      "Large Language Models",
+      "Inference Optimization"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.29759",
+        "title": "Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "9be2f67f71da1e78",
+    "title": "Glassbox for a Black Box: Probing Small LLMs' Internal Signals for Better Verification and Reasoning",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers introduce Glassbox, a verifier that utilizes internal activations from smaller open-weight models to detect errors in the reasoning traces of black-box language models like GPT. Using linear probes on attention heads and MLP neurons, Glassbox effectively predicts final answer correctness across mathematics, law, and medicine benchmarks. Furthermore, weighting sampled answers by their estimated probability of correctness reduces required compute while maintaining high benchmark accuracy.",
+    "summary_status": "generated",
+    "content_fingerprint": "3abccbf785227c5e",
+    "url": "https://arxiv.org/abs/2612.29452",
+    "date": "2026-12-21T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-21T16:39:02.928885+00:00",
+    "topics": [
+      "Models and Releases",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Glassbox uses linear probes on internal activations of open-weight models to predict the correctness of answers generated by black-box language models.",
+      "The approach achieves a mean AUROC of 0.824 across five benchmarks and enables efficient answer-weighting and early-stopping during sampling.",
+      "Developers and researchers relying on black-box LLMs can improve verification accuracy and reduce inference costs for reasoning tasks."
+    ],
+    "tags": [
+      "LLM Verification",
+      "Interpretability",
+      "Open-Weight Models",
+      "AI Reasoning"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.29452",
+        "title": "Glassbox for a Black Box: Probing Small LLMs' Internal Signals for Better Verification and Reasoning",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "663039c65d81afdf",
+    "title": "Quantum-Inspired Contrastive Mixture-of-Experts for Continuous Control",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "This research introduces the quantum-inspired Contrastive Mixture-of-Experts (CMoE) architecture featuring a spectral routing mechanism driven by the eigenvalues of a learnable gating density matrix to address expert collapse in continuous control tasks. The approach partitions experts into positive and negative functional components regulated by a three-component learning objective including orthogonality constraints and contrastive spectral entropy. Integrated into the Soft Actor-Critic algorithm, CMoE demonstrates stable parameter scaling and enhanced performance robustness on Gymnasium MuJoCo benchmarks under non-stationary environments.",
+    "summary_status": "generated",
+    "content_fingerprint": "13afa70277e353c1",
+    "url": "https://arxiv.org/abs/2612.29460",
+    "date": "2026-12-21T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-21T16:39:02.928999+00:00",
+    "topics": [
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers developed the quantum-inspired Contrastive Mixture-of-Experts architecture utilizing a spectral routing mechanism and von Neumann entropy-derived contrastive spectral entropy to mitigate expert collapse.",
+      "This methodology enables stable parameter scaling and improves performance robustness for continuous control tasks in non-stationary environments.",
+      "Machine learning researchers and practitioners working on reinforcement learning, continuous control algorithms, and Mixture-of-Experts scaling are directly impacted."
+    ],
+    "tags": [
+      "Mixture-of-Experts",
+      "Continuous Control",
+      "Reinforcement Learning",
+      "Quantum-Inspired",
+      "Soft Actor-Critic"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.29460",
+        "title": "Quantum-Inspired Contrastive Mixture-of-Experts for Continuous Control",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "e8080ec4c74e5406",
+    "title": "When Earlier Updates Change Later Ones: Interactions Among Stored Targets in Test-Time Training",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "This research paper investigates interactions among stored targets in Test-Time Training (TTT), examining when fast states are additive and how earlier updates affect later writes. The authors analyze linear and nonlinear models, derive closed-form laws for interaction coefficients, and test official TTT-MLP checkpoints to confirm theoretical findings. The findings reveal that even-order and odd-order coefficients depend differently on initial predictors and tangent kernels.",
+    "summary_status": "generated",
+    "content_fingerprint": "a03fc5354cec83fb",
+    "url": "https://arxiv.org/abs/2612.29462",
+    "date": "2026-12-21T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-21T16:39:02.929105+00:00",
+    "topics": [
+      "Models and Releases",
+      "Research and Breakthroughs",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "The authors analyzed how earlier targets alter later writes in Test-Time Training (TTT) and derived closed-form laws for interaction coefficients across different orders.",
+      "Understanding target interactions in fast parameters provides deeper theoretical insight into model stability and adaptation during test-time optimization.",
+      "Machine learning researchers and engineers utilizing TTT architectures or deploying TTT-MLP checkpoints are affected by these findings regarding state updates."
+    ],
+    "tags": [
+      "Test-Time Training",
+      "TTT-MLP",
+      "Model Adaptation",
+      "Optimization"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.29462",
+        "title": "When Earlier Updates Change Later Ones: Interactions Among Stored Targets in Test-Time Training",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "ceeb4e2f0245ec2e",
+    "title": "DownViT: A CRPS-Based Alternative to Generative Models for Climate Precipitation Downscaling",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers introduce DownViT, a Vision Transformer architecture that uses a CRPS-based ensemble extension and layered noise injection for probabilistic precipitation downscaling. By avoiding the iterative inference required by diffusion models, DownViT achieves competitive performance with state-of-the-art generative models while requiring fewer computational resources. The framework accurately reproduces precipitation extremes and preserves spatial coherence across different regimes.",
+    "summary_status": "generated",
+    "content_fingerprint": "009e034c2a1439df",
+    "url": "https://arxiv.org/abs/2612.29482",
+    "date": "2026-12-21T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-21T16:39:02.929198+00:00",
+    "topics": [
+      "Models and Releases",
+      "Research and Breakthroughs",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers developed DownViT, a Vision Transformer model that uses layered noise injection and an augmented CRPS loss function for precipitation downscaling.",
+      "The approach avoids iterative inference typical of diffusion models, reducing computational overhead while matching the performance of complex generative baselines on CORDEX-ML-Bench.",
+      "Climate researchers and meteorologists working on precipitation modeling and spatial downscaling are affected."
+    ],
+    "tags": [
+      "DownViT",
+      "Vision Transformer",
+      "Climate Science",
+      "Precipitation Downscaling",
+      "CRPS"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.29482",
+        "title": "DownViT: A CRPS-Based Alternative to Generative Models for Climate Precipitation Downscaling",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "809bf0b5e998d653",
+    "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Web2LongTraj introduces a corpus-first pipeline that mines 317 million web records to synthesize 1.15 million audited agent trajectories and expands them into 10.6B long-horizon tokens using AnchorStretch and ArtifactStitch operators. Mid-training Olmo-3-7B and Olmo-3-32B on this corpus yields consistent performance gains across tool calling, multi-step interaction, and coding benchmarks while preserving general capabilities. This method provides a scalable, environment-free alternative for generating long-horizon agent training data.",
+    "summary_status": "generated",
+    "content_fingerprint": "cb6792d170bb6a9c",
+    "url": "https://arxiv.org/abs/2612.29491",
+    "date": "2026-12-21T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-21T16:39:02.929291+00:00",
+    "topics": [
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Web2LongTraj mined 317 million web records to generate 1.15 million audited multi-step trajectories, using AnchorStretch and ArtifactStitch operators to expand them into 10.6 billion long-horizon tokens without building executable environments.",
+      "Mid-training Olmo-3 models on the Web2LongTraj corpus improved benchmark scores on tool calling, multi-step interaction, long-horizon memory, and coding by up to 9.9 points under Think SFT.",
+      "AI researchers and developers working on agentic workflows, long-horizon planning, and mid-training data pipelines for large language models."
+    ],
+    "tags": [
+      "Web2LongTraj",
+      "AI Agents",
+      "Olmo-3",
+      "Mid-Training",
+      "Synthetic Data"
+    ],
+    "impact_score": 8,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.29491",
+        "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "694bd1f402015b70",
+    "title": "TTS-Route: Query-Adaptive Test-Time Scaling Graphs on the Fly",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers introduce TTS-Route, a query-adaptive test-time scaling method that dynamically selects models, scaling strategies, and inference graphs for individual queries. The approach combines a budget-aware TTS-Router and a training-free TTS-Planner to optimize performance-cost trade-offs under constraints. Experiments across three datasets demonstrate superior generalization to monetary budgets and out-of-distribution queries compared to existing baselines.",
+    "summary_status": "generated",
+    "content_fingerprint": "ea1d9ddec634ba91",
+    "url": "https://arxiv.org/abs/2612.29495",
+    "date": "2026-12-21T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-21T16:39:02.929391+00:00",
+    "topics": [
+      "Models and Releases",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers developed TTS-Route, an adaptive test-time scaling routing framework that allocates compute per query rather than per task.",
+      "The method improves inference efficiency and performance-cost trade-offs by utilizing low-cost probe responses, verifier feedback, and Lagrangian action selection.",
+      "Large language model developers and systems engineers deploying inference pipelines benefit from improved budget management and response reliability."
+    ],
+    "tags": [
+      "Test-Time Scaling",
+      "Large Language Models",
+      "Inference Optimization",
+      "TTS-Route"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.29495",
+        "title": "TTS-Route: Query-Adaptive Test-Time Scaling Graphs on the Fly",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "fae973005237a667",
+    "title": "Post-training World Models for Control",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers introduce a post-training recipe for Joint Embedding Predictive Architecture World Models (JEPA WMs) using zeroth-order optimization to directly improve planning for control tasks. This approach raises the average success rate across four simulated environments from 67% to 88% under a standard planning budget and from 28% to 55% under restricted planning, outperforming methods relying on hand-engineered heuristics. The findings demonstrate that post-training world models directly for planning yields superior performance compared to auxiliary loss terms and expert demonstrations.",
+    "summary_status": "generated",
+    "content_fingerprint": "06615cc02ab50679",
+    "url": "https://arxiv.org/abs/2612.29520",
+    "date": "2026-12-21T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-21T16:39:02.929481+00:00",
+    "topics": [
+      "Models and Releases",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "A post-training recipe using zeroth-order optimization was applied to JEPA World Models to directly optimize them for planning.",
+      "The method improves average success rates across four simulated control environments from 67% to 88% under standard budgets and 28% to 55% under restricted planning.",
+      "AI researchers and practitioners developing control systems and world models for robotics or simulation environments are directly affected."
+    ],
+    "tags": [
+      "World Models",
+      "Reinforcement Learning",
+      "Optimization",
+      "Robotics"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.29520",
+        "title": "Post-training World Models for Control",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "8c7a2bddcaa33190",
+    "title": "Time Series Foundation Models Can Be Effective Forecasters for Irregular Time Series",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "This research introduces an inference-time event-sequence interface that enables frozen time series foundation models to forecast sparse irregular time series without requiring regular-grid imputation. Evaluated across multiple datasets and foundation models, the interface outperforms regular-grid approaches and achieves lower value and timing errors compared to trained irregular baselines. The findings demonstrate that input interface design is a critical performance factor when applying zero-shot foundation models to irregular temporal data.",
+    "summary_status": "generated",
+    "content_fingerprint": "734db921f5f2382b",
+    "url": "https://arxiv.org/abs/2612.29573",
+    "date": "2026-12-21T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-21T16:39:02.929577+00:00",
+    "topics": [
+      "Models and Releases",
+      "Benchmarks and Evaluations",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "An event-sequence interface was introduced allowing frozen time series foundation models to process sparse irregular time series via inter-event intervals.",
+      "The proposed interface outperforms regular-grid imputation and several trained irregular baselines in reducing value and timing forecasting errors.",
+      "Researchers, practitioners, and developers working with irregular temporal data can leverage pretrained foundation models more effectively without task-specific training."
+    ],
+    "tags": [
+      "Time Series",
+      "Foundation Models",
+      "Forecasting",
+      "Temporal Point Processes"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.29573",
+        "title": "Time Series Foundation Models Can Be Effective Forecasters for Irregular Time Series",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "3fca5272dc696273",
+    "title": "Cannot Forget, Cannot Stop: Rounding to Nearest Stalls the Recurrent State of Hybrid Reasoning Models",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Storing the recurrent state of hybrid reasoning models in bf16 instead of fp32 causes accuracy drops of up to 20 points on math competition problems due to rounding to nearest stalling small state updates. Implementing stochastic rounding in bf16 or utilizing an fp32-scale format restores performance to fp32 baseline levels. These numerical precision issues specifically impact serving engines like vLLM and hybrid architectures such as Gated DeltaNet and Nemotron Mamba-2.",
+    "summary_status": "generated",
+    "content_fingerprint": "b5668a49a9b5e56d",
+    "url": "https://arxiv.org/abs/2612.29580",
+    "date": "2026-12-21T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-21T16:39:02.929672+00:00",
+    "topics": [
+      "Models and Releases",
+      "Benchmarks and Evaluations",
+      "Infrastructure and Hardware"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Hybrid reasoning models deployed with bf16 recurrent states experience accuracy drops up to 20 points and hit token limits more frequently on math problems.",
+      "Rounding to nearest stalls state updates smaller than 0.5 ULP, disabling state decay in Gated DeltaNet and small writes in Mamba-2.",
+      "AI deployment engineers and serving engine developers utilizing hybrid recurrent language models are directly affected by these precision limitations."
+    ],
+    "tags": [
+      "vLLM",
+      "Gated DeltaNet",
+      "Mamba-2",
+      "Hybrid Reasoning Models",
+      "Numerical Precision"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.29580",
+        "title": "Cannot Forget, Cannot Stop: Rounding to Nearest Stalls the Recurrent State of Hybrid Reasoning Models",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
     "id": "845682acaf391add",
     "title": "OpenCode v2.6.7",
     "company": "OpenCode",
