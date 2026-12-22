@@ -165,6 +165,39 @@
     "notes": "Discovered via OpenRouter catalog API. Telemetry specifications verified as of 2026-11-18."
   },
   {
+    "id": "openai/gpt-6.2-cyber",
+    "name": "OpenAI: GPT-6.2 Cyber",
+    "provider": "OpenAI",
+    "family": "GPT-6",
+    "category": "Frontier Reasoning & Chat",
+    "is_featured_frontier": false,
+    "release_date": "Unknown",
+    "lifecycle_status": "Active (Catalog)",
+    "context_window": 1050000,
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "license_type": "Proprietary API",
+    "api_available": true,
+    "consumer_available": false,
+    "pricing": {
+      "input_per_1m": 40.0,
+      "output_per_1m": 200.0,
+      "unit": "USD"
+    },
+    "documentation_url": "https://openrouter.ai/openai/gpt-6.2-cyber",
+    "source_url": "https://openrouter.ai/openai/gpt-6.2-cyber",
+    "last_verified": "2026-12-22",
+    "verification_sources": {
+      "telemetry": "OpenRouter (2026-12-22)",
+      "pricing": "OpenRouter (2026-12-22)"
+    },
+    "notes": "Discovered via OpenRouter catalog API. Telemetry specifications verified as of 2026-12-22."
+  },
+  {
     "id": "openai/gpt-6.2-astra-pro",
     "name": "OpenAI: GPT-6.2 Astra Pro",
     "provider": "OpenAI",
@@ -383,15 +416,15 @@
     "consumer_available": false,
     "pricing": {
       "input_per_1m": 0.034,
-      "output_per_1m": 0.6,
+      "output_per_1m": 0.46,
       "unit": "USD"
     },
     "documentation_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
     "source_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-    "last_verified": "2026-12-19",
+    "last_verified": "2026-12-22",
     "verification_sources": {
-      "telemetry": "OpenRouter (2026-12-19)",
-      "pricing": "OpenRouter (2026-12-19)"
+      "telemetry": "OpenRouter (2026-12-22)",
+      "pricing": "OpenRouter (2026-12-22)"
     },
     "notes": "Discovered via OpenRouter catalog API. Telemetry specifications verified as of 2026-12-15."
   },
@@ -462,6 +495,72 @@
     "notes": "Discovered via OpenRouter catalog API. Telemetry specifications verified as of 2026-10-17."
   },
   {
+    "id": "anthropic/claude-sonnet-5.6",
+    "name": "Anthropic: Claude Sonnet 5.6",
+    "provider": "Anthropic",
+    "family": "Claude Sonnet",
+    "category": "Frontier Reasoning & Chat",
+    "is_featured_frontier": false,
+    "release_date": "Unknown",
+    "lifecycle_status": "Active (Catalog)",
+    "context_window": 1000000,
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "license_type": "Proprietary API",
+    "api_available": true,
+    "consumer_available": false,
+    "pricing": {
+      "input_per_1m": 2.0,
+      "output_per_1m": 10.0,
+      "unit": "USD"
+    },
+    "documentation_url": "https://openrouter.ai/anthropic/claude-sonnet-5.6",
+    "source_url": "https://openrouter.ai/anthropic/claude-sonnet-5.6",
+    "last_verified": "2026-12-22",
+    "verification_sources": {
+      "telemetry": "OpenRouter (2026-12-22)",
+      "pricing": "OpenRouter (2026-12-22)"
+    },
+    "notes": "Discovered via OpenRouter catalog API. Telemetry specifications verified as of 2026-12-22."
+  },
+  {
+    "id": "anthropic/claude-opus-5.6",
+    "name": "Anthropic: Claude Opus 5.6",
+    "provider": "Anthropic",
+    "family": "Claude Opus",
+    "category": "Frontier Reasoning & Chat",
+    "is_featured_frontier": false,
+    "release_date": "Unknown",
+    "lifecycle_status": "Active (Catalog)",
+    "context_window": 1000000,
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "license_type": "Proprietary API",
+    "api_available": true,
+    "consumer_available": false,
+    "pricing": {
+      "input_per_1m": 4.0,
+      "output_per_1m": 20.0,
+      "unit": "USD"
+    },
+    "documentation_url": "https://openrouter.ai/anthropic/claude-opus-5.6",
+    "source_url": "https://openrouter.ai/anthropic/claude-opus-5.6",
+    "last_verified": "2026-12-22",
+    "verification_sources": {
+      "telemetry": "OpenRouter (2026-12-22)",
+      "pricing": "OpenRouter (2026-12-22)"
+    },
+    "notes": "Discovered via OpenRouter catalog API. Telemetry specifications verified as of 2026-12-22."
+  },
+  {
     "id": "qwen/qwen3.8-max-0902",
     "name": "Qwen: Qwen3.8 Max (0902)",
     "provider": "Alibaba Cloud",
@@ -513,16 +612,16 @@
     "api_available": true,
     "consumer_available": false,
     "pricing": {
-      "input_per_1m": 0.66,
-      "output_per_1m": 1.98,
+      "input_per_1m": 1.32,
+      "output_per_1m": 3.96,
       "unit": "USD"
     },
     "documentation_url": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813",
     "source_url": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813",
-    "last_verified": "2026-12-16",
+    "last_verified": "2026-12-22",
     "verification_sources": {
-      "telemetry": "OpenRouter (2026-12-16)",
-      "pricing": "OpenRouter (2026-12-16)"
+      "telemetry": "OpenRouter (2026-12-22)",
+      "pricing": "OpenRouter (2026-12-22)"
     },
     "notes": "Discovered via OpenRouter catalog API. Telemetry specifications verified as of 2026-10-11.",
     "is_featured_frontier": false

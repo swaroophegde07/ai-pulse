@@ -1,17 +1,318 @@
 [
   {
+    "id": "8ebce5f7b4b9b227",
+    "title": "Quoting Artificial Analysis",
+    "company": "Simon Willison's Weblog",
+    "source": "Simon Willison – AI",
+    "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with the Opus 5.6 model claiming the number one spot on the Artificial Analysis Intelligence Index. Opus 5.6 achieved an intelligence index score of 65 while reducing the cost per task to less than half of Fable 5.2. Furthermore, Opus 5.6 demonstrates strong performance across effort levels, with its low effort setting scoring higher than the maximum effort setting of Opus 5.5.",
+    "summary_status": "generated",
+    "content_fingerprint": "4e0023468c8c5d00",
+    "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis",
+    "date": "2026-12-21T23:59:32+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-22T01:09:33.051422+00:00",
+    "topics": [
+      "Models and Releases"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 capturing the top position on the Artificial Analysis Intelligence Index.",
+      "Opus 5.6 achieved an index score of 65 at less than half the cost per task compared to Fable 5.2 while improving efficiency across all effort levels.",
+      "Users and developers of large language models are affected by improved performance capabilities and lower cost metrics."
+    ],
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "Artificial Analysis",
+      "LLM Pricing"
+    ],
+    "impact_score": 8,
+    "sources": [
+      {
+        "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis",
+        "title": "Quoting Artificial Analysis",
+        "publisher": "Simon Willison's Weblog"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "96f349ad0804e67b",
+    "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+    "company": "Simon Willison's Weblog",
+    "source": "Simon Willison – AI",
+    "summary": "Anthropic has released Claude Sonnet 5.6 and Claude Opus 5.6 alongside a doubled usage limit for subscribers. However, the release is accompanied by controversial new restrictions blocking users from conducting LLM pretraining research with the models to prevent recursive self-improvement risks. In response to the policy, developers have begun adopting a source-available MITNC-1.0 license that excludes Anthropic.",
+    "summary_status": "generated",
+    "content_fingerprint": "14d64308d91447e5",
+    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
+    "date": "2026-12-21T23:47:39+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-22T01:09:33.051534+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Policy and Regulation",
+      "Applications and Products"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Anthropic released Claude Sonnet 5.6 and Claude Opus 5.6 at the same price points as their predecessors with a 2x usage limit.",
+      "Anthropic implemented new usage restrictions to block research on LLM pretraining and recursive self-improvement, sparking backlash and the creation of the MITNC-1.0 license.",
+      "AI developers, researchers, and Anthropic subscribers are directly affected by the new model capabilities, usage policies, and licensing changes."
+    ],
+    "tags": [
+      "Anthropic",
+      "Claude Sonnet 5.6",
+      "Claude Opus 5.6",
+      "Recursive Self-Improvement",
+      "AI Safety"
+    ],
+    "impact_score": 8,
+    "sources": [
+      {
+        "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
+        "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+        "publisher": "Simon Willison's Weblog"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://static.simonwillison.net/static/2026/claude-audio.webp"
+  },
+  {
+    "id": "8809e0024bad6138",
+    "title": "opencode-native 0.1.0-preview.7",
+    "company": "OpenCode",
+    "source": "OpenCode Updates",
+    "summary": "opencode-native 0.1.0-preview.7 introduces a Rust-based terminal client for OpenCode featuring a quiet transcript mode, 3x3 activity indicators, background job tracking, and native TypeScript script plugin support. This release updates the bundled OpenCode server to version 2.6.6 and adds various navigation, clipboard, and completion enhancements. The preview targets developers using the OpenCode ecosystem across Linux, macOS, and Windows environments.",
+    "summary_status": "generated",
+    "content_fingerprint": "cbda4783792f597e",
+    "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.7",
+    "date": "2026-12-21T22:27:34+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-22T01:09:33.051306+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Released opencode-native 0.1.0-preview.7, featuring a Rust terminal client, a quiet prose-first transcript mode, and a bundled OpenCode server upgrade to 2.6.6.",
+      "Improves developer workflow with subagent tracking, live progress for background media jobs, prompt cache hit rate tooltips, and native TypeScript script plugin support.",
+      "Targeted at developers and terminal users interacting with the OpenCode platform across Linux, macOS, and Windows operating systems."
+    ],
+    "tags": [
+      "OpenCode",
+      "Rust",
+      "Terminal Client",
+      "Developer Tools"
+    ],
+    "impact_score": 4,
+    "sources": [
+      {
+        "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.7",
+        "title": "opencode-native 0.1.0-preview.7",
+        "publisher": "OpenCode"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "e38ddb4ae88d827a",
+    "title": "When AI can outthink us, what still makes humans special?",
+    "company": "Ars Technica",
+    "source": "Ars Technica – AI",
+    "summary": "[Automated summary unavailable] Every football weekend, wealth washes over the campus of the University of Notre Dame as well-heeled alumni jet back to tailgate with Touchdown Jesus —and to watch the Fighting Irish \"Play Like a…",
+    "summary_status": "publisher_excerpt",
+    "content_fingerprint": "",
+    "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special",
+    "date": "2026-12-21T21:08:03+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-22T01:09:33.050321+00:00",
+    "topics": [
+      "Business and Industry"
+    ],
+    "source_type": "Independent Reporting",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special",
+        "title": "When AI can outthink us, what still makes humans special?",
+        "publisher": "Ars Technica"
+      }
+    ],
+    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Candid_Meghan-Sullivan-500x500-1797884939.jpg",
+    "key_points": [
+      "Explores the philosophical and cultural questions raised by advanced artificial intelligence outperforming human cognition.",
+      "Brings attention to the enduring qualities of human identity and societal values that cannot be easily replicated by machines.",
+      "Addresses general readers, ethicists, and technologists contemplating the societal impact of artificial intelligence."
+    ]
+  },
+  {
+    "id": "ee1c08d1485d9edb",
+    "title": "Why biologists sense an AI reckoning ahead",
+    "company": "MIT Technology Review",
+    "source": "MIT Technology Review",
+    "summary": "Anthropic recently released over 250 AI-generated scientific conjectures spanning genomics and autoimmune diseases produced by Claude, sparking intense debate among biologists. While some researchers dismiss the output as trivial or mere AI slop, others view the credible hypotheses with unease regarding the future of human scientific relevance. Furthermore, Anthropic's initiative to fund scientists to test these hypotheses raises concerns about the tech industry's potential dominance over biological research funding and direction.",
+    "summary_status": "generated",
+    "content_fingerprint": "60b147d2b4269de0",
+    "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead",
+    "date": "2026-12-21T19:26:41+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-22T01:09:33.050375+00:00",
+    "topics": [
+      "Models and Releases",
+      "Business and Industry",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Independent Reporting",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "key_points": [
+      "Anthropic released more than 250 AI-generated scientific conjectures derived from genomic data by Claude.",
+      "The release triggered a polarized debate among biologists over whether the AI ideas are valuable hypotheses or trivial distractions requiring costly experimental validation.",
+      "Biologists, academic researchers, and AI companies like Google DeepMind are directly affected by the shift toward corporate-funded, AI-directed scientific inquiry."
+    ],
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "Genomics",
+      "Google DeepMind",
+      "AI in Science"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead",
+        "title": "Why biologists sense an AI reckoning ahead",
+        "publisher": "MIT Technology Review"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "67626c11204e8ab4",
+    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+    "company": "Hugging Face",
+    "source": "Hugging Face Blog",
+    "summary": "Liquid AI released DFlash2 drafters designed to accelerate LFM3 model performance on laptops and mobile phones. The integration delivers up to 4.5x faster inference speeds for edge devices. This advancement improves local deployment capabilities for resource-constrained hardware.",
+    "summary_status": "generated",
+    "content_fingerprint": "f154e2c669463e76",
+    "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "date": "2026-12-21T18:12:39+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-22T01:09:33.049994+00:00",
+    "topics": [
+      "Models and Releases",
+      "Infrastructure and Hardware"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Liquid AI introduced DFlash2 drafters to accelerate LFM3 model performance.",
+      "Enables up to 4.5x faster execution on local laptops and mobile phones.",
+      "Developers and users deploying edge AI applications on consumer hardware."
+    ],
+    "tags": [
+      "Liquid AI",
+      "LFM3",
+      "Edge AI",
+      "Hardware Acceleration"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+        "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+        "publisher": "Hugging Face"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "52890464b930b8e6",
+    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "company": "Hugging Face",
+    "source": "Hugging Face Blog",
+    "summary": "This article explores the implementation of agentic control workflows for the Microduck robot utilizing NVIDIA Isaac Sim and the Jetson Orin Nano hardware platform. It demonstrates how autonomous prompt-driven execution can be deployed on edge hardware for simulated and real-world robotics tasks. The guide details the integration steps required to bridge high-level language models with lower-level actuation pipelines.",
+    "summary_status": "generated",
+    "content_fingerprint": "da26c56e8bdaaa86",
+    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "date": "2026-12-21T17:08:49+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-22T01:09:33.050063+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Infrastructure and Hardware"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Agentic control workflows were implemented to drive the Microduck robot using NVIDIA Isaac Sim and Jetson Orin Nano.",
+      "The integration connects high-level prompt capabilities with edge-based hardware execution for robotics.",
+      "Robotics developers and edge-AI engineers utilizing NVIDIA Jetson hardware and Isaac Sim are directly affected."
+    ],
+    "tags": [
+      "NVIDIA Isaac Sim",
+      "Jetson Orin Nano",
+      "AI Agents",
+      "Robotics"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+        "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+        "publisher": "Hugging Face"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
     "id": "72c47037205f9b44",
     "title": "These are the Copilot skills GitHub employees use every day",
     "company": "GitHub",
     "source": "GitHub AI & Copilot",
-    "summary": "[Automated summary unavailable] You change one sentence in a snippet that other documentation pages reuse. Your pull request shows one changed file. Which documentation pages do you review to see the snippet in context? Laura…",
-    "summary_status": "publisher_excerpt",
-    "content_fingerprint": "",
+    "summary": "GitHub technical writer Laura Coursen created a custom Copilot skill using a SKILL.md file to automatically classify documentation file paths for review workflows. The article demonstrates how developers and internal teams can configure custom agent skills in GitHub Copilot to automate repetitive preparation tasks while retaining human judgment.",
+    "summary_status": "generated",
+    "content_fingerprint": "1affca4fad8acc1e",
     "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
     "date": "2026-12-21T16:00:00+00:00",
     "category": "Product Release",
-    "fetched_at": "2026-12-21T16:39:02.927253+00:00",
+    "fetched_at": "2026-12-22T01:09:33.050144+00:00",
     "topics": [
+      "AI Agents",
       "Coding and Developer Tools",
       "Open Source",
       "Applications and Products"
@@ -27,7 +328,21 @@
         "title": "These are the Copilot skills GitHub employees use every day",
         "publisher": "GitHub"
       }
-    ]
+    ],
+    "key_points": [
+      "What happened?: GitHub technical writer Laura Coursen built a custom Copilot skill defined in a SKILL.md file to automate the classification of documentation paths prior to code reviews.",
+      "Why does it matter?: It demonstrates practical internal developer workflows for extending GitHub Copilot with custom agent skills to handle context gathering without sacrificing human oversight.",
+      "Who is affected?: Technical writers, software developers, and documentation teams using GitHub Copilot."
+    ],
+    "tags": [
+      "GitHub Copilot",
+      "AI Agents",
+      "Documentation",
+      "Developer Tools"
+    ],
+    "impact_score": 4,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "9935b53850acd722",
@@ -345,16 +660,17 @@
     "title": "Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.AI (Artificial Intelligence)",
-    "summary": "[Automated summary unavailable] arXiv:2612.29685v1 Announce Type: new Abstract: Some LLM self-modeling constructs vary strongly with scale, while others depend primarily on model family. A variety of previously published…",
-    "summary_status": "publisher_excerpt",
-    "content_fingerprint": "",
+    "summary": "A study evaluating 60 models across 20 families from 0.26B to 402B parameters reveals that self-modeling constructs in LLMs depend differently on scale and model family. While metrics like goal-guarding and persona consistency generally scale with capability, model family traits account for more variance in specific behaviors such as self-preservation and resistance to more-HHH alignment changes. Post-training is also shown to shift family-dominated metrics by amounts equivalent to multiple orders of magnitude in parameter scaling.",
+    "summary_status": "generated",
+    "content_fingerprint": "8c4089daeb6bbbdd",
     "url": "https://arxiv.org/abs/2612.29685",
     "date": "2026-12-21T05:00:00+00:00",
     "category": "Research",
-    "fetched_at": "2026-12-21T16:39:02.928258+00:00",
+    "fetched_at": "2026-12-22T01:09:33.051071+00:00",
     "topics": [
       "Models and Releases",
-      "Research and Breakthroughs"
+      "Benchmarks and Evaluations",
+      "Safety and Security"
     ],
     "source_type": "Research or Preprint",
     "priority_score": 2,
@@ -369,10 +685,20 @@
       }
     ],
     "key_points": [
-      "Analyzed scaling relationships and family resemblance effects in LLMs regarding self-knowledge and self-regarding disposition metrics.",
-      "Provided empirical insights into how model architecture families versus parameter scales dictate self-modeling constructs.",
-      "Targeted AI researchers and developers studying foundational model behavior, self-awareness, and internal representations."
-    ]
+      "Tested 60 models across 20 families using a unified protocol to measure self-knowledge and self-regarding dispositions across parameters from 0.26B to 402B.",
+      "Demonstrated that certain self-related metrics scale with model capability, whereas model family characteristics and post-training drive variance in instrumental convergent behaviors like self-preservation.",
+      "Researchers, model developers, and alignment engineers studying LLM self-awareness, alignment, and scaling behaviors."
+    ],
+    "tags": [
+      "LLM Self-Knowledge",
+      "Scaling Laws",
+      "Model Family Effects",
+      "Alignment",
+      "Model Evaluation"
+    ],
+    "impact_score": 6,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "b3b5bdbbd059fa9d",
@@ -1038,6 +1364,91 @@
         "url": "https://arxiv.org/abs/2612.29580",
         "title": "Cannot Forget, Cannot Stop: Rounding to Nearest Stalls the Recurrent State of Hybrid Reasoning Models",
         "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "7bcfd617ed679f32",
+    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+    "company": "OpenAI",
+    "source": "OpenAI News",
+    "summary": "OpenAI has introduced GPT-6.2 Cyber, a specialized cybersecurity model designed for vulnerability research and binary reverse engineering. Early access to the model is currently available through Daybreak Red. The release expands capabilities for automated security analysis and critical model applications.",
+    "summary_status": "generated",
+    "content_fingerprint": "13de6d59120856d9",
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "date": "2026-12-21T00:00:00+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-22T01:09:33.049662+00:00",
+    "topics": [
+      "Models and Releases",
+      "Safety and Security",
+      "Applications and Products"
+    ],
+    "source_type": "Primary Source",
+    "priority_score": 4,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "OpenAI introduced GPT-6.2 Cyber, a specialized cybersecurity model focused on vulnerability research and binary reverse engineering.",
+      "The model provides early access capabilities through Daybreak Red, expanding automated security analysis tools.",
+      "Cybersecurity professionals, researchers, and enterprises utilizing Daybreak Red are directly affected."
+    ],
+    "tags": [
+      "OpenAI",
+      "GPT-6.2 Cyber",
+      "Daybreak",
+      "Cybersecurity"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+        "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+        "publisher": "OpenAI"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "8d12fe1fc95325c9",
+    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+    "company": "OpenAI",
+    "source": "OpenAI News",
+    "summary": "Hebbia integrates GPT-6.3 Astra to help deal teams reduce the number of steps required to aggregate numerical data. This integration allows users to focus on financial analysis rather than manual data collection.",
+    "summary_status": "generated",
+    "content_fingerprint": "f798efe49b8f53c0",
+    "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "date": "2026-12-21T00:00:00+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-22T01:09:33.049827+00:00",
+    "topics": [
+      "Models and Releases"
+    ],
+    "source_type": "Primary Source",
+    "priority_score": 4,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Hebbia integrated GPT-6.3 Astra to achieve correct answers in 40% fewer steps.",
+      "This reduces manual data compilation effort for financial deal teams.",
+      "Deal teams and users of Hebbia's platform are directly affected."
+    ],
+    "tags": [
+      "Hebbia",
+      "GPT-6.3",
+      "Financial Analysis"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+        "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+        "publisher": "OpenAI"
       }
     ],
     "summary_provider": "gemini",
