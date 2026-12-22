@@ -1,5 +1,992 @@
 [
   {
+    "id": "405742c61e44c0a9",
+    "title": "Bringing real-time security oversight to AI agents",
+    "company": "Google DeepMind",
+    "source": "Google DeepMind Blog",
+    "summary": "An early assessment evaluates Google DeepMind's built-in security oversight agent designed for real-time monitoring. The tool provides continuous safety supervision for autonomous artificial intelligence systems during execution.",
+    "summary_status": "generated",
+    "content_fingerprint": "24e2de3c931676e6",
+    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+    "date": "2026-12-22T14:02:46+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-22T14:50:36.893948+00:00",
+    "topics": [
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Safety and Security"
+    ],
+    "source_type": "Research Laboratory",
+    "priority_score": 1,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Primary lab announcement from Google DeepMind",
+    "why_it_matters": "",
+    "key_points": [
+      "Google DeepMind introduced a built-in security oversight agent for real-time monitoring of AI systems.",
+      "This capability enables continuous safety intervention and risk mitigation during autonomous agent execution.",
+      "AI developers and enterprise deployment teams utilizing Google DeepMind architectures are directly impacted."
+    ],
+    "tags": [
+      "Google DeepMind",
+      "AI Agents",
+      "AI Safety"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+        "title": "Bringing real-time security oversight to AI agents",
+        "publisher": "Google DeepMind"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w528-h297-n-nu-rw-lo"
+  },
+  {
+    "id": "0d16d8374d331f95",
+    "title": "The Download: The year’s worst tech",
+    "company": "MIT Technology Review",
+    "source": "MIT Technology Review",
+    "summary": "MIT Technology Review highlights the top technological misfires of 2026, including contentious deployments by ICE and controversial biological AI tools. Meanwhile, Anthropic divides biologists by funding research to test AI-generated scientific conjectures, and Congress passes new restrictions on AI chip exports.",
+    "summary_status": "generated",
+    "content_fingerprint": "2991ba6cbf28f598",
+    "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning",
+    "date": "2026-12-22T13:10:00+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-22T14:50:36.894250+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Business and Industry",
+      "Applications and Products"
+    ],
+    "source_type": "Independent Reporting",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "key_points": [
+      "MIT Technology Review published its annual list of the worst technologies of 2026, highlighting concerning developments like ICE torture gloves and biological clones.",
+      "Anthropic generated controversy among biologists by offering funding to test unproven AI-generated scientific hypotheses.",
+      "The US Congress unanimously passed new export curbs on AI chips targeting destinations like China, drawing international and industry responses."
+    ],
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "AI Chips",
+      "Export Controls"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning",
+        "title": "The Download: The year’s worst tech",
+        "publisher": "MIT Technology Review"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://wp.technologyreview.com/wp-content/uploads/2025/12/MIT-TR-TR102026-Thumbnail-Centered-1.jpg?w=840"
+  },
+  {
+    "id": "4caad70aeebeb5e0",
+    "title": "AI in science: 5 existential questions, answered",
+    "company": "MIT Technology Review",
+    "source": "MIT Technology Review",
+    "summary": "AI systems like the historical Adam robot and the Urania algorithm are increasingly capable of generating novel scientific hypotheses and instrument configurations, such as optimizing configurations for the LIGO gravitational-wave observatory. However, these advancements create new challenges, including AI-generated discoveries that humans cannot easily explain. Experts like Ross King predict that AI capable of Nobel-level research could emerge before 2040.",
+    "summary_status": "generated",
+    "content_fingerprint": "1e75568ba4c0e721",
+    "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered",
+    "date": "2026-12-22T10:00:00+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-22T14:50:36.894430+00:00",
+    "topics": [
+      "Research and Breakthroughs",
+      "Applications and Products"
+    ],
+    "source_type": "Independent Reporting",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers developed algorithms like Urania that generated unprecedented and highly effective configurations for the LIGO observatory, increasing its observable volume by a factor of 50 without an understandable physics explanation.",
+      "This shift toward autonomous scientific discovery raises existential questions about the future role of human researchers when machines produce results that defy human comprehension.",
+      "Physicists, sociologists, philosophers, and AI researchers studying automated scientific discovery and large-scale observatory tuning are directly affected by these developments."
+    ],
+    "tags": [
+      "Nobel Turing Challenge",
+      "LIGO",
+      "Scientific Discovery",
+      "Artificial Intelligence"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered",
+        "title": "AI in science: 5 existential questions, answered",
+        "publisher": "MIT Technology Review"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/rosenfeld.png"
+  },
+  {
+    "id": "3e45f4d8727ff3a8",
+    "title": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "This research introduces the concept of AI-resistance in materials science to characterize fundamental problems that current computational algorithms cannot guarantee to solve in polynomial steps, regardless of computing power. The study outlines seven specific AI-resistant problems spanning electronic, atomic, and macroscopic scales, such as multi-electron interactions and crystal structure prediction. These findings suggest that experimental approaches retain lasting significance against the encroachment of AI in materials science.",
+    "summary_status": "generated",
+    "content_fingerprint": "76e34fb16a21687f",
+    "url": "https://arxiv.org/abs/2612.31364",
+    "date": "2026-12-22T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-22T14:50:36.894850+00:00",
+    "topics": [
+      "Research and Breakthroughs",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "The authors introduced the term AI-resistance to describe foundational materials science problems that resist algorithmic polynomial-time solutions.",
+      "The work identifies seven specific AI-resistant problems across multiple scales, proving that computational complexity limits broad AI dominance.",
+      "Materials science researchers and experimental laboratories are affected by these inherent computational limits, which preserve the unique value of physical experiments."
+    ],
+    "tags": [
+      "Materials Science",
+      "AI-Resistance",
+      "Computational Complexity",
+      "Crystal Structure Prediction"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.31364",
+        "title": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "c0a7a1ab0e5c13e4",
+    "title": "Better Reviews, Busier Area Chairs: Why a Little Human Judgment Matters in AI-Assisted Review",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "This research analyzes how AI-assisted peer review impacts the downstream workload of Area Chairs through a new Bayesian framework. The findings reveal a paradox where AI assistance can improve report accuracy while paradoxically increasing Area Chair workload, unless small amounts of independent human judgment are preserved. Experiments using expert-annotated reviews from PeerReview Bench validate these theoretical conclusions.",
+    "summary_status": "generated",
+    "content_fingerprint": "c6b9e8ffeaa49204",
+    "url": "https://arxiv.org/abs/2612.31382",
+    "date": "2026-12-22T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-22T14:50:36.894957+00:00",
+    "topics": [
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "A Bayesian framework was developed to link AI-assisted peer review reports to the downstream workload of Area Chairs.",
+      "The study identified a paradox where improved individual report accuracy from AI can actually increase Area Chair workload.",
+      "Conference organizers, peer review platform developers, and Area Chairs are affected by the need to balance AI usage with independent human judgment."
+    ],
+    "tags": [
+      "Peer Review",
+      "Bayesian Framework",
+      "PeerReview Bench",
+      "AI Assistance"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.31382",
+        "title": "Better Reviews, Busier Area Chairs: Why a Little Human Judgment Matters in AI-Assisted Review",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "69e1e393569539a1",
+    "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "[Automated summary unavailable] arXiv:2612.31455v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential. Presentation…",
+    "summary_status": "publisher_excerpt",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2612.31455",
+    "date": "2026-12-22T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-22T14:50:36.895050+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.31455",
+        "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "key_points": [
+      "DeskEval-Slides was introduced as a new benchmark for evaluating AI-generated presentations.",
+      "It addresses the challenge of producing reliable and usable presentation artifacts in automated office workflows.",
+      "AI developers and researchers building workflow agents and automated office tools are affected."
+    ]
+  },
+  {
+    "id": "2077213345026017",
+    "title": "AI Harms: Taxonomy, Dataset and Real-World Map",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers introduce the first automated AI Harm Map, utilizing a harm-centered taxonomy, automated news corpus retrieval, and a provenance-aware Hypergraph Temporal Knowledge Graph (PHTKG) to geolocate reported AI incidents. Analyzing 2,470 cases across 2021-2026, the tool reveals significant geographic variations, such as weapons-related harms concentrating heavily in conflict zones rather than the United States. The underlying PHTKG model outperforms baseline methods by 7.4 AUC points on a chronological held-out benchmark.",
+    "summary_status": "generated",
+    "content_fingerprint": "5b2e4b01691da9aa",
+    "url": "https://arxiv.org/abs/2612.31466",
+    "date": "2026-12-22T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-22T14:50:36.895087+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "An automated AI Harm Map was developed to classify and geolocate 2,470 reported AI harm cases across 80 countries using a novel hypergraph knowledge graph.",
+      "The PHTKG framework outperformed seven baseline models by 7.4 AUC points in modeling multi-role relationships, temporal dynamics, and evidence reliability.",
+      "Policymakers, researchers, and civil society organizations tracking artificial intelligence safety and geopolitical impact can leverage the public map and dataset."
+    ],
+    "tags": [
+      "AI Safety",
+      "Knowledge Graphs",
+      "Ethics",
+      "Dataset",
+      "Geopolitics"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.31466",
+        "title": "AI Harms: Taxonomy, Dataset and Real-World Map",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "a04cc5d17287a7cc",
+    "title": "Directed open-endedness: a framework for inhabitable stories",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers introduce directed open-endedness (DOE), a formal framework that combines narrative significance with participant freedom to create inhabitable stories using foundation models. The approach employs a director mechanism to continuously steer interesting events into a participant's experience while making the steering indistinguishable from the world's natural workings. This new medium requires creators to author what a story commits to rather than prescribing how it unfolds.",
+    "summary_status": "generated",
+    "content_fingerprint": "28ca6d840d805cf4",
+    "url": "https://arxiv.org/abs/2612.31511",
+    "date": "2026-12-22T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-22T14:50:36.895177+00:00",
+    "topics": [
+      "Models and Releases",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "A formal framework called directed open-endedness (DOE) was proposed to enable inhabitable stories where participants have real freedom alongside narrative significance.",
+      "The framework uses foundation models and an invisible director mechanism to steer events seamlessly into the participant's experience, bridging authored media and open-ended worlds.",
+      "Narrative creators and developers of immersive interactive simulation media are impacted, as the framework requires shifting the creative focus from scripting plots to defining story commitments."
+    ],
+    "tags": [
+      "Foundation Models",
+      "Interactive Narrative",
+      "Simulation",
+      "Generative Media"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.31511",
+        "title": "Directed open-endedness: a framework for inhabitable stories",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "eb81d036c47e5a0d",
+    "title": "Privacy-First Multi-Agent AI Powered Virtual Counselor for SBIRT: Integrating Large Avatar Models with Zero-Retention Architectures",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers introduce a Privacy-First Multi-Agent Virtual Counselor utilizing a state machine and zero-retention architecture to deliver the SBIRT framework for behavioral health. The system achieves 97.2% protocol accuracy and 98.8% crisis detection recall while integrating a Large Avatar Model for non-verbal cues. This approach addresses clinical adherence and data privacy concerns through RAM-only processing and specialized multi-agent orchestration.",
+    "summary_status": "generated",
+    "content_fingerprint": "4b53b341eadd3a33",
+    "url": "https://arxiv.org/abs/2612.31537",
+    "date": "2026-12-22T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-22T14:50:36.895275+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "A privacy-first multi-agent virtual counselor was developed to automate the SBIRT framework using state-machine governed LLMs and a zero-retention architecture.",
+      "The system achieves 97.2% protocol accuracy and 98.8% crisis detection recall on 500 simulated profiles while ensuring user data privacy via RAM-only processing.",
+      "Healthcare providers, clinical researchers, and patient populations utilizing digital behavioral health tools are directly impacted by this auditable architectural approach."
+    ],
+    "tags": [
+      "Healthcare AI",
+      "Multi-Agent Systems",
+      "Large Language Models",
+      "Privacy-First Architecture",
+      "Behavioral Health"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.31537",
+        "title": "Privacy-First Multi-Agent AI Powered Virtual Counselor for SBIRT: Integrating Large Avatar Models with Zero-Retention Architectures",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "3ed56d0f0e6bc61a",
+    "title": "Interpretable Multimodal Depression Screening on Cam-CAN via fMRI Connectivity Graph Neural Networks and Clinical Measures",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers evaluate a multimodal decision-level fusion approach combining resting-state fMRI connectivity graphs and clinical measures for Major Depressive Disorder screening using the Cam-CAN cohort. The proposed method utilizes a Graph Isomorphism Network with Risk-Union Fusion, achieving an AUC of 0.85 and identifying connectivity biomarkers in temporal and cingulate regions via Integrated Gradients. This framework demonstrates how integrating neuroimaging with clinical phenotypes can support population-based depression screening.",
+    "summary_status": "generated",
+    "content_fingerprint": "8137e9dd188c2fa7",
+    "url": "https://arxiv.org/abs/2612.31555",
+    "date": "2026-12-22T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-22T14:50:36.895369+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "A multimodal fusion model combining resting-state fMRI graphs and clinical measures was evaluated on the Cam-CAN cohort for Major Depressive Disorder screening.",
+      "The Graph Isomorphism Network with Risk-Union Fusion achieved an AUC of 0.85 with 62 percent sensitivity at 90 percent specificity, identifying biomarkers predominantly in temporal and cingulate regions.",
+      "Clinical researchers and healthcare systems utilizing population-based screening workflows are affected by this interpretable multimodal approach."
+    ],
+    "tags": [
+      "Depression Screening",
+      "fMRI",
+      "Graph Neural Networks",
+      "Multimodal AI",
+      "Healthcare AI"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.31555",
+        "title": "Interpretable Multimodal Depression Screening on Cam-CAN via fMRI Connectivity Graph Neural Networks and Clinical Measures",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "3a4afcaaf6841fc3",
+    "title": "Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "[Automated summary unavailable] arXiv:2612.31562v1 Announce Type: new Abstract: Evaluating LLM-based agents in conflict settings requires environments that can simulate adversarial dynamics and imperfect information, as well as…",
+    "summary_status": "publisher_excerpt",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2612.31562",
+    "date": "2026-12-22T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-22T14:50:36.895473+00:00",
+    "topics": [
+      "AI Agents",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.31562",
+        "title": "Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "key_points": [
+      "Pirates of America was released as a simulated evaluation environment for testing LLM-based agents in conflict settings.",
+      "It enables the assessment of agent performance under adversarial dynamics and imperfect information constraints.",
+      "AI researchers and developers working on agentic systems and strategic decision-making environments are directly affected."
+    ]
+  },
+  {
+    "id": "1cde9ce9fe81f088",
+    "title": "Knowing When to Ask: Multi-LLM Disagreement for Biomedical Mapping Review",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "[Automated summary unavailable] arXiv:2612.31608v1 Announce Type: new Abstract: Assessing the quality of concept mappings to the Observational Medical Outcomes Partnership (OMOP) Common Data Model using the five mapping-relation…",
+    "summary_status": "publisher_excerpt",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2612.31608",
+    "date": "2026-12-22T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-22T14:50:36.895517+00:00",
+    "topics": [
+      "Models and Releases",
+      "Research and Breakthroughs",
+      "Business and Industry",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.31608",
+        "title": "Knowing When to Ask: Multi-LLM Disagreement for Biomedical Mapping Review",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "key_points": [
+      "Researchers developed a multi-LLM disagreement framework to evaluate concept mappings within the Observational Medical Outcomes Partnership Common Data Model.",
+      "The method leverages model divergence to reliably pinpoint mapping uncertainties and quality issues without relying on a single oracle.",
+      "Biomedical data engineers and healthcare informatics researchers working on large-scale terminology mapping are directly affected."
+    ]
+  },
+  {
+    "id": "db351857c788db5c",
+    "title": "Hierarchical Embedding of DNA Barcode Taxonomy with Hyperbolic Entailment Cones",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "[Automated summary unavailable] arXiv:2612.31618v1 Announce Type: new Abstract: DNA barcodes are widely used to assign specimens to taxa, but existing barcode encoders learn embeddings that do not reflect the taxonomic hierarchy.…",
+    "summary_status": "publisher_excerpt",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2612.31618",
+    "date": "2026-12-22T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-22T14:50:36.895556+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Research and Breakthroughs"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.31618",
+        "title": "Hierarchical Embedding of DNA Barcode Taxonomy with Hyperbolic Entailment Cones",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "key_points": [
+      "Researchers developed a hyperbolic entailment cone method for hierarchical DNA barcode embedding.",
+      "The approach accurately represents complex biological taxonomic hierarchies that standard Euclidean encoders miss.",
+      "Bioinformaticians and researchers performing taxonomic assignment of genetic specimens are directly impacted."
+    ]
+  },
+  {
+    "id": "89446ebd4c1de278",
+    "title": "Is Human Mathematics Learnable Because It Is Compressible?",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers trained approximately 12,000 neural networks on synthetic mathematical tasks to investigate whether mathematical compressibility aids machine learning. Findings indicate that hierarchical corpora significantly reduce excess loss compared to flat controls, and that incorporating intermediate lemmas lowers the negative log-likelihood of novel compositions.",
+    "summary_status": "generated",
+    "content_fingerprint": "4da20bd8d50b27a1",
+    "url": "https://arxiv.org/abs/2612.31380",
+    "date": "2026-12-22T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-22T14:50:36.895596+00:00",
+    "topics": [
+      "Research and Breakthroughs",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers trained 12,000 transformer networks on synthetic mathematical tasks to test if compressibility improves learning efficiency.",
+      "Training on hierarchical corpora and intermediate statements reduces excess loss and lowers negative log-likelihood for novel mathematical compositions.",
+      "Machine learning researchers and practitioners developing models for automated mathematical reasoning and formal verification."
+    ],
+    "tags": [
+      "Mathematical Reasoning",
+      "Transformers",
+      "Mathlib",
+      "Neural Networks"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.31380",
+        "title": "Is Human Mathematics Learnable Because It Is Compressible?",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "271aba343c0a902d",
+    "title": "UniTra: Learning Unified Transition Representations for Latent World Models",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "The authors introduce UniTra, a transition-centric representation learning framework for latent world models that combines forward, inverse, and backward dynamics formulations. By utilizing masked-transition prediction alongside cross-formulation consistency, the framework captures a shared underlying dynamical structure. Experiments demonstrate that UniTra improves latent world modeling and goal-conditioned planning across multiple dynamics readouts.",
+    "summary_status": "generated",
+    "content_fingerprint": "214a34ca424d073e",
+    "url": "https://arxiv.org/abs/2612.31430",
+    "date": "2026-12-22T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-22T14:50:36.895683+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "UniTra learns a unified representation across forward, inverse, and backward dynamics formulations for latent world models.",
+      "The framework captures a shared underlying dynamical structure using masked-transition prediction and cross-formulation consistency.",
+      "Researchers and developers working on latent world models and goal-conditioned planning systems are affected."
+    ],
+    "tags": [
+      "World Models",
+      "Representation Learning",
+      "Reinforcement Learning",
+      "Dynamics Modeling"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.31430",
+        "title": "UniTra: Learning Unified Transition Representations for Latent World Models",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "8f3a4804a4344c25",
+    "title": "Optimal Consistency-Robustness Tradeoffs for the Learning-Augmented $k$-Server Problem",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "This research paper analyzes the consistency-robustness tradeoff for the learning-augmented k-server problem on arbitrary metric spaces using predicted server indices. The authors prove that the optimal worst-case competitive ratio under exact consistency is $2k-1$ for randomized algorithms and establish bounds when allowing a factor of $1+\frac{1}{\text{epsilon}}$ on predictions.",
+    "summary_status": "generated",
+    "content_fingerprint": "6389fe39c15a186a",
+    "url": "https://arxiv.org/abs/2612.31462",
+    "date": "2026-12-22T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-22T14:50:36.895793+00:00",
+    "topics": [
+      "Research and Breakthroughs",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Proved that the optimal worst-case competitive ratio under exact consistency is $2k-1$ for the learning-augmented k-server problem.",
+      "Quantified how relaxing perfect predictions by a factor of $1+\text{epsilon}$ reduces the optimal worst-case ratio for both deterministic and randomized algorithms.",
+      "Theoretical researchers and algorithm designers studying online algorithms and learning-augmented caching or server allocation problems."
+    ],
+    "tags": [
+      "k-Server Problem",
+      "Online Algorithms",
+      "Learning-Augmented Algorithms",
+      "Competitive Ratio"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.31462",
+        "title": "Optimal Consistency-Robustness Tradeoffs for the Learning-Augmented $k$-Server Problem",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "0c5979d06f4e1a13",
+    "title": "Do We Need Target Networks in Deep Q-Learning? (Comparing targetless DQN with classical DDQN)",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "This research paper analyzes the role of target networks in Deep Q-Learning by comparing targetless implementations with classical Double Deep Q-Learning through finite-time analysis. The findings demonstrate that target networks contribute solely to numerical stability rather than finding an optimal policy or permanently mitigating Q-function overestimation. Furthermore, dropping the target network after initial training is shown to reduce training variance and boost late-stage stability.",
+    "summary_status": "generated",
+    "content_fingerprint": "6b2ce4d5fd7adbcd",
+    "url": "https://arxiv.org/abs/2612.31470",
+    "date": "2026-12-22T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-22T14:50:36.895882+00:00",
+    "topics": [
+      "Research and Breakthroughs",
+      "Policy and Regulation",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "A finite-time analysis of online Deep Q-Learning was conducted to compare algorithmic performance with and without target networks.",
+      "It was discovered that target networks only support numerical stability without altering asymptotic policy optimization or permanently resolving overestimation.",
+      "Deep reinforcement learning practitioners and researchers utilizing Deep Q-Learning or Double Deep Q-Learning algorithms."
+    ],
+    "tags": [
+      "Deep Reinforcement Learning",
+      "Deep Q-Learning",
+      "Reinforcement Learning"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.31470",
+        "title": "Do We Need Target Networks in Deep Q-Learning? (Comparing targetless DQN with classical DDQN)",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "4ed30d4de6a25f59",
+    "title": "Settling the query complexity of diffusion model sampling",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "[Automated summary unavailable] arXiv:2612.31494v1 Announce Type: new Abstract: A long line of work has established that diffusion models can efficiently sample from arbitrary distributions $\\pi$ with bounded second moment, given…",
+    "summary_status": "publisher_excerpt",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2612.31494",
+    "date": "2026-12-22T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-22T14:50:36.895973+00:00",
+    "topics": [
+      "Models and Releases",
+      "Research and Breakthroughs"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.31494",
+        "title": "Settling the query complexity of diffusion model sampling",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "key_points": [
+      "Researchers established the exact query complexity bounds required for diffusion models to sample from arbitrary distributions with bounded second moments.",
+      "The findings provide rigorous theoretical guarantees on the computational efficiency and sample complexity of diffusion models.",
+      "AI researchers and algorithm designers working on generative modeling and sampling theory are directly affected by these bounds."
+    ]
+  },
+  {
+    "id": "36cd2cae3bd2a128",
+    "title": "Scientifically Informed Generative AI (SIG-AI): Embedding Latent Physics in an Autoencoder for Allen-Cahn Phase Fields",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "This research introduces Scientifically Informed Generative AI (SIG-AI), which embeds latent physics into an autoencoder using explicit and implicit designs to model the Allen-Cahn phase field. The proposed full-stack model, featuring an in-network solver, consistency loss, and initial condition anchor, reduces mean generation-N1 error by 91 percent compared to a standard velocity baseline. These findings demonstrate that incorporating implicit physical constraints into flow-matching generators significantly improves the physical consistency of generated outputs for governed physical systems.",
+    "summary_status": "generated",
+    "content_fingerprint": "e5ea4474ad7707cb",
+    "url": "https://arxiv.org/abs/2612.31495",
+    "date": "2026-12-22T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-22T14:50:36.896013+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers proposed Scientifically Informed Generative AI (SIG-AI) to embed latent physics into a flow-matching generator for Allen-Cahn phase fields.",
+      "The full-stack model reduced mean generation-N1 error by 91 percent while incurring only a 9 percent increase in inference time.",
+      "Machine learning researchers and scientists modeling physical systems governed by partial differential equations are directly affected."
+    ],
+    "tags": [
+      "Generative AI",
+      "Physics-Informed Neural Networks",
+      "Flow-Matching",
+      "Autoencoders",
+      "Phase Fields"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.31495",
+        "title": "Scientifically Informed Generative AI (SIG-AI): Embedding Latent Physics in an Autoencoder for Allen-Cahn Phase Fields",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "fd58ebfc346dac12",
+    "title": "What goals are ahead? Kerl: Kernel Mean Embedding to scale RL",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "[Automated summary unavailable] arXiv:2612.31531v1 Announce Type: new Abstract: Goal-conditioned reinforcement learning commonly uses hindsight relabeling to connect state-action pairs in a replay buffer with goals reached later…",
+    "summary_status": "publisher_excerpt",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2612.31531",
+    "date": "2026-12-22T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-22T14:50:36.896107+00:00",
+    "topics": [
+      "Research and Breakthroughs"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.31531",
+        "title": "What goals are ahead? Kerl: Kernel Mean Embedding to scale RL",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ]
+  },
+  {
+    "id": "d5bed50c8a07982c",
+    "title": "MESCO: Learning to Solve Large-Scale TSP with Self-Supervision via MCTS Ensembles",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "The authors introduce MESCO, a self-supervised neural method for solving large-scale Traveling Salesman Problems that derives training targets from MCTS ensembles rather than intractable exact solvers. MESCO achieves state-of-the-art optimality gaps of 0.51% on 1,000-node problems and 1.10% on 10,000-node problems while significantly reducing training supervision costs. This approach enables zero-shot transfer to non-uniform problem instances without relying on expensive heuristic labels.",
+    "summary_status": "generated",
+    "content_fingerprint": "7780209539dd388a",
+    "url": "https://arxiv.org/abs/2612.31542",
+    "date": "2026-12-22T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-22T14:50:36.896151+00:00",
+    "topics": [
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "MESCO was introduced as a neural heatmap method that uses an ensemble of short MCTS rollouts within the training loop to generate self-supervised targets.",
+      "It overcomes the scalability bottleneck of exact solvers and heuristics at 10,000 nodes, achieving low optimality gaps of 0.51% (1,000 nodes) and 1.10% (10,000 nodes) while cutting supervision costs by 3.4x.",
+      "Researchers and practitioners working on combinatorial optimization and neural solvers for large-scale Traveling Salesman Problems are directly affected."
+    ],
+    "tags": [
+      "Traveling Salesman Problem",
+      "Monte Carlo Tree Search",
+      "Combinatorial Optimization",
+      "Self-Supervised Learning"
+    ],
+    "impact_score": 8,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.31542",
+        "title": "MESCO: Learning to Solve Large-Scale TSP with Self-Supervision via MCTS Ensembles",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "55349f365f72e54d",
+    "title": "Text-Guided Protein Region Retrieval and Grounding via Residue-Level Matching",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "The authors introduce RegionSeek, a text-guided protein search framework that uses region-in-context alignment and residue-level matching to retrieve proteins and localize functional motifs. Trained on InterPro annotations, RegionSeek outperforms whole-protein baselines like ProTrek-650M in grounded-retrieval MAP@100 and scales effectively with large distractor sets. The approach also demonstrates zero-shot transfer capabilities and localizes curated catalytic residues across held-out labels and unlocalized queries.",
+    "summary_status": "generated",
+    "content_fingerprint": "4a3008824e0a938f",
+    "url": "https://arxiv.org/abs/2612.31546",
+    "date": "2026-12-22T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-22T14:50:36.896252+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Safety and Security",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers developed RegionSeek, a model combining a late-interaction residue-level retriever with a query-conditioned cross-attention grounder for text-guided protein region search.",
+      "The method more than doubles the grounded-retrieval MAP@100 of whole-protein retrieval models like ProTrek-650M while maintaining strong performance at scale with up to 1 million distractors.",
+      "Bioinformatics researchers and computational biologists working on functional protein annotation, motif localization, and text-protein retrieval tasks are directly affected."
+    ],
+    "tags": [
+      "Protein Language Models",
+      "Bioinformatics",
+      "Text-Protein Retrieval",
+      "Residue-Level Matching"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.31546",
+        "title": "Text-Guided Protein Region Retrieval and Grounding via Residue-Level Matching",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "d9ce56eb45f8215a",
+    "title": "What to Protect, and How: A Unified View of Subspace Protection in Parameter-Efficient Adaptation of Language Models",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "[Automated summary unavailable] arXiv:2612.31557v1 Announce Type: new Abstract: Three research communities fight the same problem with the same tool. Continual-learning methods keep a language model from forgetting earlier tasks…",
+    "summary_status": "publisher_excerpt",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2612.31557",
+    "date": "2026-12-22T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-22T14:50:36.896349+00:00",
+    "topics": [
+      "Models and Releases",
+      "Research and Breakthroughs",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.31557",
+        "title": "What to Protect, and How: A Unified View of Subspace Protection in Parameter-Efficient Adaptation of Language Models",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "key_points": [
+      "Researchers identified that continual-learning, model-merging, and adapter methods all tackle the exact same underlying subspace protection problem in language model adaptation.",
+      "The unified view bridges previously disconnected research communities, allowing shared insights for preventing catastrophic forgetting in parameter-efficient tuning.",
+      "Machine learning researchers and practitioners adapting large language models via parameter-efficient methods are directly affected."
+    ]
+  },
+  {
+    "id": "f0d10c2831494cc6",
+    "title": "Opening an OpenAI Office in Canada",
+    "company": "OpenAI",
+    "source": "OpenAI News",
+    "summary": "OpenAI is opening a new office in Toronto, Canada, and initiating local hiring efforts. The expansion highlights how Canadian enterprises utilize artificial intelligence for inventory management and financial document review.",
+    "summary_status": "generated",
+    "content_fingerprint": "3d84210aaa7054dd",
+    "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "date": "2026-12-22T00:00:00+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-22T14:50:36.893632+00:00",
+    "topics": [
+      "Business and Industry"
+    ],
+    "source_type": "Primary Source",
+    "priority_score": 1,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Primary lab announcement from OpenAI",
+    "why_it_matters": "",
+    "key_points": [
+      "OpenAI established a physical presence in Toronto, Canada, and started recruiting local talent.",
+      "The expansion facilitates closer engagement with Canadian companies leveraging AI for financial document review and inventory management.",
+      "Canadian developers, enterprise users, and local job seekers in the artificial intelligence sector are directly impacted."
+    ],
+    "tags": [
+      "OpenAI",
+      "Canada",
+      "Toronto"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+        "title": "Opening an OpenAI Office in Canada",
+        "publisher": "OpenAI"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
     "id": "8ebce5f7b4b9b227",
     "title": "Quoting Artificial Analysis",
     "company": "Simon Willison's Weblog",
@@ -118,13 +1105,19 @@
       "OpenCode",
       "Rust",
       "Terminal Client",
-      "Developer Tools"
+      "Developer Tools",
+      "AI Agents"
     ],
     "impact_score": 4,
     "sources": [
       {
         "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.7",
         "title": "opencode-native 0.1.0-preview.7",
+        "publisher": "OpenCode"
+      },
+      {
+        "title": "opencode-native 0.1.0-preview.8",
+        "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.8",
         "publisher": "OpenCode"
       }
     ],
@@ -136,13 +1129,13 @@
     "title": "When AI can outthink us, what still makes humans special?",
     "company": "Ars Technica",
     "source": "Ars Technica – AI",
-    "summary": "[Automated summary unavailable] Every football weekend, wealth washes over the campus of the University of Notre Dame as well-heeled alumni jet back to tailgate with Touchdown Jesus —and to watch the Fighting Irish \"Play Like a…",
-    "summary_status": "publisher_excerpt",
-    "content_fingerprint": "",
+    "summary": "The Lilly Endowment awarded $50.8 million to the University of Notre Dame in December 2025 to support the DELTA Network. Led by philosophy professor Meghan Sullivan, the initiative aims to build a shared, faith-based ethical framework for artificial intelligence.",
+    "summary_status": "generated",
+    "content_fingerprint": "574551d67126b64c",
     "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special",
     "date": "2026-12-21T21:08:03+00:00",
     "category": "News",
-    "fetched_at": "2026-12-22T01:09:33.050321+00:00",
+    "fetched_at": "2026-12-22T14:50:36.894165+00:00",
     "topics": [
       "Business and Industry"
     ],
@@ -160,10 +1153,19 @@
     ],
     "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Candid_Meghan-Sullivan-500x500-1797884939.jpg",
     "key_points": [
-      "Explores the philosophical and cultural questions raised by advanced artificial intelligence outperforming human cognition.",
-      "Brings attention to the enduring qualities of human identity and societal values that cannot be easily replicated by machines.",
-      "Addresses general readers, ethicists, and technologists contemplating the societal impact of artificial intelligence."
-    ]
+      "The Lilly Endowment gave a record $50.8 million grant to the University of Notre Dame to establish and support the DELTA Network.",
+      "The funding enables the development of a shared, faith-based ethical framework to guide artificial intelligence development and deployment.",
+      "AI researchers, ethicists, and academic institutions participating in or influenced by the DELTA Network are directly affected."
+    ],
+    "tags": [
+      "University of Notre Dame",
+      "Lilly Endowment",
+      "DELTA Network",
+      "AI Ethics"
+    ],
+    "impact_score": 4,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "ee1c08d1485d9edb",

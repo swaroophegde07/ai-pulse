@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-22T01:09:50.670384+00:00",
+  "generated_at": "2026-12-22T14:51:24.662166+00:00",
   "overall_status": "healthy",
   "feed_health": {
     "total_configured_sources": 15,
     "enabled_sources": 14,
     "active_sources": 14,
-    "total_retained_articles": 1600
+    "total_retained_articles": 1624
   },
   "rss_sources": [
     {
@@ -14,9 +14,9 @@
       "url": "https://openai.com/news/rss.xml",
       "category": "Product Release",
       "status": "active",
-      "retained_articles_count": 191,
-      "last_checked": "2026-12-22T01:07:42.341953+00:00",
-      "raw_entries_count": 1487,
+      "retained_articles_count": 192,
+      "last_checked": "2026-12-22T14:46:43.929096+00:00",
+      "raw_entries_count": 1488,
       "relevant_articles_count": 10
     },
     {
@@ -25,8 +25,8 @@
       "url": "https://deepmind.google/blog/rss.xml",
       "category": "Research",
       "status": "active",
-      "retained_articles_count": 42,
-      "last_checked": "2026-12-22T01:07:43.588868+00:00",
+      "retained_articles_count": 43,
+      "last_checked": "2026-12-22T14:46:45.221550+00:00",
       "raw_entries_count": 100,
       "relevant_articles_count": 10
     },
@@ -37,7 +37,7 @@
       "category": "News",
       "status": "active",
       "retained_articles_count": 115,
-      "last_checked": "2026-12-22T01:07:44.305234+00:00",
+      "last_checked": "2026-12-22T14:46:46.209790+00:00",
       "raw_entries_count": 100,
       "relevant_articles_count": 10
     },
@@ -48,7 +48,7 @@
       "category": "Product Release",
       "status": "active",
       "retained_articles_count": 32,
-      "last_checked": "2026-12-22T01:07:44.927161+00:00",
+      "last_checked": "2026-12-22T14:46:46.859058+00:00",
       "raw_entries_count": 10,
       "relevant_articles_count": 7
     },
@@ -59,7 +59,7 @@
       "category": "Product Release",
       "status": "active",
       "retained_articles_count": 5,
-      "last_checked": "2026-12-22T01:07:45.961899+00:00",
+      "last_checked": "2026-12-22T14:46:47.696622+00:00",
       "raw_entries_count": 50,
       "relevant_articles_count": 2
     },
@@ -70,7 +70,7 @@
       "category": "Research",
       "status": "active",
       "retained_articles_count": 24,
-      "last_checked": "2026-12-22T01:07:46.733103+00:00",
+      "last_checked": "2026-12-22T14:46:48.445929+00:00",
       "raw_entries_count": 10,
       "relevant_articles_count": 10
     },
@@ -81,7 +81,7 @@
       "category": "Research",
       "status": "active",
       "retained_articles_count": 10,
-      "last_checked": "2026-12-22T01:07:47.625285+00:00",
+      "last_checked": "2026-12-22T14:46:49.547304+00:00",
       "raw_entries_count": 15,
       "relevant_articles_count": 10
     },
@@ -92,7 +92,7 @@
       "category": "News",
       "status": "active",
       "retained_articles_count": 45,
-      "last_checked": "2026-12-22T01:07:49.186121+00:00",
+      "last_checked": "2026-12-22T14:46:50.889993+00:00",
       "raw_entries_count": 20,
       "relevant_articles_count": 9
     },
@@ -102,8 +102,8 @@
       "url": "https://www.technologyreview.com/feed/",
       "category": "News",
       "status": "active",
-      "retained_articles_count": 115,
-      "last_checked": "2026-12-22T01:07:49.982944+00:00",
+      "retained_articles_count": 117,
+      "last_checked": "2026-12-22T14:46:51.624711+00:00",
       "raw_entries_count": 10,
       "relevant_articles_count": 10
     },
@@ -113,9 +113,9 @@
       "url": "https://rss.arxiv.org/rss/cs.AI",
       "category": "Research",
       "status": "active",
-      "retained_articles_count": 412,
-      "last_checked": "2026-12-22T01:07:50.702151+00:00",
-      "raw_entries_count": 399,
+      "retained_articles_count": 422,
+      "last_checked": "2026-12-22T14:46:52.297724+00:00",
+      "raw_entries_count": 910,
       "relevant_articles_count": 10
     },
     {
@@ -124,10 +124,10 @@
       "url": "https://rss.arxiv.org/rss/cs.LG",
       "category": "Research",
       "status": "active",
-      "retained_articles_count": 395,
-      "last_checked": "2026-12-22T01:07:51.615341+00:00",
-      "raw_entries_count": 422,
-      "relevant_articles_count": 9
+      "retained_articles_count": 405,
+      "last_checked": "2026-12-22T14:46:53.570304+00:00",
+      "raw_entries_count": 950,
+      "relevant_articles_count": 10
     },
     {
       "name": "Anthropic News",
@@ -145,7 +145,7 @@
       "category": "Product Release",
       "status": "active",
       "retained_articles_count": 83,
-      "last_checked": "2026-12-22T01:07:52.437414+00:00",
+      "last_checked": "2026-12-22T14:46:54.848242+00:00",
       "raw_entries_count": 100,
       "relevant_articles_count": 6
     },
@@ -156,7 +156,7 @@
       "category": "Product Release",
       "status": "active",
       "retained_articles_count": 52,
-      "last_checked": "2026-12-22T01:07:53.431983+00:00",
+      "last_checked": "2026-12-22T14:46:55.689000+00:00",
       "raw_entries_count": 10,
       "relevant_articles_count": 10
     },
@@ -167,7 +167,7 @@
       "category": "Opinion",
       "status": "active",
       "retained_articles_count": 79,
-      "last_checked": "2026-12-22T01:07:54.872430+00:00",
+      "last_checked": "2026-12-22T14:46:57.852816+00:00",
       "raw_entries_count": 30,
       "relevant_articles_count": 7
     }
@@ -181,8 +181,8 @@
       "provenance": "Independent Evaluation",
       "url": "https://livebench.ai/",
       "license": "Apache-2.0",
-      "last_known_good_timestamp": "2026-12-22T01:09:40.261121+00:00",
-      "last_retrieval_time": "2026-12-22T01:09:40.261121+00:00",
+      "last_known_good_timestamp": "2026-12-22T14:51:18.158407+00:00",
+      "last_retrieval_time": "2026-12-22T14:51:18.158407+00:00",
       "last_successful_evaluation_date": null,
       "warnings": [],
       "notes": "Contamination-free evaluations with monthly updated problems across reasoning, coding, and mathematics."
@@ -194,8 +194,8 @@
       "provenance": "Independent Evaluation",
       "url": "https://arena.ai/leaderboard",
       "license": "Apache-2.0 / CC-BY",
-      "last_known_good_timestamp": "2026-12-22T01:09:40.261121+00:00",
-      "last_retrieval_time": "2026-12-22T01:09:40.261121+00:00",
+      "last_known_good_timestamp": "2026-12-22T14:51:18.158407+00:00",
+      "last_retrieval_time": "2026-12-22T14:51:18.158407+00:00",
       "last_successful_evaluation_date": null,
       "notes": "Crowdsourced blind pairwise battles evaluated with Bradley-Terry Elo ratings across human preference and coding."
     },
