@@ -1,5 +1,93 @@
 [
   {
+    "id": "485b3725f878d0a2",
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "company": "OpenAI",
+    "source": "OpenAI News",
+    "summary": "OpenAI has introduced ChatGPT for Financial Services powered by GPT-6.3 Astra, featuring enhanced financial reasoning and search capabilities. The updated platform includes new company screening tools and access to expanded financial data repositories.",
+    "summary_status": "generated",
+    "content_fingerprint": "8a56b696fb06fa28",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "date": "2026-12-22T19:00:00+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-22T23:39:19.702447+00:00",
+    "topics": [
+      "Models and Releases",
+      "Applications and Products"
+    ],
+    "source_type": "Primary Source",
+    "priority_score": 7,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "ChatGPT for Financial Services was updated to integrate GPT-6.3 Astra with advanced financial reasoning, search, screening tools, and broader data access.",
+      "The integration provides quantitative analysts and financial professionals with specialized tools for deeper data analysis and automated company screening.",
+      "Financial institutions and analysts relying on ChatGPT for specialized market research and financial data processing are directly affected."
+    ],
+    "tags": [
+      "ChatGPT",
+      "GPT-6.3 Astra",
+      "Financial Services",
+      "AI Search"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://openai.com/index/chatgpt-financial-services-updates",
+        "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+        "publisher": "OpenAI"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "a4b0cfc676150df2",
+    "title": "What if your data analytics agent can learn in between requests?",
+    "company": "GitHub",
+    "source": "GitHub AI & Copilot",
+    "summary": "GitHub developed two automated learning loops for its data analytics agent, Qubot, to improve performance between user requests. A nightly job curates reusable query patterns, while a weekly job analyzes session logs to generate fixes through pull requests.",
+    "summary_status": "generated",
+    "content_fingerprint": "828651f380e553c1",
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+    "date": "2026-12-22T16:00:00+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-22T23:39:19.702674+00:00",
+    "topics": [
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Open Source"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "GitHub implemented nightly and weekly automated learning loops to allow its data analytics agent, Qubot, to learn from past queries and session error logs.",
+      "The system uses strict filtering principles—actionable, generalizable, and non-obvious—to generate context artifacts without wasting token capacity or adding noise.",
+      "Data analytics teams and developers utilizing internal copilot analytics agents benefit from improved query accuracy and automated error correction."
+    ],
+    "tags": [
+      "GitHub",
+      "AI Agents",
+      "Data Analytics",
+      "Machine Learning"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+        "title": "What if your data analytics agent can learn in between requests?",
+        "publisher": "GitHub"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://blog.github.com/media/blog/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/nightly-query-library-pipeline.png"
+  },
+  {
     "id": "405742c61e44c0a9",
     "title": "Bringing real-time security oversight to AI agents",
     "company": "Google DeepMind",
@@ -88,6 +176,51 @@
     "summary_provider": "gemini",
     "summary_model": "gemini-3.5-flash-lite",
     "image_url": "https://wp.technologyreview.com/wp-content/uploads/2025/12/MIT-TR-TR102026-Thumbnail-Centered-1.jpg?w=840"
+  },
+  {
+    "id": "bcb138e2775990be",
+    "title": "An update on OpenAI’s approach to safety cases",
+    "company": "OpenAI",
+    "source": "OpenAI News",
+    "summary": "OpenAI details its approach to utilizing safety cases to determine when to start or pause model training runs. The update outlines how engineering teams evaluate alignment, containment, and monitoring protocols.",
+    "summary_status": "generated",
+    "content_fingerprint": "e650015a11ff7a02",
+    "url": "https://openai.com/index/openai-safety-cases-update",
+    "date": "2026-12-22T12:00:00+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-22T23:39:19.702579+00:00",
+    "topics": [
+      "Models and Releases",
+      "Benchmarks and Evaluations",
+      "Safety and Security",
+      "Applications and Products"
+    ],
+    "source_type": "Primary Source",
+    "priority_score": 1,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Primary lab announcement from OpenAI",
+    "why_it_matters": "",
+    "key_points": [
+      "OpenAI published an update on how it employs safety cases to govern the initiation and pausing of model training runs.",
+      "This framework provides a structured methodology for evaluating risks related to alignment, containment, and monitoring before deploying advanced systems.",
+      "OpenAI researchers, safety engineers, and internal governance teams are directly affected by these operational requirements."
+    ],
+    "tags": [
+      "OpenAI",
+      "AI Safety",
+      "Alignment",
+      "Model Governance"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://openai.com/index/openai-safety-cases-update",
+        "title": "An update on OpenAI’s approach to safety cases",
+        "publisher": "OpenAI"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "4caad70aeebeb5e0",
@@ -224,24 +357,22 @@
     "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.AI (Artificial Intelligence)",
-    "summary": "[Automated summary unavailable] arXiv:2612.31455v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential. Presentation…",
-    "summary_status": "publisher_excerpt",
-    "content_fingerprint": "",
+    "summary": "DeskEval-Slides is a production-aligned benchmark featuring 192 full-deck presentation generation tasks across eight domains to evaluate LLM agents. It introduces a four-tier evaluation hierarchy assessing validity, structure, content reliability, and visual quality to provide fine-grained diagnostics. Experiments across twelve agent configurations reveal distinct system capabilities and persistent quality issues beyond basic file validity.",
+    "summary_status": "generated",
+    "content_fingerprint": "0fd3500e5e5fc6dc",
     "url": "https://arxiv.org/abs/2612.31455",
     "date": "2026-12-22T05:00:00+00:00",
-    "category": "Research",
-    "fetched_at": "2026-12-22T14:50:36.895050+00:00",
+    "category": "Benchmark",
+    "fetched_at": "2026-12-22T23:39:19.703264+00:00",
     "topics": [
-      "Models and Releases",
       "AI Agents",
       "Coding and Developer Tools",
-      "Research and Breakthroughs",
       "Benchmarks and Evaluations",
       "Applications and Products"
     ],
     "source_type": "Research or Preprint",
-    "priority_score": 5,
-    "priority_label": "Deep Dive",
+    "priority_score": 3,
+    "priority_label": "Must Know",
     "priority_explanation": "Reports measured benchmark or evaluation results",
     "why_it_matters": "",
     "sources": [
@@ -252,10 +383,19 @@
       }
     ],
     "key_points": [
-      "DeskEval-Slides was introduced as a new benchmark for evaluating AI-generated presentations.",
-      "It addresses the challenge of producing reliable and usable presentation artifacts in automated office workflows.",
-      "AI developers and researchers building workflow agents and automated office tools are affected."
-    ]
+      "Researchers introduced DeskEval-Slides, a benchmark comprising 192 full-deck presentation generation tasks designed to evaluate LLM agents across diverse application domains.",
+      "The benchmark utilizes a hierarchical evaluation framework assessing validity, structure, content reliability, and visual quality to uncover specific capability failures that aggregate scores obscure.",
+      "AI developers and researchers building office workflow agents are affected, as the tool provides traceable diagnostics and severity-aware penalties for fine-grained capability profiling."
+    ],
+    "tags": [
+      "Benchmark",
+      "AI Agents",
+      "Large Language Models",
+      "Evaluation"
+    ],
+    "impact_score": 6,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "2077213345026017",
@@ -443,22 +583,22 @@
     "title": "Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.AI (Artificial Intelligence)",
-    "summary": "[Automated summary unavailable] arXiv:2612.31562v1 Announce Type: new Abstract: Evaluating LLM-based agents in conflict settings requires environments that can simulate adversarial dynamics and imperfect information, as well as…",
-    "summary_status": "publisher_excerpt",
-    "content_fingerprint": "",
+    "summary": "Pirates of America (PoA) is a new open-source naval simulation framework designed to evaluate LLM-based agents and their harnesses in adversarial conflict scenarios with imperfect information. The platform includes a customizable simulator, a suite of baseline harnesses, and rule extraction methods to distill interpretable strategies from past agent decisions. Experimental evaluations demonstrate the critical need to test backbone LLMs alongside their specific harness components to identify failure modes.",
+    "summary_status": "generated",
+    "content_fingerprint": "7efdfd02a5be65af",
     "url": "https://arxiv.org/abs/2612.31562",
     "date": "2026-12-22T05:00:00+00:00",
-    "category": "Research",
-    "fetched_at": "2026-12-22T14:50:36.895473+00:00",
+    "category": "Benchmark",
+    "fetched_at": "2026-12-22T23:39:19.703398+00:00",
     "topics": [
       "AI Agents",
-      "Research and Breakthroughs",
+      "Coding and Developer Tools",
       "Benchmarks and Evaluations"
     ],
     "source_type": "Research or Preprint",
-    "priority_score": 2,
-    "priority_label": "Worth a Look",
-    "priority_explanation": "Original research or technical finding",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
     "why_it_matters": "",
     "sources": [
       {
@@ -468,33 +608,42 @@
       }
     ],
     "key_points": [
-      "Pirates of America was released as a simulated evaluation environment for testing LLM-based agents in conflict settings.",
-      "It enables the assessment of agent performance under adversarial dynamics and imperfect information constraints.",
-      "AI researchers and developers working on agentic systems and strategic decision-making environments are directly affected."
-    ]
+      "Released Pirates of America (PoA), an open-source naval simulation framework for evaluating LLM-based agents in adversarial conflict scenarios.",
+      "Demonstrates that evaluating backbone LLMs must include their respective harnesses to accurately uncover agentic failure modes and behavioral dynamics.",
+      "Targeted at researchers and developers evaluating agentic systems, backbone models, and multi-agent harnesses in strategic environments."
+    ],
+    "tags": [
+      "AI Agents",
+      "Benchmarking",
+      "Open-Source",
+      "LLM Evaluation"
+    ],
+    "impact_score": 5,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "1cde9ce9fe81f088",
     "title": "Knowing When to Ask: Multi-LLM Disagreement for Biomedical Mapping Review",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.AI (Artificial Intelligence)",
-    "summary": "[Automated summary unavailable] arXiv:2612.31608v1 Announce Type: new Abstract: Assessing the quality of concept mappings to the Observational Medical Outcomes Partnership (OMOP) Common Data Model using the five mapping-relation…",
-    "summary_status": "publisher_excerpt",
-    "content_fingerprint": "",
+    "summary": "This research investigates large language models for assessing concept mapping quality within the OMOP Common Data Model using a selective-prediction framework and a benchmark of 220 expert-graded mappings. The findings show that individual models match multi-model jury performance and that disagreement metrics offer a potential signal for selective abstention to prioritize expert review. The authors have released the benchmark, prompts, cost matrix, and analysis code publicly.",
+    "summary_status": "generated",
+    "content_fingerprint": "5f5743f698028101",
     "url": "https://arxiv.org/abs/2612.31608",
     "date": "2026-12-22T05:00:00+00:00",
     "category": "Research",
-    "fetched_at": "2026-12-22T14:50:36.895517+00:00",
+    "fetched_at": "2026-12-22T23:39:19.703499+00:00",
     "topics": [
       "Models and Releases",
-      "Research and Breakthroughs",
-      "Business and Industry",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
       "Applications and Products"
     ],
     "source_type": "Research or Preprint",
-    "priority_score": 2,
-    "priority_label": "Worth a Look",
-    "priority_explanation": "Original research or technical finding",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
     "why_it_matters": "",
     "sources": [
       {
@@ -504,26 +653,37 @@
       }
     ],
     "key_points": [
-      "Researchers developed a multi-LLM disagreement framework to evaluate concept mappings within the Observational Medical Outcomes Partnership Common Data Model.",
-      "The method leverages model divergence to reliably pinpoint mapping uncertainties and quality issues without relying on a single oracle.",
-      "Biomedical data engineers and healthcare informatics researchers working on large-scale terminology mapping are directly affected."
-    ]
+      "Evaluated large language models for assessing OMOP Common Data Model concept mappings using a benchmark of 220 expert-graded mappings.",
+      "Demonstrated that individual models like Claude perform comparably to multi-model juries while exploring model disagreement as a signal for selective abstention.",
+      "Biomedical data curators, informaticians, and developers working with the OMOP Common Data Model and ontological mapping reviews."
+    ],
+    "tags": [
+      "OMOP Common Data Model",
+      "Large Language Models",
+      "Biomedical Informatics",
+      "Selective Prediction",
+      "Ontological Mappings"
+    ],
+    "impact_score": 5,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "db351857c788db5c",
     "title": "Hierarchical Embedding of DNA Barcode Taxonomy with Hyperbolic Entailment Cones",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.AI (Artificial Intelligence)",
-    "summary": "[Automated summary unavailable] arXiv:2612.31618v1 Announce Type: new Abstract: DNA barcodes are widely used to assign specimens to taxa, but existing barcode encoders learn embeddings that do not reflect the taxonomic hierarchy.…",
-    "summary_status": "publisher_excerpt",
-    "content_fingerprint": "",
+    "summary": "Researchers introduce a method for embedding DNA barcodes and taxonomic labels in a shared hyperbolic space using entailment cones to reflect the taxonomic hierarchy. This approach successfully classifies unseen species and preserves hierarchical structures significantly better than stacked entailment loss (SEL) and MERU baselines. The technique achieves 84.62% recall for detecting unseen species and 73.09% accuracy for genus-level classification.",
+    "summary_status": "generated",
+    "content_fingerprint": "06bdf1d6e27b08d8",
     "url": "https://arxiv.org/abs/2612.31618",
     "date": "2026-12-22T05:00:00+00:00",
     "category": "Research",
-    "fetched_at": "2026-12-22T14:50:36.895556+00:00",
+    "fetched_at": "2026-12-22T23:39:19.703579+00:00",
     "topics": [
       "Coding and Developer Tools",
-      "Research and Breakthroughs"
+      "Benchmarks and Evaluations",
+      "Applications and Products"
     ],
     "source_type": "Research or Preprint",
     "priority_score": 2,
@@ -538,10 +698,19 @@
       }
     ],
     "key_points": [
-      "Researchers developed a hyperbolic entailment cone method for hierarchical DNA barcode embedding.",
-      "The approach accurately represents complex biological taxonomic hierarchies that standard Euclidean encoders miss.",
-      "Bioinformaticians and researchers performing taxonomic assignment of genetic specimens are directly impacted."
-    ]
+      "A hyperbolic embedding method using entailment cones was developed to represent DNA barcode taxonomy and handle unseen species during training.",
+      "The approach maintains strict hierarchical consistency—keeping 99.98% of species cones inside their genus cones—outperforming prior stacked entailment loss and contrastive baselines.",
+      "Bioinformaticians and researchers working on species identification and taxonomic classification of DNA barcodes are directly affected."
+    ],
+    "tags": [
+      "DNA Barcoding",
+      "Hyperbolic Space",
+      "Taxonomy",
+      "Representation Learning"
+    ],
+    "impact_score": 6,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "89446ebd4c1de278",
@@ -720,16 +889,18 @@
     "title": "Settling the query complexity of diffusion model sampling",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.LG (Machine Learning)",
-    "summary": "[Automated summary unavailable] arXiv:2612.31494v1 Announce Type: new Abstract: A long line of work has established that diffusion models can efficiently sample from arbitrary distributions $\\pi$ with bounded second moment, given…",
-    "summary_status": "publisher_excerpt",
-    "content_fingerprint": "",
+    "summary": "This research paper establishes a new diffusion sampler that achieves a query complexity of $\tilde{O}(\nu\bar{d})$, closing the quadratic gap between previous upper bounds and lower bounds for arbitrary distributions with bounded second moment. The proposed algorithm provides an optimal trade-off between query complexity and robustness to score error given $\nu_{\rm sc}$-accurate scores.",
+    "summary_status": "generated",
+    "content_fingerprint": "7ff5d976a8c7d9e0",
     "url": "https://arxiv.org/abs/2612.31494",
     "date": "2026-12-22T05:00:00+00:00",
     "category": "Research",
-    "fetched_at": "2026-12-22T14:50:36.895973+00:00",
+    "fetched_at": "2026-12-22T23:39:19.703673+00:00",
     "topics": [
       "Models and Releases",
-      "Research and Breakthroughs"
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Applications and Products"
     ],
     "source_type": "Research or Preprint",
     "priority_score": 2,
@@ -744,10 +915,19 @@
       }
     ],
     "key_points": [
-      "Researchers established the exact query complexity bounds required for diffusion models to sample from arbitrary distributions with bounded second moments.",
-      "The findings provide rigorous theoretical guarantees on the computational efficiency and sample complexity of diffusion models.",
-      "AI researchers and algorithm designers working on generative modeling and sampling theory are directly affected by these bounds."
-    ]
+      "A new diffusion sampler was developed that reduces score query complexity to $\tilde{O}(\nu\bar{d})$ for arbitrary distributions.",
+      "This closes the long-standing quadratic gap between prior linear upper bounds and lower bounds for diffusion model sampling.",
+      "Researchers and practitioners working on the theoretical foundations and efficiency of generative diffusion models are directly impacted."
+    ],
+    "tags": [
+      "Diffusion Models",
+      "Query Complexity",
+      "Generative AI",
+      "Theoretical Research"
+    ],
+    "impact_score": 7,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "36cd2cae3bd2a128",
@@ -800,15 +980,15 @@
     "title": "What goals are ahead? Kerl: Kernel Mean Embedding to scale RL",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.LG (Machine Learning)",
-    "summary": "[Automated summary unavailable] arXiv:2612.31531v1 Announce Type: new Abstract: Goal-conditioned reinforcement learning commonly uses hindsight relabeling to connect state-action pairs in a replay buffer with goals reached later…",
-    "summary_status": "publisher_excerpt",
-    "content_fingerprint": "",
+    "summary": "Researchers introduced Kerl, an actor-critic method grounded in kernel mean embedding to formalize posterior-averaged goal occupancy measures in goal-conditioned reinforcement learning. Kerl approximates this embedding using random Fourier features and achieves up to 100 times performance gains in deeper networks. The method outperforms scaled baselines on 7 of the 10 hardest JaxGCRL tasks and successfully navigates humanoid-hardest-maze.",
+    "summary_status": "generated",
+    "content_fingerprint": "812aacb94a27f5d8",
     "url": "https://arxiv.org/abs/2612.31531",
     "date": "2026-12-22T05:00:00+00:00",
     "category": "Research",
-    "fetched_at": "2026-12-22T14:50:36.896107+00:00",
+    "fetched_at": "2026-12-22T23:39:19.703748+00:00",
     "topics": [
-      "Research and Breakthroughs"
+      "Applications and Products"
     ],
     "source_type": "Research or Preprint",
     "priority_score": 2,
@@ -821,7 +1001,21 @@
         "title": "What goals are ahead? Kerl: Kernel Mean Embedding to scale RL",
         "publisher": "arXiv (Cornell University)"
       }
-    ]
+    ],
+    "key_points": [
+      "Kerl formalizes posterior-averaged goal occupancy measures using kernel mean embeddings and approximates them with random Fourier features.",
+      "Deeper network architectures enable longer-range foresight, unlocking up to 100x gains over shallow variants and solving the humanoid-hardest-maze task.",
+      "Reinforcement learning researchers and practitioners working on goal-conditioned tasks and robotic control are affected."
+    ],
+    "tags": [
+      "Reinforcement Learning",
+      "Kernel Mean Embedding",
+      "Goal-Conditioned RL",
+      "JaxGCRL"
+    ],
+    "impact_score": 8,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "d5bed50c8a07982c",
@@ -915,22 +1109,25 @@
     "title": "What to Protect, and How: A Unified View of Subspace Protection in Parameter-Efficient Adaptation of Language Models",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.LG (Machine Learning)",
-    "summary": "[Automated summary unavailable] arXiv:2612.31557v1 Announce Type: new Abstract: Three research communities fight the same problem with the same tool. Continual-learning methods keep a language model from forgetting earlier tasks…",
-    "summary_status": "publisher_excerpt",
-    "content_fingerprint": "",
+    "summary": "This survey paper unifies three independent research communities addressing continual learning, knowledge-preserving fine-tuning, and safety preservation through subspace protection methods. It categorizes existing techniques across five design axes, highlighting a shared trade-off where protecting subspaces progressively reduces model plasticity over long task sequences. Furthermore, it provides evaluation recommendations and a case study using RoBERTa-base across multiple tasks to demonstrate these trade-offs.",
+    "summary_status": "generated",
+    "content_fingerprint": "3dbd9d8aed6ad712",
     "url": "https://arxiv.org/abs/2612.31557",
     "date": "2026-12-22T05:00:00+00:00",
     "category": "Research",
-    "fetched_at": "2026-12-22T14:50:36.896349+00:00",
+    "fetched_at": "2026-12-22T23:39:19.703839+00:00",
     "topics": [
       "Models and Releases",
+      "Coding and Developer Tools",
       "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Safety and Security",
       "Applications and Products"
     ],
     "source_type": "Research or Preprint",
-    "priority_score": 2,
-    "priority_label": "Worth a Look",
-    "priority_explanation": "Original research or technical finding",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
     "why_it_matters": "",
     "sources": [
       {
@@ -940,10 +1137,20 @@
       }
     ],
     "key_points": [
-      "Researchers identified that continual-learning, model-merging, and adapter methods all tackle the exact same underlying subspace protection problem in language model adaptation.",
-      "The unified view bridges previously disconnected research communities, allowing shared insights for preventing catastrophic forgetting in parameter-efficient tuning.",
-      "Machine learning researchers and practitioners adapting large language models via parameter-efficient methods are directly affected."
-    ]
+      "A new survey unifies continual-learning, knowledge-preserving fine-tuning, and safety-preserving methods under a single subspace protection framework.",
+      "The analysis reveals that accumulating protected directions continually reduces model plasticity, a shared cost that increases with the length of task sequences.",
+      "Researchers and practitioners working on parameter-efficient adaptation, continual learning, and model safety of language models are affected."
+    ],
+    "tags": [
+      "Continual Learning",
+      "Parameter-Efficient Fine-Tuning",
+      "Language Models",
+      "Model Safety",
+      "RoBERTa"
+    ],
+    "impact_score": 6,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "f0d10c2831494cc6",
