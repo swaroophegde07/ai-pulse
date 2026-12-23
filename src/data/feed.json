@@ -1,5 +1,98 @@
 [
   {
+    "id": "576ea6697707df7b",
+    "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+    "company": "Ars Technica",
+    "source": "Ars Technica – AI",
+    "summary": "AI-powered complaints submitted to the Employment Tribunals in England and Wales have surged dramatically, overwhelming judges with excessive prose. Applications for interim relief have jumped from about 20 per year to dozens each week.",
+    "summary_status": "generated",
+    "content_fingerprint": "b54ef5008241bcb5",
+    "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts",
+    "date": "2026-12-23T18:30:32+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-23T23:38:07.022706+00:00",
+    "topics": [
+      "Applications and Products"
+    ],
+    "source_type": "Independent Reporting",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "key_points": [
+      "AI-generated employment tribunal complaints and interim relief applications have surged drastically in England and Wales.",
+      "The influx of verbose AI-assisted filings slows down judicial processes, likened by the tribunal president to putting treacle into a machine.",
+      "Judges and legal practitioners in the UK Employment Tribunals are directly affected by the increased volume of generated text."
+    ],
+    "tags": [
+      "Employment Tribunals",
+      "Legal AI",
+      "UK Courts",
+      "AI-generated text"
+    ],
+    "impact_score": 4,
+    "sources": [
+      {
+        "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts",
+        "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+        "publisher": "Ars Technica"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307262680-500x500-1798048689.jpg"
+  },
+  {
+    "id": "dea07d82d4f248aa",
+    "title": "The Download: the right to know",
+    "company": "MIT Technology Review",
+    "source": "MIT Technology Review",
+    "summary": "AI systems like the historical Adam robot and the Urania algorithm are increasingly capable of generating novel scientific hypotheses and instrument configurations, such as optimizing configurations for the LIGO gravitational-wave observatory. However, these advancements create new challenges, including AI-generated discoveries that humans cannot easily explain. Experts like Ross King predict that AI capable of Nobel-level research could emerge before 2040.",
+    "summary_status": "generated",
+    "content_fingerprint": "969af32ed9d16f44",
+    "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records",
+    "date": "2026-12-23T13:10:00+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-23T23:38:07.022930+00:00",
+    "topics": [
+      "Research and Breakthroughs",
+      "Applications and Products"
+    ],
+    "source_type": "Independent Reporting",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers developed algorithms like Urania that generated unprecedented and highly effective configurations for the LIGO observatory, increasing its observable volume by a factor of 50 without an understandable physics explanation.",
+      "This shift toward autonomous scientific discovery raises existential questions about the future role of human researchers when machines produce results that defy human comprehension.",
+      "Physicists, sociologists, philosophers, and AI researchers studying automated scientific discovery and large-scale observatory tuning are directly affected by these developments."
+    ],
+    "tags": [
+      "Nobel Turing Challenge",
+      "LIGO",
+      "Scientific Discovery",
+      "Artificial Intelligence",
+      "MIT Technology Review"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered",
+        "title": "AI in science: 5 existential questions, answered",
+        "publisher": "MIT Technology Review"
+      },
+      {
+        "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records",
+        "title": "The Download: Science’s existential AI crisis",
+        "publisher": "MIT Technology Review"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/09/martincic-2026-supertopic-thumb_d7484f.jpg?w=840"
+  },
+  {
     "id": "fde318c80e4b4db0",
     "title": "Quoting Boris Cherny",
     "company": "Simon Willison's Weblog",
@@ -92,25 +185,23 @@
     "title": "CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.AI (Artificial Intelligence)",
-    "summary": "[Automated summary unavailable] arXiv:2612.35695v1 Announce Type: new Abstract: Running dozens or hundreds of stateful AI agents alongside a local open-weights LLM on a single tight-RAM Linux host exposes three concrete…",
-    "summary_status": "publisher_excerpt",
-    "content_fingerprint": "",
+    "summary": "CoPack-Agents is an open-source Linux prototype designed to eliminate memory and scheduling bottlenecks when running multiple stateful AI agents and a local LLM under tight RAM constraints. It implements zero-swap sandbox reclamation, a quantized ETA eviction policy (auto_belady), and Virtual Finish Time deadlines to improve density and reduce makespan. Evaluations show it packs up to 1,024 microVMs in 5.0 GiB RAM without OOMs while improving TTFT and makespan over stock configurations.",
+    "summary_status": "generated",
+    "content_fingerprint": "fb3006b44e827a3c",
     "url": "https://arxiv.org/abs/2612.35695",
     "date": "2026-12-23T05:00:00+00:00",
     "category": "Research",
-    "fetched_at": "2026-12-23T14:41:49.222704+00:00",
+    "fetched_at": "2026-12-23T23:38:07.023342+00:00",
     "topics": [
-      "Models and Releases",
       "AI Agents",
-      "Coding and Developer Tools",
-      "Research and Breakthroughs",
-      "Open Source",
+      "Benchmarks and Evaluations",
+      "Policy and Regulation",
       "Infrastructure and Hardware"
     ],
     "source_type": "Research or Preprint",
-    "priority_score": 2,
-    "priority_label": "Worth a Look",
-    "priority_explanation": "Original research or technical finding",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
     "why_it_matters": "",
     "sources": [
       {
@@ -120,10 +211,20 @@
       }
     ],
     "key_points": [
-      "CoPack-Agents was proposed as a framework featuring zero-swap memory reclamation and phase-aware KV scheduling for co-located AI agents and LLMs.",
-      "It mitigates severe RAM constraints and latency bottlenecks on single Linux hosts running multiple stateful agents.",
-      "Developers and system architects running local, co-located open-weights LLMs and multi-agent systems on tight-RAM hardware are directly affected."
-    ]
+      "CoPack-Agents v0.0.1 was introduced as an open-source Linux prototype featuring zero-swap sandbox reclamation, tiered KV eviction, and phase-aware KV scheduling for co-located AI agents.",
+      "The system eliminates Linux swap OOMs under tight RAM cgroups and improves median TTFT by 17.1% and makespan by up to 13.2% compared to standard configurations like LRU and FCFS.",
+      "Developers, system engineers, and infrastructure operators running high-density multi-agent workloads alongside local open-weights LLMs are directly affected."
+    ],
+    "tags": [
+      "AI Agents",
+      "vLLM",
+      "Memory Management",
+      "Scheduling",
+      "Open-Source"
+    ],
+    "impact_score": 7,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "1303d0e69df7d631",
@@ -584,22 +685,22 @@
     "title": "TiaoQi: A Solved Game as Exact Ground Truth for Concept Discovery and Its Validators",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.LG (Machine Learning)",
-    "summary": "[Automated summary unavailable] arXiv:2612.35534v1 Announce Type: new Abstract: Concept-discovery methods return features with names, and the field validates a name against the model, its activations or human labels, never against…",
-    "summary_status": "publisher_excerpt",
-    "content_fingerprint": "",
+    "summary": "Researchers introduce TiaoQi, a Chinese checkers-based benchmark that evaluates concept-discovery methods against exact game-theoretic ground truth. The study finds that standard sparse-autoencoder pipelines identify a small set of causal handles for network moves, while simultaneously revealing flaws in standard validation practices such as label shuffling and value estimate readouts.",
+    "summary_status": "generated",
+    "content_fingerprint": "a50357e50c30a9f5",
     "url": "https://arxiv.org/abs/2612.35534",
     "date": "2026-12-23T05:00:00+00:00",
     "category": "Research",
-    "fetched_at": "2026-12-23T14:41:49.223660+00:00",
+    "fetched_at": "2026-12-23T23:38:07.023442+00:00",
     "topics": [
-      "Models and Releases",
-      "Research and Breakthroughs",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
       "Applications and Products"
     ],
     "source_type": "Research or Preprint",
-    "priority_score": 2,
-    "priority_label": "Worth a Look",
-    "priority_explanation": "Original research or technical finding",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
     "why_it_matters": "",
     "sources": [
       {
@@ -609,10 +710,20 @@
       }
     ],
     "key_points": [
-      "TiaoQi is established as a fully solved game to provide exact ground truth for concept-discovery features and validators.",
-      "It addresses the field's limitation of validating feature names against model activations or human labels rather than rigorous ground truth.",
-      "AI researchers and practitioners working on mechanistic interpretability and concept discovery are directly affected."
-    ]
+      "TiaoQi was introduced as a Chinese checkers benchmark to validate concept-discovery methods against exact ground-truth game values.",
+      "It establishes that sparse-autoencoder pipelines yield reliable causal handles while exposing vulnerabilities in common field validation tests.",
+      "Machine learning researchers and interpretability scientists working on neural network feature discovery and concept validation are directly affected."
+    ],
+    "tags": [
+      "Interpretability",
+      "Sparse Autoencoders",
+      "Concept Discovery",
+      "Chinese Checkers",
+      "Model Evaluation"
+    ],
+    "impact_score": 7,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "55dbfa4d4f1af8c1",
@@ -798,15 +909,17 @@
     "title": "Extending Kernel Fusion of Dynamic Shapes in PyTorch",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.LG (Machine Learning)",
-    "summary": "[Automated summary unavailable] arXiv:2612.35687v1 Announce Type: new Abstract: Machine learning workloads frequently encounter variable sequence lengths, batch sizes, and image resolutions. While PyTorch's torch.compile supports…",
-    "summary_status": "publisher_excerpt",
-    "content_fingerprint": "",
+    "summary": "Researchers introduce a four-category taxonomy and set of fixes to address excessive kernel generation and missed fusions for dynamic shapes in PyTorch's TorchInductor. These optimizations reduce Metal launches on Apple M5 hardware by up to 9.17x and accelerate tensor splitting operations up to 2.32x on NVIDIA Blackwell GPUs.",
+    "summary_status": "generated",
+    "content_fingerprint": "c67d93d465c6d9e5",
     "url": "https://arxiv.org/abs/2612.35687",
     "date": "2026-12-23T05:00:00+00:00",
     "category": "Research",
-    "fetched_at": "2026-12-23T14:41:49.224074+00:00",
+    "fetched_at": "2026-12-23T23:38:07.023527+00:00",
     "topics": [
-      "Research and Breakthroughs"
+      "Coding and Developer Tools",
+      "Infrastructure and Hardware",
+      "Applications and Products"
     ],
     "source_type": "Research or Preprint",
     "priority_score": 2,
@@ -821,10 +934,20 @@
       }
     ],
     "key_points": [
-      "Kernel fusion techniques for dynamic shapes were extended within PyTorch's compilation framework.",
-      "It mitigates performance bottlenecks caused by variable sequence lengths and batch sizes during model execution.",
-      "PyTorch developers and machine learning engineers deploying models with variable input shapes are directly affected."
-    ]
+      "A four-category taxonomy and systematic fixes were implemented in PyTorch's TorchInductor to optimize kernel fusion for dynamic shapes.",
+      "The optimizations achieve up to 9.17x speedups on Apple M5 hardware and significant performance gains for attention head tensor splitting on NVIDIA Blackwell GPUs.",
+      "PyTorch developers and engineers deploying machine learning workloads with variable sequence lengths or batch sizes benefit from reduced memory traffic and kernel launch overhead."
+    ],
+    "tags": [
+      "PyTorch",
+      "TorchInductor",
+      "Kernel Fusion",
+      "Apple M5",
+      "NVIDIA Blackwell"
+    ],
+    "impact_score": 7,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "10a9b59ee8e4527e",
@@ -911,6 +1034,47 @@
         "url": "https://arxiv.org/abs/2612.35705",
         "title": "Learning to Warm-Start the Network Pricing Problem",
         "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "7c825765ca7384c2",
+    "title": "Animating worlds",
+    "company": "OpenAI",
+    "source": "OpenAI News",
+    "summary": "Artists can utilize artificial intelligence tools to generate and refine fully editable animations. This preview details deeper capabilities for creating and modifying dynamic digital worlds.",
+    "summary_status": "generated",
+    "content_fingerprint": "b5c6a1d826895325",
+    "url": "https://openai.com/index/animating-worlds",
+    "date": "2026-12-23T00:00:00+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-23T23:38:07.022477+00:00",
+    "topics": [
+      "Models and Releases"
+    ],
+    "source_type": "Primary Source",
+    "priority_score": 4,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Artists can generate and refine fully editable animations using AI tools.",
+      "Enables more efficient creation and modification of complex digital worlds and assets.",
+      "Digital artists, animators, and game developers working with world-building tools."
+    ],
+    "tags": [
+      "AI Animation",
+      "Generative AI",
+      "Digital Art"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://openai.com/index/animating-worlds",
+        "title": "Animating worlds",
+        "publisher": "OpenAI"
       }
     ],
     "summary_provider": "gemini",
@@ -1188,6 +1352,49 @@
     "summary_provider": "gemini",
     "summary_model": "gemini-3.5-flash-lite",
     "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/rosenfeld.png"
+  },
+  {
+    "id": "c51bed45baba8378",
+    "title": "MIT Technology Review’s most popular stories of 2026",
+    "company": "MIT Technology Review",
+    "source": "MIT Technology Review",
+    "summary": "MIT Technology Review highlights its most read stories of 2026, featuring topics such as mechanistic interpretability in its annual 10 Breakthrough Technologies list, public backlash against hyperscale data centers, and critiques of LLM reasoning limitations by machine learning experts. Additional popular coverage included the launch of a Christian-focused mobile network blocking specific web content and reporting on the inaugural Enhanced Games.",
+    "summary_status": "generated",
+    "content_fingerprint": "d80f49de283e87f8",
+    "url": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026",
+    "date": "2026-12-22T10:00:00+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-23T23:38:07.023130+00:00",
+    "topics": [
+      "Research and Breakthroughs"
+    ],
+    "source_type": "Independent Reporting",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "MIT Technology Review compiled its most popular journalism from 2026, spanning breakthroughs like sodium-ion batteries and mechanistic interpretability, public pushback against data centers, and critiques of LLM reasoning capabilities.",
+      "The retrospective highlights major public and technological friction points, including political revolts against data center infrastructure and ongoing debates over artificial intelligence limitations compared to systems like AlphaGo.",
+      "Technology readers, researchers, policymakers, and industry analysts following emerging tech trends and AI capabilities are affected by these insights."
+    ],
+    "tags": [
+      "MIT Technology Review",
+      "LLM",
+      "Mechanistic Interpretability",
+      "Data Centers",
+      "AI Reasoning"
+    ],
+    "impact_score": 4,
+    "sources": [
+      {
+        "url": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026",
+        "title": "MIT Technology Review’s most popular stories of 2026",
+        "publisher": "MIT Technology Review"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "3e45f4d8727ff3a8",
@@ -2248,6 +2455,11 @@
       {
         "title": "opencode-native 0.1.0-preview.8",
         "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.8",
+        "publisher": "OpenCode"
+      },
+      {
+        "title": "opencode-native 0.1.0-preview.9",
+        "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.9",
         "publisher": "OpenCode"
       }
     ],
