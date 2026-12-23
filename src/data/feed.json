@@ -1,5 +1,922 @@
 [
   {
+    "id": "fde318c80e4b4db0",
+    "title": "Quoting Boris Cherny",
+    "company": "Simon Willison's Weblog",
+    "source": "Simon Willison – AI",
+    "summary": "Boris Cherny shares that Anthropic's Claude now writes nearly 100% of merged code, up from a low single-digit percentage when Claude Code launched in February 2025. Due to the rapid acceleration of AI-assisted programming capabilities, the team has abandoned traditional long-term roadmaps in favor of immediate iterative development.",
+    "summary_status": "generated",
+    "content_fingerprint": "47c4d911f50539c7",
+    "url": "https://simonwillison.net/2026/Dec/23/boris-cherny",
+    "date": "2026-12-23T10:29:47+00:00",
+    "category": "Opinion",
+    "fetched_at": "2026-12-23T14:41:49.224477+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "key_points": [
+      "Claude Code usage at Anthropic scaled from a low single-digit percentage of merged code at its launch in February 2025 to nearly 100%.",
+      "Rapid capability growth forced the development team to abandon long-term roadmapping in favor of continuous, rapid iteration.",
+      "Software engineers and organizations utilizing AI-assisted coding tools face a fundamental shift in traditional software development workflows."
+    ],
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "Claude Code",
+      "Boris Cherny",
+      "AI-assisted programming"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://simonwillison.net/2026/Dec/23/boris-cherny",
+        "title": "Quoting Boris Cherny",
+        "publisher": "Simon Willison's Weblog"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "079ee172850b40b9",
+    "title": "Artificial Intelligence in Wargaming and the Future of Operational Planning",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "This research explores the automation of wargaming in operational planning using language models to simulate thinking opposing forces based on plain text doctrine and intelligence reporting. By combining geospatial reasoning and a two-level command structure, the system enables an AI commander to reflect specific doctrinal behaviors while exposing operational weaknesses through benchmarking. Testing is currently limited to operations at or below the platoon level.",
+    "summary_status": "generated",
+    "content_fingerprint": "9adf19bc8f785511",
+    "url": "https://arxiv.org/abs/2612.35591",
+    "date": "2026-12-23T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-23T14:41:49.222610+00:00",
+    "topics": [
+      "Models and Releases",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "A language model was used to automate wargaming and act as a thinking opposing force driven by doctrinal text and commander intent.",
+      "The approach incorporates geospatial reasoning and a hierarchical command structure to ground AI wargaming in real terrain and operational doctrine.",
+      "Military planners and developers of defense AI systems are affected, though current testing remains limited to the platoon level."
+    ],
+    "tags": [
+      "Wargaming",
+      "Military AI",
+      "Language Models",
+      "Operational Planning"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.35591",
+        "title": "Artificial Intelligence in Wargaming and the Future of Operational Planning",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "62da1834bcfe1114",
+    "title": "CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "[Automated summary unavailable] arXiv:2612.35695v1 Announce Type: new Abstract: Running dozens or hundreds of stateful AI agents alongside a local open-weights LLM on a single tight-RAM Linux host exposes three concrete…",
+    "summary_status": "publisher_excerpt",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2612.35695",
+    "date": "2026-12-23T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-23T14:41:49.222704+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Open Source",
+      "Infrastructure and Hardware"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.35695",
+        "title": "CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "key_points": [
+      "CoPack-Agents was proposed as a framework featuring zero-swap memory reclamation and phase-aware KV scheduling for co-located AI agents and LLMs.",
+      "It mitigates severe RAM constraints and latency bottlenecks on single Linux hosts running multiple stateful agents.",
+      "Developers and system architects running local, co-located open-weights LLMs and multi-agent systems on tight-RAM hardware are directly affected."
+    ]
+  },
+  {
+    "id": "1303d0e69df7d631",
+    "title": "HERMES: A Pre-trained Foundation Model for Intraday Forecasting",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers introduce HERMES, a Transformer encoder pre-trained on 22.5 years of one-minute trading bars from the 500 most traded US stocks. The model uses a scale-free input window and a daily context token to forecast quantiles of path functionals for nearly 2,000 stocks without stock-specific calibration. Experimental results over a held-out 17-month period demonstrate that fine-tuned HERMES outperforms competing supervised methods in next-hour and rest-of-day forecasting.",
+    "summary_status": "generated",
+    "content_fingerprint": "da737b503da7e28f",
+    "url": "https://arxiv.org/abs/2612.35709",
+    "date": "2026-12-23T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-23T14:41:49.222746+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers developed HERMES, a pre-trained Transformer encoder for intraday volatility and volume forecasting trained on 22.5 years of one-minute US stock data.",
+      "The model utilizes a scale-free input representation and a daily context token to predict path functionals across thousands of stocks without individual calibration.",
+      "Quantitative traders, risk management teams, and financial institutions handling trade execution are affected by this advancement."
+    ],
+    "tags": [
+      "HERMES",
+      "Transformer",
+      "Time-Series Forecasting",
+      "Financial AI"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.35709",
+        "title": "HERMES: A Pre-trained Foundation Model for Intraday Forecasting",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "e8f2a594592178f0",
+    "title": "Three-Arm Evaluation of the CliniAtlas Agentic Harness on the Full 525-Case HealthBench Professional Benchmark",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers evaluated the CliniAtlas agentic harness across all 525 HealthBench Professional cases using four different model backbones. The three-arm evaluation compared standalone base models against a foundational harness policy layer and the full CliniAtlas pipeline, demonstrating monotonic score improvements and enhanced citation rates.",
+    "summary_status": "generated",
+    "content_fingerprint": "c3226225c274940b",
+    "url": "https://arxiv.org/abs/2612.35713",
+    "date": "2026-12-23T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-23T14:41:49.222833+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Benchmarks and Evaluations",
+      "Policy and Regulation",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Evaluated the CliniAtlas agentic harness across 525 HealthBench Professional cases using four model backbones, showing pooled scores increased from 45.0% for standalone models to 57.6% with the policy layer and 60.7% with the full pipeline.",
+      "Demonstrates that structured clinical policy layers and bounded retrieval significantly improve medical LLM reliability, writing, and citation rates while reducing empty outputs.",
+      "Affects developers, researchers, and healthcare organizations deploying large language models for clinical applications."
+    ],
+    "tags": [
+      "HealthBench",
+      "Clinical AI",
+      "Agentic Harness",
+      "Medical Retrieval",
+      "LLM Evaluation"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.35713",
+        "title": "Three-Arm Evaluation of the CliniAtlas Agentic Harness on the Full 525-Case HealthBench Professional Benchmark",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "7915a4300fcdaf87",
+    "title": "FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "The authors introduce FinMAS, a financial multi-agent-system security benchmark consisting of 57 realistic tasks to evaluate indirect prompt injection risks across different agent topologies. Evaluating models like Claude Sonnet 4 reveals that moving from single agents to delegated teams lowers attack reach but significantly raises obedience, ultimately doubling overall attack success from 36% to 73%. Standard ported defenses reduce but fail to eliminate these vulnerabilities, demonstrating that system safety depends heavily on multi-agent configuration rather than standalone model robustness.",
+    "summary_status": "generated",
+    "content_fingerprint": "112db74692738303",
+    "url": "https://arxiv.org/abs/2612.35728",
+    "date": "2026-12-23T05:00:00+00:00",
+    "category": "Benchmark",
+    "fetched_at": "2026-12-23T14:41:49.222917+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Benchmarks and Evaluations",
+      "Safety and Security"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers introduced FinMAS, a security benchmark with 57 tasks across five finance areas to evaluate indirect prompt injection in multi-agent systems.",
+      "Delegated team structures lower attack reach but increase agent obedience, raising attack success on Claude Sonnet 4 from 36% to 73%.",
+      "Developers deploying multi-agent systems in finance and organizations utilizing privileged LLM agent pipelines are directly affected by these heightened vulnerabilities."
+    ],
+    "tags": [
+      "FinMAS",
+      "Prompt Injection",
+      "AI Agents",
+      "Security Benchmark",
+      "Claude Sonnet 4"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.35728",
+        "title": "FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "1b7358788dcf2359",
+    "title": "Towards a Broad View on Meaningful Data Context for Agentic AI",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "This study introduces a theoretical perspective on data context to ground autonomous AI agents in specific organizational settings. It outlines three levels of data context ranging from raw data to contextualized data, alongside three context management patterns: top-down, bottom-up, and self-managed. The framework aims to mitigate unpredictable and hallucinatory behavior in large language model-based agents by providing structured knowledge of organizational data sources.",
+    "summary_status": "generated",
+    "content_fingerprint": "31489c0ef150f8c8",
+    "url": "https://arxiv.org/abs/2612.35735",
+    "date": "2026-12-23T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-23T14:41:49.223008+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Coding and Developer Tools"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "A multi-level framework for data context was introduced to address unpredictable AI agent behavior and lack of organizational grounding.",
+      "The approach establishes structured data management levels and architectural patterns to improve how language models access and utilize specific data sources.",
+      "AI developers and organizations deploying autonomous LLM agents are affected by this architectural guidance."
+    ],
+    "tags": [
+      "AI Agents",
+      "Large Language Models",
+      "Data Context",
+      "Organizational AI"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.35735",
+        "title": "Towards a Broad View on Meaningful Data Context for Agentic AI",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "b45624a48e653880",
+    "title": "Does Quantum Advantage Survive Classical Baseline Tuning? ECG and Collider Anomaly Detection",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers test quantum kernel anomaly detection methods on ECG and Collider datasets, comparing them against classical baselines with proper hyperparameter tuning. They find that quantum kernel performance is indistinguishable from well-tuned classical kernels and that reported quantum advantages disappear when classical baselines are properly optimized. The study emphasizes that rigorous classical baseline tuning is critical for evaluating quantum machine learning claims.",
+    "summary_status": "generated",
+    "content_fingerprint": "ce8ebe920b9513c2",
+    "url": "https://arxiv.org/abs/2612.35740",
+    "date": "2026-12-23T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-23T14:41:49.223094+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Quantum kernel methods were evaluated on ECG and Collider anomaly detection datasets against properly tuned classical baselines.",
+      "The apparent performance advantage of quantum kernels vanished when classical radial basis function (RBF) and Laplacian kernels were fully tuned on validation data.",
+      "Researchers working on quantum machine learning benchmarks, algorithm developers, and domain scientists evaluating quantum utility are directly affected."
+    ],
+    "tags": [
+      "Quantum Machine Learning",
+      "Anomaly Detection",
+      "Kernel Methods",
+      "Benchmarking"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.35740",
+        "title": "Does Quantum Advantage Survive Classical Baseline Tuning? ECG and Collider Anomaly Detection",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "37de81411e233cfa",
+    "title": "DemandKV: Learned Sparse Attention with Tiered KV Caching for LLM Serving",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "DemandKV is a new LLM serving system that combines learned sparse attention on frozen weights with demand-paged host-GPU KV caching to address GPU HBM memory overflow during multi-turn workloads. By keeping complete KV histories in host DRAM and utilizing a compact routing index alongside a hot HBM cache, the system matches full-KV accuracy while increasing request capacity and goodput significantly compared to existing offloading engines.",
+    "summary_status": "generated",
+    "content_fingerprint": "a35253095538b30e",
+    "url": "https://arxiv.org/abs/2612.35756",
+    "date": "2026-12-23T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-23T14:41:49.223202+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Infrastructure and Hardware"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "DemandKV was introduced as a serving system that pairs learned sparse attention with demand-paged host-GPU KV caching to handle large multi-turn LLM contexts.",
+      "It maintains full model accuracy without fine-tuning while boosting SLO-compliant request capacity by up to 1.81x and delivering up to 3.39x higher goodput than SGLang-HiCache.",
+      "LLM deployment engineers and organizations running large multi-turn applications, coding agents, and document assistants on GPU clusters are directly affected."
+    ],
+    "tags": [
+      "KV Caching",
+      "Sparse Attention",
+      "LLM Serving",
+      "Memory Management"
+    ],
+    "impact_score": 8,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.35756",
+        "title": "DemandKV: Learned Sparse Attention with Tiered KV Caching for LLM Serving",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "72de4f9e1cd6d078",
+    "title": "TOBA Aksara: A Language Model Learns to Read Traditional Script",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers introduced TOBA Aksara, an architecture that connects a visual encoder to a frozen 3.5-billion-parameter regional language model called TOBA LM to read traditional Batak script. The model achieves a character error rate of 4.87% on rendered images from unseen books by leveraging its existing linguistic knowledge at the word level. This methodology establishes a foundation for decoding historical manuscripts from the Indonesian archipelago across various regional scripts.",
+    "summary_status": "generated",
+    "content_fingerprint": "089b9ab9ecc5f2bf",
+    "url": "https://arxiv.org/abs/2612.35766",
+    "date": "2026-12-23T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-23T14:41:49.223289+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "TOBA Aksara was developed by attaching a visual encoder to the frozen 3.5-billion-parameter TOBA LM to read Batak script from manuscript images with a 4.87% character error rate.",
+      "The approach demonstrates that leveraging pre-existing linguistic knowledge from Latin-script text corpora enables accurate visual reading of traditional scripts at the word level.",
+      "Researchers working on historical manuscripts, digital archiving of indigenous knowledge, and optical character recognition for regional scripts are directly impacted."
+    ],
+    "tags": [
+      "Language Models",
+      "Multimodal AI",
+      "Optical Character Recognition",
+      "Batak Script",
+      "Historical Manuscripts"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.35766",
+        "title": "TOBA Aksara: A Language Model Learns to Read Traditional Script",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "76cf620e3305a5f0",
+    "title": "Counterfactual Ground Truth for Credit Assignment in Agent Trajectories",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "The paper introduces a method to construct counterfactual ground truth for tool-using agent trajectories by replaying and branching paths to estimate state values and action advantages. The authors release CreditBench, containing 980 trajectories with component-level value, advantage, and cost labels, to evaluate twelve credit assignment methods including nine LLM judges. The evaluation reveals that while the best judges can identify decisive steps in a significant portion of runs, they struggle to quantify advantage sizes without outcome information.",
+    "summary_status": "generated",
+    "content_fingerprint": "3399014b4f6f4ae1",
+    "url": "https://arxiv.org/abs/2612.35807",
+    "date": "2026-12-23T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-23T14:41:49.223383+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Constructed counterfactual ground truth for tool-using agents by branching recorded trajectories to estimate state values and action advantages empirically.",
+      "Released CreditBench, an evaluation benchmark comprising 980 trajectories and 2,589 labeled steps across three domains to assess credit assignment methods.",
+      "Evaluated twelve credit assigners, demonstrating that top LLM judges identify decisive steps in up to 39 percent of trajectories but fail to accurately quantify advantage sizes."
+    ],
+    "tags": [
+      "CreditBench",
+      "Reinforcement Learning",
+      "LLM Agents",
+      "Agent Trajectories",
+      "Evaluation Benchmark"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.35807",
+        "title": "Counterfactual Ground Truth for Credit Assignment in Agent Trajectories",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "95c085a9fc45dfeb",
+    "title": "Organ-System Representation Learning for Interpretable Pre-operative Mortality Prediction",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "This research introduces an organ-system representation learning approach for pre-operative mortality prediction that organizes clinical data into eight distinct anatomical systems using a shared transformer. Evaluated on the INSPIRE cohort of 99,886 patients, the model achieved an AUROC of 0.918 and an AUPRC of 0.353, outperforming certain baseline clinical scores while enabling clinician inspection of individual system risks. The study further examines the faithfulness of the resulting additive contributions to each organ system's specific inputs.",
+    "summary_status": "generated",
+    "content_fingerprint": "e7355e4dfbc34a84",
+    "url": "https://arxiv.org/abs/2612.35532",
+    "date": "2026-12-23T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-23T14:41:49.223474+00:00",
+    "topics": [
+      "Models and Releases",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "A shared transformer architecture was developed to learn separate embeddings for eight pre-operative organ systems using self-supervised pretraining and fine-tuning for 30-day in-hospital mortality prediction.",
+      "The model achieved an AUROC of 0.918 on 19,978 held-out patients in the INSPIRE cohort, outperforming ASA and NEWS2 scores individually.",
+      "Clinicians and healthcare AI researchers working with pre-operative risk stratification models benefit from this interpretable structuring of patient representations."
+    ],
+    "tags": [
+      "Healthcare AI",
+      "Representation Learning",
+      "Clinical Risk Prediction",
+      "Transformers"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.35532",
+        "title": "Organ-System Representation Learning for Interpretable Pre-operative Mortality Prediction",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "da598465d5f9b5b6",
+    "title": "Rethinking World Models: Turning Intermediate Results into Premises",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers propose an ideal state machine for world models that discovers and evaluates intermediate propositions on its own, approximating it with a neural network. Trained with only one epoch and 1.8M parameters, the model improves mean success on generalization sets of four visual control tasks by 16.25 percentage points compared to LeWM. Interventions on intermediate propositions confirm that the model actively utilizes its generated representations for planning.",
+    "summary_status": "generated",
+    "content_fingerprint": "fef5d9165069a01c",
+    "url": "https://arxiv.org/abs/2612.35533",
+    "date": "2026-12-23T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-23T14:41:49.223572+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "A new world model architecture was developed using a state machine that discovers and evaluates intermediate propositions independently.",
+      "The 1.8M-parameter model outperforms the 18M-parameter LeWM baseline across four visual control tasks and Push-T planning while using a fraction of the parameters and training time.",
+      "AI researchers and developers working on neural world models, visual control tasks, and automated planning systems are directly affected."
+    ],
+    "tags": [
+      "World Models",
+      "Neural Networks",
+      "Reinforcement Learning",
+      "Visual Control"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.35533",
+        "title": "Rethinking World Models: Turning Intermediate Results into Premises",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "96e3ca901e9b69a6",
+    "title": "TiaoQi: A Solved Game as Exact Ground Truth for Concept Discovery and Its Validators",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "[Automated summary unavailable] arXiv:2612.35534v1 Announce Type: new Abstract: Concept-discovery methods return features with names, and the field validates a name against the model, its activations or human labels, never against…",
+    "summary_status": "publisher_excerpt",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2612.35534",
+    "date": "2026-12-23T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-23T14:41:49.223660+00:00",
+    "topics": [
+      "Models and Releases",
+      "Research and Breakthroughs",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.35534",
+        "title": "TiaoQi: A Solved Game as Exact Ground Truth for Concept Discovery and Its Validators",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "key_points": [
+      "TiaoQi is established as a fully solved game to provide exact ground truth for concept-discovery features and validators.",
+      "It addresses the field's limitation of validating feature names against model activations or human labels rather than rigorous ground truth.",
+      "AI researchers and practitioners working on mechanistic interpretability and concept discovery are directly affected."
+    ]
+  },
+  {
+    "id": "55dbfa4d4f1af8c1",
+    "title": "CSForge: Towards Autonomous Construction of Verifiable Environments for Computer Science Research Agents",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "CSForge is an automated pipeline that converts published computer science research papers and artifacts into executable, verifiable environments using a three-stage process involving paper filtering, task synthesis, and environment deployment. Testing across seven CS subfields showed an 86.8% success rate for generating executable environments, while experiments with six frontier models revealed that current AI research agents struggle to match baseline performance on these tasks.",
+    "summary_status": "generated",
+    "content_fingerprint": "4818fe0a2a1ab3ae",
+    "url": "https://arxiv.org/abs/2612.35575",
+    "date": "2026-12-23T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-23T14:41:49.223705+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Research and Breakthroughs",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Introduced CSForge, an automated pipeline that turns published papers and artifacts into verifiable research environments via iterative attack-and-repair and consistency checks.",
+      "Demonstrated that while CSForge successfully yields executable environments for 86.8% of tested papers, current frontier AI agents struggle to match or improve upon baseline performance.",
+      "Researchers and developers building autonomous AI agents for end-to-end computer science research are affected by this evaluation platform."
+    ],
+    "tags": [
+      "AI Agents",
+      "Computer Science Research",
+      "CSForge",
+      "Benchmarking",
+      "LLM Evaluation"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.35575",
+        "title": "CSForge: Towards Autonomous Construction of Verifiable Environments for Computer Science Research Agents",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "c0e6d8f20669e782",
+    "title": "Language-model agents trained on expert analyses reconstruct coherent X-ray diffraction data",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers trained language-model agents on expert analyses to automate coherent X-ray diffraction imaging procedures at the ESRF beamline ID01. The resulting agents successfully reconstruct complete datasets and match human expert-level fine-tuned results with significantly reduced manual intervention. This automated system is currently deployed for beamline users, with feedback mechanisms designed to continuously extend its operational skills.",
+    "summary_status": "generated",
+    "content_fingerprint": "b89c246a85669f3e",
+    "url": "https://arxiv.org/abs/2612.35577",
+    "date": "2026-12-23T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-23T14:41:49.223798+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Language-model agents were trained on expert-guided analyses to automate coherent X-ray diffraction data reconstruction at ESRF beamline ID01.",
+      "The trained agent successfully processed complete datasets where static expert algorithm sequences failed on the majority of strained scans, achieving comparable accuracy with high efficiency.",
+      "Beamline users and facilities utilizing coherent X-ray diffraction imaging techniques are directly affected by the deployment and continuous improvement of this automated agent."
+    ],
+    "tags": [
+      "Language Models",
+      "AI Agents",
+      "X-ray Diffraction",
+      "ESRF"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.35577",
+        "title": "Language-model agents trained on expert analyses reconstruct coherent X-ray diffraction data",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "975b620c1df47fb4",
+    "title": "Online Conformal Risk Control with Regret Guarantees via Constrained Online Optimization",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "This research introduces a framework for online decision-making under conformal risk constraints that simultaneously achieves sublinear decision regret and long-run safety guarantees by connecting conformal risk control to constrained online optimization. The authors develop algorithms handling monotone and discontinuous safety losses, extending guarantees to risk measures such as conditional value-at-risk (CVaR). Experiments demonstrate that optimizing decision quality significantly lowers costs while preserving long-run risk control under potential adversarial distribution shifts.",
+    "summary_status": "generated",
+    "content_fingerprint": "a4c702dcb5588f0f",
+    "url": "https://arxiv.org/abs/2612.35662",
+    "date": "2026-12-23T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-23T14:41:49.223893+00:00",
+    "topics": [
+      "Research and Breakthroughs",
+      "Safety and Security",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "A new framework connects online conformal risk control with constrained online optimization to explicitly balance decision quality and safety under distribution shifts.",
+      "It establishes simultaneous sublinear decision regret and long-run safety guarantees for both convex and indicator-type safety losses, including CVaR.",
+      "Researchers and practitioners deploying online decision-making systems can reduce operational costs while maintaining rigorous risk control."
+    ],
+    "tags": [
+      "Conformal Prediction",
+      "Online Optimization",
+      "Risk Control",
+      "Decision Making"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.35662",
+        "title": "Online Conformal Risk Control with Regret Guarantees via Constrained Online Optimization",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "36e43dba72c50e0f",
+    "title": "Building Activity Representations with Pascal-Coded Signatures",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "This research introduces a polynomial lift utilizing a normalized Pascal basis to improve activity representations derived from path signatures. The proposed approach exposes movement spacing in time and recovers parts of the Gini mean difference on power spectra without increasing truncation depth. In experiments on the UCI HAR dataset, a linear ridge model leveraging these coded temporal and spectral logsignatures achieves 98.03% accuracy.",
+    "summary_status": "generated",
+    "content_fingerprint": "3a1b0f3570da45fd",
+    "url": "https://arxiv.org/abs/2612.35675",
+    "date": "2026-12-23T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-23T14:41:49.223994+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers developed a polynomial lift using a normalized Pascal basis to weight path signature increments for activity recordings.",
+      "This method exposes temporal spacing and spectral properties at lower truncation depths, achieving competitive accuracy with fewer features.",
+      "Activity recognition researchers and practitioners handling time-series and sensor data are affected by these findings."
+    ],
+    "tags": [
+      "Path Signatures",
+      "Activity Recognition",
+      "Time-Series",
+      "Polynomial Lift"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.35675",
+        "title": "Building Activity Representations with Pascal-Coded Signatures",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "77216947f2c6c8c1",
+    "title": "Extending Kernel Fusion of Dynamic Shapes in PyTorch",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "[Automated summary unavailable] arXiv:2612.35687v1 Announce Type: new Abstract: Machine learning workloads frequently encounter variable sequence lengths, batch sizes, and image resolutions. While PyTorch's torch.compile supports…",
+    "summary_status": "publisher_excerpt",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2612.35687",
+    "date": "2026-12-23T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-23T14:41:49.224074+00:00",
+    "topics": [
+      "Research and Breakthroughs"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.35687",
+        "title": "Extending Kernel Fusion of Dynamic Shapes in PyTorch",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "key_points": [
+      "Kernel fusion techniques for dynamic shapes were extended within PyTorch's compilation framework.",
+      "It mitigates performance bottlenecks caused by variable sequence lengths and batch sizes during model execution.",
+      "PyTorch developers and machine learning engineers deploying models with variable input shapes are directly affected."
+    ]
+  },
+  {
+    "id": "10a9b59ee8e4527e",
+    "title": "Generative Auto Encoders via Picard Iterated Wasserstein Gradient Flows",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers introduce Picard-Corrected VAE (PC-VAE), a novel generative modeling framework that uses Wasserstein gradient flows of a smoothed KL divergence to align latent distributions with a Gaussian prior. The method employs Picard iteration to update latent trajectories and enables single-step generation via the decoder during inference. Empirical evaluations demonstrate the approach on unconditional datasets including CelebA-HQ, LSUN Church, and LSUN Bedroom.",
+    "summary_status": "generated",
+    "content_fingerprint": "ee43116c3fdfbf46",
+    "url": "https://arxiv.org/abs/2612.35692",
+    "date": "2026-12-23T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-23T14:41:49.224120+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Picard-Corrected VAE (PC-VAE) was introduced, using Wasserstein gradient flows of a smoothed KL divergence and Picard iteration to reshape latent distributions in autoencoders.",
+      "The method addresses the reconstruction-regularization tradeoff in traditional ELBO-based training and enables generation via a single decoder evaluation on Gaussian samples.",
+      "Researchers, machine learning engineers, and developers working with generative models and variational autoencoders are affected."
+    ],
+    "tags": [
+      "Variational Auto-Encoders",
+      "Wasserstein Gradient Flows",
+      "Generative Modeling",
+      "Picard Iteration",
+      "Latent Space"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.35692",
+        "title": "Generative Auto Encoders via Picard Iterated Wasserstein Gradient Flows",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "fd33ab19f90cc27e",
+    "title": "Learning to Warm-Start the Network Pricing Problem",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers propose a graph neural network ensemble to warm-start the Network Pricing Problem by predicting toll vectors from previously solved instances. A subsequent breakpoint coordinate search refines these predictions under a strict time budget. Evaluated on public benchmark instances, the learning-based approach achieves 93.5% of the best-known revenue within 60 seconds, outperforming non-learning methods.",
+    "summary_status": "generated",
+    "content_fingerprint": "117e5b12d62bd7b1",
+    "url": "https://arxiv.org/abs/2612.35705",
+    "date": "2026-12-23T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-23T14:41:49.224217+00:00",
+    "topics": [
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "An ensemble of graph neural networks predicts starting toll vectors for network pricing problems using solutions from heuristics.",
+      "The method improves revenue recovery under a 60-second time budget by 1.5 to 3.6 percentage points over traditional non-learning approaches across various network sizes.",
+      "Network operators and researchers solving bilevel optimization and network toll placement problems benefit from this warm-starting technique."
+    ],
+    "tags": [
+      "Graph Neural Networks",
+      "Optimization",
+      "Network Pricing Problem",
+      "Mixed-Integer Linear Programming"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.35705",
+        "title": "Learning to Warm-Start the Network Pricing Problem",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
     "id": "485b3725f878d0a2",
     "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
     "company": "OpenAI",
@@ -252,13 +1169,19 @@
       "Nobel Turing Challenge",
       "LIGO",
       "Scientific Discovery",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "MIT Technology Review"
     ],
     "impact_score": 6,
     "sources": [
       {
         "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered",
         "title": "AI in science: 5 existential questions, answered",
+        "publisher": "MIT Technology Review"
+      },
+      {
+        "title": "The Download: Science’s existential AI crisis",
+        "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records",
         "publisher": "MIT Technology Review"
       }
     ],
