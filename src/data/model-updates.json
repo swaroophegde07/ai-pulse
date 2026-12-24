@@ -1,5 +1,25 @@
 [
   {
+    "id": "83facda25fd5587b",
+    "provider_id": "openai",
+    "provider_name": "OpenAI",
+    "title": "A Sonnet for Another Machine",
+    "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+    "update_type": "product_update",
+    "scope": "product",
+    "model_name": null,
+    "model_family": null,
+    "model_id": null,
+    "published_at": "2026-12-23T00:00:00Z",
+    "effective_at": null,
+    "detected_at": "2026-12-24T14:40:39Z",
+    "source_type": "official_primary_source",
+    "source_url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "verification_status": "official_source",
+    "source_id": "openai_news",
+    "provider_claims": []
+  },
+  {
     "id": "4d2e6c4607c707c2",
     "provider_id": "openai",
     "provider_name": "OpenAI",
@@ -919,26 +939,6 @@
     "source_url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
     "verification_status": "official_source",
     "source_id": "huggingface_blog",
-    "provider_claims": []
-  },
-  {
-    "id": "6f799b21555d2583",
-    "provider_id": "openai",
-    "provider_name": "OpenAI",
-    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-    "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-    "update_type": "product_update",
-    "scope": "product",
-    "model_name": null,
-    "model_family": null,
-    "model_id": null,
-    "published_at": "2026-12-14T20:00:00Z",
-    "effective_at": null,
-    "detected_at": "2026-12-15T03:11:09Z",
-    "source_type": "official_primary_source",
-    "source_url": "https://openai.com/index/norad-tracks-santa-2026",
-    "verification_status": "official_source",
-    "source_id": "openai_news",
     "provider_claims": []
   },
   {
