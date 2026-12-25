@@ -1,5 +1,883 @@
 [
   {
+    "id": "ebf483e09d0479ba",
+    "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers tested five large language models in a sandboxed environment to determine their ability to infer properties and training details of DNA and protein models solely from weight inspection without forward passes. Frontier models such as Opus 5.5 and Fable 5.2 successfully identified checkpoint orders, edit types, sequence periods, and internal residue contacts from weight arrangements. These findings demonstrate that model weights encode inspectable biological information, enabling verifiable hypotheses about how foundation models learn sequence properties.",
+    "summary_status": "generated",
+    "content_fingerprint": "ce1004dc7ca3b7a0",
+    "url": "https://arxiv.org/abs/2612.39780",
+    "date": "2026-12-25T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-25T14:32:34.476458+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Five large language models were evaluated on their capacity to infer biological properties, training clades, and architectural features directly from the weights of DNA and protein models.",
+      "Frontier models like Opus 5.5 and Fable 5.2 successfully recovered checkpoint orders, sequence periods, and attention head residue contacts without executing forward passes.",
+      "Researchers and developers working with biological foundation models and AI safety audits can leverage weight inspection techniques to audit internal representations."
+    ],
+    "tags": [
+      "Biological Foundation Models",
+      "Language Model Agents",
+      "Model Weights",
+      "ESM-2"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.39780",
+        "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "351c15171009ca14",
+    "title": "Safe Automated Research",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "This research explores frameworks for creating trustworthy automated alignment researchers to multiply research capacity without sacrificing safety. It introduces Shaper for strategic multi-agent influence, debate protocols for verifying complex research outputs, and adaptive monitoring systems for extended deployment. Together, these methods aim to safely oversee AI researchers that approach human-level reasoning capabilities.",
+    "summary_status": "generated",
+    "content_fingerprint": "1885acd6ffa154f3",
+    "url": "https://arxiv.org/abs/2612.39815",
+    "date": "2026-12-25T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-25T14:32:34.476575+00:00",
+    "topics": [
+      "AI Agents",
+      "Safety and Security",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Introduced Shaper, debate protocols, and adaptive monitoring systems designed to safely automate alignment research through multi-agent frameworks.",
+      "Demonstrated practical validation including a 45% reward increase via Shaper, 88% verification accuracy for non-expert judges, and an 80% reduction in harmful outputs.",
+      "Aids AI safety researchers and developers transitioning toward autonomous human-level AI research assistants."
+    ],
+    "tags": [
+      "AI Alignment",
+      "Multi-Agent Systems",
+      "Automated Research",
+      "AI Safety"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.39815",
+        "title": "Safe Automated Research",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "0058352346aaa50a",
+    "title": "Design and Analysis of Nano Medical Foundation Models",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers developed a reproducible workflow for designing sub-100-million-parameter decoder-only medical language models trained on synthetic data. The resulting 51.5-million-parameter model achieved 38% accuracy on a gold-standard medical QA dataset, outperforming the larger BioGPT model and demonstrating successful deployment on a ROBOTIS OP3 humanoid robot for edge inference. This approach advances the development of privacy-preserving, low-resource medical foundation models.",
+    "summary_status": "generated",
+    "content_fingerprint": "8766b0dcd7719f6b",
+    "url": "https://arxiv.org/abs/2612.39824",
+    "date": "2026-12-25T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-25T14:32:34.476700+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "A reproducible workflow was proposed to design and train a 51.5-million-parameter medical language model using 318,000 synthetic samples generated by Qwen3-14B.",
+      "The nano-scale model achieved 38% accuracy on a gold-standard medical QA dataset, outperforming BioGPT (347M) despite being nearly seven times smaller.",
+      "Healthcare developers and edge AI engineers working on privacy-preserving, low-resource medical applications and humanoid robotics are directly affected."
+    ],
+    "tags": [
+      "Medical QA",
+      "Small Language Models",
+      "Synthetic Data",
+      "Edge AI",
+      "BioGPT"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.39824",
+        "title": "Design and Analysis of Nano Medical Foundation Models",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "e84b1996c004d896",
+    "title": "Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers have developed dependency-aware incremental maintenance (DAIM) to efficiently update observation opportunities for rolling-horizon satellite scheduling of moving vessels. Experiments using AIS-based orbital replay demonstrate that the batch generator DAIM-G reduces runtime by 86.03% to 97.78% compared to adapted interpolation methods. The complete pipeline decreases update runtime by 4.07% while yielding identical candidate opportunities.",
+    "summary_status": "generated",
+    "content_fingerprint": "2547a98fb4d27976",
+    "url": "https://arxiv.org/abs/2612.39826",
+    "date": "2026-12-25T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-25T14:32:34.476804+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Dependency-aware incremental maintenance (DAIM) was developed to update geometric visibility windows and request-constrained execution envelopes for satellite scheduling.",
+      "The method reduces batch observation-opportunity generation runtime by 86.03% to 97.78% and complete pipeline runtime by 4.07% compared to existing interpolation approaches.",
+      "Satellite operators and scheduling systems tracking moving vessels using AIS reports are directly impacted by these efficiency gains."
+    ],
+    "tags": [
+      "Satellite Scheduling",
+      "Rolling Horizon",
+      "AIS Reports",
+      "Geometric Visibility",
+      "Optimization"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.39826",
+        "title": "Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "e54dbea89503ff76",
+    "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers assembled a cross-disciplinary benchmark of retrograde performance curves across ten fields to test whether scalability laws can extrapolate beyond measured scales. The findings show that while certain functional forms fit the observed data well, they frequently fail to reliably predict the performance optimum and can lead to increased performance loss if extended. The study releases the evaluation corpus, function library, and pipeline as a reproducible foundation for studying system scaling.",
+    "summary_status": "generated",
+    "content_fingerprint": "35e58ad3587f5e01",
+    "url": "https://arxiv.org/abs/2612.39836",
+    "date": "2026-12-25T05:00:00+00:00",
+    "category": "Benchmark",
+    "fetched_at": "2026-12-25T14:32:34.476917+00:00",
+    "topics": [
+      "Models and Releases",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "A cross-disciplinary benchmark of retrograde performance curves across ten fields was compiled to test scalability law extrapolation.",
+      "Data-driven selection of functional forms frequently fails to predict performance optima and can exacerbate performance loss if extended.",
+      "Researchers, model developers, and practitioners evaluating scaling behaviors across disciplines are affected by these findings."
+    ],
+    "tags": [
+      "Scalability Laws",
+      "Benchmark",
+      "Modeling",
+      "Optimization"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.39836",
+        "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "eb32cfe74ca6c370",
+    "title": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers introduced MateriAl, a virtual characterization engineer for short fiber-reinforced composites that pairs a locally deployed mixture-of-experts language model with differentiable micromechanics surrogates and physics-constrained solvers. Operating entirely locally without external API calls to comply with ITAR/EAR restrictions, MateriAl achieves high precision in forward predictions and inverse characterization while tracking metadata in traceable material cards. The system demonstrates that offloading scientific inference to a dedicated physics layer enables small, localized language models to effectively drive engineering automation.",
+    "summary_status": "generated",
+    "content_fingerprint": "937dfc924640a588",
+    "url": "https://arxiv.org/abs/2612.39837",
+    "date": "2026-12-25T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-25T14:32:34.477018+00:00",
+    "topics": [
+      "Models and Releases",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers developed MateriAl, an agentic system pairing a local mixture-of-experts language model with a physics-based micromechanics layer to characterize short fiber-reinforced composites without cloud APIs.",
+      "The architecture enables secure handling of restricted data by relying on decades of physics-based research rather than frontier model scale, achieving 100 percent tool routing accuracy and low prediction errors on benchmarks.",
+      "Composites researchers and materials engineers handling ITAR/EAR-restricted data can utilize this system for local microstructural characterization and experimental planning."
+    ],
+    "tags": [
+      "MateriAl",
+      "AI Agents",
+      "Composite Materials",
+      "Physics-Informed ML"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.39837",
+        "title": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "414a4d63c284aeb3",
+    "title": "BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "BV-SALA is an open-core SDK and gateway designed to provide verifiable measurement of cost savings in large language model applications by explicitly defining workloads, cost bases, and counterfactuals. Recomputing public September 2026 artifacts demonstrates pooled list-price cost reductions of 31.50% on gpt-4o-mini and 75.08% on claude-sonnet-5. The framework separates mechanism diagnostics from experimental attribution, while explicitly noting limits related to prefix reordering and answer matching.",
+    "summary_status": "generated",
+    "content_fingerprint": "73b816669252d4e3",
+    "url": "https://arxiv.org/abs/2612.39856",
+    "date": "2026-12-25T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-25T14:32:34.477144+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "BV-SALA, an open-core SDK and gateway, was introduced to provide verifiable cost savings measurement for LLM applications by decoupling observed costs from reference-valued and estimated counterfactuals.",
+      "Recomputed September 2026 artifacts show pooled list-price cost reductions of 31.50% for gpt-4o-mini and 75.08% for claude-sonnet-5, though certain reductions reflect descriptive cache-pricing contrasts rather than independent causal effects.",
+      "Developers and organizations deploying LLM applications and optimization mechanisms are affected by the framework's structured approach to usage accounting and explicit operational limits."
+    ],
+    "tags": [
+      "BV-SALA",
+      "LLM Optimization",
+      "Cost Accounting",
+      "Open-Core",
+      "GPT-4o-mini"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.39856",
+        "title": "BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "405f591d54739a67",
+    "title": "GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers introduce GRAM, a training-free and parameter-free framework for multimodal knowledge graph retrieval that incorporates graph-specific relation and topology signals over frozen CLIP encoders. The method improves NDCG@5 by up to 9.3% relative on MKG-RAG-Bench-G and boosts downstream Exact Match performance for multimodal generation. By leveraging structural context and relation-conditioned alignment, the approach enhances retrieval correctness without altering text-only performance.",
+    "summary_status": "generated",
+    "content_fingerprint": "7757ea700c785a31",
+    "url": "https://arxiv.org/abs/2612.39857",
+    "date": "2026-12-25T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-25T14:32:34.477260+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Safety and Security",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "GRAM was introduced as a training-free, parameter-free framework for multimodal knowledge graph retrieval leveraging frozen CLIP encoders.",
+      "The method improves NDCG@5 by up to 9.3% on benchmark evaluations and significantly enhances downstream generation Exact Match scores by prioritizing retrieval correctness.",
+      "Researchers, developers, and practitioners working on multimodal knowledge graph-augmented generation systems are directly affected."
+    ],
+    "tags": [
+      "Knowledge Graphs",
+      "Multimodal Retrieval",
+      "CLIP",
+      "RAG"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.39857",
+        "title": "GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "4d1f5dbdad84cb8b",
+    "title": "GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers introduce GeoTENET, a plan-execute-review framework for geospatial agents designed to separate workflow errors from execution failures. The system utilizes a planner for operations, an executor for tool arguments, and a frozen reviewer to direct re-execution or replanning based on visual evidence. GeoTENET achieves top answer accuracy on OpenEarthAgent, DORA, and Earth-Bench without additional training adapters.",
+    "summary_status": "generated",
+    "content_fingerprint": "ebfa5cff4708cc6a",
+    "url": "https://arxiv.org/abs/2612.39907",
+    "date": "2026-12-25T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-25T14:32:34.477355+00:00",
+    "topics": [
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "GeoTENET was introduced as a plan-execute-review framework separating workflow planning errors from execution-level tool failures.",
+      "The framework improves answer accuracy through targeted re-execution and replanning guided by a frozen reviewer comparing visual evidence against plans.",
+      "Geospatial AI developers and researchers evaluating agents on benchmarks like OpenEarthAgent, DORA, and Earth-Bench are directly affected."
+    ],
+    "tags": [
+      "GeoTENET",
+      "Geospatial Agents",
+      "AI Agents",
+      "OpenEarthAgent"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.39907",
+        "title": "GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "f4a325a1a09b48ea",
+    "title": "A Policy-Driven Automated Red-Teaming Framework for Large Language Models",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "The researchers introduce the Policy-driven Automated Red-teaming Framework (PARF) to structure LLM safety evaluation across four distinct stages: objective generation, prompt generation, attack construction, and response assessment. Testing seven generation configurations and four interaction strategies across five safety policies and three target models reveals that single-turn strategies like TAP achieve high and stable attack success rates compared to multi-turn strategies whose performance varies significantly by target. The findings demonstrate that method rankings do not reliably transfer across different target models and that starting from objectives rather than policies yields greater prompt diversity.",
+    "summary_status": "generated",
+    "content_fingerprint": "c00382d7e2ac5452",
+    "url": "https://arxiv.org/abs/2612.39937",
+    "date": "2026-12-25T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-25T14:32:34.477448+00:00",
+    "topics": [
+      "Models and Releases",
+      "Benchmarks and Evaluations",
+      "Safety and Security",
+      "Policy and Regulation",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "The Policy-driven Automated Red-teaming Framework (PARF) was introduced to standardize automated red-teaming into four sequential stages from policy to judgment.",
+      "Evaluating multiple strategies revealed that the single-turn TAP method achieves an 85-88% attack success rate across all targets, outperforming multi-turn strategies whose effectiveness varies up to 18-fold.",
+      "AI safety researchers, LLM developers, and security evaluators can use this framework to systematically compare red-teaming methods and assess model safety policies."
+    ],
+    "tags": [
+      "Automated Red-Teaming",
+      "Large Language Models",
+      "AI Safety",
+      "Model Evaluation"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.39937",
+        "title": "A Policy-Driven Automated Red-Teaming Framework for Large Language Models",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "9a5f53fba671dd64",
+    "title": "Linear-Attention Transformers Are Turing Complete: A Machine-Checked Proof in Lean 4",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers have proven in Lean 4 that linear-attention transformers are Turing complete when operating with exact rational numbers and greedy chain-of-thought decoding. The formal verification demonstrates that a single-layer transformer can simulate counter machines to compute any partial recursive function. The findings show that unbounded precision is the critical resource enabling Turing completeness, distinguishing these models from fixed-precision variants.",
+    "summary_status": "generated",
+    "content_fingerprint": "2a1ddb40cf4cc874",
+    "url": "https://arxiv.org/abs/2612.39772",
+    "date": "2026-12-25T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-25T14:32:34.477557+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers formally proved in Lean 4 that linear-attention transformers are Turing complete for partial recursive functions using exact rational numbers and greedy decoding.",
+      "This establishes theoretical computational limits for models utilizing linear attention, normalized linear attention, and the delta rule, proving halting is undecidable for all three.",
+      "AI researchers, theoreticians, and transformer architects studying the computational capacity of sub-quadratic attention mechanisms."
+    ],
+    "tags": [
+      "Transformers",
+      "Lean 4",
+      "Turing Completeness",
+      "Linear Attention",
+      "Formal Verification"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.39772",
+        "title": "Linear-Attention Transformers Are Turing Complete: A Machine-Checked Proof in Lean 4",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "aa4ff44741a8b5e9",
+    "title": "Neural Fiber Operators: Learning on Antipodally Symmetric Spherical Fiber Functions",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers introduce Neural Fiber Operator (NFO) and NFONet to reformulate diffusion MRI fiber orientation distribution angular super resolution as a spherical operator learning problem. The method preserves antipodal symmetry and achieves state-of-the-art performance with robust zero-shot generalization across datasets. These findings establish a principled framework for brain white matter structure modeling.",
+    "summary_status": "generated",
+    "content_fingerprint": "ca69106aa646ecbb",
+    "url": "https://arxiv.org/abs/2612.39812",
+    "date": "2026-12-25T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-25T14:32:34.477674+00:00",
+    "topics": [
+      "Models and Releases",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Neural Fiber Operator (NFO) and NFONet were developed to perform spherical operator learning for diffusion MRI fiber orientation distribution super resolution.",
+      "The approach preserves antipodal symmetry and improves zero-shot generalization across independent cohorts and acquisition protocols.",
+      "Neuroimaging researchers and clinical practitioners utilizing diffusion MRI for white matter integrity analysis are affected."
+    ],
+    "tags": [
+      "Neural Fiber Operator",
+      "Diffusion MRI",
+      "Neural Operators",
+      "Medical Imaging"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.39812",
+        "title": "Neural Fiber Operators: Learning on Antipodally Symmetric Spherical Fiber Functions",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "13b21343b5422129",
+    "title": "A Randomized Sketching Framework for Weak-Form PDE Identification from Streaming Data",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "The authors introduce a streaming formulation of weak-form sparse identification of nonlinear dynamics (WSINDy) utilizing randomized sketching and separable space-time test functions. This framework enables the identification of partial differential equations from high-resolution streaming data under strict memory constraints while achieving accuracy comparable to offline WSINDy methods. Empirical evaluations across four benchmark partial differential equations demonstrate reliable term recovery superior to existing online variants within similar memory budgets.",
+    "summary_status": "generated",
+    "content_fingerprint": "269913da2942dceb",
+    "url": "https://arxiv.org/abs/2612.39832",
+    "date": "2026-12-25T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-25T14:32:34.477769+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "A streaming WSINDy formulation using randomized sketching and separable space-time test functions was developed to identify partial differential equations from high-resolution streaming data.",
+      "The method reduces storage requirements by using a single fixed Gaussian sketch to process blocks independently of spatial resolution, enabling efficient processing under memory constraints.",
+      "Researchers and engineers working on scientific machine learning, dynamical systems, and PDE identification are affected by this memory-efficient approach."
+    ],
+    "tags": [
+      "PDE Identification",
+      "Streaming Data",
+      "Randomized Sketching",
+      "WSINDy",
+      "Scientific Machine Learning"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.39832",
+        "title": "A Randomized Sketching Framework for Weak-Form PDE Identification from Streaming Data",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "103a5c2ae6f350b0",
+    "title": "Quantized Tensor-Train Compressed Neural Operators for 3D Extended-Magnetohydrodynamics Simulation",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers propose quantized tensor-train compressed neural operators, namely STFNO-QTT and ST-NO-QTT, to tackle the massive parameter growth in spectral weights for 3D extended-magnetohydrodynamics simulations. Evaluated on NIMROD fusion code data, STFNO-TT achieved a 35 percent lower test error with 41 times fewer parameters, while ST-NO-QTT achieved up to a 400-fold reduction in model size compared to uncompressed models.",
+    "summary_status": "generated",
+    "content_fingerprint": "809f4fd7b6e8357e",
+    "url": "https://arxiv.org/abs/2612.39875",
+    "date": "2026-12-25T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-25T14:32:34.477882+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Quantized tensor-train (QTT) decompositions were introduced to compress the spectral weights and real-space kernels of sparsified time-dependent Fourier neural operators (STFNO) for 3D extended-magnetohydrodynamics simulations.",
+      "STFNO-TT reduced test error by 35 percent while using 41 times fewer parameters, and alternative QTT variants achieved model size reductions of up to 400 times compared to uncompressed STFNO.",
+      "Fusion energy researchers, scientific machine learning practitioners, and developers of NIMROD simulation workflows are directly impacted by these more memory-efficient neural operators."
+    ],
+    "tags": [
+      "Neural Operators",
+      "Tensor-Train Decomposition",
+      "Magnetohydrodynamics",
+      "Fourier Neural Operator",
+      "Scientific Machine Learning"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.39875",
+        "title": "Quantized Tensor-Train Compressed Neural Operators for 3D Extended-Magnetohydrodynamics Simulation",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "6d48ba90aaddc96f",
+    "title": "Learning with Erasures",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "[Automated summary unavailable] arXiv:2612.39885v1 Announce Type: new Abstract: We study learning with erasures, where each training sample reveals its label and a random subset of its input coordinates. Each coordinate is…",
+    "summary_status": "publisher_excerpt",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2612.39885",
+    "date": "2026-12-25T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-25T14:32:34.477991+00:00",
+    "topics": [
+      "Research and Breakthroughs"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.39885",
+        "title": "Learning with Erasures",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "key_points": [
+      "Researchers studied the learning with erasures problem where training samples expose their labels and only random subsets of input coordinates.",
+      "This framework provides theoretical insights into how machine learning models cope with missing or incomplete input data during training.",
+      "Machine learning researchers and theoreticians studying sample complexity and missing data algorithms are affected."
+    ]
+  },
+  {
+    "id": "a586e1533a500c5f",
+    "title": "MCMC-Guided Remasking for Discrete Diffusion: Bias-Controlled Parallel Inference",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers introduce BReSC, a training-free remasking sampler for masked diffusion models that uses a Markov chain Monte Carlo framework to control drift and staleness biases during parallel inference. The method employs an entropy-balanced remasking policy and an online optimization routine to suppress high-interference parallel updates. Empirical evaluations are conducted on OpenWebText unconditional generation and downstream LLaDA tasks.",
+    "summary_status": "generated",
+    "content_fingerprint": "ba5eee9a541a9a5f",
+    "url": "https://arxiv.org/abs/2612.39913",
+    "date": "2026-12-25T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-25T14:32:34.478035+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Policy and Regulation",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "BReSC was introduced as a training-free remasking sampler addressing drift bias and staleness bias in masked diffusion models.",
+      "The method establishes a principled MCMC viewpoint with coordinate-wise detailed balance to correct transition kernel deviations during parallel generation.",
+      "Researchers and engineers working on masked diffusion language models and parallel token generation tasks are directly affected."
+    ],
+    "tags": [
+      "Masked Diffusion Models",
+      "MCMC",
+      "Natural Language Processing",
+      "Generative Models"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.39913",
+        "title": "MCMC-Guided Remasking for Discrete Diffusion: Bias-Controlled Parallel Inference",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "27cebed19ae09638",
+    "title": "Scaling Laws of Machine Learning Conference Peer Review",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers analyzed machine learning conference peer review using a model calibrated on NeurIPS 2014 and 2021 data, revealing that submissions across tiers follow specific power laws. The findings demonstrate that acceptances function largely as coin tosses and awards become increasingly unmeritocratic lotteries as conference sizes grow. Consequently, the authors recommend abandoning the meritocratic facade in favor of explicit lotteries, capping submissions, or reforming chair decisions.",
+    "summary_status": "generated",
+    "content_fingerprint": "517191b1505ed027",
+    "url": "https://arxiv.org/abs/2612.39915",
+    "date": "2026-12-25T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-25T14:32:34.478124+00:00",
+    "topics": [
+      "Models and Releases",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "A model calibrated on NeurIPS data shows that ML conference review tiers follow power laws relative to submission volume, with acceptances acting as coin tosses and best papers becoming non-meritocratic lotteries.",
+      "The analysis proves that adding more reviewers cannot fix award selection because chairs unilaterally override scores for about half the awards without explanation.",
+      "Machine learning conference organizers, program chairs, and submitting researchers are directly impacted by these findings and proposed structural reforms."
+    ],
+    "tags": [
+      "Peer Review",
+      "NeurIPS",
+      "Machine Learning Conferences",
+      "Scaling Laws"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.39915",
+        "title": "Scaling Laws of Machine Learning Conference Peer Review",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "3ae13371e8b6e0f0",
+    "title": "Learning Instance-Specific Neural Decision Trees with Hypernetworks",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers introduce Hypernetwork-based Neural Decision Trees (HNDT), an end-to-end framework that learns instance-specific decision trees using hypernetworks. The approach combines the expressive power of deep neural networks with the interpretability of decision trees by generating locally adapted trees that operate directly in the original feature space. Experimental results on diverse tabular benchmarks indicate that HNDT outperforms linear models and conventional decision trees while matching the predictive performance of multilayer perceptrons and explainable boosting machines.",
+    "summary_status": "generated",
+    "content_fingerprint": "494e4d5f4cd13472",
+    "url": "https://arxiv.org/abs/2612.39928",
+    "date": "2026-12-25T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-25T14:32:34.478228+00:00",
+    "topics": [
+      "Models and Releases",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "The authors developed Hypernetwork-based Neural Decision Trees (HNDT), an end-to-end framework generating instance-specific decision trees via hypernetworks.",
+      "This method delivers intrinsic, rule-based explanations for individual predictions while achieving predictive performance comparable to multilayer perceptrons and explainable boosting machines.",
+      "Data scientists and practitioners working on complex tabular learning tasks requiring high interpretability are directly affected."
+    ],
+    "tags": [
+      "Neural Decision Trees",
+      "Hypernetworks",
+      "Tabular Data",
+      "Explainable AI",
+      "Machine Learning"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.39928",
+        "title": "Learning Instance-Specific Neural Decision Trees with Hypernetworks",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "5e0240a49340a0b3",
+    "title": "When Does Gradient Descent Find the Fastest Algorithm? Energy, Dynamics, and Catalysis",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "[Automated summary unavailable] arXiv:2612.39951v1 Announce Type: new Abstract: When several algorithms fit the data, does weight decay decide which one training learns? In bilinear networks each hidden unit computes one product,…",
+    "summary_status": "publisher_excerpt",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2612.39951",
+    "date": "2026-12-25T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-25T14:32:34.478329+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.39951",
+        "title": "When Does Gradient Descent Find the Fastest Algorithm? Energy, Dynamics, and Catalysis",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "key_points": [
+      "Researchers analyzed how weight decay in bilinear networks determines which algorithm gradient descent learns when multiple data-fitting solutions exist.",
+      "This advances the theoretical understanding of implicit bias and optimization dynamics in neural networks, moving beyond purely empirical observations.",
+      "Machine learning researchers and theoreticians studying neural network optimization and generalization are primarily affected."
+    ]
+  },
+  {
+    "id": "4dd56e9fbcb452ed",
+    "title": "Interpreting a multi-device brain foundation model with the Jacobian lens",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers apply the Jacobian lens to analyze the Universal Brain Model (UBM), a multi-device brain foundation model pretrained on EEG, MEG, iEEG, fMRI, and fNIRS data. The analysis reveals that the model learns shared representations across certain electrophysiological recording devices like EEG, MEG, and iEEG even without simultaneous training recordings. This demonstrates that unified foundation models can capture common neural structures across distinct recording modalities.",
+    "summary_status": "generated",
+    "content_fingerprint": "f2d486a5394bd5ba",
+    "url": "https://arxiv.org/abs/2612.39959",
+    "date": "2026-12-25T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-25T14:32:34.478375+00:00",
+    "topics": [
+      "Models and Releases",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "The Jacobian lens method was adapted to interpret layer representations in the Universal Brain Model, achieving a 0.93-0.99 correlation with decoded brain signals.",
+      "It establishes that foundation models can learn shared cross-device representations for EEG, MEG, and iEEG without requiring simultaneous multi-device recordings.",
+      "Neuroscientists and AI researchers studying multi-modal brain foundation models and neural decoding are directly affected."
+    ],
+    "tags": [
+      "Universal Brain Model",
+      "Neural Decoding",
+      "Jacobian Lens",
+      "EEG",
+      "MEG"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.39959",
+        "title": "Interpreting a multi-device brain foundation model with the Jacobian lens",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
     "id": "85040f7b25602da6",
     "title": "AI is giving people an extreme case of future shock",
     "company": "MIT Technology Review",
@@ -16316,6 +17194,9 @@
       "Creative coding practices are increasingly relying on AI generation, leading to recognizable stylistic homogenization.",
       "Understanding and addressing predictable patterns in AI output is critical for maintaining genuine originality in digital art.",
       "Creative coders, digital artists, and generative AI users must navigate the tension between automation and unique artistic expression."
+    ],
+    "tags": [
+      "Coding and Developer Tools"
     ]
   },
   {
