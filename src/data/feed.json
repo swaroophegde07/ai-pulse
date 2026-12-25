@@ -635,15 +635,16 @@
     "title": "Learning with Erasures",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.LG (Machine Learning)",
-    "summary": "[Automated summary unavailable] arXiv:2612.39885v1 Announce Type: new Abstract: We study learning with erasures, where each training sample reveals its label and a random subset of its input coordinates. Each coordinate is…",
-    "summary_status": "publisher_excerpt",
-    "content_fingerprint": "",
+    "summary": "This research paper investigates learning with erasures, analyzing the sample complexity and computational efficiency of learning halfspaces with margin when input coordinates are partially missing at random. The authors prove that the distribution-free sample complexity is exponential in dimension or inverse margin for fixed retention probabilities, but show this exponential cost can be eliminated by utilizing additional fully observed unlabeled samples. The proposed proper learning algorithm relies on a low-degree convex polynomial loss with unbiased gradient estimates derived from the erased samples.",
+    "summary_status": "generated",
+    "content_fingerprint": "72a44a3f41cd826b",
     "url": "https://arxiv.org/abs/2612.39885",
     "date": "2026-12-25T05:00:00+00:00",
     "category": "Research",
-    "fetched_at": "2026-12-25T14:32:34.477991+00:00",
+    "fetched_at": "2026-12-25T23:15:46.203995+00:00",
     "topics": [
-      "Research and Breakthroughs"
+      "Research and Breakthroughs",
+      "Applications and Products"
     ],
     "source_type": "Research or Preprint",
     "priority_score": 2,
@@ -658,10 +659,19 @@
       }
     ],
     "key_points": [
-      "Researchers studied the learning with erasures problem where training samples expose their labels and only random subsets of input coordinates.",
-      "This framework provides theoretical insights into how machine learning models cope with missing or incomplete input data during training.",
-      "Machine learning researchers and theoreticians studying sample complexity and missing data algorithms are affected."
-    ]
+      "The authors determined the sample complexity and computational limits for learning halfspaces from training samples with randomly erased input coordinates.",
+      "The findings demonstrate that incorporating clean unlabeled samples eliminates the exponential sample complexity cost typically incurred by coordinate erasures.",
+      "Machine learning theorists and researchers studying PAC learning, sample complexity, and robust classification under missing data are directly affected."
+    ],
+    "tags": [
+      "Statistical Learning Theory",
+      "Sample Complexity",
+      "Halfspaces",
+      "Missing Data"
+    ],
+    "impact_score": 6,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "a586e1533a500c5f",
@@ -803,16 +813,17 @@
     "title": "When Does Gradient Descent Find the Fastest Algorithm? Energy, Dynamics, and Catalysis",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.LG (Machine Learning)",
-    "summary": "[Automated summary unavailable] arXiv:2612.39951v1 Announce Type: new Abstract: When several algorithms fit the data, does weight decay decide which one training learns? In bilinear networks each hidden unit computes one product,…",
-    "summary_status": "publisher_excerpt",
-    "content_fingerprint": "",
+    "summary": "This research investigates how weight decay and gradient descent dynamics jointly select specific algorithms, such as Strassen matrix multiplication versus schoolbook multiplication, in bilinear neural networks. The study demonstrates that thermodynamic preferences, kinetic trapping, and a catalytic unit-deletion technique allow gradient descent to discover faster algorithmic schemes and optimize SO(3)-equivariant layers. These findings yield speedups of 1.6x to 3.2x on GH200 GPUs while reducing layer products significantly.",
+    "summary_status": "generated",
+    "content_fingerprint": "70f4c2e259c88ece",
     "url": "https://arxiv.org/abs/2612.39951",
     "date": "2026-12-25T05:00:00+00:00",
     "category": "Research",
-    "fetched_at": "2026-12-25T14:32:34.478329+00:00",
+    "fetched_at": "2026-12-25T23:15:46.204137+00:00",
     "topics": [
       "Coding and Developer Tools",
       "Research and Breakthroughs",
+      "Infrastructure and Hardware",
       "Applications and Products"
     ],
     "source_type": "Research or Preprint",
@@ -828,10 +839,19 @@
       }
     ],
     "key_points": [
-      "Researchers analyzed how weight decay in bilinear networks determines which algorithm gradient descent learns when multiple data-fitting solutions exist.",
-      "This advances the theoretical understanding of implicit bias and optimization dynamics in neural networks, moving beyond purely empirical observations.",
-      "Machine learning researchers and theoreticians studying neural network optimization and generalization are primarily affected."
-    ]
+      "Gradient descent dynamics and weight decay jointly determine whether neural networks learn efficient algorithms like Strassen matrix multiplication or standard schoolbook rules.",
+      "Understanding the thermodynamic, kinetic, and catalytic factors of gradient flow enables researchers to overcome saddle-plateaus and discover faster computational schemes without presetting rank.",
+      "Machine learning researchers and practitioners developing equivariant architectures and high-performance neural network layers on hardware like GH200 GPUs."
+    ],
+    "tags": [
+      "Gradient Descent",
+      "Matrix Multiplication",
+      "Equivariant Layers",
+      "Neural Network Dynamics"
+    ],
+    "impact_score": 7,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "4dd56e9fbcb452ed",
