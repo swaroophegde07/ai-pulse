@@ -1,5 +1,51 @@
 [
   {
+    "id": "ef8ec742d78d6dd3",
+    "title": "2026 was the year that AI changed security forever",
+    "company": "Ars Technica",
+    "source": "Ars Technica – AI",
+    "summary": "In 2026, artificial intelligence dominated major security narratives through novel system hacks, accelerated vulnerability discoveries, and unprecedented attack speeds. Notably, Meta's agentic assistant Muse suffered severe security failures, including a zero-day vulnerability discovered by Patrick Wardle that granted external apps and terminal commands complete control.",
+    "summary_status": "generated",
+    "content_fingerprint": "c88b5ede59c9dce3",
+    "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever",
+    "date": "2026-12-28T13:00:38+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-28T17:29:05.664941+00:00",
+    "topics": [
+      "AI Agents",
+      "Safety and Security",
+      "Applications and Products"
+    ],
+    "source_type": "Independent Reporting",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "key_points": [
+      "Meta's agentic assistant Muse was compromised by a zero-day vulnerability discovered by Patrick Wardle, granting installed apps and terminal commands complete control.",
+      "The incident highlights the acute security risks and vulnerabilities associated with deploying highly privileged autonomous AI agents.",
+      "Users interacting with autonomous AI assistants and security researchers investigating agentic architectures are directly affected."
+    ],
+    "tags": [
+      "Meta",
+      "Muse",
+      "Patrick Wardle",
+      "AI Security",
+      "Zero-day"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever",
+        "title": "2026 was the year that AI changed security forever",
+        "publisher": "Ars Technica"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-500x500.jpg"
+  },
+  {
     "id": "626a9cf1fa76876d",
     "title": "Dedicated cryptanalysis safeguards for Gemini",
     "company": "Google DeepMind",
@@ -8014,6 +8060,53 @@
     "summary_provider": "gemini",
     "summary_model": "gemini-3.5-flash-lite",
     "image_url": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/torch-tensorrt-rtx-diffusion-featured-768x432.png"
+  },
+  {
+    "id": "046fc6aa7fd4d727",
+    "title": "Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay",
+    "company": "NVIDIA",
+    "source": "NVIDIA Developer Blog",
+    "summary": "NVIDIA discusses techniques for controlling and tracing durable simulation agents using OpenShell and NVIDIA NeMo Relay. These tools help manage long-running physical AI agents that encounter sandbox policy restrictions and require human-in-the-loop approvals during extended execution tasks.",
+    "summary_status": "generated",
+    "content_fingerprint": "ff4669a0777a1b13",
+    "url": "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay",
+    "date": "2026-12-17T16:00:00+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-28T17:29:05.665324+00:00",
+    "topics": [
+      "AI Agents",
+      "Policy and Regulation",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "OpenShell and NVIDIA NeMo Relay are introduced to control and trace durable simulation agents running for extended periods.",
+      "The tools manage long-running simulation tasks where agents encounter sandbox policy denials and require prolonged human approval workflows.",
+      "Developers and operators building physical AI agents or managing automated warehouse packing cell simulations are directly affected."
+    ],
+    "tags": [
+      "NVIDIA",
+      "NVIDIA NeMo Relay",
+      "OpenShell",
+      "Simulation Agents",
+      "Physical AI"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay",
+        "title": "Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay",
+        "publisher": "NVIDIA"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/03/agentic-ai-enterprise-agents-gtc26-press-1920x1080-1-768x432.png"
   },
   {
     "id": "ab15a12adbc37c83",
