@@ -1,5 +1,971 @@
 [
   {
+    "id": "3c17f70106ddce43",
+    "title": "Four predictions for cybersecurity in 2027",
+    "company": "MIT Technology Review",
+    "source": "MIT Technology Review",
+    "summary": "Recent major infrastructure outages and cyberattacks across government agencies and corporations highlight how AI is accelerating both vulnerabilities and automated cyber threats. Security experts note that AI is exposing decades of foundational software flaws at unprecedented speeds, leading to rushed patches and increased system instability. The resulting landscape for cybersecurity points toward widespread operational challenges as organizations struggle to defend against scalable, automated attacks by 2027.",
+    "summary_status": "generated",
+    "content_fingerprint": "688f7a4ff338799f",
+    "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027",
+    "date": "2026-12-29T10:00:00+00:00",
+    "category": "Opinion",
+    "fetched_at": "2026-12-29T15:38:58.341192+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Safety and Security"
+    ],
+    "source_type": "Independent Reporting",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "key_points": [
+      "AI-assisted vulnerability discovery doubled newly disclosed bugs from 2025 to 2026, leading to widespread infrastructure outages from rushed patching.",
+      "The primary threat of AI in cybersecurity stems from its scale and speed rather than raw sophistication alone, exposing long-standing foundational software flaws.",
+      "Global enterprise security chiefs, government agencies, and IT infrastructure providers face immediate pressures from automated cyberattacks and system degradation."
+    ],
+    "tags": [
+      "Cybersecurity",
+      "AI Agents",
+      "Anthropic",
+      "Microsoft",
+      "CISA"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027",
+        "title": "Four predictions for cybersecurity in 2027",
+        "publisher": "MIT Technology Review"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "1d61e4bb68272499",
+    "title": "OpenCode v2.7.0",
+    "company": "OpenCode",
+    "source": "OpenCode Updates",
+    "summary": "OpenCode v2.7.0 introduces script-driven API access via fetch inside Code Mode and transitions web fetching into Code Mode with dedicated permissions. The release also improves subagent synchronization, standardizes Git project IDs, and removes several experimental feature flags by making them permanent.",
+    "summary_status": "generated",
+    "content_fingerprint": "6cf7e20f267efcae",
+    "url": "https://github.com/anomalyco/opencode/releases/tag/v2.7.0",
+    "date": "2026-12-29T08:51:22+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-29T15:38:58.343388+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Applications and Products"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "OpenCode v2.7.0 added allowlisted OpenCode API calls via fetch in Code Mode, replaced the standalone webfetch tool with Code Mode fetch, and integrated subagent background work synchronization.",
+      "These changes streamline developer tooling interactions, enhance permission control with the new opencode_api permission, and remove legacy configuration flags.",
+      "Software developers, custom agent maintainers, and users of OpenCode tooling are directly affected by these configuration and API permission updates."
+    ],
+    "tags": [
+      "OpenCode",
+      "Developer Tools",
+      "API",
+      "Subagents"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://github.com/anomalyco/opencode/releases/tag/v2.7.0",
+        "title": "OpenCode v2.7.0",
+        "publisher": "OpenCode"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "6792515fdd87e35f",
+    "title": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "The researchers propose ReBound, a training-free readout-aware boundary pruning method that accelerates Mamba language model prefill by removing low-impact boundary representations. By combining channel-mean delta, selective-update energy, and final readout proximity, ReBound achieves a 10% FLOP reduction on Mamba-1 2.8B with minimal accuracy loss. Furthermore, the approach delivers a measured 1.15x latency speedup and 1.157x throughput improvement at a 14.8% prefill-FLOP-reduction operating point.",
+    "summary_status": "generated",
+    "content_fingerprint": "ac6e81162c497400",
+    "url": "https://arxiv.org/abs/2612.41482",
+    "date": "2026-12-29T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-29T15:38:58.341510+00:00",
+    "topics": [
+      "Models and Releases",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers developed ReBound, a training-free readout-aware boundary pruning method for efficient Mamba language model prefill.",
+      "The method achieves up to 14.8% prefill FLOP reduction resulting in a 1.15x latency speedup and 1.157x throughput improvement while preserving long-context quality.",
+      "Developers and researchers working with Mamba language models and efficient inference architectures benefit from this token compression technique."
+    ],
+    "tags": [
+      "Mamba",
+      "Model Pruning",
+      "Efficient Inference",
+      "Language Models"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.41482",
+        "title": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "9b69900ab47a68e4",
+    "title": "Penelope Chess: Two Paths to Victory",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "This paper formally specifies the rules for Penelope Chess, a variant where queens are non-capturing, mobility depends on distance from the opposing king, and victory can be achieved via standard checkmate or by reuniting the king and queen on adjacent squares (Kissmate). A preliminary computational study of 4,300 games using a fixed-depth alpha-beta engine indicates that the vast majority of games conclude via Kissmate rather than checkmate. The authors also establish a minimum decisive game length of five plies and position the variant relative to other chess variants.",
+    "summary_status": "generated",
+    "content_fingerprint": "5d1e6a2a38a5059a",
+    "url": "https://arxiv.org/abs/2612.41516",
+    "date": "2026-12-29T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-29T15:38:58.341614+00:00",
+    "topics": [
+      "Research and Breakthroughs"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers formally analyzed Penelope Chess and conducted a computational study of 4,300 games using a fixed-depth alpha-beta engine.",
+      "The findings show that 80.33 percent of games end in Kissmate reunion victories, demonstrating that the secondary win condition heavily alters standard chess dynamics.",
+      "Game designers, chess variant enthusiasts, and AI researchers studying game-playing engines are affected by these algorithmic evaluations."
+    ],
+    "tags": [
+      "Penelope Chess",
+      "Chess Variants",
+      "Game Theory",
+      "Alpha-Beta Engine",
+      "Artificial Intelligence"
+    ],
+    "impact_score": 4,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.41516",
+        "title": "Penelope Chess: Two Paths to Victory",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "a830460ab6afda3a",
+    "title": "An Exact Positivstellensatz Certificate, Equality Characterization, and Lean 4 Formal Proof of a Cyclic Inequality: A Case Study of Capability-Driven Upgrades to the DMVK Verification Kernel",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers presented a rigorous formal proof of a complex cyclic inequality using an exact Positivstellensatz certificate and rational Gram matrices. They also implemented targeted capability-driven upgrades to the DMVK verification kernel and exported the proofs to Lean 4. The certificate was cross-checked using multiple exact verification paths, including Lean 4 kernel proofs and Python verifiers.",
+    "summary_status": "generated",
+    "content_fingerprint": "b23c89983bb72df8",
+    "url": "https://arxiv.org/abs/2612.41536",
+    "date": "2026-12-29T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-29T15:38:58.341716+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "A formal proof and exact Positivstellensatz certificate for a specific cyclic inequality with a normalization constraint were developed.",
+      "The DMVK verification kernel was upgraded with a multi-block exact rational Positivstellensatz verifier and a Lean 4 source exporter.",
+      "Automated theorem proving researchers and developers utilizing Lean 4 or formal verification kernels for algebraic inequalities are directly affected."
+    ],
+    "tags": [
+      "Lean 4",
+      "Formal Verification",
+      "Positivstellensatz",
+      "DMVK Verification Kernel",
+      "Automated Reasoning"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.41536",
+        "title": "An Exact Positivstellensatz Certificate, Equality Characterization, and Lean 4 Formal Proof of a Cyclic Inequality: A Case Study of Capability-Driven Upgrades to the DMVK Verification Kernel",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "f9dc7e1c03547687",
+    "title": "AI Assisted Personalized Yoga - Challenges and Opportunities for Improving Holistic Individual and Public Health",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "This research paper frames personalized Yoga as an AI decision-support problem, focusing on multimodal sensing, temporal activity modeling, safety-aware recommendations, and human-centered feedback using Surya Namaskar as a case study. The authors outline a multidisciplinary approach that integrates ontology, wearable and vision-based sensing, recommender systems, and human-computer interaction to provide scalable individualized guidance. Additionally, the work provides resources such as an ontology and sensor datasets to support future research in culturally grounded and safety-critical AI applications.",
+    "summary_status": "generated",
+    "content_fingerprint": "834223c4460868b7",
+    "url": "https://arxiv.org/abs/2612.41541",
+    "date": "2026-12-29T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-29T15:38:58.341819+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Safety and Security",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Personalized Yoga was framed as an AI decision-support problem incorporating multimodal sensing, temporal activity modeling, and safety-aware recommendations.",
+      "A multidisciplinary approach integrating ontology, wearable and vision-based sensing, and recommender systems was outlined to provide scalable individualized guidance.",
+      "AI researchers and healthcare practitioners working on holistic well-being and safety-critical AI applications are affected."
+    ],
+    "tags": [
+      "Healthcare AI",
+      "Multimodal Sensing",
+      "Recommender Systems",
+      "Human-Computer Interaction"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.41541",
+        "title": "AI Assisted Personalized Yoga - Challenges and Opportunities for Improving Holistic Individual and Public Health",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "79f94a88975cfffb",
+    "title": "Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Liver Disease: A Bagging and Meta-Learning Framework",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers developed a meta-learning- and bagging-enhanced large language model ensemble framework for automated literature screening in non-alcoholic fatty liver disease. Using a benchmark of 999 records, multi-prompt bagging and multi-level LLM aggregation significantly reduced manual workload while maintaining high recall. The study evaluates trade-offs between screening sensitivity, workload reduction, and annotation effort across various meta-learning classifiers.",
+    "summary_status": "generated",
+    "content_fingerprint": "295d7303f0022c8b",
+    "url": "https://arxiv.org/abs/2612.41563",
+    "date": "2026-12-29T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-29T15:38:58.341913+00:00",
+    "topics": [
+      "Models and Releases",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "A meta-learning- and bagging-enhanced LLM ensemble framework was developed and evaluated on a benchmark of 999 literature screening records for non-alcoholic fatty liver disease.",
+      "Multi-prompt bagging and multi-level aggregation reduced manual screening workload by up to 77.5% and 58.6% respectively, while AdaBoost achieved a workload reduction of 91.2%.",
+      "Systematic reviewers, medical researchers, and developers of automated literature review tools are affected by these findings regarding sensitivity and workload trade-offs."
+    ],
+    "tags": [
+      "Large Language Models",
+      "Ensemble Learning",
+      "Meta-Learning",
+      "Literature Screening",
+      "Healthcare AI"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.41563",
+        "title": "Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Liver Disease: A Bagging and Meta-Learning Framework",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "8e731ade03c8c6c6",
+    "title": "A Tractable Circuit Zoo",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "The authors introduce the Tractable Circuit Zoo, an online catalog that systematically organizes representations of Boolean functions, evaluating their succinctness and query tractability. Alongside the platform, the work resolves several open theoretical problems regarding Boolean circuit languages by proving unconditional results about complexity, limitations of bounded conjunction, and representation size blowups. These contributions offer a unified reference framework and automated reasoning tools for researchers working on tractable probabilistic and logical circuits.",
+    "summary_status": "generated",
+    "content_fingerprint": "ab2693d46b2f64e9",
+    "url": "https://arxiv.org/abs/2612.41599",
+    "date": "2026-12-29T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-29T15:38:58.342017+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers launched an online Tractable Circuit Zoo to catalog Boolean function representations and analyze their succinctness and tractability relationships.",
+      "The project resolves open theoretical problems by proving unconditional limitations on language operations and establishing size relationships between decision diagrams and structured circuits.",
+      "Researchers and theoreticians studying knowledge representation, automated reasoning, and tractable circuit languages benefit from this unified framework and open-source platform."
+    ],
+    "tags": [
+      "Boolean Functions",
+      "Automated Reasoning",
+      "Decision Diagrams",
+      "Knowledge Representation",
+      "Complexity Theory"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.41599",
+        "title": "A Tractable Circuit Zoo",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "71f9ee034e94abbd",
+    "title": "CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "This practitioner guide details how to implement real-time speech and language pipelines on mobile and embedded CPUs without relying on a GPU or NPU. It presents optimization techniques including cascaded detection, conditional audio cleaning, and hardware-specific quantization measured on Android and x86 hardware. The findings support privacy-preserving, always-on applications such as the personal memory-capture app Hemory.",
+    "summary_status": "generated",
+    "content_fingerprint": "536b20648059559a",
+    "url": "https://arxiv.org/abs/2612.41603",
+    "date": "2026-12-29T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-29T15:38:58.342126+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Published a practical guide on running voice activity detection, speech recognition, speaker verification, and small language models entirely on CPU hardware.",
+      "Enables privacy-preserving, always-on edge audio pipelines by detailing optimizations like cascaded detection, conditional denoising, and thread-count tuning.",
+      "Mobile developers, embedded systems engineers, and practitioners building on-device speech applications."
+    ],
+    "tags": [
+      "On-Device Inference",
+      "Speech Recognition",
+      "Small Language Models",
+      "CPU Optimization",
+      "Edge AI"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.41603",
+        "title": "CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "3a3c2a58ffaa0f37",
+    "title": "Curriculum Learning for Combinatorial Optimizations over Graphs Using K-spin Ising Model",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "This research introduces a curriculum learning approach using the k-spin Ising model to solve NP-hard combinatorial optimization problems on graphs. By decomposing complex problems into simpler sub-problems and guiding a policy network, the method achieves hundreds of times faster execution and higher solution quality than Gurobi on large-scale graph max-cut instances. The framework successfully scales to very-large-scale problems containing up to 50,000 nodes where traditional commercial solvers fail.",
+    "summary_status": "generated",
+    "content_fingerprint": "b3231a955fc40e8f",
+    "url": "https://arxiv.org/abs/2612.41617",
+    "date": "2026-12-29T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-29T15:38:58.342221+00:00",
+    "topics": [
+      "Models and Releases",
+      "Policy and Regulation",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "A curriculum learning framework leveraging the k-spin Ising model was developed to solve NP-hard graph combinatorial optimization problems.",
+      "The method achieves hundreds of times faster execution on small-scale instances and outperforms Gurobi by 10 percent on large-scale graph max-cut problems while scaling up to 50,000 nodes.",
+      "Operations researchers, graph algorithm developers, and practitioners solving large-scale NP-complete problems are directly affected."
+    ],
+    "tags": [
+      "Combinatorial Optimization",
+      "Curriculum Learning",
+      "Ising Model",
+      "Graph Max-Cut"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.41617",
+        "title": "Curriculum Learning for Combinatorial Optimizations over Graphs Using K-spin Ising Model",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "e8fe47ca2e25c194",
+    "title": "PhyloBandits: Contextual Bandits with Action-Dependent Support for Evidence-Adaptive Phylogenetic Inference",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers introduce PhyloBandits, a cost-aware optimistic contextual-bandit method designed for evidence-adaptive phylogenetic inference where actions determine validly supportable claims. The framework factorizes route value into support fraction and accuracy using uncertainty-aware heads and language-model route priors. Evaluated on a GTDB r226 benchmark, PhyloBandits outperforms competing methods in Tree F1 and triplet agreement across multiple cost strata.",
+    "summary_status": "generated",
+    "content_fingerprint": "4b27288986471e87",
+    "url": "https://arxiv.org/abs/2612.41627",
+    "date": "2026-12-29T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-29T15:38:58.342340+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "PhyloBandits was introduced as a contextual-bandit method with action-dependent support (CB-ADS) to optimize evidence acquisition in phylogenetics.",
+      "It factorizes route value into supported claims and accuracy, utilizing language-model priors and uncertainty-aware estimation to satisfy cost constraints.",
+      "Bioinformaticians and researchers working on phylogenetic inference and adaptive evidence acquisition benefit from improved Tree F1 and triplet agreement."
+    ],
+    "tags": [
+      "Phylogenetics",
+      "Contextual Bandits",
+      "Language Models",
+      "Evidence Acquisition",
+      "Bioinformatics"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.41627",
+        "title": "PhyloBandits: Contextual Bandits with Action-Dependent Support for Evidence-Adaptive Phylogenetic Inference",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "3171cf6741004374",
+    "title": "Large-Scale Combinatorial Optimizations Using Reinforcement Learning: GPU-based Massively Parallel Environments and Benchmark",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "This research introduces GPU-based massively parallel environments to accelerate reinforcement learning for large-scale combinatorial optimization problems such as graph maxcut. The approach improves sampling speed by at least two orders of magnitude and scales to thousands of nodes while matching the solution quality of state-of-the-art commercial solvers like Gurobi in a fraction of the time. This work directly addresses the sampling speed bottleneck in distribution-wise combinatorial optimization.",
+    "summary_status": "generated",
+    "content_fingerprint": "297f5306feca385c",
+    "url": "https://arxiv.org/abs/2612.41642",
+    "date": "2026-12-29T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-29T15:38:58.342434+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "GPU-based massively parallel environments were built for large-scale combinatorial optimization problems, increasing sampling speed by at least two orders of magnitude.",
+      "Inference achieved objective values comparable to Gurobi within seconds while avoiding recurring commercial license fees, providing an alternative to traditional exact solvers.",
+      "Researchers and practitioners working on combinatorial optimization, reinforcement learning, and graph-based computational problems are directly affected by these scaling improvements."
+    ],
+    "tags": [
+      "Reinforcement Learning",
+      "Combinatorial Optimization",
+      "GPU Acceleration",
+      "Graph Maxcut",
+      "Operations Research"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.41642",
+        "title": "Large-Scale Combinatorial Optimizations Using Reinforcement Learning: GPU-based Massively Parallel Environments and Benchmark",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "a8b48aedd1d447b1",
+    "title": "Training Deep Networks as Teams of Reinforcement Learning Agents",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers propose Adaptive Noise Control (ANC) to stabilize Weight Maximization (WM), a backward-phase-free training alternative that treats neurons as reinforcement learning agents. By regulating output variance across layers, ANC enables WM to train deep neural networks without backpropagation. Experiments demonstrate that this approach reaches nearly parity with backpropagation on MinAtar, raw-pixel Atari games, and supervised learning tasks.",
+    "summary_status": "generated",
+    "content_fingerprint": "482696afb123587f",
+    "url": "https://arxiv.org/abs/2612.41475",
+    "date": "2026-12-29T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-29T15:38:58.342534+00:00",
+    "topics": [
+      "AI Agents",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers developed Adaptive Noise Control to stabilize Weight Maximization, enabling neuron-as-agent reinforcement learning training for deep neural networks without a backward pass.",
+      "The method achieves up to 100.8% of backpropagation performance on MinAtar and 97.4% on raw-pixel Atari games for eight-layer neural networks.",
+      "Deep learning researchers and practitioners exploring biologically motivated or backward-phase-free alternatives to standard backpropagation are directly affected."
+    ],
+    "tags": [
+      "Reinforcement Learning",
+      "Deep Learning",
+      "Backpropagation",
+      "Neural Networks"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.41475",
+        "title": "Training Deep Networks as Teams of Reinforcement Learning Agents",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "d4810a9932a46fb2",
+    "title": "JETO: Joint Estimation of Treatment Assignment and Outcomes for Heterogeneous Treatment Effect Analysis",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "The authors introduce JETO, a method that learns the joint conditional distribution of treatment assignment and outcomes using conditional Flow Matching for heterogeneous treatment effect analysis. By modeling these elements together, JETO produces treatment effect estimates, propensity scores, and conditional outcome densities from a single model. Across multiple benchmarks, the approach achieves strong performance in minimizing relative precision in estimation of heterogeneous effects while recovering multimodal outcome distributions.",
+    "summary_status": "generated",
+    "content_fingerprint": "6ce58652059b1972",
+    "url": "https://arxiv.org/abs/2612.41513",
+    "date": "2026-12-29T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-29T15:38:58.342629+00:00",
+    "topics": [
+      "Models and Releases",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "JETO was proposed to jointly estimate treatment assignment and outcomes using conditional Flow Matching for heterogeneous treatment effect analysis.",
+      "It enables the simultaneous computation of treatment effects, treatment-specific means, propensity scores, and conditional outcome densities from a unified framework.",
+      "Researchers and practitioners working on causal inference, treatment effect estimation, and generative modeling of observational data are affected."
+    ],
+    "tags": [
+      "Causal Inference",
+      "Generative Modeling",
+      "Flow Matching",
+      "Heterogeneous Treatment Effects"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.41513",
+        "title": "JETO: Joint Estimation of Treatment Assignment and Outcomes for Heterogeneous Treatment Effect Analysis",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "d1e177812f0ea026",
+    "title": "GSAC: Guided Soft Actor Critic using Heterogeneous Demonstrations",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers introduce Guided Soft Actor-Critic (GSAC), a reinforcement learning method that leverages heterogeneous demonstrations from agents performing different tasks without prior knowledge of their expertise. GSAC employs off-policy evaluation and a KL-divergence regularization term based on the free energy framework to guide learning while allowing independent exploration. Experimental evaluations on robotic manipulation tasks demonstrate that the approach accelerates learning and improves performance even when utilizing suboptimal or heterogeneous demonstrators.",
+    "summary_status": "generated",
+    "content_fingerprint": "621318529e3a7492",
+    "url": "https://arxiv.org/abs/2612.41519",
+    "date": "2026-12-29T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-29T15:38:58.342721+00:00",
+    "topics": [
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Policy and Regulation",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Proposed Guided Soft Actor-Critic (GSAC), an RL method utilizing heterogeneous demonstrations from agents with different tasks and unknown expertise.",
+      "Improves sample efficiency and accelerates robotic manipulation learning by integrating off-policy evaluation and KL-divergence regularization within the Soft Actor-Critic framework.",
+      "Beneficial for robotics researchers and reinforcement learning practitioners dealing with costly or scarce task-specific demonstration data."
+    ],
+    "tags": [
+      "Reinforcement Learning",
+      "Soft Actor-Critic",
+      "Robotic Manipulation",
+      "Off-Policy Evaluation"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.41519",
+        "title": "GSAC: Guided Soft Actor Critic using Heterogeneous Demonstrations",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "adedcef5d4f2b8b4",
+    "title": "Back to State: Explicit Physical State World Models for Continuous Control",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "The authors introduce State TD-MPC (S-TD-MPC), a model predictive control method that propagates normalized physical states augmented with learned latent features for continuous control. The approach enables explicit physical state predictions while matching or exceeding the performance of existing latent-space baselines across continuous control tasks. Additionally, it unlocks zero-shot task transfer, deployment-time state constraints, and analytic reward evaluation.",
+    "summary_status": "generated",
+    "content_fingerprint": "6314d1bad5377953",
+    "url": "https://arxiv.org/abs/2612.41525",
+    "date": "2026-12-29T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-29T15:38:58.342816+00:00",
+    "topics": [
+      "Models and Releases",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "State TD-MPC (S-TD-MPC) was introduced to directly propagate normalized physical states combined with learned latent features during imagined trajectories.",
+      "It enables physical state predictions that facilitate zero-shot task transfer, deployment-time state constraints, and analytic reward evaluation without sacrificing performance.",
+      "Robotics and continuous control researchers and practitioners benefit from enhanced constraint-aware and transferable control capabilities."
+    ],
+    "tags": [
+      "Model Predictive Control",
+      "Continuous Control",
+      "Reinforcement Learning",
+      "World Models"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.41525",
+        "title": "Back to State: Explicit Physical State World Models for Continuous Control",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "a2cd4ccfc8998b12",
+    "title": "What Does Straight-Through SGD Converge To? Rounded Activations and Quantized Weights",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "This research paper investigates the convergence properties of the straight-through estimator (STE) when training neural networks with few-bit weights and activations using stochastic gradient descent (SGD). The authors demonstrate that wide deep networks can reach zero training loss when targets fall on the output grid, while off-grid targets fail to settle at optimal rounded predictions. Furthermore, the study bounds the average loss difference between quantized weights and real-valued layers under specific conditions as network width and batch size scale.",
+    "summary_status": "generated",
+    "content_fingerprint": "827eb4c0c13e4524",
+    "url": "https://arxiv.org/abs/2612.41547",
+    "date": "2026-12-29T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-29T15:38:58.342907+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers analyzed where stochastic gradient descent converges when using the straight-through estimator (STE) for training networks with few-bit weights and activations.",
+      "The findings reveal that networks achieve zero training loss at a geometric rate for on-grid targets, whereas off-grid targets fail to settle at optimal predictions.",
+      "Machine learning researchers and engineers training quantized low-bit neural networks are directly affected by these theoretical insights into STE convergence limits."
+    ],
+    "tags": [
+      "Quantization",
+      "Stochastic Gradient Descent",
+      "Neural Networks",
+      "Optimization Theory"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.41547",
+        "title": "What Does Straight-Through SGD Converge To? Rounded Activations and Quantized Weights",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "5deb9c3935fed7c0",
+    "title": "Wide Sparse Networks at the Speed of Narrow Dense Ones: N:M Activation and Weight Sparsity for Off-Policy Reinforcement Learning",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "This research introduces N:M activation and weight sparsity techniques for off-policy reinforcement learning agents to address dormant units. By implementing batch-shared neuron masks and transposable weight masks, the method matches the performance of dense networks while reducing parameter counts and maintaining training speed. The approach preserves network plasticity and achieves competitive or superior returns across standard MuJoCo continuous control tasks.",
+    "summary_status": "generated",
+    "content_fingerprint": "505d8898e087d096",
+    "url": "https://arxiv.org/abs/2612.41557",
+    "date": "2026-12-29T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-29T15:38:58.343004+00:00",
+    "topics": [
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Policy and Regulation",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers developed N:M activation and weight sparsity methods combined with dormant unit removal for off-policy reinforcement learning.",
+      "This technique enables wide sparse networks to train at the speed of narrow dense networks while preserving model plasticity and performance.",
+      "Reinforcement learning researchers and practitioners training off-policy algorithms like TD3 on continuous control tasks are directly affected."
+    ],
+    "tags": [
+      "Reinforcement Learning",
+      "Model Sparsity",
+      "Neural Networks",
+      "TD3"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.41557",
+        "title": "Wide Sparse Networks at the Speed of Narrow Dense Ones: N:M Activation and Weight Sparsity for Off-Policy Reinforcement Learning",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "779c6632befa0cdb",
+    "title": "HeadPoseFormer: A Compact Motion-Token Transformer for Low-Latency Head-Pose Prediction on XR Edge Devices",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers introduced HeadPoseFormer, a compact transformer model designed to predict head orientation 200 ms ahead for extended-reality headsets. Using motion features like angular velocity and tilt, the 121,892-parameter model achieves a 4.65-degree error on hidden test data while running in 1.2 ms per window on a Qualcomm neural processing unit. The approach secured second overall and joint first for innovation in the 9th Activity and Behavior Computing Challenge.",
+    "summary_status": "generated",
+    "content_fingerprint": "69f95a50fb8863f7",
+    "url": "https://arxiv.org/abs/2612.41559",
+    "date": "2026-12-29T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-29T15:38:58.343096+00:00",
+    "topics": [
+      "Models and Releases",
+      "Research and Breakthroughs",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "HeadPoseFormer was developed to predict user head orientation 200 ms in advance using motion features and a compact transformer architecture.",
+      "The model reduces error by predicting residual corrections on top of extrapolated angular velocity, achieving efficient execution on edge hardware.",
+      "XR headset developers and edge device manufacturers benefit from low-latency head-pose prediction optimized for NPUs."
+    ],
+    "tags": [
+      "HeadPoseFormer",
+      "Extended Reality",
+      "Transformers",
+      "Edge AI",
+      "Qualcomm NPU"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.41559",
+        "title": "HeadPoseFormer: A Compact Motion-Token Transformer for Low-Latency Head-Pose Prediction on XR Edge Devices",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "625536f492c99e3e",
+    "title": "A Reliable Reading of LLMs' Internal Representation of Code Correctness",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "[Automated summary unavailable] arXiv:2612.41589v1 Announce Type: new Abstract: Large language models (LLMs) encode information about the correctness of code in their hidden states, and this information can be read out along a…",
+    "summary_status": "publisher_excerpt",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2612.41589",
+    "date": "2026-12-29T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-29T15:38:58.343184+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.41589",
+        "title": "A Reliable Reading of LLMs' Internal Representation of Code Correctness",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "key_points": [
+      "Researchers discovered that large language models encode code correctness directly within their hidden states.",
+      "This finding allows for the extraction of correctness signals directly from internal representations, bypassing the need for test execution.",
+      "AI researchers and developers working on code generation models and automated evaluation tools are directly affected."
+    ]
+  },
+  {
+    "id": "aa9f61429a6db7f2",
+    "title": "The Variance of Cross-Validation in the Proportional Regime: Exact Laws and Critical Learners",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "This research paper analyzes the variance of K-fold cross-validation in the proportional regime, demonstrating how fold coupling impacts loss variance. The authors derive exact laws and excess variance formulas for smooth convex, absolute, quantile, and ridge losses under Gaussian and non-Gaussian designs. Furthermore, they prove a central limit theorem and demonstrate asymptotic coverage of a corrected interval, validating findings with real-data studies.",
+    "summary_status": "generated",
+    "content_fingerprint": "c66c2c9e3b8122e1",
+    "url": "https://arxiv.org/abs/2612.41595",
+    "date": "2026-12-29T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-29T15:38:58.343225+00:00",
+    "topics": [
+      "Research and Breakthroughs",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers computed the exact leading-order excess variance of K-fold cross-validation caused by shared training points in the proportional regime.",
+      "The findings provide explicit formulas, sharp bounds, and a central limit theorem for ridge, absolute, and quantile losses, improving uncertainty quantification.",
+      "Machine learning researchers and practitioners relying on cross-validation error estimates in high-dimensional settings are directly affected."
+    ],
+    "tags": [
+      "Cross-Validation",
+      "Statistical Learning Theory",
+      "Asymptotic Analysis",
+      "Ridge Regression"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.41595",
+        "title": "The Variance of Cross-Validation in the Proportional Regime: Exact Laws and Critical Learners",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "2d21f70f2a3b2093",
+    "title": "Should SFT Prefer the Familiar? Diversity Collapse and Recovery via Model Merging",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "[Automated summary unavailable] arXiv:2612.41608v1 Announce Type: new Abstract: Supervised fine-tuning (SFT) is widely used for downstream adaptation and often serves as initialization for further reinforcement learning (RL).…",
+    "summary_status": "publisher_excerpt",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2612.41608",
+    "date": "2026-12-29T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-29T15:38:58.343346+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.41608",
+        "title": "Should SFT Prefer the Familiar? Diversity Collapse and Recovery via Model Merging",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "key_points": [
+      "Researchers identified diversity collapse occurring during supervised fine-tuning.",
+      "Model merging is introduced as a method to recover diversity after fine-tuning.",
+      "Machine learning researchers and engineers performing downstream model adaptation are affected."
+    ]
+  },
+  {
     "id": "ef8ec742d78d6dd3",
     "title": "2026 was the year that AI changed security forever",
     "company": "Ars Technica",
