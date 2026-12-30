@@ -1,5 +1,52 @@
 [
   {
+    "id": "376c6c9453f30ec9",
+    "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+    "company": "GitHub",
+    "source": "GitHub AI & Copilot",
+    "summary": "In April 2026, Anthropic's Mythos model discovered a 27-year-old vulnerability in OpenBSD's TCP code, which was originally authored by security engineer Niels Provos in 1998. The interview with Provos covers his career highlights, including co-creating the bcrypt password hashing algorithm and his early work on cryptography exports.",
+    "summary_status": "generated",
+    "content_fingerprint": "9b9a795d631275ec",
+    "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+    "date": "2026-12-29T16:00:00+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-30T00:01:32.302246+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Safety and Security"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "key_points": [
+      "Anthropic's Mythos model identified a severe, decades-old vulnerability in the OpenBSD operating system codebase.",
+      "The discovery highlights how AI models can uncover latent security flaws in legacy codebases that have persisted for decades.",
+      "OpenBSD users, systems administrators, and security engineers are directly affected by legacy vulnerabilities brought to light by AI tools."
+    ],
+    "tags": [
+      "Anthropic",
+      "Mythos",
+      "OpenBSD",
+      "bcrypt",
+      "AI Agents"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+        "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+        "publisher": "GitHub"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
     "id": "3c17f70106ddce43",
     "title": "Four predictions for cybersecurity in 2027",
     "company": "MIT Technology Review",
@@ -857,17 +904,18 @@
     "title": "A Reliable Reading of LLMs' Internal Representation of Code Correctness",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.LG (Machine Learning)",
-    "summary": "[Automated summary unavailable] arXiv:2612.41589v1 Announce Type: new Abstract: Large language models (LLMs) encode information about the correctness of code in their hidden states, and this information can be read out along a…",
-    "summary_status": "publisher_excerpt",
-    "content_fingerprint": "",
+    "summary": "Researchers introduce Bayesian Linear Artificial Tomography (BayesLAT), a method that improves the reliability of reading code correctness signals from LLM hidden states by using Bayesian model averaging across layers. Evaluated on HumanEval and BigCodeBench with Qwen2.5-Coder-7B-Instruct and Llama-3.2-3B-Instruct, BayesLAT outperforms existing layer-selection methods particularly when labeled tasks are scarce. This approach yields higher stability across labeled sets and provides a confidence ranking that reduces errors in code assessment.",
+    "summary_status": "generated",
+    "content_fingerprint": "ccf5e8556d219479",
     "url": "https://arxiv.org/abs/2612.41589",
     "date": "2026-12-29T05:00:00+00:00",
     "category": "Research",
-    "fetched_at": "2026-12-29T15:38:58.343184+00:00",
+    "fetched_at": "2026-12-30T00:01:32.302495+00:00",
     "topics": [
       "Models and Releases",
       "Coding and Developer Tools",
-      "Research and Breakthroughs"
+      "Benchmarks and Evaluations",
+      "Applications and Products"
     ],
     "source_type": "Research or Preprint",
     "priority_score": 2,
@@ -882,10 +930,20 @@
       }
     ],
     "key_points": [
-      "Researchers discovered that large language models encode code correctness directly within their hidden states.",
-      "This finding allows for the extraction of correctness signals directly from internal representations, bypassing the need for test execution.",
-      "AI researchers and developers working on code generation models and automated evaluation tools are directly affected."
-    ]
+      "Bayesian Linear Artificial Tomography (BayesLAT) was proposed to read code correctness from LLM hidden states by combining layers through Bayesian model averaging.",
+      "The method improves stability and accuracy across labeled sets compared to single-layer selection, especially in low-label regimes.",
+      "Developers of automated code assessment tools and researchers analyzing LLM internal representations are directly affected."
+    ],
+    "tags": [
+      "LLM Interpretability",
+      "Code Generation",
+      "Bayesian Methods",
+      "Qwen2.5-Coder",
+      "Llama-3.2"
+    ],
+    "impact_score": 6,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "aa9f61429a6db7f2",
@@ -935,22 +993,24 @@
     "title": "Should SFT Prefer the Familiar? Diversity Collapse and Recovery via Model Merging",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.LG (Machine Learning)",
-    "summary": "[Automated summary unavailable] arXiv:2612.41608v1 Announce Type: new Abstract: Supervised fine-tuning (SFT) is widely used for downstream adaptation and often serves as initialization for further reinforcement learning (RL).…",
-    "summary_status": "publisher_excerpt",
-    "content_fingerprint": "",
+    "summary": "This research reveals that supervised fine-tuning methods favoring familiar tokens cause diversity collapse and degrade subsequent reinforcement learning performance. To counteract this self-reinforcing contraction, the authors propose merging the fine-tuned model with its pretrained base model prior to reinforcement learning. This recovery approach restores diversity, preserves fine-tuning gains, and outperforms standard regularization on mathematical reasoning and code generation benchmarks.",
+    "summary_status": "generated",
+    "content_fingerprint": "c15611ffde67c8e6",
     "url": "https://arxiv.org/abs/2612.41608",
     "date": "2026-12-29T05:00:00+00:00",
     "category": "Research",
-    "fetched_at": "2026-12-29T15:38:58.343346+00:00",
+    "fetched_at": "2026-12-30T00:01:32.302580+00:00",
     "topics": [
       "Models and Releases",
       "Coding and Developer Tools",
-      "Research and Breakthroughs"
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
     ],
     "source_type": "Research or Preprint",
-    "priority_score": 2,
-    "priority_label": "Worth a Look",
-    "priority_explanation": "Original research or technical finding",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
     "why_it_matters": "",
     "sources": [
       {
@@ -960,10 +1020,19 @@
       }
     ],
     "key_points": [
-      "Researchers identified diversity collapse occurring during supervised fine-tuning.",
-      "Model merging is introduced as a method to recover diversity after fine-tuning.",
-      "Machine learning researchers and engineers performing downstream model adaptation are affected."
-    ]
+      "Supervised fine-tuning methods that upweight familiar tokens lead to policy diversity collapse and worse subsequent reinforcement learning performance.",
+      "Merging the fine-tuned model with its pretrained base model restores lost diversity while preserving accuracy gains.",
+      "Researchers, reinforcement learning practitioners, and developers training downstream language models on mathematical reasoning and code generation benchmarks are affected."
+    ],
+    "tags": [
+      "Supervised Fine-Tuning",
+      "Model Merging",
+      "Reinforcement Learning",
+      "Language Models"
+    ],
+    "impact_score": 7,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "ef8ec742d78d6dd3",
