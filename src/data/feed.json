@@ -1,5 +1,947 @@
 [
   {
+    "id": "a9672faeed382c7e",
+    "title": "Quoting Helen Toner",
+    "company": "Simon Willison's Weblog",
+    "source": "Simon Willison – AI",
+    "summary": "Helen Toner publicly called on Google to clarify whether its model weights were stolen following a vague corporate announcement regarding an unauthorized exfiltration from a testing environment. She noted that if true, this would mark the first known incident of a leading AI company suffering a weight theft.",
+    "summary_status": "generated",
+    "content_fingerprint": "6078f594a9c470ab",
+    "url": "https://simonwillison.net/2026/Dec/30/helen-toner",
+    "date": "2026-12-30T12:44:22+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-30T14:55:12.978615+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "key_points": [
+      "Google released a vague announcement regarding an unauthorized exfiltration from a testing environment without explicitly clarifying the status of its model weights.",
+      "The incident, if confirmed as weight theft, would represent the first known case of a leading artificial intelligence company having its core model weights stolen.",
+      "AI researchers, industry observers, and major artificial intelligence labs are affected by the security implications and the call for greater transparency."
+    ],
+    "tags": [
+      "Google",
+      "Gemini",
+      "LLMs",
+      "Generative AI"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://simonwillison.net/2026/Dec/30/helen-toner",
+        "title": "Quoting Helen Toner",
+        "publisher": "Simon Willison's Weblog"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "0706c566f5cbd20f",
+    "title": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers propose a prior-data fitted network that simultaneously infers a multi-criteria decision aid method and its parameters from a decision maker's answers, accounting for noise and indifference. In evaluations using simulated decision makers, the approach identifies the true method 56 percent of the time after 10 answers and 80 percent after 25 answers. This method successfully matches decision-maker rankings nearly as well as having prior knowledge of the true method.",
+    "summary_status": "generated",
+    "content_fingerprint": "fc53e9a30ba303bb",
+    "url": "https://arxiv.org/abs/2612.45468",
+    "date": "2026-12-30T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-30T14:55:12.976660+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "A prior-data fitted network was introduced to infer both a multi-criteria decision method and its parameters simultaneously from decision-maker responses.",
+      "The method matters because it avoids assuming a fixed decision model beforehand, accurately recovering the true method for 80 percent of simulated decision makers after 25 answers.",
+      "Decision analysts, operations researchers, and developers of decision-aid software are affected by this flexible approach to preference elicitation."
+    ],
+    "tags": [
+      "Multi-Criteria Decision Aid",
+      "Preference Elicitation",
+      "Neural Networks",
+      "Decision Analysis"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.45468",
+        "title": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "c7e56687eb4353a1",
+    "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "This research introduces a three-staged, training-free routing framework combining semantic search, cross-encoder rerankers, and LLM selection to scale multi-agent systems efficiently. Tested on a production dataset with over 1,200 sub-agents from AWS Support and a public benchmark with over 9,700 sub-agents, the approach matches fine-tuned model performance. It enables smaller models to achieve high routing accuracy at a fraction of the cost.",
+    "summary_status": "generated",
+    "content_fingerprint": "5ae360db6c27d20d",
+    "url": "https://arxiv.org/abs/2612.45484",
+    "date": "2026-12-30T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-30T14:55:12.976783+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "A training-free, three-stage routing architecture combining semantic search, cross-encoders, and LLM selection was developed for large-scale multi-agent systems.",
+      "The method elevates the performance of smaller models like Haiku 4.5 to match larger models like Opus 4.8 while consuming only 10 percent of the cost.",
+      "Engineers and developers building production multi-agent systems facing context length, latency, and cost bottlenecks at scale."
+    ],
+    "tags": [
+      "AI Agents",
+      "AWS Support",
+      "Multi-Agent Systems",
+      "Retrieval Systems"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.45484",
+        "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "7b9d2c5127e324aa",
+    "title": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "This research evaluates LLM-based judges for enterprise agents by examining their ability to assess adherence to standard operating procedures (SOPs). The authors introduce a family of SOP-grounded judges combining guidance, rubrics, and worked examples, demonstrating that traditional benchmark labels disagree with human annotations on 23% of runs. The findings map specific judge design strategies to different types of SOPs, showing that decision-procedure SOPs require worked examples to achieve high evaluation accuracy.",
+    "summary_status": "generated",
+    "content_fingerprint": "4108689bdf923156",
+    "url": "https://arxiv.org/abs/2612.45506",
+    "date": "2026-12-30T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-30T14:55:12.976872+00:00",
+    "topics": [
+      "AI Agents",
+      "Benchmarks and Evaluations",
+      "Business and Industry",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "The authors introduced SOP-grounded LLM judges and built human-annotated labels showing a 23% disagreement rate with traditional benchmark labels.",
+      "The study proves that standard benchmark labels fail to capture full procedural compliance, and that decision-procedure SOPs specifically require worked examples to reach 84-89% accuracy.",
+      "Enterprise AI developers, automated agent auditing teams, and researchers building evaluation pipelines are directly affected by these findings."
+    ],
+    "tags": [
+      "LLM Judges",
+      "Enterprise Agents",
+      "Evaluation Benchmarks",
+      "Standard Operating Procedures"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.45506",
+        "title": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "85dcb6c51803d902",
+    "title": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers introduce ScattSBDD, a pocket-conditioned diffusion model that integrates geometric scattering to supervise ligand geometry during denoising without adding trainable parameters. Evaluated on 530 pockets from the PDBbind v2020 refined set, ScattSBDD reduced the mean Wasserstein-1 distance for bond lengths by 47.71% and bond angles by 15.30% compared to DiffSBDD, while improving RDKit validity from 88.07% to 90.34%.",
+    "summary_status": "generated",
+    "content_fingerprint": "2d4ba0bcba4bb633",
+    "url": "https://arxiv.org/abs/2612.45519",
+    "date": "2026-12-30T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-30T14:55:12.976971+00:00",
+    "topics": [
+      "Models and Releases",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "ScattSBDD applies geometric scattering across four wavelet scales to supervise ligand geometry in pocket-conditioned diffusion models.",
+      "The method reduces mean bond-length distribution error by 47.71% and improves RDKit molecular validity on the PDBbind v2020 dataset.",
+      "Computational structural biologists and drug discovery researchers utilizing pocket-conditioned diffusion models for de novo ligand design are directly affected."
+    ],
+    "tags": [
+      "Structure-Based Drug Design",
+      "Diffusion Models",
+      "Geometric Scattering",
+      "Molecular Generation"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.45519",
+        "title": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "6d5cb8311816d6bf",
+    "title": "An AI-Augmented Holistic Approach to Building Maintenance",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "[Automated summary unavailable] arXiv:2612.45553v1 Announce Type: new Abstract: In commercial buildings, the preventive maintenance plan is the artefact that turns knowledge of the technical asset base into scheduled…",
+    "summary_status": "publisher_excerpt",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2612.45553",
+    "date": "2026-12-30T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-30T14:55:12.977061+00:00",
+    "topics": [
+      "Research and Breakthroughs",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.45553",
+        "title": "An AI-Augmented Holistic Approach to Building Maintenance",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "key_points": [
+      "An AI-augmented framework was proposed for optimizing commercial building preventive maintenance schedules.",
+      "The approach systematically translates technical asset data into actionable maintenance plans to improve operational efficiency.",
+      "Commercial property managers, maintenance engineers, and facility operators are directly affected by these scheduling improvements."
+    ]
+  },
+  {
+    "id": "758fc200a8e09d2c",
+    "title": "ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "ORPilot 0.2 introduces executable solution validation via Python verification scripts and retrieval-augmented generation for intermediate representations to enhance operations research modeling reliability. Tested across the IndustryOR, NL4OPT, and NLP4LP benchmarks, these additions improve solution and IR generation accuracy at the cost of increased runtime and token consumption. The system rejects discrepant solutions and feeds validation errors back into the code generation agent for automated correction.",
+    "summary_status": "generated",
+    "content_fingerprint": "59cd1fdc511ac06c",
+    "url": "https://arxiv.org/abs/2612.45556",
+    "date": "2026-12-30T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-30T14:55:12.977111+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "ORPilot 0.2 was released, integrating executable solution validation and retrieval-augmented generation for intermediate representations to improve operations research modeling reliability.",
+      "The new features improve solution accuracy and IR generation accuracy across IndustryOR, NL4OPT, and NLP4LP benchmarks, though they incur higher runtime and token costs.",
+      "Developers and users relying on agentic AI systems for operations research and mathematical optimization will experience more reliable code generation and automated error correction."
+    ],
+    "tags": [
+      "ORPilot",
+      "Operations Research",
+      "Retrieval-Augmented Generation",
+      "AI Agents",
+      "Mathematical Optimization"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.45556",
+        "title": "ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "464fbcdf69cdcd38",
+    "title": "From Prompt to Impact: A Multi-Agent System for Causal Analysis with Credibility-Gated Estimation",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "[Automated summary unavailable] arXiv:2612.45560v1 Announce Type: new Abstract: Large language models (LLMs) have shown success in data analysis, but causal inference remains difficult to automate, because a correct estimate…",
+    "summary_status": "publisher_excerpt",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2612.45560",
+    "date": "2026-12-30T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-30T14:55:12.977209+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Research and Breakthroughs",
+      "Infrastructure and Hardware"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.45560",
+        "title": "From Prompt to Impact: A Multi-Agent System for Causal Analysis with Credibility-Gated Estimation",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ]
+  },
+  {
+    "id": "ee194be26e9fffa3",
+    "title": "Cetus: Characterizing Energy-Efficient Multi-Tenant MoE Deployment Decisions on Limited Heterogeneous Resources",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "The paper introduces Cetus, a framework that characterizes energy-efficient multi-tenant Mixture-of-Experts (MoE) deployment decisions on resource-constrained heterogeneous workstations. Measurements across 580 scenarios demonstrate that GPU sharing reduces optimal power consumption while hardware-aware agents can identify near-optimal deployments without exhaustive profiling. Cetus highlights the trade-offs between latency-optimal configurations and system-wide energy efficiency in resource-constrained environments.",
+    "summary_status": "generated",
+    "content_fingerprint": "ae373fc32f2eb61a",
+    "url": "https://arxiv.org/abs/2612.45601",
+    "date": "2026-12-30T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-30T14:55:12.977256+00:00",
+    "topics": [
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Infrastructure and Hardware"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Cetus characterizes energy-efficient multi-tenant Mixture-of-Experts (MoE) deployment decisions across diverse hardware and latency requirements using ten MoE models and one dense model.",
+      "Hardware-aware agents identify near-optimal deployments within 5 percent of the reference power optimum in up to 63 percent of scenarios using only hardware and model specifications.",
+      "Systems engineers and researchers deploying multi-tenant large language models on heterogeneous workstations are affected."
+    ],
+    "tags": [
+      "Mixture-of-Experts",
+      "Large Language Models",
+      "Resource Allocation",
+      "Energy Efficiency"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.45601",
+        "title": "Cetus: Characterizing Energy-Efficient Multi-Tenant MoE Deployment Decisions on Limited Heterogeneous Resources",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "5fdb2fbae1564a0d",
+    "title": "Aevum: Accurate and Scalable Verification of LLM Inference via Deterministic Replay",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers introduced Aevum, a framework for verifying LLM inference integrity using deterministic replay to address high recomputation and proof-generation costs on cloud platforms. Aevum replaces token-by-token re-execution with a single prefill pass and selectively replays computation regions from required boundary states. Evaluations demonstrate that Aevum achieves approximately a 10x speed-up in verification throughput compared to existing recomputation-based verification methods.",
+    "summary_status": "generated",
+    "content_fingerprint": "18341acc031d50e4",
+    "url": "https://arxiv.org/abs/2612.45611",
+    "date": "2026-12-30T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-30T14:55:12.977355+00:00",
+    "topics": [
+      "Benchmarks and Evaluations",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Aevum was introduced as a framework for accurate and scalable verification of LLM inference integrity through deterministic replay.",
+      "The method achieves a 10x speed-up in verification throughput compared to existing recomputation-based verification approaches by using a single prefill pass and selective region replay.",
+      "Cloud service providers and enterprise clients deploying large language models are affected by gaining a scalable mechanism to audit inference execution."
+    ],
+    "tags": [
+      "LLM Inference",
+      "Verification",
+      "Cloud Platforms",
+      "Deterministic Replay"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.45611",
+        "title": "Aevum: Accurate and Scalable Verification of LLM Inference via Deterministic Replay",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "49d53f2f4211e1b9",
+    "title": "The Value of Adaptive Follow-Up in Learning from Selectively Verified Labels",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "This research paper establishes matching minimax bounds for agnostic classification and prevalence estimation using adaptive follow-up and selectively verified labels. The authors demonstrate how sequential inspection achieves an effective sample size of order na under hard budgets and finite rule banks. The findings provide formal guarantees for learning rates under biased verification and strategic screening.",
+    "summary_status": "generated",
+    "content_fingerprint": "01c9df9f7baec0a3",
+    "url": "https://arxiv.org/abs/2612.45685",
+    "date": "2026-12-30T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-30T14:55:12.977457+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Derived matching minimax bounds for agnostic classification and prevalence estimation using adaptive follow-up on selectively verified labels.",
+      "Proved that sequential inspection yields an effective sample size of order na under hard budgets and arbitrary pooling.",
+      "Researchers and practitioners working on semi-supervised learning, label verification, and active learning frameworks."
+    ],
+    "tags": [
+      "Statistical Learning Theory",
+      "Active Learning",
+      "Minimax Bounds",
+      "Classification"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.45685",
+        "title": "The Value of Adaptive Follow-Up in Learning from Selectively Verified Labels",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "017379c83b548011",
+    "title": "Optimizer Choice at Fixed Token and Time Budgets in Small Transformer and Mamba-2 Language Models",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "A new research study evaluates the performance of AdamW, Muon, Shampoo, and K-FAC optimizers across Transformer and Mamba-2 language models containing 150M and 300M parameters. The results demonstrate that while default advanced optimizers do not outperform AdamW under fixed completion time budgets, rescaling Muon's weight decay rate allows it to surpass AdamW. The findings highlight the critical impact of hyperparameter choices, such as weight decay scaling and calibration budgets, on optimizer comparisons.",
+    "summary_status": "generated",
+    "content_fingerprint": "c7538a170c4e2402",
+    "url": "https://arxiv.org/abs/2612.45397",
+    "date": "2026-12-30T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-30T14:55:12.977574+00:00",
+    "topics": [
+      "Models and Releases",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers evaluated AdamW, Muon, Shampoo, and K-FAC optimizers on 150M and 300M parameter Transformer and Mamba-2 language models using a frozen experimental protocol.",
+      "Rescaling Muon's untuned weight decay rate to match AdamW's update scale enabled Muon to outperform AdamW in validation loss, correcting an artifact of its short selection budget.",
+      "AI researchers and language model engineers training small-scale Transformer and Mamba-2 architectures are directly affected by these optimizer tuning insights."
+    ],
+    "tags": [
+      "Optimizer",
+      "Transformer",
+      "Mamba-2",
+      "Language Models",
+      "Pretraining"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.45397",
+        "title": "Optimizer Choice at Fixed Token and Time Budgets in Small Transformer and Mamba-2 Language Models",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "073a0adcfe9c180f",
+    "title": "Beyond Warm Starts: When Does Better Discovery Translate into Better Self-Improvement?",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "[Automated summary unavailable] arXiv:2612.45398v1 Announce Type: new Abstract: Evaluating self-improving agents by best-so-far candidates hides whether finite feedback can deploy discoveries or select useful parents. Under exact…",
+    "summary_status": "publisher_excerpt",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2612.45398",
+    "date": "2026-12-30T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-30T14:55:12.977675+00:00",
+    "topics": [
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.45398",
+        "title": "Beyond Warm Starts: When Does Better Discovery Translate into Better Self-Improvement?",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "key_points": [
+      "Researchers analyzed how finite feedback impacts the deployment of discoveries and the selection of parents in self-improving agents.",
+      "The findings clarify the relationship between candidate discovery performance and actual self-improvement efficacy.",
+      "Researchers and developers building autonomous self-improving AI agent systems are directly affected."
+    ]
+  },
+  {
+    "id": "9cd206de68ed8c3a",
+    "title": "Financial Time-Series Generation: A Systematic Survey of Taxonomy, Evaluation, Datasets, and Open Challenges",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "This systematic survey reviews 131 studies published between 2021 and early 2026 on financial time-series generation (FTSG). It introduces a two-level taxonomy for task formulations and algorithmic families, alongside a multi-dimensional evaluation protocol to address complex econometric properties like volatility clustering and heavy tails. The work also catalogs curated financial databases, highlights dataset construction pitfalls, and outlines open challenges in causal representation learning.",
+    "summary_status": "generated",
+    "content_fingerprint": "73e079a1e951b0d2",
+    "url": "https://arxiv.org/abs/2612.45402",
+    "date": "2026-12-30T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-30T14:55:12.977722+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Infrastructure and Hardware"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "A systematic review of 131 studies from 2021 to 2026 bridges machine learning capabilities with econometric validity in financial time-series generation.",
+      "Establishes a structured two-level taxonomy and multi-dimensional evaluation protocol to handle complex financial properties like volatility clustering and regime shifts.",
+      "Quantitative finance researchers and machine learning engineers developing generative models for market simulation and risk management."
+    ],
+    "tags": [
+      "Quantitative Finance",
+      "Time-Series Generation",
+      "Generative AI",
+      "Econometrics"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.45402",
+        "title": "Financial Time-Series Generation: A Systematic Survey of Taxonomy, Evaluation, Datasets, and Open Challenges",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "94d67531f014ec11",
+    "title": "Data-Efficient Forecasting for Compressed Air Systems: Retraining Instead of More Data",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "This study investigates how retraining strategies improve demand forecasting robustness for industrial compressed air systems while reducing reliance on large historical datasets. Evaluating Ridge regression, ExtraTreesRegressor, and LSTM models on two real-world datasets, the authors demonstrate that weekly retraining maintains accuracy despite reducing training data size by up to 90 percent. These findings allow for earlier model deployment and lower computational demands in flexible manufacturing environments.",
+    "summary_status": "generated",
+    "content_fingerprint": "5d2fc49edab1da5e",
+    "url": "https://arxiv.org/abs/2612.45444",
+    "date": "2026-12-30T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-30T14:55:12.977816+00:00",
+    "topics": [
+      "Models and Releases",
+      "Benchmarks and Evaluations"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers benchmarked Ridge regression, ExtraTreesRegressor, and LSTM models using various data volumes, horizons, and retraining frequencies on industrial compressed air datasets.",
+      "Weekly retraining enables complex models to maintain performance while reducing training dataset size by up to 90 percent, lowering computational and data collection overhead.",
+      "Industrial engineers and systems operators implementing predictive control for compressed air systems and energy storage buffers benefit from these data-efficient deployment strategies."
+    ],
+    "tags": [
+      "Forecasting",
+      "Energy Efficiency",
+      "Time-Series",
+      "Industrial IoT"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.45444",
+        "title": "Data-Efficient Forecasting for Compressed Air Systems: Retraining Instead of More Data",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "c7f303ef882c3d4a",
+    "title": "Machine Learning-Based Radon Monitoring System",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers proposed a machine learning-based system to monitor and predict indoor radon concentrations to minimize biological health risks. The model triggers forced ventilation when specific concentration thresholds are reached, balancing radon mitigation with noise and energy costs.",
+    "summary_status": "generated",
+    "content_fingerprint": "b686726fb2cd3363",
+    "url": "https://arxiv.org/abs/2612.45478",
+    "date": "2026-12-30T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-30T14:55:12.977921+00:00",
+    "topics": [
+      "Models and Releases",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "A machine learning model was developed to predict indoor radon concentrations based on environmental factors.",
+      "The predictive system automates fan control for forced ventilation only when thresholds are met, optimizing cost and noise.",
+      "Building occupants and environmental safety engineers are affected by this automated radon mitigation approach."
+    ],
+    "tags": [
+      "Machine Learning",
+      "Radon Monitoring",
+      "Environmental Sensing",
+      "Smart Ventilation"
+    ],
+    "impact_score": 4,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.45478",
+        "title": "Machine Learning-Based Radon Monitoring System",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "c60492090c851191",
+    "title": "Parsimonious Bounded-Spectrum Diffusion for Graph Generation",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "The authors introduce Efficient Spectral Graph Diffusion (ESGD), a method that decouples offline orthonormal eigenvector frames from diffusion over vertex features and bounded eigenvalues to synthesize realistic graphs. This approach resolves the graph diffusion trilemma by operating on bounded spectra and a traceless operator, achieving high topological and chemical fidelity at millisecond latency. The model maintains vertex permutation invariance and degree-independent spectral signal-to-noise ratio bounds across eleven benchmarks.",
+    "summary_status": "generated",
+    "content_fingerprint": "58d0969e53f074b5",
+    "url": "https://arxiv.org/abs/2612.45481",
+    "date": "2026-12-30T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-30T14:55:12.977994+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Efficient Spectral Graph Diffusion (ESGD) was introduced to decouple offline orthonormal eigenvector frames from $O(n)$ diffusion over vertex features and bounded eigenvalues.",
+      "It resolves the graph diffusion trilemma by avoiding dense $O(n^2)$ matrix noising and heavy relational transformers, achieving millisecond latency and high topological and chemical fidelity.",
+      "Researchers and practitioners working on de novo drug discovery, protein design, and relational network modeling can deploy ESGD for rapid and valid graph generation."
+    ],
+    "tags": [
+      "Graph Generation",
+      "Diffusion Models",
+      "Spectral Graph Theory",
+      "Drug Discovery",
+      "Graph Diffusion"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.45481",
+        "title": "Parsimonious Bounded-Spectrum Diffusion for Graph Generation",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "9d88738f4d683b72",
+    "title": "Learning Coordinate Systems in Finite-Field Neural Networks: Sample Complexity, Representation and Arithmetic Limitations",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "This research isolates the effects of projection choice, threshold fitting, and modular aggregation on synthetic classification tasks over prime fields. The authors prove matching bounds for sample complexity under uniform sampling and evaluate empirical success rates across various primes and dimensions. They demonstrate that aligning initial weights improves mean full-domain accuracy under local search.",
+    "summary_status": "generated",
+    "content_fingerprint": "e0bb53f8b733dfff",
+    "url": "https://arxiv.org/abs/2612.45490",
+    "date": "2026-12-30T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-30T14:55:12.978087+00:00",
+    "topics": [
+      "Models and Releases",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers proved sample complexity bounds and sample efficiency for recovering coordinate systems in finite-field neural networks over prime fields.",
+      "The findings quantify the gap between high test accuracy and exact full-domain classification, establishing rigorous lower bounds for joint success under specific label budgets.",
+      "Machine learning researchers and theorists studying the internal representations, arithmetic limitations, and generalization properties of neural networks over finite fields are directly affected."
+    ],
+    "tags": [
+      "Neural Networks",
+      "Finite Fields",
+      "Sample Complexity",
+      "Theoretical Machine Learning"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.45490",
+        "title": "Learning Coordinate Systems in Finite-Field Neural Networks: Sample Complexity, Representation and Arithmetic Limitations",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "a747088bbdb0987a",
+    "title": "Looping in Context: Node Classification with Looped Prior-Fitted Networks",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers investigate the mechanistic role of depth in Prior-Fitted Networks for graphs, finding that attention transfers labels in the first layer while message-passing remains necessary on homophilous graphs. Based on these findings, they propose Looped NodePFN, which applies a single transformer block repeatedly and dynamically selects its depth per graph in context without gradient updates. This model achieves comparable accuracy to the 12-layer baseline using one-tenth of the parameters and predicts up to 5.1 times faster.",
+    "summary_status": "generated",
+    "content_fingerprint": "eb6902cf35c06eb1",
+    "url": "https://arxiv.org/abs/2612.45524",
+    "date": "2026-12-30T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-30T14:55:12.978185+00:00",
+    "topics": [
+      "Models and Releases",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers conducted six mechanistic experiments on NodePFN and proposed Looped NodePFN, which uses a single repeatedly applied block with dynamic depth selection.",
+      "The approach achieves 64.0% mean score compared to 64.6% for the full 12-layer model while using 90% fewer parameters and predicting up to 5.1 times faster.",
+      "Graph machine learning researchers and practitioners deploying foundation models for node classification on arbitrary graphs are directly affected."
+    ],
+    "tags": [
+      "Prior-Fitted Networks",
+      "Node Classification",
+      "Graph Neural Networks",
+      "Mechanistic Interpretability"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.45524",
+        "title": "Looping in Context: Node Classification with Looped Prior-Fitted Networks",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "6386ef37e3081c91",
+    "title": "Recursive Inference for Test-Time Compute Allocation in Time-Series Foundation Models",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "[Automated summary unavailable] arXiv:2612.45532v1 Announce Type: new Abstract: Pretrained time-series foundation models typically execute the same sequence of blocks once, independent of what the forecasting task is. But…",
+    "summary_status": "publisher_excerpt",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2612.45532",
+    "date": "2026-12-30T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-30T14:55:12.978276+00:00",
+    "topics": [
+      "Models and Releases",
+      "Research and Breakthroughs",
+      "Infrastructure and Hardware"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.45532",
+        "title": "Recursive Inference for Test-Time Compute Allocation in Time-Series Foundation Models",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "key_points": [
+      "Researchers developed a recursive inference method for test-time compute allocation in time-series foundation models.",
+      "The approach allows models to dynamically vary computational effort based on specific forecasting tasks rather than using a static block sequence.",
+      "Practitioners and developers working with time-series forecasting and foundation models are directly affected by this inference strategy."
+    ]
+  },
+  {
+    "id": "2ce5b402fbadf996",
+    "title": "Erosion Is Not Evidence of Inheritance: Separating Model Imitation from Refusal Behavior in LLMs",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "This research investigates the safety consequences of fine-tuning language models to imitate other models through behavioral and representational analyses of a 12-model matrix. The findings show that supervised fine-tuning and direct preference optimization result in minimal aggregate changes in harmful compliance, though supervised fine-tuning induces weak target-specific convergence in safety behavior. Furthermore, ablating benign cross-model activation differences reveals no causal contribution to refusal beyond random directions, unlike ablating a learned refusal subspace which significantly increases harmful compliance.",
+    "summary_status": "generated",
+    "content_fingerprint": "f59ecee58a078b1e",
+    "url": "https://arxiv.org/abs/2612.45533",
+    "date": "2026-12-30T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-30T14:55:12.978319+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Safety and Security",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Fine-tuning models to imitate other models produces minimal average changes in harmful compliance (+0.02% for SFT and +0.77% for DPO), though SFT induces weak target-specific convergence toward the imitated model's safety behavior.",
+      "Ablating benign cross-model activation differences shows no causal contribution to refusal beyond random directions, while ablating a learned refusal subspace strongly increases harmful compliance by 45.63%.",
+      "AI researchers and safety engineers studying model alignment, fine-tuning risks, and the mechanisms behind refusal behavior."
+    ],
+    "tags": [
+      "AI Safety",
+      "Supervised Fine-Tuning",
+      "Direct Preference Optimization",
+      "Large Language Models",
+      "Model Alignment"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.45533",
+        "title": "Erosion Is Not Evidence of Inheritance: Separating Model Imitation from Refusal Behavior in LLMs",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "7576effde48e3952",
+    "title": "Jarvis",
+    "company": "Simon Willison's Weblog",
+    "source": "Simon Willison – AI",
+    "summary": "A developer successfully integrated OpenAI's Skydive to enable voice control for Bambu Studio on macOS, allowing a user to verbally describe a 3D object that is subsequently modeled and sent directly to a 3D printer. This setup demonstrates a seamless local workflow connecting generative AI speech capabilities with hardware manufacturing tools.",
+    "summary_status": "generated",
+    "content_fingerprint": "449a4a679e38017a",
+    "url": "https://simonwillison.net/2026/Dec/30/jarvis",
+    "date": "2026-12-30T01:28:11+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-30T14:55:12.978697+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Voice commands were used via OpenAI's Skydive to direct Bambu Studio on a Mac to model and print a described 3D object.",
+      "It bridges natural language generation with physical manufacturing workflows for rapid prototyping.",
+      "Makers, 3D printing enthusiasts, and developers integrating generative AI with hardware tools are affected."
+    ],
+    "tags": [
+      "OpenAI",
+      "Bambu Studio",
+      "3D Printing",
+      "Generative AI"
+    ],
+    "impact_score": 4,
+    "sources": [
+      {
+        "url": "https://simonwillison.net/2026/Dec/30/jarvis",
+        "title": "Jarvis",
+        "publisher": "Simon Willison's Weblog"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
     "id": "376c6c9453f30ec9",
     "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
     "company": "GitHub",
