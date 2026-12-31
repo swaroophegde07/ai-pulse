@@ -1,5 +1,885 @@
 [
   {
+    "id": "e1200f4444a1e7d6",
+    "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers assess the capabilities of AI agents in computational condensed-matter physics and materials science, introducing a benchmark that measures calculation accuracy and efficiency for electronic band structures and phonon frequencies. They provide domain-specific skills and executable recipes from a conventional workflow engine to assist agents in parameter selection and multi-step coordination without reinforcement learning. While agents successfully estimate many material properties with high accuracy, their computational efficiency needs improvement for frontier research applications.",
+    "summary_status": "generated",
+    "content_fingerprint": "bd803fcfb3006762",
+    "url": "https://arxiv.org/abs/2612.47202",
+    "date": "2026-12-31T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-31T15:05:13.818144+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "A new benchmark and methodology were introduced to evaluate AI agents in calculating electronic band structures and phonon frequencies for materials science.",
+      "Domain-specific skills and executable recipes from a workflow engine were integrated to help agents coordinate multi-step simulations without reinforcement learning.",
+      "Researchers, materials scientists, and developers of autonomous scientific discovery systems are affected by these findings regarding current agent accuracy and efficiency limitations."
+    ],
+    "tags": [
+      "AI Agents",
+      "Materials Science",
+      "Condensed-Matter Physics",
+      "Benchmarks"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.47202",
+        "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "12e4d3d67fda9f62",
+    "title": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "This research investigates how semantic minimality constrains probabilistic representations in decision systems using a shared-resource model and information theory. The authors derive two exact information-cost functions that quantify the preparation information a classical representation must retain to match decision statistics. Furthermore, they demonstrate through a reward-driven learning protocol and physical realization how representational obstructions emerge and how redundant distinctions can be removed.",
+    "summary_status": "generated",
+    "content_fingerprint": "833c61605710a943",
+    "url": "https://arxiv.org/abs/2612.47203",
+    "date": "2026-12-31T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-31T15:05:13.818252+00:00",
+    "topics": [
+      "Models and Releases",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Derived two exact information-cost functions quantifying the preparation information a classical representation must retain to reproduce decision statistics under semantic minimality.",
+      "Provides a theoretical foundation for designing information-efficient systems that integrate multiple contexts into shared representations by revealing how operational equivalences enforce hidden information retention.",
+      "Researchers and engineers working on decision-making systems, information theory, and contextual probability models."
+    ],
+    "tags": [
+      "Information Theory",
+      "Decision Making",
+      "Contextual Probability",
+      "Semantic Minimality"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.47203",
+        "title": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "56754c85d34fe5ae",
+    "title": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers introduced AMLbench, a 165-question benchmark, and Guideline2Action, an executable guideline tool, to evaluate and improve large language model decision-making in acute myeloid leukaemia. Evaluating seven models across five workflows showed that Guideline2Action-augmented generation achieved 70.6% claim coverage compared to 50.2% for unaugmented generation and 60.6% for retrieval-augmented generation. The findings indicate that structured executable guideline support enhances clinical knowledge translation, though challenges remain in tool integration and downstream response generation.",
+    "summary_status": "generated",
+    "content_fingerprint": "d6a639df9e1e55b2",
+    "url": "https://arxiv.org/abs/2612.47207",
+    "date": "2026-12-31T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-31T15:05:13.818360+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers developed AMLbench and Guideline2Action to test and improve how large language models handle acute myeloid leukaemia management decisions.",
+      "Guideline2Action-augmented generation reached 70.6% claim coverage, outperforming standard generation (50.2%) and retrieval-augmented generation (60.6%).",
+      "Clinical researchers, medical AI developers, and healthcare practitioners working with automated decision-support systems are affected."
+    ],
+    "tags": [
+      "AMLbench",
+      "Guideline2Action",
+      "Clinical Decision Support",
+      "Healthcare AI"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.47207",
+        "title": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "948e6a8ba07e9015",
+    "title": "Machine Studying",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers introduce Machine Studying, a paradigm where AI agents prepare for novel domains using only raw corpora before open-book testing, evaluated through StudyBench across seven code repositories. The study measures how efficiently agents convert inference compute into accuracy using three asymmetries, finding that practice yields the clearest improvements. Most gains transfer across corpora, indicating the acquisition of domain-agnostic skills while leaving overall performance far below the benchmark ceiling.",
+    "summary_status": "generated",
+    "content_fingerprint": "ecc6d549f21a563c",
+    "url": "https://arxiv.org/abs/2612.47254",
+    "date": "2026-12-31T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-31T15:05:13.818457+00:00",
+    "topics": [
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Business and Industry",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Introduced Machine Studying, a framework and benchmark (StudyBench) measuring how efficiently AI agents convert inference compute into accuracy using raw corpora.",
+      "Demonstrated that practice offers the clearest improvement in agent expertise, though most gains transfer across corpora as domain-agnostic skills.",
+      "AI researchers and developers working on agentic reasoning and domain adaptation are affected, as all tested methods fall far below the StudyBench ceiling."
+    ],
+    "tags": [
+      "AI Agents",
+      "Benchmarking",
+      "Inference Scaling",
+      "Domain Adaptation"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.47254",
+        "title": "Machine Studying",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "7c0c6f3087882ce7",
+    "title": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers introduce Looped-RSI, a recursive self-improvement framework that combines branching self-improvement with periodic population-level consolidation to overcome fragmented progress across lineages. The approach constructs a successor by reasoning over accumulated evidence across the population and decouples task capability from self-improvement capability. Evaluated across interactive environments using Qwen and Gemini models, Looped-RSI achieves up to 9.9 times higher best scores than HyperAgent at comparable or lower inference cost.",
+    "summary_status": "generated",
+    "content_fingerprint": "96a7d51f17915f6f",
+    "url": "https://arxiv.org/abs/2612.47265",
+    "date": "2026-12-31T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-31T15:05:13.818570+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Looped-RSI was introduced to augment branching self-improvement with periodic population-level consolidation and decoupled improver updates.",
+      "It addresses structural limitations in recursive self-improvement where useful progress becomes fragmented across lineages or tasks and self-improvement capabilities inherit together.",
+      "AI researchers and developers working with recursive self-improvement paradigms and interactive agent environments using models like Qwen and Gemini are affected."
+    ],
+    "tags": [
+      "Recursive Self-Improvement",
+      "AI Agents",
+      "Qwen",
+      "Gemini",
+      "HyperAgent"
+    ],
+    "impact_score": 8,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.47265",
+        "title": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "3806ac09753ff641",
+    "title": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Semantic-Agent is a new open-source framework featuring 64 tools, a CLI, and six pre-defined agents designed for LLM-based ontology engineering tasks within a persistent shared workspace. It supports both interactive workflows via a Model Context Protocol server and automated non-interactive integration. Evaluation results show high performance, including an F1 score of 0.955 on the OAEI 2026 Anatomy track and 0.81 on the Digital Humanities track using off-the-shelf language models.",
+    "summary_status": "generated",
+    "content_fingerprint": "2ca6725246b1c134",
+    "url": "https://arxiv.org/abs/2612.47277",
+    "date": "2026-12-31T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-31T15:05:13.818667+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Benchmarks and Evaluations"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Semantic-Agent, an open-source framework with 64 tools, CLI, and six specialized agents, was introduced for LLM-driven ontology engineering.",
+      "The framework achieved top-tier performance on OAEI 2026 tracks, scoring 0.955 F1 on Anatomy and 0.81 F1 on Digital Humanities.",
+      "Ontology engineers and developers can use the framework interactively via MCP servers or programmatically in automated pipelines."
+    ],
+    "tags": [
+      "Ontology Engineering",
+      "LLM Agents",
+      "Model Context Protocol",
+      "Open-Source",
+      "Ontology Alignment Evaluation Initiative"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.47277",
+        "title": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "44c7f2c662394730",
+    "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "The authors introduce CausalMix, a simulation and evaluation suite designed to formalize and benchmark hybrid causal discovery using both semantic information and numerical data with large language models. Evaluating seven LLMs across 31 causal graphs demonstrates that models like GPT-6-Astra improve graph recovery when combining metadata and numerical samples, outperforming classical data-only methods on certain graph sizes. However, accuracy drops on large graphs due to context window limitations and challenges in revising prior knowledge when causal relationships change.",
+    "summary_status": "generated",
+    "content_fingerprint": "1004b97e13554f28",
+    "url": "https://arxiv.org/abs/2612.47348",
+    "date": "2026-12-31T05:00:00+00:00",
+    "category": "Benchmark",
+    "fetched_at": "2026-12-31T15:05:13.818760+00:00",
+    "topics": [
+      "Models and Releases",
+      "Benchmarks and Evaluations"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "CausalMix was introduced as a simulation and evaluation suite to benchmark hybrid causal discovery combining semantic information and numerical evidence across seven LLMs and 31 causal graphs.",
+      "Adding numerical samples to metadata increased GPT-6-Astra's mean directed-edge F1 score from 53.32% to 62.63%, surpassing the baseline data-only method GIES.",
+      "AI researchers, language model developers, and practitioners working on automated causal discovery and graph recovery are directly affected by these findings."
+    ],
+    "tags": [
+      "Causal Discovery",
+      "Large Language Models",
+      "Benchmarking",
+      "Graph Recovery"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.47348",
+        "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "abec78468f4c03c4",
+    "title": "QuRepair: Diagnosis-Guided LLM Repair for Multi-Framework Quantum Software",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers introduced QuRepair, a diagnosis-guided framework designed to fix bugs in multi-framework quantum software using static linter diagnostics, API evidence, and quantum-semantic rules. Evaluated across frameworks like Qiskit, Cirq, PennyLane, and OpenQASM, QuRepair achieved a 62.83% overall repair success rate when powered by GPT-4o. The approach outperforms existing baseline methods on both synthetic multi-framework fault-injections and real-world Bugs4Q-Robust faults.",
+    "summary_status": "generated",
+    "content_fingerprint": "f25921a99c0b8d11",
+    "url": "https://arxiv.org/abs/2612.47351",
+    "date": "2026-12-31T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-31T15:05:13.818860+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "QuRepair was introduced as a diagnosis-guided LLM framework that uses quantum-semantic rules, static linters, and API evidence to repair quantum software.",
+      "The framework achieves 62.83% overall repair success using GPT-4o, outperforming the strongest baseline by 15.79 percentage points and improving handling of complex quantum-semantic errors.",
+      "Quantum software developers, quantum computing researchers, and practitioners working with frameworks like Qiskit, Cirq, PennyLane, and OpenQASM are directly affected."
+    ],
+    "tags": [
+      "Quantum Computing",
+      "Large Language Models",
+      "Program Repair",
+      "Qiskit",
+      "Cirq"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.47351",
+        "title": "QuRepair: Diagnosis-Guided LLM Repair for Multi-Framework Quantum Software",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "c5b94397ba55a7f5",
+    "title": "Attention Residuals Work Better with Whole Transformer Blocks",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers demonstrate that Attention Residuals grouped by whole Transformer blocks achieve lower validation loss and higher efficiency than fine-grained variants across diverse model sizes and architectures. The study reveals that respecting natural Transformer block boundaries is crucial for maximizing both model quality and training speed. These findings establish residual grouping as a valuable inductive bias for depth-wise attention in neural networks.",
+    "summary_status": "generated",
+    "content_fingerprint": "bbd192ce82897b22",
+    "url": "https://arxiv.org/abs/2612.47402",
+    "date": "2026-12-31T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-31T15:05:13.818956+00:00",
+    "topics": [
+      "Models and Releases",
+      "Research and Breakthroughs",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Block-based Attention Residuals consistently achieved lower validation loss and reduced GPU time per token compared to Full Attention Residuals across 27 paired comparisons.",
+      "Preserving complete Transformer block boundaries proved critical, as shifting boundaries by even a single sublayer erased nearly half of the performance gains.",
+      "Transformer researchers and model architects training dense or mixture-of-experts language models can utilize these insights to improve training efficiency and zero-shot accuracy."
+    ],
+    "tags": [
+      "Transformer",
+      "Attention Residuals",
+      "Mixture-of-Experts",
+      "Model Architecture"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.47402",
+        "title": "Attention Residuals Work Better with Whole Transformer Blocks",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "1780409e7f64bacc",
+    "title": "Unveil: Detecting Disguised Refusal Removal in Language Models",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers introduce UNVEIL, a method to detect disguised refusal removal in open-weight language models where safety safeguards are secretly stripped and reparameterized. The approach successfully identifies 97 percent of attacked checkpoints up to 9B parameters without false alarms on benign fine-tunes. This technique provides a reliable audit tool to expose silently uncensored models published on public hubs.",
+    "summary_status": "generated",
+    "content_fingerprint": "e29b994b718b5ce3",
+    "url": "https://arxiv.org/abs/2612.47488",
+    "date": "2026-12-31T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-31T15:05:13.819046+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Safety and Security",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "UNVEIL was introduced to undo weight reparameterizations and detect concentrated refusal removal directions in language models.",
+      "It correctly identifies 97 percent of attacked checkpoints up to 9B parameters while maintaining zero false alarms on benign fine-tunes.",
+      "Open-weight model developers, platform hosts, and safety auditors are affected by this method for exposing hidden safety bypasses."
+    ],
+    "tags": [
+      "AI Safety",
+      "Open-Weight Models",
+      "Model Alignment",
+      "Security Audit"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.47488",
+        "title": "Unveil: Detecting Disguised Refusal Removal in Language Models",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "ec8c87002bbe04bb",
+    "title": "Rotary Transformers Recognize No New Regular Languages",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "This study proves that rotary position embeddings do not change the class of regular languages a causal Transformer of fixed numerical precision can recognize, regardless of the algebraic frequency schedule. The authors establish that for arbitrary real frequencies, the recognized language class remains unchanged if and only if the rotation's orbit has a connected closure in the torus. Additionally, they show that achieving L-uniform TC0 requires logarithmic precision under standard rotary, sinusoidal, or unencoded causal configurations.",
+    "summary_status": "generated",
+    "content_fingerprint": "b47a5ff026f4d33e",
+    "url": "https://arxiv.org/abs/2612.47198",
+    "date": "2026-12-31T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-31T15:05:13.819122+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Research and Breakthroughs"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Rotary position embeddings do not expand the class of regular languages recognizable by causal Transformers under fixed numerical precision.",
+      "The findings establish precise mathematical conditions regarding frequency schedules, torus closures, and precision requirements for language recognition.",
+      "Transformer researchers and theoretical computer scientists studying model expressivity and positional encodings are directly affected."
+    ],
+    "tags": [
+      "Transformers",
+      "Rotary Position Embeddings",
+      "Formal Languages",
+      "Theoretical Computer Science"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.47198",
+        "title": "Rotary Transformers Recognize No New Regular Languages",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "7029a97cd65240a5",
+    "title": "EchoVerse: Learning a Probabilistic Volume-Time Analog for Echocardiographic Ejection Fraction",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers developed EchoVerse, a video transformer trained on the EchoNet-Dynamic dataset that learns a probabilistic ventricular volume-time analog to estimate ejection fraction. By avoiding direct ejection fraction regression, the model exposes constituent volumes and uncertainty, achieving a median r of 0.923 for cavity area tracking. The approach reveals hidden sizing errors, such as a 36.7 mL underestimation of end-diastolic volume, which a single-number ejection fraction would otherwise conceal.",
+    "summary_status": "generated",
+    "content_fingerprint": "a68973421c876174",
+    "url": "https://arxiv.org/abs/2612.47216",
+    "date": "2026-12-31T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-31T15:05:13.819214+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "EchoVerse was introduced as a video transformer that learns a ventricular volume-time analog and quantile-indexed trajectories from study-level volumes.",
+      "The method exposes constituent volumes, temporal selection, and uncertainty to make echocardiographic measurements structurally inspectable rather than relying on a single numerical ejection fraction.",
+      "Cardiologists, medical imaging researchers, and developers of automated echocardiography systems are affected by this probabilistic diagnostic approach."
+    ],
+    "tags": [
+      "EchoVerse",
+      "EchoNet-Dynamic",
+      "Video Transformer",
+      "Echocardiography",
+      "Medical AI"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.47216",
+        "title": "EchoVerse: Learning a Probabilistic Volume-Time Analog for Echocardiographic Ejection Fraction",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "a4d0ae438385349a",
+    "title": "CrashBoxNet and CrashBoxSim: A Neural Full-Field Surrogate and an Open Dataset for Progressive Crushing",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "The researchers introduce CrashBoxSim, an open dataset and simulation model for the progressive axial crushing of thin-walled aluminum tubes using the OpenRadioss solver. They also present CrashBoxNet, a compact transformer surrogate with a Transolver physics-attention backbone that predicts crush trajectories in under two hours on a single consumer GPU. The work provides benchmark evaluations comparing CrashBoxNet against other neural surrogates and reduced-order models.",
+    "summary_status": "generated",
+    "content_fingerprint": "ca14113d72cdcd2a",
+    "url": "https://arxiv.org/abs/2612.47239",
+    "date": "2026-12-31T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-31T15:05:13.819307+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "CrashBoxSim and CrashBoxNet were released as an open simulation dataset and lightweight transformer surrogate for progressive axial crushing of thin-walled aluminum tubes.",
+      "This establishes a resource-efficient benchmark for evaluating full-field neural surrogates on complex transient dynamic structural responses.",
+      "Researchers and engineers working on structural mechanics simulations, crashworthiness analysis, and physics-informed neural networks are directly affected."
+    ],
+    "tags": [
+      "CrashBoxSim",
+      "CrashBoxNet",
+      "OpenRadioss",
+      "Neural Surrogates",
+      "Physics-Informed Neural Networks"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.47239",
+        "title": "CrashBoxNet and CrashBoxSim: A Neural Full-Field Surrogate and an Open Dataset for Progressive Crushing",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "2bcb9840f14c5bd9",
+    "title": "Lost in Discretization: Which Conservation Laws Survive Gradient Steps?",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "[Automated summary unavailable] arXiv:2612.47272v1 Announce Type: new Abstract: Gradient flow on a deep linear network preserves the Gram differences between adjacent layers, called balances. We prove that the balances determine…",
+    "summary_status": "unverified_excerpt",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2612.47272",
+    "date": "2026-12-31T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-31T15:05:13.819391+00:00",
+    "topics": [
+      "Research and Breakthroughs"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.47272",
+        "title": "Lost in Discretization: Which Conservation Laws Survive Gradient Steps?",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "key_points": [
+      "Proves that gradient flow on deep linear networks preserves Gram differences between adjacent layers called balances.",
+      "Establishes that these balances determine the fundamental training dynamics of deep linear networks.",
+      "Researchers and machine learning practitioners studying deep learning optimization and network dynamics."
+    ]
+  },
+  {
+    "id": "22c368db7a4b6744",
+    "title": "Pedagogical RL: Teaching Models to Teach Themselves with Privileged Information",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "The researchers introduce Pedagogical RL, a post-training method that utilizes privileged information to actively sample rollouts that standard on-policy reinforcement learning struggles to find. This approach trains language models to convert privileged data into self-teachable rollouts, significantly outperforming traditional on-policy RL and self-distillation. The technique improves 3B to 14B parameter models by 10 to 40 percent on coding and math tasks, and by over 170 percent on molecule generation and agentic search.",
+    "summary_status": "generated",
+    "content_fingerprint": "81e489162d21bd8f",
+    "url": "https://arxiv.org/abs/2612.47284",
+    "date": "2026-12-31T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-31T15:05:13.819440+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Policy and Regulation",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Pedagogical RL was introduced to leverage privileged information for actively sampling valuable model rollouts instead of relying on sheer compute.",
+      "It addresses the sample inefficiency of on-policy RL on complex tasks, yielding performance gains of 10 to 200 percent across coding, math, molecule generation, and agentic search.",
+      "AI researchers and developers working on post-training algorithms for small to medium language models (3B-14B) are directly impacted."
+    ],
+    "tags": [
+      "Reinforcement Learning",
+      "LLM Post-Training",
+      "AI Agents",
+      "Reasoning Models"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.47284",
+        "title": "Pedagogical RL: Teaching Models to Teach Themselves with Privileged Information",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "ecb0f8d6bd2ecd38",
+    "title": "Multi-Hop Memory Propagation Attacks in Multi-Agent Systems",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers introduced MemProp, a single-shot multi-agent memory propagation attack that injects optimized malicious prompts to bypass safety monitors and propagate payloads across cooperating LLM agents. The payload remains dormant until activated by a trigger, successfully transferring zero-shot across diverse multi-agent architectures and communication topologies. This finding exposes critical security vulnerabilities in persistent memory implementations used for collaborative AI systems.",
+    "summary_status": "generated",
+    "content_fingerprint": "9f664afe007fe821",
+    "url": "https://arxiv.org/abs/2612.47304",
+    "date": "2026-12-31T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-31T15:05:13.819537+00:00",
+    "topics": [
+      "AI Agents",
+      "Safety and Security",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers developed MemProp, the first attack combining cross-agent memory propagation with trigger-based payload activation in multi-agent systems.",
+      "This vulnerability bypasses standard safety monitors and guardrails, allowing injected payloads to spread across collaborating agents without direct interaction with the target.",
+      "Developers and deployers of collaborative large language model multi-agent systems relying on persistent memory are affected by these security risks."
+    ],
+    "tags": [
+      "Multi-Agent Systems",
+      "Security",
+      "Large Language Models",
+      "Adversarial Attacks"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.47304",
+        "title": "Multi-Hop Memory Propagation Attacks in Multi-Agent Systems",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "cf1a181885bbe0c4",
+    "title": "SUTRA: Sound Upstream Trajectories Reinforce Accuracy",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "This research investigates how Reinforcement Learning with Verifiable Rewards (RLVR) improves mathematical reasoning by analyzing upstream trajectory reinforcement. The authors discover that outcome-based RLVR relies disproportionately on upstream-token supervision, where withholding supervision from the first quarter of a trajectory impairs learning while withholding it from the final quarter preserves gains. These findings demonstrate that RLVR succeeds by reinforcing locally valid steps that advance a derivation rather than merely rewarding final correct answers.",
+    "summary_status": "generated",
+    "content_fingerprint": "969f4d8edc6447cd",
+    "url": "https://arxiv.org/abs/2612.47325",
+    "date": "2026-12-31T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-31T15:05:13.819632+00:00",
+    "topics": [
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "The study examines how Reinforcement Learning with Verifiable Rewards (RLVR) influences upstream reasoning and trajectory prefixes in mathematical problem-solving.",
+      "It reveals that RLVR depends heavily on early-stage token supervision, with prefix-masked training showing that withholding supervision from the first quarter impairs learning while withholding it from the final quarter preserves performance gains.",
+      "AI researchers and practitioners developing reinforcement learning algorithms for mathematical reasoning and verifiable reward systems are directly affected by these findings."
+    ],
+    "tags": [
+      "Reinforcement Learning",
+      "RLVR",
+      "Mathematical Reasoning",
+      "Outcome Supervision"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.47325",
+        "title": "SUTRA: Sound Upstream Trajectories Reinforce Accuracy",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "e83dc3f9967d5892",
+    "title": "Sketched Influence Is Damped Influence Plus Sketch Noise: What Averaging Projections Can and Cannot Fix",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "This research analyzes training-data attribution methods like TRAK, LoGra, and TrackStar by dividing random projection effects into a damping shift and sketch noise. The findings demonstrate that averaging multiple projections of a single model converges to a mean score representing influence at a specific damping level, improving fidelity and linear data score on certain testbeds.",
+    "summary_status": "generated",
+    "content_fingerprint": "6f8a47efd6dfa2a2",
+    "url": "https://arxiv.org/abs/2612.47336",
+    "date": "2026-12-31T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-31T15:05:13.819743+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers analyzed how random projections affect training-data attribution methods by decomposing the effect into damping shifts and sketch noise.",
+      "The study shows that averaging sketches from a single model converges to a mean score corresponding to a specific damping level, enhancing attribution fidelity and LDS.",
+      "Machine learning researchers and practitioners developing training-data attribution and model auditing techniques are affected."
+    ],
+    "tags": [
+      "Training-Data Attribution",
+      "Model Auditing",
+      "Random Projection",
+      "TRAK",
+      "Pythia"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.47336",
+        "title": "Sketched Influence Is Damped Influence Plus Sketch Noise: What Averaging Projections Can and Cannot Fix",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "41a18ab88791d950",
+    "title": "Do Reported Gains Exceed Seed Noise in RL Post-Training of LLMs?",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "[Automated summary unavailable] arXiv:2612.47345v1 Announce Type: new Abstract: We ask how often reported gains in reinforcement learning (RL) post-training of large language models (LLMs) come with evidence from independent…",
+    "summary_status": "publisher_excerpt",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2612.47345",
+    "date": "2026-12-31T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-31T15:05:13.819830+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.47345",
+        "title": "Do Reported Gains Exceed Seed Noise in RL Post-Training of LLMs?",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "key_points": [
+      "Researchers evaluated whether reported performance gains in LLM reinforcement learning post-training exceed random seed noise.",
+      "The findings address the reliability and reproducibility of claimed improvements in post-training methodologies.",
+      "AI researchers and practitioners relying on post-training benchmarks are directly affected by these findings."
+    ]
+  },
+  {
+    "id": "d29742642ae6ae0a",
+    "title": "SeamForge: Closing the Formal-to-Physical Seam via Automated Dimensional-Nullspace Obstruction Synthesis, Symmetry-Breaking Retraction, and Anti-Gaming Verification",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers introduced SeamForge, a counterexample-guided scientific compiler designed to bridge the gap between formal theorem provers and physical numerical simulators. The framework integrates Dual-Oracle Epistemic Inversion and a 5-layer anti-gaming firewall to eliminate false-pass rates across physical sciences and quantum computation frameworks. Evaluations demonstrate that SeamForge reduces held-out false-pass rates to zero while successfully validating numerous static and dynamic Lean theorems.",
+    "summary_status": "generated",
+    "content_fingerprint": "3811f3a71510f812",
+    "url": "https://arxiv.org/abs/2612.47360",
+    "date": "2026-12-31T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2026-12-31T15:05:13.819871+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "SeamForge v0.5.0 was introduced to resolve discrepancies between formal model kernel checks and unmodified numerical simulator failures.",
+      "The framework matters because it eliminates false passes in physical and quantum system verification, cutting held-out false-pass rates from 44.8% to 0.0%.",
+      "Researchers and engineers working with formal verification tools, theorem provers like Lean 4, and physical simulations are directly affected."
+    ],
+    "tags": [
+      "Formal Verification",
+      "Lean 4",
+      "Scientific Compiler",
+      "Quantum Computing",
+      "Numerical Simulators"
+    ],
+    "impact_score": 8,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.47360",
+        "title": "SeamForge: Closing the Formal-to-Physical Seam via Automated Dimensional-Nullspace Obstruction Synthesis, Symmetry-Breaking Retraction, and Anti-Gaming Verification",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
     "id": "ad370ed910f99e07",
     "title": "opencode-native 0.1.0-preview.11",
     "company": "OpenCode",
@@ -39,6 +919,53 @@
         "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.11",
         "title": "opencode-native 0.1.0-preview.11",
         "publisher": "OpenCode"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "832e0f2060f0ee0d",
+    "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+    "company": "GitHub",
+    "source": "GitHub AI & Copilot",
+    "summary": "This GitHub Blog retrospective highlights the most popular technical articles of 2026, focusing on advancements in coding agents, multi-model workflows, and Git architecture. Key developments include agentic memory systems, the Copilot SDK, Project HydraFusion, and practical automation guides.",
+    "summary_status": "generated",
+    "content_fingerprint": "c5b323177888d3ef",
+    "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
+    "date": "2026-12-30T16:00:00+00:00",
+    "category": "News",
+    "fetched_at": "2026-12-31T15:05:13.817842+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Open Source",
+      "Applications and Products"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 0,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Relevant AI development",
+    "why_it_matters": "",
+    "key_points": [
+      "GitHub published a retrospective of its most-read blog posts of 2026, detailing engineering practices for coding agents, the Copilot SDK, and Git updates like Git 2.54.",
+      "The content highlights architectural shifts in developer tooling, such as multi-model orchestration via Project HydraFusion and agentic memory systems sharing state across CLIs and code reviews.",
+      "Software engineers, repository maintainers, and developers adopting AI coding agents or workflow automations are directly impacted by these engineering insights."
+    ],
+    "tags": [
+      "GitHub",
+      "GitHub Copilot",
+      "AI Agents",
+      "Git",
+      "Developer Tools"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
+        "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+        "publisher": "GitHub"
       }
     ],
     "summary_provider": "gemini",
