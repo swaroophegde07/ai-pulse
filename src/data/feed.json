@@ -1,5 +1,50 @@
 [
   {
+    "id": "ad370ed910f99e07",
+    "title": "opencode-native 0.1.0-preview.11",
+    "company": "OpenCode",
+    "source": "OpenCode Updates",
+    "summary": "The opencode-native 0.1.0-preview.11 release introduces a Rust-based terminal client for OpenCode featuring authentication updates, OpenCode Go integration, and Claude Agent setup flows. Additional improvements include enhanced TUI and side-thread compatibility, CLI security fixes, and updated ACP protocol synchronization.",
+    "summary_status": "generated",
+    "content_fingerprint": "a4097eaad8ef2c35",
+    "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.11",
+    "date": "2026-12-30T21:05:08+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-31T00:15:19.095595+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Safety and Security"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Released opencode-native 0.1.0-preview.11, a Rust-based terminal client for OpenCode with updated authentication flows and Claude Agent support.",
+      "Improves TUI stability, side-thread handling, credential logging security, and ACP protocol and API synchronization.",
+      "Targeted at developers and users utilizing the OpenCode terminal interface across Linux, Windows, and macOS platforms."
+    ],
+    "tags": [
+      "OpenCode",
+      "Rust",
+      "Terminal Client",
+      "Claude Agent"
+    ],
+    "impact_score": 4,
+    "sources": [
+      {
+        "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.11",
+        "title": "opencode-native 0.1.0-preview.11",
+        "publisher": "OpenCode"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
     "id": "a9672faeed382c7e",
     "title": "Quoting Helen Toner",
     "company": "Simon Willison's Weblog",
@@ -226,14 +271,16 @@
     "title": "An AI-Augmented Holistic Approach to Building Maintenance",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.AI (Artificial Intelligence)",
-    "summary": "[Automated summary unavailable] arXiv:2612.45553v1 Announce Type: new Abstract: In commercial buildings, the preventive maintenance plan is the artefact that turns knowledge of the technical asset base into scheduled…",
-    "summary_status": "publisher_excerpt",
-    "content_fingerprint": "",
+    "summary": "This paper presents a formalised maintenance-plan restructuring method for commercial buildings that integrates large language models with a mixed-integer linear programming (MILP) formulation. By leveraging a relational data model and deterministic computation, the approach significantly reduces weekly workload fluctuations in building maintenance schedules across a 53-week test span. The research outlines clear divisions of tasks between LLM assistance and deterministic optimisation to improve preventive maintenance planning.",
+    "summary_status": "generated",
+    "content_fingerprint": "0a93185e29a92386",
     "url": "https://arxiv.org/abs/2612.45553",
     "date": "2026-12-30T05:00:00+00:00",
     "category": "Research",
-    "fetched_at": "2026-12-30T14:55:12.977061+00:00",
+    "fetched_at": "2026-12-31T00:15:19.095215+00:00",
     "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
       "Research and Breakthroughs",
       "Applications and Products"
     ],
@@ -250,10 +297,19 @@
       }
     ],
     "key_points": [
-      "An AI-augmented framework was proposed for optimizing commercial building preventive maintenance schedules.",
-      "The approach systematically translates technical asset data into actionable maintenance plans to improve operational efficiency.",
-      "Commercial property managers, maintenance engineers, and facility operators are directly affected by these scheduling improvements."
-    ]
+      "A formalised building maintenance-plan restructuring method combining LLMs and mixed-integer linear programming was developed and evaluated.",
+      "The MILP formulation and rebalancing strategy reduced the number of weeks outside the target management band from 24 to 1 on an anonymised real schedule.",
+      "Facility managers, commercial building operators, and researchers studying AI-assisted operational planning are directly affected by these findings."
+    ],
+    "tags": [
+      "Large Language Models",
+      "Optimization",
+      "Building Maintenance",
+      "Mixed-Integer Linear Programming"
+    ],
+    "impact_score": 5,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "758fc200a8e09d2c",
@@ -307,18 +363,19 @@
     "title": "From Prompt to Impact: A Multi-Agent System for Causal Analysis with Credibility-Gated Estimation",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.AI (Artificial Intelligence)",
-    "summary": "[Automated summary unavailable] arXiv:2612.45560v1 Announce Type: new Abstract: Large language models (LLMs) have shown success in data analysis, but causal inference remains difficult to automate, because a correct estimate…",
-    "summary_status": "publisher_excerpt",
-    "content_fingerprint": "",
+    "summary": "The researchers introduce CAUSA, a multi-agent system that converts natural-language questions into credibility-scored causal reports and automatically refuses estimation when data fails to support identification. Evaluated across 628 labeled datasets, CAUSA achieved a 94.3% correct decision rate with a 1.0% false-proceed rate while successfully recovering all nine canonical published estimates. The architecture combines continuous assumption diagnostics, deterministic statistical execution, and an independent reviewer to ensure reliable causal inference.",
+    "summary_status": "generated",
+    "content_fingerprint": "0961e7bde33cbb59",
     "url": "https://arxiv.org/abs/2612.45560",
     "date": "2026-12-30T05:00:00+00:00",
     "category": "Research",
-    "fetched_at": "2026-12-30T14:55:12.977209+00:00",
+    "fetched_at": "2026-12-31T00:15:19.095311+00:00",
     "topics": [
-      "Models and Releases",
       "AI Agents",
-      "Research and Breakthroughs",
-      "Infrastructure and Hardware"
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Infrastructure and Hardware",
+      "Applications and Products"
     ],
     "source_type": "Research or Preprint",
     "priority_score": 2,
@@ -331,7 +388,21 @@
         "title": "From Prompt to Impact: A Multi-Agent System for Causal Analysis with Credibility-Gated Estimation",
         "publisher": "arXiv (Cornell University)"
       }
-    ]
+    ],
+    "key_points": [
+      "Introduced CAUSA, a multi-agent system featuring a credibility gate and deterministic statistical execution to automate causal inference and refuse estimation when data lacks identification support.",
+      "Achieved a 94.3% correct decision rate with a 1.0% false-proceed rate across 628 labeled datasets, outperforming existing agents in handling diverse causal designs.",
+      "Data scientists, researchers, and developers relying on automated data analysis tools to perform credible causal inference without manual intervention."
+    ],
+    "tags": [
+      "Causal Inference",
+      "Multi-Agent Systems",
+      "Large Language Models",
+      "Data Analysis"
+    ],
+    "impact_score": 7,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "ee194be26e9fffa3",
@@ -518,18 +589,20 @@
     "title": "Beyond Warm Starts: When Does Better Discovery Translate into Better Self-Improvement?",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.LG (Machine Learning)",
-    "summary": "[Automated summary unavailable] arXiv:2612.45398v1 Announce Type: new Abstract: Evaluating self-improving agents by best-so-far candidates hides whether finite feedback can deploy discoveries or select useful parents. Under exact…",
-    "summary_status": "publisher_excerpt",
-    "content_fingerprint": "",
+    "summary": "This research investigates the limits of self-improving agents by evaluating whether better candidate discovery translates into actual performance gains across physics tasks and packing problems. Experiments reveal that frozen-weight models often fail to reliably deploy discovered gains or transfer knowledge effectively through recursive macros. However, a frozen three-action selective gate significantly reduces downside risk while preserving most raw gains in online packing and scheduling confirmations.",
+    "summary_status": "generated",
+    "content_fingerprint": "92d5a871e002730a",
     "url": "https://arxiv.org/abs/2612.45398",
     "date": "2026-12-30T05:00:00+00:00",
     "category": "Research",
-    "fetched_at": "2026-12-30T14:55:12.977675+00:00",
+    "fetched_at": "2026-12-31T00:15:19.095420+00:00",
     "topics": [
+      "Models and Releases",
       "AI Agents",
       "Coding and Developer Tools",
-      "Research and Breakthroughs",
-      "Benchmarks and Evaluations"
+      "Benchmarks and Evaluations",
+      "Infrastructure and Hardware",
+      "Applications and Products"
     ],
     "source_type": "Research or Preprint",
     "priority_score": 2,
@@ -544,10 +617,20 @@
       }
     ],
     "key_points": [
-      "Researchers analyzed how finite feedback impacts the deployment of discoveries and the selection of parents in self-improving agents.",
-      "The findings clarify the relationship between candidate discovery performance and actual self-improvement efficacy.",
-      "Researchers and developers building autonomous self-improving AI agent systems are directly affected."
-    ]
+      "Evaluated self-improving agents across ten multifidelity physics tasks and online PDE/ODE rounds, finding that discovered candidate improvements frequently fail to translate into deployed gains.",
+      "Demonstrates that selective gating mechanisms can effectively reduce downside risk and minimize harmful updates without sacrificing positive performance gains.",
+      "Researchers, developers of autonomous agents, and practitioners building self-optimizing systems dealing with noisy feedback loops are directly impacted."
+    ],
+    "tags": [
+      "AI Agents",
+      "Self-Improvement",
+      "DeepSeek",
+      "Optimization",
+      "Reinforcement Learning"
+    ],
+    "impact_score": 6,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "9cd206de68ed8c3a",
@@ -821,22 +904,24 @@
     "title": "Recursive Inference for Test-Time Compute Allocation in Time-Series Foundation Models",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.LG (Machine Learning)",
-    "summary": "[Automated summary unavailable] arXiv:2612.45532v1 Announce Type: new Abstract: Pretrained time-series foundation models typically execute the same sequence of blocks once, independent of what the forecasting task is. But…",
-    "summary_status": "publisher_excerpt",
-    "content_fingerprint": "",
+    "summary": "This research introduces recursive inference to dynamically allocate test-time compute for time-series foundation models without updating parameters. By using a reasoning model to propose and evaluate block-revisiting compute programs, the approach reduces test MSE by 4.02% across 56 tasks with minimal added encoder-block evaluations.",
+    "summary_status": "generated",
+    "content_fingerprint": "b6ec64df9973243f",
     "url": "https://arxiv.org/abs/2612.45532",
     "date": "2026-12-30T05:00:00+00:00",
     "category": "Research",
-    "fetched_at": "2026-12-30T14:55:12.978276+00:00",
+    "fetched_at": "2026-12-31T00:15:19.095517+00:00",
     "topics": [
       "Models and Releases",
-      "Research and Breakthroughs",
-      "Infrastructure and Hardware"
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Infrastructure and Hardware",
+      "Applications and Products"
     ],
     "source_type": "Research or Preprint",
-    "priority_score": 2,
-    "priority_label": "Worth a Look",
-    "priority_explanation": "Original research or technical finding",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
     "why_it_matters": "",
     "sources": [
       {
@@ -846,10 +931,19 @@
       }
     ],
     "key_points": [
-      "Researchers developed a recursive inference method for test-time compute allocation in time-series foundation models.",
-      "The approach allows models to dynamically vary computational effort based on specific forecasting tasks rather than using a static block sequence.",
-      "Practitioners and developers working with time-series forecasting and foundation models are directly affected by this inference strategy."
-    ]
+      "A reasoning model proposes and tests compute programs that revisit selected blocks within a frozen time-series foundation model.",
+      "The method achieves a 4.02% reduction in test MSE across 56 tasks from 14 datasets at only 1.28 times the baseline computational cost.",
+      "Researchers and engineers working with time-series foundation models can improve forecasting performance without retraining parameters."
+    ],
+    "tags": [
+      "Time-Series",
+      "Foundation Models",
+      "Test-Time Compute",
+      "Recursive Inference"
+    ],
+    "impact_score": 6,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "2ce5b402fbadf996",
