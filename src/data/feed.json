@@ -1,5 +1,52 @@
 [
   {
+    "id": "1ccd002b76f4572a",
+    "title": "Grok 5 and River-1-Base",
+    "company": "Simon Willison's Weblog",
+    "source": "Simon Willison – AI",
+    "summary": "SpaceX Super Intelligence announced Grok 5, a 1.8-trillion-parameter looped transformer trained on 100 trillion tokens across 220,000 NVIDIA GPUs. Simultaneously, newcomer River released River-1-Base, a 2.66-trillion-parameter open-weight mixture-of-experts model built by a small team in approximately 60 days.",
+    "summary_status": "generated",
+    "content_fingerprint": "9dd1194b5cc1f9a3",
+    "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1",
+    "date": "2026-12-31T23:33:36+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-31T23:58:05.796897+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "SpaceX Super Intelligence announced Grok 5 and River released River-1-Base, both featuring detailed training compute disclosures.",
+      "Grok 5 is a closed beta proprietary model utilizing a C++ stack and 220,000 NVIDIA GPUs, while River-1-Base is an open-weight model with a 1 million context window trained on NVIDIA GB300 GPUs.",
+      "AI developers, enterprise users, and industry researchers tracking frontier model capabilities and training hardware utilization are affected."
+    ],
+    "tags": [
+      "Grok 5",
+      "River-1-Base",
+      "SpaceX Super Intelligence",
+      "River",
+      "NVIDIA GB300"
+    ],
+    "impact_score": 8,
+    "sources": [
+      {
+        "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1",
+        "title": "Grok 5 and River-1-Base",
+        "publisher": "Simon Willison's Weblog"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
     "id": "e1200f4444a1e7d6",
     "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
     "company": "arXiv (Cornell University)",
@@ -593,15 +640,16 @@
     "title": "Lost in Discretization: Which Conservation Laws Survive Gradient Steps?",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.LG (Machine Learning)",
-    "summary": "[Automated summary unavailable] arXiv:2612.47272v1 Announce Type: new Abstract: Gradient flow on a deep linear network preserves the Gram differences between adjacent layers, called balances. We prove that the balances determine…",
-    "summary_status": "unverified_excerpt",
-    "content_fingerprint": "",
+    "summary": "This research paper investigates which continuous local conservation laws survive gradient steps and continuous gradient flow across deep linear networks, transformers, and ReLU networks. The authors prove specific rank conditions and layer width dependencies that dictate which balances are preserved under gradient descent, momentum, and Nesterov acceleration, with findings verified using Lean 4. Additionally, they analyze endpoint movements and singular value decay under finite step sizes for handwritten digit classification tasks.",
+    "summary_status": "generated",
+    "content_fingerprint": "e8c60513cba04d4d",
     "url": "https://arxiv.org/abs/2612.47272",
     "date": "2026-12-31T05:00:00+00:00",
     "category": "Research",
-    "fetched_at": "2026-12-31T15:05:13.819391+00:00",
+    "fetched_at": "2026-12-31T23:58:05.796621+00:00",
     "topics": [
-      "Research and Breakthroughs"
+      "Research and Breakthroughs",
+      "Applications and Products"
     ],
     "source_type": "Research or Preprint",
     "priority_score": 2,
@@ -616,10 +664,20 @@
       }
     ],
     "key_points": [
-      "Proves that gradient flow on deep linear networks preserves Gram differences between adjacent layers called balances.",
-      "Establishes that these balances determine the fundamental training dynamics of deep linear networks.",
-      "Researchers and machine learning practitioners studying deep learning optimization and network dynamics."
-    ]
+      "The authors proved which continuous local conservation laws and balances survive gradient flow, discrete gradient steps, and momentum updates across various neural network architectures.",
+      "Understanding these conserved quantities provides fundamental theoretical insights into the optimization dynamics, weight trajectories, and invariant properties of deep neural networks.",
+      "Machine learning researchers and theoreticians studying optimization dynamics, loss landscapes, and network training behavior are directly impacted."
+    ],
+    "tags": [
+      "Deep Learning",
+      "Optimization",
+      "Neural Networks",
+      "Mathematical Theory",
+      "Transformers"
+    ],
+    "impact_score": 6,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "22c368db7a4b6744",
@@ -804,17 +862,18 @@
     "title": "Do Reported Gains Exceed Seed Noise in RL Post-Training of LLMs?",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.LG (Machine Learning)",
-    "summary": "[Automated summary unavailable] arXiv:2612.47345v1 Announce Type: new Abstract: We ask how often reported gains in reinforcement learning (RL) post-training of large language models (LLMs) come with evidence from independent…",
-    "summary_status": "publisher_excerpt",
-    "content_fingerprint": "",
+    "summary": "An analysis of 292 papers on reinforcement learning post-training for large language models reveals that only 10.6 percent explicitly report repeated independent training runs to account for seed noise. Comparing reported median gains of 1.9 percentage points against compiled estimates of seed noise variability shows that statistical significance frequently depends heavily on the assumed variance across runs. The authors provide their code and collected variability entries as ancillary files to help researchers better quantify training stability.",
+    "summary_status": "generated",
+    "content_fingerprint": "9ccd5294b4a2abd9",
     "url": "https://arxiv.org/abs/2612.47345",
     "date": "2026-12-31T05:00:00+00:00",
     "category": "Research",
-    "fetched_at": "2026-12-31T15:05:13.819830+00:00",
+    "fetched_at": "2026-12-31T23:58:05.796709+00:00",
     "topics": [
       "Models and Releases",
       "Coding and Developer Tools",
-      "Research and Breakthroughs"
+      "Research and Breakthroughs",
+      "Applications and Products"
     ],
     "source_type": "Research or Preprint",
     "priority_score": 2,
@@ -829,10 +888,20 @@
       }
     ],
     "key_points": [
-      "Researchers evaluated whether reported performance gains in LLM reinforcement learning post-training exceed random seed noise.",
-      "The findings address the reliability and reproducibility of claimed improvements in post-training methodologies.",
-      "AI researchers and practitioners relying on post-training benchmarks are directly affected by these findings."
-    ]
+      "An analysis of 292 reinforcement learning post-training papers found that only 10.6 percent explicitly reported repeated independent training runs.",
+      "The median reported gain of 1.9 percentage points is often comparable to or smaller than seed noise variability across independent runs, rendering statistical significance ambiguous for many published claims.",
+      "AI researchers, ML engineers, and academic reviewers evaluating reinforcement learning methods for large language models are affected by the lack of rigorous baseline variance reporting."
+    ],
+    "tags": [
+      "Reinforcement Learning",
+      "LLM Post-Training",
+      "Seed Noise",
+      "Statistical Significance",
+      "Research Methodology"
+    ],
+    "impact_score": 6,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "d29742642ae6ae0a",
@@ -1957,6 +2026,49 @@
         "url": "https://simonwillison.net/2026/Dec/30/jarvis",
         "title": "Jarvis",
         "publisher": "Simon Willison's Weblog"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "bd9980bea6647d2d",
+    "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+    "company": "Hugging Face",
+    "source": "Hugging Face Blog",
+    "summary": "Agentic Resource Discovery 1.0 and Banyan have been released to connect AI agents with the world's open data resources. These tools enable autonomous systems to discover and integrate external datasets more effectively. The release impacts developers building autonomous agents and data-intensive AI workflows.",
+    "summary_status": "generated",
+    "content_fingerprint": "5dc4be1b164859bf",
+    "url": "https://huggingface.co/blog/agentic-resource-discovery",
+    "date": "2026-12-30T00:00:00+00:00",
+    "category": "Product Release",
+    "fetched_at": "2026-12-31T23:58:05.796404+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Coding and Developer Tools"
+    ],
+    "source_type": "Technical Publication",
+    "priority_score": 3,
+    "priority_label": "Must Know",
+    "priority_explanation": "Announces a model or architecture capability",
+    "why_it_matters": "",
+    "key_points": [
+      "Agentic Resource Discovery 1.0 and Banyan were released to connect AI agents to open data sources.",
+      "It improves the capability of autonomous systems to discover and utilize external datasets for tasks.",
+      "AI developers and engineers building data-driven agentic applications are directly affected."
+    ],
+    "tags": [
+      "AI Agents",
+      "Data Discovery",
+      "Banyan"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://huggingface.co/blog/agentic-resource-discovery",
+        "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+        "publisher": "Hugging Face"
       }
     ],
     "summary_provider": "gemini",
