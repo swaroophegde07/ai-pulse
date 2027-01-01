@@ -1,5 +1,845 @@
 [
   {
+    "id": "485af53fde999bc4",
+    "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers introduced SLMCoach, a context-adaptive LM-head caching framework designed to optimize multi-turn small language model inference on edge devices by exploiting cross-turn reuse. The approach selectively retains and updates high-potential LM-head rows to eliminate redundant parameter movement across consecutive dialogue turns. Empirical evaluations show that SLMCoach reduces the LM-head footprint by 99.2% and peak GPU memory by 51.5% while preserving response fidelity.",
+    "summary_status": "generated",
+    "content_fingerprint": "7d0d9d14cc2dc894",
+    "url": "https://arxiv.org/abs/2612.49216",
+    "date": "2027-01-01T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2027-01-01T15:35:58.117112+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers developed SLMCoach, which introduces context-adaptive LM-head caching with cross-turn reuse to address memory and data-movement bottlenecks in small language models.",
+      "The framework achieves a 99.2% reduction in LM-head footprint, a 51.5% reduction in peak GPU memory, and a 7.5x reduction in LM-head data movement while maintaining response fidelity.",
+      "Developers and users deploying multi-turn dialogue small language models on edge devices or resource-constrained systems are directly affected."
+    ],
+    "tags": [
+      "Small Language Models",
+      "Edge AI",
+      "Model Inference",
+      "Caching",
+      "Efficient AI"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.49216",
+        "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "ba0a228608fda3dd",
+    "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "This paper evaluates ZizkaDB, an agent-native compliance database designed to meet regulatory requirements under the EU AI Act, DORA, and GDPR. Through eleven experiments on the software, the study tests tampering detection, data erasure, causal state rebuilding, agent suspension latency, and audit verification performance. The findings demonstrate specific capabilities and edge cases for maintaining verifiable agent records compared to existing observability platforms.",
+    "summary_status": "generated",
+    "content_fingerprint": "729440d6ffaece01",
+    "url": "https://arxiv.org/abs/2612.49247",
+    "date": "2027-01-01T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2027-01-01T15:35:58.117222+00:00",
+    "topics": [
+      "AI Agents",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Policy and Regulation"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Evaluated ZizkaDB against regulatory frameworks like the EU AI Act, DORA, and GDPR using eleven software experiments.",
+      "Provides empirical data on tamper-detection rates, GDPR erasure behavior across logs and indexes, and agent suspension latency under 5 ms.",
+      "AI developers, enterprise compliance officers, and regulated organizations deploying autonomous AI agents."
+    ],
+    "tags": [
+      "AI Agents",
+      "Compliance",
+      "EU AI Act",
+      "GDPR",
+      "Database Systems"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.49247",
+        "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "b65ad9d3af34449a",
+    "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "This research investigates the behavioral and internal distinction between recognizing prior exposure to information and exact factual recall in language models with bounded memory. Using synthetic English facts, experiments on models like Qwen3.5-0.8B-Base and Mamba-370M demonstrate that linear probes can identify supplied facts even after exact recall has failed. The findings highlight that memory retention of context exposure persists beyond direct token generation capabilities, though distinguishing the association without residual value information requires further study.",
+    "summary_status": "generated",
+    "content_fingerprint": "942c4dad538653c7",
+    "url": "https://arxiv.org/abs/2612.49257",
+    "date": "2027-01-01T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2027-01-01T15:35:58.117305+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers formalized prior exposure as context address membership and demonstrated that linear probes can distinguish supplied facts from absent ones even when exact recall fails.",
+      "The findings establish a behavioral and internal distinction between exposure recognition and exact recall, quantified across sequence lengths and model architectures.",
+      "AI researchers and developers working on model memory, retrieval-augmented generation, and context window limits are affected by these findings."
+    ],
+    "tags": [
+      "Language Model Memory",
+      "Model Context",
+      "Qwen3.5",
+      "Mamba",
+      "AI Research"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.49257",
+        "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "2ae24ef105e29c02",
+    "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers evaluated ten open-weight language models acting as agents analyzing ambiguous fungal electrical waveforms under two different investigation protocols. Enforcing a scientific protocol with explicit hypotheses increased evidence agreement by up to 16.9 percentage points for certain Qwen models, while smaller models experienced trade-offs in evidence sufficiency and execution reliability. These findings demonstrate that model-dependent behaviors require separate evaluation of agreement, evidence sufficiency, and execution reliability.",
+    "summary_status": "generated",
+    "content_fingerprint": "76e846951c42ae7e",
+    "url": "https://arxiv.org/abs/2612.49295",
+    "date": "2027-01-01T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2027-01-01T15:35:58.117399+00:00",
+    "topics": [
+      "Models and Releases",
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Ten open-weight language models were tested using 207 cases of fungal electrical waveforms under Ordinary and Scientific investigation protocols.",
+      "Enforcing explicit hypotheses and updates improved agreement with the evidence rubric by up to 16.9 points for larger models like Qwen3.5-27B.",
+      "AI researchers, developers of language model agents, and practitioners studying automated scientific reasoning are affected by these findings."
+    ],
+    "tags": [
+      "AI Agents",
+      "Scientific Reasoning",
+      "Open-Weight Models",
+      "Qwen",
+      "Evaluation"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.49295",
+        "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "ab514f9576452e7e",
+    "title": "On the reliability of introspective self-reports in language models",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "This study evaluates the validity of language model introspective self-reports by comparing contrastive activation addition with norm-matched orthogonal sham interventions and manipulating textual expectations across 4,232 evaluation trials. The experiments show that textual expectation cues heavily drive self-reports rather than internal interventions, with expectation contrasts reaching up to 0.173 depending on cue phrasing. The findings indicate that current language model self-reports do not establish a reliable introspective reporting mechanism.",
+    "summary_status": "generated",
+    "content_fingerprint": "13778fbbdb971653",
+    "url": "https://arxiv.org/abs/2612.49305",
+    "date": "2027-01-01T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2027-01-01T15:35:58.117467+00:00",
+    "topics": [
+      "Models and Releases",
+      "Benchmarks and Evaluations"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers evaluated language model introspective self-reports using contrastive activation additions and sham interventions across 4,232 trials.",
+      "Prompt expectations heavily influenced model reports compared to internal steering interventions, revealing potential confounds in interpreting self-reports.",
+      "AI researchers and developers working on model interpretability and alignment are affected by these findings."
+    ],
+    "tags": [
+      "Language Models",
+      "Model Interpretability",
+      "Activation Addition",
+      "AI Safety"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.49305",
+        "title": "On the reliability of introspective self-reports in language models",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "a08aeae5eb2a99c7",
+    "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers introduce an artifact-driven, human-in-the-loop methodology leveraging multimodal large language models to develop operational metadata schemas from heterogeneous institutional documents. Applied to 210 data snapshots, the approach successfully produced and validated a 37-field Data Snapshot Metadata Schema. The corresponding source code is made publicly available for repository implementation.",
+    "summary_status": "generated",
+    "content_fingerprint": "44432c6add3ff0fc",
+    "url": "https://arxiv.org/abs/2612.49306",
+    "date": "2027-01-01T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2027-01-01T15:35:58.117530+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "A human-in-the-loop methodology utilizing multimodal LLMs was developed to construct metadata schemas for heterogeneous institutional data artifacts without a predefined structure.",
+      "The process successfully generated and validated a 37-field Data Snapshot Metadata Schema using 210 data snapshots and standard terminology refinements.",
+      "Data architects, institutional researchers, and developers working with unstructured data snapshots and systematic metadata extraction are directly affected."
+    ],
+    "tags": [
+      "Multimodal LLMs",
+      "Metadata Schema",
+      "Data Artifacts",
+      "Human-in-the-Loop"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.49306",
+        "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "88c61c1528db3b57",
+    "title": "Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logic and Practice of Programming (LPOP)",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "This document contains the abstracts and position papers presented at the fifth Logic and Practice of Programming Workshop held in Lisbon, Portugal, on July 25, 2026. The event focused on rigorous knowledge and efficient queries for trustworthy AI, featuring invited talks by Carla Gomes, Fritz Henglein, Anil Nerode, and Moshe Vardi. The workshop was organized in conjunction with the Federated Logic Conference.",
+    "summary_status": "generated",
+    "content_fingerprint": "7282bb818fffb269",
+    "url": "https://arxiv.org/abs/2612.49312",
+    "date": "2027-01-01T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2027-01-01T15:35:58.117587+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Research and Breakthroughs"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "The 5th Workshop on Logic and Practice of Programming published its proceedings focusing on rigorous knowledge and efficient queries for trustworthy AI.",
+      "The workshop featured invited contributions from prominent computer scientists including Carla Gomes, Fritz Henglein, Anil Nerode, and Moshe Vardi.",
+      "Researchers and practitioners working at the intersection of logic, programming, and trustworthy artificial intelligence are affected."
+    ],
+    "tags": [
+      "Trustworthy AI",
+      "Logic Programming",
+      "FLOC"
+    ],
+    "impact_score": 3,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.49312",
+        "title": "Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logic and Practice of Programming (LPOP)",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "3fbc07bc4488a835",
+    "title": "Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Expected Loss",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "[Automated summary unavailable] arXiv:2612.49351v1 Announce Type: new Abstract: Benchmark auditors are usually judged by what they find. We judge one by whether running it beats a policy that ignores its input, and report its…",
+    "summary_status": "unverified_excerpt",
+    "content_fingerprint": "",
+    "url": "https://arxiv.org/abs/2612.49351",
+    "date": "2027-01-01T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2027-01-01T15:35:58.117710+00:00",
+    "topics": [
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Policy and Regulation"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.49351",
+        "title": "Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Expected Loss",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "key_points": [
+      "A decision-theoretic approach was introduced to evaluate benchmark auditors by comparing them against a default policy of ignoring their inputs based on expected loss.",
+      "The findings provide a more rigorous method for detecting pricing defects in evaluation environments compared to traditional evaluation metrics.",
+      "AI researchers, evaluation engineers, and benchmark developers are affected by this alternative performance criterion for audit tools."
+    ]
+  },
+  {
+    "id": "1b151a1f460f4ab6",
+    "title": "Discovering Covert Group-Conditional Behavior in LLMs",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "summary": "Researchers introduce an automated evaluation pipeline utilizing helper LLMs to detect covert group-conditional behaviors in target large language models induced through prompting or fine-tuning. Tested against model organisms of hidden behavior including AuditBench, the framework successfully identifies hidden behaviors and affected user groups in 17 out of 28 audits. However, the current approach generates excessive false positives, indicating limitations for fully automated deployment.",
+    "summary_status": "generated",
+    "content_fingerprint": "472d38d02cc755aa",
+    "url": "https://arxiv.org/abs/2612.49353",
+    "date": "2027-01-01T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2027-01-01T15:35:58.117751+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "A new helper-LLM-driven pipeline was developed to automatically discover covert group-conditional behaviors and affected populations in target LLMs.",
+      "The method successfully detected hidden behaviors in 17 of 28 audits but currently suffers from a high false positive rate.",
+      "AI safety researchers and developers auditing fine-tuned or prompted large language models for alignment and hidden risks are affected."
+    ],
+    "tags": [
+      "AI Safety",
+      "AuditBench",
+      "Alignment",
+      "LLM Evaluation"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.49353",
+        "title": "Discovering Covert Group-Conditional Behavior in LLMs",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "93c4b43c61116721",
+    "title": "A Tale of Two Centers: Understanding and Improving Reward Fine-Tuning of Flow Models",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "This research formalizes offset invariance and pointwise reward ascent to understand how auxiliary training settings destabilize reward fine-tuning in flow models. The authors introduce two new methods, FlowSFC and FlowSEC, which center update directions before reward weighting to stabilize training under classifier-free guidance, off-policy rollouts, and few-step generation. Experiments demonstrate stable training on Stable Diffusion 3.5 Medium and Wan2.1-T2V-1.3B models.",
+    "summary_status": "generated",
+    "content_fingerprint": "e38ce1c578f8ecde",
+    "url": "https://arxiv.org/abs/2612.49175",
+    "date": "2027-01-01T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2027-01-01T15:35:58.117804+00:00",
+    "topics": [
+      "Models and Releases",
+      "Research and Breakthroughs",
+      "Policy and Regulation",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers identified that classifier-free guidance, off-policy rollouts, and few-step generation introduce reward-independent forces that destabilize flow model fine-tuning.",
+      "The study introduces FlowSFC and FlowSEC, two methods satisfying offset invariance and pointwise reward ascent to stabilize training and improve generation performance.",
+      "Generative AI researchers and practitioners fine-tuning models like Stable Diffusion 3.5 Medium and Wan2.1-T2V-1.3B are directly affected."
+    ],
+    "tags": [
+      "Flow Models",
+      "Reward Fine-Tuning",
+      "Generative AI",
+      "Stable Diffusion 3.5"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.49175",
+        "title": "A Tale of Two Centers: Understanding and Improving Reward Fine-Tuning of Flow Models",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "9f2003f9bfddfb76",
+    "title": "The Value of Feedback in Measuring Model Regressions",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "This research analyzes how many model calls are required to estimate average regression drops when AI models become less reliable on specific questions despite overall improvements. The study demonstrates that a two-batch estimator reduces mean root mean square error by 17.2% over balanced sampling in simulation tests. It also examines the limitations of early stopping when performance regressions are rare.",
+    "summary_status": "generated",
+    "content_fingerprint": "a43acbee192ae864",
+    "url": "https://arxiv.org/abs/2612.49212",
+    "date": "2027-01-01T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2027-01-01T15:35:58.117863+00:00",
+    "topics": [
+      "Models and Releases",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers developed a sequential feedback approach to estimate model regression drops, showing that one round of feedback achieves the minimax order of calls for rare performance flips.",
+      "The method proves that adaptive feedback avoids the extra logarithmic cost penalties incurred by preplanned call strategies as question bank sizes grow.",
+      "Machine learning engineers and evaluators assessing large language model reliability and regression detection are directly affected."
+    ],
+    "tags": [
+      "Model Evaluation",
+      "Model Regressions",
+      "Sampling Efficiency"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.49212",
+        "title": "The Value of Feedback in Measuring Model Regressions",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "0a9741f3921d4b27",
+    "title": "Frozen Reflexes and Episodic Subgoals: Zero-Shot Hierarchical Control with a Compact JEPA",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "The researchers introduce OS-JEPA, a modular zero-shot hierarchical control agent trained exclusively in empty rooms without demonstrations or hand-coded navigation rules. The system decouples compact latent prediction, motor reflexes, and episodic planning, achieving 100% success on eight non-FourRooms tasks and outperforming PPO baselines. The findings indicate that accurate latent prediction and effective control are distinct properties in safe environments.",
+    "summary_status": "generated",
+    "content_fingerprint": "628d48fbc8d65f35",
+    "url": "https://arxiv.org/abs/2612.49238",
+    "date": "2027-01-01T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2027-01-01T15:35:58.117920+00:00",
+    "topics": [
+      "AI Agents",
+      "Coding and Developer Tools",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "OS-JEPA, a modular agent combining a patch encoder, a local predictor, an egocentric classifier system, and an episodic graph, was trained exclusively in empty rooms without demonstrations.",
+      "The agent solves 100% of test episodes on eight non-FourRooms tasks and achieves up to 66.8% on FourRooms under RGB inputs, while PPO baselines fail completely on DoorKey and Unlock tasks.",
+      "Reinforcement learning researchers and developers working on modular AI agents, zero-shot transfer, and joint-embedding predictive architectures are directly affected by these findings."
+    ],
+    "tags": [
+      "JEPA",
+      "Reinforcement Learning",
+      "Zero-Shot Transfer",
+      "Hierarchical Control",
+      "World Models"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.49238",
+        "title": "Frozen Reflexes and Episodic Subgoals: Zero-Shot Hierarchical Control with a Compact JEPA",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "3394ba30b15b72f7",
+    "title": "Explainable Machine Learning for Non-Technical Loss Detection in Power Systems",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "This study evaluates machine learning models, including transformer architectures and CatBoost, for detecting non-technical losses like electricity theft in power distribution systems using real-world HEDNO data. By incorporating Shapley values and Permutation Importance, the research provides explainable predictions that help utility providers identify high-risk customers more efficiently. The findings show that CatBoost achieves strong detection performance while maintaining effectiveness on a reduced feature set.",
+    "summary_status": "generated",
+    "content_fingerprint": "b68cc6d9a55ab08a",
+    "url": "https://arxiv.org/abs/2612.49254",
+    "date": "2027-01-01T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2027-01-01T15:35:58.117984+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers evaluated machine learning models and transformer architectures for non-technical loss detection using real-world consumption data from the Hellenic Electricity Distribution Network Operator.",
+      "The integration of Shapley values and Permutation Importance provides transparent, actionable insights for utility providers to identify electricity theft efficiently.",
+      "Power distribution system operators and utility domain experts are directly affected by these findings to improve operational efficiency and financial recovery."
+    ],
+    "tags": [
+      "Explainable AI",
+      "Machine Learning",
+      "Power Systems",
+      "CatBoost"
+    ],
+    "impact_score": 5,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.49254",
+        "title": "Explainable Machine Learning for Non-Technical Loss Detection in Power Systems",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "9e1382f329448a48",
+    "title": "Reliability-Aware Neuro-Fuzzy Learning for Multimodal Physiological Signals Under Sensor Failure",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers analyzed 1,060 windows from 15 WESAD participants using a reliability-aware neuro-fuzzy learning approach for multimodal physiological signals under sensor failure conditions. A conditional gate combining adaptive Gaussian memberships and convolutional features showed that 84.06% of decisions were insensitive to permissible weight changes. The fitted gate achieved a mean participant macro-F1 of 0.63319, which was not statistically significantly different from equal fusion.",
+    "summary_status": "generated",
+    "content_fingerprint": "ff487e4038de0e39",
+    "url": "https://arxiv.org/abs/2612.49263",
+    "date": "2027-01-01T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2027-01-01T15:35:58.118044+00:00",
+    "topics": [
+      "Research and Breakthroughs",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "A neuro-fuzzy learning framework was evaluated on multimodal physiological signals from WESAD and QoL_Stress datasets to handle sensor failures.",
+      "The analysis revealed that 84.06% of prediction decisions were insensitive to gate settings, and the learned reliability weighting rule did not consistently improve accuracy.",
+      "Researchers and engineers developing affective computing and wearable sensor systems are affected by these identified limits on reliability weighting."
+    ],
+    "tags": [
+      "Neuro-Fuzzy Learning",
+      "Multimodal Physiological Signals",
+      "Sensor Failure",
+      "Affective Computing"
+    ],
+    "impact_score": 4,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.49263",
+        "title": "Reliability-Aware Neuro-Fuzzy Learning for Multimodal Physiological Signals Under Sensor Failure",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "5dc3662ea5f7e82f",
+    "title": "Scaling Predictive Coding to Large Language Models",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers scaled predictive coding to large language models by utilizing signal amplification weighting, heavy-ball momentum, and separate response storage techniques like TanPC and DeltaPC. These innovations enabled the pretraining of a Qwen3-0.6B language model on 1B tokens and a vision transformer on ImageNet matching backpropagation performance. Furthermore, the approach demonstrates high resilience to hardware non-idealities including asynchronous updates, device mismatch, and 3-bit weights.",
+    "summary_status": "generated",
+    "content_fingerprint": "f1d13d266bc23950",
+    "url": "https://arxiv.org/abs/2612.49276",
+    "date": "2027-01-01T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2027-01-01T15:35:58.118109+00:00",
+    "topics": [
+      "Models and Releases",
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Predictic coding was successfully scaled to train a Qwen3-0.6B language model and an ImageNet vision transformer to backpropagation-equivalent performance.",
+      "The method resolves historical convergence and precision bottlenecks in deep predictive coding via signal amplification factors, heavy-ball momentum, and decoupled response storage.",
+      "Researchers and hardware developers working on brain-inspired learning algorithms and alternative training paradigms for large transformers are directly affected."
+    ],
+    "tags": [
+      "Predictive Coding",
+      "Large Language Models",
+      "Qwen3-0.6B",
+      "Vision Transformer",
+      "Neural Network Training"
+    ],
+    "impact_score": 8,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.49276",
+        "title": "Scaling Predictive Coding to Large Language Models",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "5ac2153f0f0b0574",
+    "title": "Continuous Oversight, Selective Deliberation: Event-Triggered Metareasoning for Judgment Revision",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "Researchers introduce MONITOR, a lightweight metareasoning framework designed to optimize selective review for LLM-based judges under fixed resource constraints. The system predicts expected gains in correctness to determine which judgments warrant escalation to a stronger model, accounting for both error correction and harmful revision. Experiments show that MONITOR outperforms standard routing and cascade baselines, achieving full-review accuracy while significantly reducing computational costs.",
+    "summary_status": "generated",
+    "content_fingerprint": "785711a28f0234a8",
+    "url": "https://arxiv.org/abs/2612.49322",
+    "date": "2027-01-01T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2027-01-01T15:35:58.118164+00:00",
+    "topics": [
+      "Models and Releases",
+      "Benchmarks and Evaluations",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "MONITOR, a lightweight metareasoning framework, was developed to allocate LLM review budgets based on expected improvements in correctness.",
+      "It reduces computational overhead by selectively escalating only judgments that benefit from review while avoiding harmful revisions.",
+      "Developers and organizations deploying LLMs for judgment tasks and text classification benefit from achieving high accuracy with fewer strong-model calls."
+    ],
+    "tags": [
+      "Metareasoning",
+      "LLM Evaluation",
+      "Cost Optimization",
+      "Text Classification"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.49322",
+        "title": "Continuous Oversight, Selective Deliberation: Event-Triggered Metareasoning for Judgment Revision",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "4fc316efd80518a0",
+    "title": "Every App Is a Gym? Reward Design for Real-World LLM Applications",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "This research explores using deployed LLM applications as natural environments for reward design in reinforcement learning, testing the approach on construction equipment scheduling tasks. By converting an application into a sandboxed environment and applying a structured reward function, LoRA training improved the Inkling-2-Mini model from 70.0% to 96.5% exact-cell accuracy on held-out projects, outperforming Claude Sonnet 5.5 at a fraction of the inference cost. The findings demonstrate how application-derived graders can serve as effective training objectives while maintaining data privacy across tenants.",
+    "summary_status": "generated",
+    "content_fingerprint": "19fbb8877294351f",
+    "url": "https://arxiv.org/abs/2612.49334",
+    "date": "2027-01-01T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2027-01-01T15:35:58.118243+00:00",
+    "topics": [
+      "Models and Releases",
+      "Benchmarks and Evaluations",
+      "Infrastructure and Hardware",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Researchers turned a real-world LLM application for filling construction equipment schedules into a sandboxed RL environment with a custom reward function.",
+      "Using about an hour of LoRA training, the Inkling-2-Mini model increased its exact-cell accuracy from 70.0% to 96.5% on generated projects, surpassing Claude Sonnet 5.5.",
+      "Machine learning engineers, enterprise AI developers, and organizations building specialized domain-specific LLM workflows are directly affected."
+    ],
+    "tags": [
+      "Reinforcement Learning",
+      "Reward Design",
+      "LoRA",
+      "LLM Applications"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.49334",
+        "title": "Every App Is a Gym? Reward Design for Real-World LLM Applications",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "1f61eb84290e80d5",
+    "title": "Spatial-as-Refinement: Gated Graph Operators over Strong Temporal Predictors for Scalable Spatio-Temporal Forecasting",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "The authors introduce GraFT, a spatio-temporal forecasting architecture based on a structural reordering called spatial-as-refinement, which addresses noise vulnerability in graph-based models. By letting a per-sensor temporal predictor produce an initial forecast that is refined via zero-initialized alpha-gated graph blocks, the model replaces multiplicative noise bounds with controlled additive residuals. Experiments across fourteen benchmarks in traffic, energy, meteorology, and mobility demonstrate state-of-the-art performance.",
+    "summary_status": "generated",
+    "content_fingerprint": "f3872a0904e66c94",
+    "url": "https://arxiv.org/abs/2612.49340",
+    "date": "2027-01-01T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2027-01-01T15:35:58.118308+00:00",
+    "topics": [
+      "Models and Releases",
+      "Benchmarks and Evaluations",
+      "Safety and Security"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 5,
+    "priority_label": "Deep Dive",
+    "priority_explanation": "Reports measured benchmark or evaluation results",
+    "why_it_matters": "",
+    "key_points": [
+      "GraFT was introduced using a spatial-as-refinement architecture that applies gated graph blocks to residual updates over strong temporal predictors.",
+      "It replaces multiplicative noise error bounds with zero-initialized gated residuals, preventing noisy adjacencies from destabilizing the entire network.",
+      "Researchers, data scientists, and engineers working on sensor networks, traffic, energy, meteorology, and mobility forecasting are directly affected."
+    ],
+    "tags": [
+      "Spatio-Temporal Forecasting",
+      "Graph Neural Networks",
+      "Time Series",
+      "Machine Learning"
+    ],
+    "impact_score": 7,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.49340",
+        "title": "Spatial-as-Refinement: Gated Graph Operators over Strong Temporal Predictors for Scalable Spatio-Temporal Forecasting",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "c73bac666b452754",
+    "title": "Revisiting Universal Online Convex Optimization",
+    "company": "arXiv (Cornell University)",
+    "source": "arXiv cs.LG (Machine Learning)",
+    "summary": "This research paper introduces a universal online convex optimization algorithm that eliminates the need for a two-layer ensemble framework. By using a single base learner on a lifted domain that combines second-order and Euclidean regularizers, the algorithm simultaneously achieves optimal regret bounds for general, exp-concave, and strongly convex functions. Furthermore, the approach is extended to a parameter-free version that operates without prior knowledge of the time horizon, curvature parameters, domain diameter, or gradient bound.",
+    "summary_status": "generated",
+    "content_fingerprint": "e886ece97cdaa9f0",
+    "url": "https://arxiv.org/abs/2612.49342",
+    "date": "2027-01-01T05:00:00+00:00",
+    "category": "Research",
+    "fetched_at": "2027-01-01T15:35:58.118367+00:00",
+    "topics": [
+      "Coding and Developer Tools",
+      "Research and Breakthroughs",
+      "Applications and Products"
+    ],
+    "source_type": "Research or Preprint",
+    "priority_score": 2,
+    "priority_label": "Worth a Look",
+    "priority_explanation": "Original research or technical finding",
+    "why_it_matters": "",
+    "key_points": [
+      "Developed a universal online convex optimization algorithm using a single base learner instead of a traditional two-layer online ensemble framework.",
+      "Eliminates the computational and structural overhead of maintaining multiple experts while matching or improving optimal regret bounds across diverse function types.",
+      "Online learning theorists and optimization researchers seeking more efficient algorithms for handling function uncertainty without prior horizon or parameter knowledge."
+    ],
+    "tags": [
+      "Online Convex Optimization",
+      "Convex Optimization",
+      "Regret Bounds",
+      "Optimization Algorithms"
+    ],
+    "impact_score": 6,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.49342",
+        "title": "Revisiting Universal Online Convex Optimization",
+        "publisher": "arXiv (Cornell University)"
+      }
+    ],
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
     "id": "1ccd002b76f4572a",
     "title": "Grok 5 and River-1-Base",
     "company": "Simon Willison's Weblog",
@@ -44,7 +884,8 @@
       }
     ],
     "summary_provider": "gemini",
-    "summary_model": "gemini-3.5-flash-lite"
+    "summary_model": "gemini-3.5-flash-lite",
+    "image_url": "https://static.simonwillison.net/static/2026/grok-5-pelican.webp"
   },
   {
     "id": "e1200f4444a1e7d6",
@@ -314,6 +1155,11 @@
       {
         "url": "https://arxiv.org/abs/2612.47277",
         "title": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
+        "publisher": "arXiv (Cornell University)"
+      },
+      {
+        "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+        "url": "https://arxiv.org/abs/2612.49335",
         "publisher": "arXiv (Cornell University)"
       }
     ],
