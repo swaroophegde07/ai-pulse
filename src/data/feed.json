@@ -319,17 +319,16 @@
     "title": "Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Expected Loss",
     "company": "arXiv (Cornell University)",
     "source": "arXiv cs.AI (Artificial Intelligence)",
-    "summary": "[Automated summary unavailable] arXiv:2612.49351v1 Announce Type: new Abstract: Benchmark auditors are usually judged by what they find. We judge one by whether running it beats a policy that ignores its input, and report its…",
-    "summary_status": "unverified_excerpt",
-    "content_fingerprint": "",
+    "summary": "This research evaluates benchmark auditors through an expected-loss framework that prices missed defects and false alarms across eleven probe families. On a development corpus, the Assay battery reduced expected loss compared to flagging everything, though evaluations on held-out tasks and independent benchmarks revealed significant performance limitations. The findings highlight the precise diagnostic odds ratio conditions required for binary auditors to outperform baseline flagging policies.",
+    "summary_status": "generated",
+    "content_fingerprint": "6d204b542ad876c4",
     "url": "https://arxiv.org/abs/2612.49351",
     "date": "2027-01-01T05:00:00+00:00",
     "category": "Research",
-    "fetched_at": "2027-01-01T15:35:58.117710+00:00",
+    "fetched_at": "2027-01-02T00:24:31.920559+00:00",
     "topics": [
-      "Research and Breakthroughs",
       "Benchmarks and Evaluations",
-      "Policy and Regulation"
+      "Applications and Products"
     ],
     "source_type": "Research or Preprint",
     "priority_score": 5,
@@ -344,10 +343,18 @@
       }
     ],
     "key_points": [
-      "A decision-theoretic approach was introduced to evaluate benchmark auditors by comparing them against a default policy of ignoring their inputs based on expected loss.",
-      "The findings provide a more rigorous method for detecting pricing defects in evaluation environments compared to traditional evaluation metrics.",
-      "AI researchers, evaluation engineers, and benchmark developers are affected by this alternative performance criterion for audit tools."
-    ]
+      "An expected-loss framework was introduced to evaluate benchmark auditors by pricing missed defects and false alarms across eleven probe families and sixteen defect classes.",
+      "The evaluation demonstrates that benchmark auditors only outperform baseline flagging policies under strict diagnostic conditions where the diagnostic odds ratio exceeds one.",
+      "AI researchers, evaluation engineers, and benchmark developers are affected by these findings regarding audit reliability and error cost analysis."
+    ],
+    "tags": [
+      "Benchmark Auditing",
+      "Evaluation",
+      "AI Safety"
+    ],
+    "impact_score": 5,
+    "summary_provider": "gemini",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "id": "1b151a1f460f4ab6",
@@ -1826,13 +1833,19 @@
       "OpenCode",
       "Rust",
       "Terminal Client",
-      "Claude Agent"
+      "Claude Agent",
+      "Developer Tools"
     ],
     "impact_score": 4,
     "sources": [
       {
         "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.11",
         "title": "opencode-native 0.1.0-preview.11",
+        "publisher": "OpenCode"
+      },
+      {
+        "title": "opencode-native 0.1.0-preview.12",
+        "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.12",
         "publisher": "OpenCode"
       }
     ],
