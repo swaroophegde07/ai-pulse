@@ -777,16 +777,16 @@
     "api_available": true,
     "consumer_available": false,
     "pricing": {
-      "input_per_1m": 0.13,
-      "output_per_1m": 0.59,
+      "input_per_1m": 0.05,
+      "output_per_1m": 0.24,
       "unit": "USD"
     },
     "documentation_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash",
     "source_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash",
-    "last_verified": "2027-01-01",
+    "last_verified": "2027-01-02",
     "verification_sources": {
-      "telemetry": "OpenRouter (2027-01-01)",
-      "pricing": "OpenRouter (2027-01-01)"
+      "telemetry": "OpenRouter (2027-01-02)",
+      "pricing": "OpenRouter (2027-01-02)"
     },
     "notes": "Discovered via OpenRouter catalog API. Telemetry specifications verified as of 2026-10-11.",
     "is_featured_frontier": true
